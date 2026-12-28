@@ -10,7 +10,7 @@ export default function Panel({
   return (
     <div
       className={cn(
-        'rounded-md border border-outline-variant/25 bg-surface-container-low p-gutter-md',
+        'rounded-lg border border-outline-variant/25 bg-surface-container-low p-gutter-md',
         className,
       )}
     >

@@ -77,7 +77,6 @@ struct ServerSettingsView: View {
             }
             .scrollContentBackground(.hidden)
             .background(Palette.background)
-            .preferredColorScheme(.dark)
         }
     }
 

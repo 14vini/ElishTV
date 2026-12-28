@@ -18,63 +18,65 @@ export default async function SearchPage({
 
   return (
     <AppShell active="search">
-      <section className="flex max-w-2xl flex-col gap-gutter-lg">
-        <div className="flex flex-col gap-gutter-xs">
-          <h1 className="font-display text-display-md text-on-surface">Search</h1>
-          <p className="font-body text-body-lg text-on-surface-variant">
-            Find concert films, music videos, live sessions, and documentaries.
-          </p>
-        </div>
-        <SearchField initialQuery={q} category={category} />
-      </section>
-
-      {hasFilter ? (
-        <section className="flex flex-col gap-gutter-md">
-          <SectionHeader
-            title={activeCategory ? activeCategory.title : 'Results'}
-            aside={`${results.length} ${results.length === 1 ? 'title' : 'titles'}`}
-          />
-          {results.length > 0 ? (
-            <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-4">
-              {results.map((film) => (
-                <MediaCard key={film.slug} film={film} />
-              ))}
-            </div>
-          ) : (
-            <EmptyState
-              title="No titles found"
-              description="Try another title, year, or era — or browse the categories below."
-            />
-          )}
+      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-section px-gutter-md py-gutter-xl sm:px-page-margin">
+        <section className="flex max-w-2xl flex-col gap-gutter-lg">
+          <div className="flex flex-col gap-gutter-xs">
+            <h1 className="font-display text-display-md text-on-surface">Search</h1>
+            <p className="font-body text-body-lg text-on-surface-variant">
+              Find concert films, music videos, live sessions, and documentaries.
+            </p>
+          </div>
+          <SearchField initialQuery={q} category={category} />
         </section>
-      ) : null}
 
-      <section className="flex flex-col gap-gutter-md">
-        <SectionHeader title="Browse Categories" />
-        <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-3">
-          {browseCategories.map((item) => (
-            <Link
-              key={item.slug}
-              href={`/search?category=${item.slug}`}
-              className="group relative flex aspect-video items-end overflow-hidden rounded-lg border border-outline-variant/25 p-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-            >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={item.image}
-                alt={item.imageAlt}
-                className="absolute inset-0 h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-surface/95 via-surface/45 to-transparent" />
-              <div className="relative z-10 flex flex-col gap-gutter-xs">
-                <h3 className="font-headline text-title-lg text-on-surface">{item.title}</h3>
-                <p className="font-label text-label-md text-on-surface-variant tabular-nums">
-                  {item.subtitle}
-                </p>
+        {hasFilter ? (
+          <section className="flex flex-col gap-gutter-md">
+            <SectionHeader
+              title={activeCategory ? activeCategory.title : 'Results'}
+              aside={`${results.length} ${results.length === 1 ? 'title' : 'titles'}`}
+            />
+            {results.length > 0 ? (
+              <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-4">
+                {results.map((film) => (
+                  <MediaCard key={film.slug} film={film} />
+                ))}
               </div>
-            </Link>
-          ))}
-        </div>
-      </section>
+            ) : (
+              <EmptyState
+                title="No titles found"
+                description="Try another title, year, or era — or browse the categories below."
+              />
+            )}
+          </section>
+        ) : null}
+
+        <section className="flex flex-col gap-gutter-md">
+          <SectionHeader title="Browse Categories" />
+          <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-3">
+            {browseCategories.map((item) => (
+              <Link
+                key={item.slug}
+                href={`/search?category=${item.slug}`}
+                className="atv-card-frame group relative flex aspect-video items-end overflow-hidden rounded-lg border border-outline-variant/25 p-gutter-lg ring-1 ring-inset ring-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={item.image}
+                  alt={item.imageAlt}
+                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-media/95 via-media/45 to-transparent" />
+                <div className="relative z-10 flex flex-col gap-gutter-xs">
+                  <h3 className="font-headline text-title-lg text-on-media">{item.title}</h3>
+                  <p className="font-label text-label-md text-on-media-variant tabular-nums">
+                    {item.subtitle}
+                  </p>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </section>
+      </div>
     </AppShell>
   );
 }

@@ -1,5 +1,6 @@
 'use client';
 
+import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Search } from 'lucide-react';
 import Input from './Input';
@@ -12,26 +13,46 @@ export default function SearchField({
   category?: string;
 }) {
   const router = useRouter();
+  const [value, setValue] = useState(initialQuery);
+
+  useEffect(() => {
+    setValue(initialQuery);
+  }, [initialQuery]);
+
+  function navigate(query: string) {
+    const params = new URLSearchParams();
+    if (query.trim()) params.set('q', query.trim());
+    if (category) params.set('category', category);
+    const qs = params.toString();
+    router.replace(qs ? `/search?${qs}` : '/search', { scroll: false });
+  }
 
   return (
-    <div className="relative w-full">
+    <form
+      role="search"
+      className="relative flex w-full items-center"
+      onSubmit={(event) => {
+        event.preventDefault();
+        navigate(value);
+      }}
+    >
       <Input
         type="search"
-        value={initialQuery}
-        placeholder="Search titles, eras, concerts..."
-        aria-label="Search the archive"
+        value={value}
+        placeholder="Films, Music Videos, Tours, and Eras"
+        aria-label="Search Billie Eilish archive"
         onChange={(event) => {
-          const params = new URLSearchParams();
-          if (event.target.value.trim()) params.set('q', event.target.value.trim());
-          if (category) params.set('category', category);
-          const qs = params.toString();
-          router.replace(qs ? `/search?${qs}` : '/search', { scroll: false });
+          setValue(event.target.value);
+          navigate(event.target.value);
         }}
       />
-      <Search
-        className="pointer-events-none absolute right-3 top-1/2 size-5 -translate-y-1/2 text-on-surface-variant"
-        aria-hidden="true"
-      />
-    </div>
+      <button
+        type="submit"
+        aria-label="Submit search"
+        className="absolute right-3 inline-flex size-9 items-center justify-center rounded-full text-on-surface-variant transition-colors duration-state-change hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+      >
+        <Search className="size-5" aria-hidden="true" />
+      </button>
+    </form>
   );
 }

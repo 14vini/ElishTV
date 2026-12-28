@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import UIKit
 
 enum DesignSystem {
     enum Brand {
@@ -18,23 +19,29 @@ enum DesignSystem {
 typealias Brand = DesignSystem.Brand
 
 enum Palette {
-    static let background = Color(hex: 0x10131B)
-    static let surface = Color(hex: 0x10131B)
-    static let surfaceLowest = Color(hex: 0x0B0E15)
-    static let surfaceContainerLow = Color(hex: 0x181C23)
-    static let surfaceContainer = Color(hex: 0x1C2027)
-    static let surfaceContainerHigh = Color(hex: 0x262A32)
-    static let surfaceContainerHighest = Color(hex: 0x31353D)
-    static let onSurface = Color(hex: 0xE0E2ED)
-    static let onSurfaceVariant = Color(hex: 0xC0C6D6)
-    static let outline = Color(hex: 0x8B91A0)
-    static let outlineVariant = Color(hex: 0x414754)
-    static let primary = Color(hex: 0xAAC7FF)
-    static let onPrimary = Color(hex: 0x003064)
-    static let primaryContainer = Color(hex: 0x3E90FF)
-    static let inverseSurface = Color(hex: 0xE0E2ED)
-    static let inverseOnSurface = Color(hex: 0x2D3038)
-    static let accent = Color(hex: 0x0A84FF)
+    static let background = adaptive(dark: 0x10131B, light: 0xF9F9FF)
+    static let surface = adaptive(dark: 0x10131B, light: 0xF9F9FF)
+    static let surfaceLowest = adaptive(dark: 0x0B0E15, light: 0xFFFFFF)
+    static let surfaceContainerLow = adaptive(dark: 0x181C23, light: 0xF1F3FE)
+    static let surfaceContainer = adaptive(dark: 0x1C2027, light: 0xEBEDF8)
+    static let surfaceContainerHigh = adaptive(dark: 0x262A32, light: 0xE5E8F2)
+    static let surfaceContainerHighest = adaptive(dark: 0x31353D, light: 0xE0E2ED)
+    static let onSurface = adaptive(dark: 0xE0E2ED, light: 0x181C23)
+    static let onSurfaceVariant = adaptive(dark: 0xC0C6D6, light: 0x414754)
+    static let outline = adaptive(dark: 0x8B91A0, light: 0x717786)
+    static let outlineVariant = adaptive(dark: 0x414754, light: 0xC0C6D6)
+    static let primary = adaptive(dark: 0xAAC7FF, light: 0x005AB3)
+    static let onPrimary = adaptive(dark: 0x003064, light: 0xFFFFFF)
+    static let primaryContainer = adaptive(dark: 0x3E90FF, light: 0x0073E0)
+    static let inverseSurface = adaptive(dark: 0xE0E2ED, light: 0x2D3038)
+    static let inverseOnSurface = adaptive(dark: 0x2D3038, light: 0xEEF0FB)
+    static let accent = adaptive(dark: 0x0A84FF, light: 0x0A84FF)
+
+    private static func adaptive(dark: UInt32, light: UInt32) -> Color {
+        Color(uiColor: UIColor { traits in
+            UIColor(hex: traits.userInterfaceStyle == .dark ? dark : light)
+        })
+    }
 }
 
 /// Estilos semânticos: escalam automaticamente com Dynamic Type.
@@ -74,6 +81,17 @@ extension Color {
             green: Double((hex >> 8) & 0xFF) / 255,
             blue: Double(hex & 0xFF) / 255,
             opacity: 1
+        )
+    }
+}
+
+extension UIColor {
+    convenience init(hex: UInt32) {
+        self.init(
+            red: CGFloat((hex >> 16) & 0xFF) / 255,
+            green: CGFloat((hex >> 8) & 0xFF) / 255,
+            blue: CGFloat(hex & 0xFF) / 255,
+            alpha: 1
         )
     }
 }

@@ -1,7 +1,7 @@
 import { cn } from '@/lib/utils';
 
 const tones = {
-  default: 'bg-surface-container-high/90 text-on-surface border-outline-variant/20',
+  default: 'bg-surface-container-high/90 text-on-surface border-transparent',
   success: 'bg-primary-container/20 text-primary border-primary/40',
   warning: 'bg-surface-container-highest text-on-surface-variant border-outline-variant/30',
   danger: 'bg-error/15 text-error border-error/40',
@@ -19,7 +19,7 @@ export default function Badge({
   return (
     <span
       className={cn(
-        'inline-flex items-center rounded-sm border px-gutter-sm py-gutter-xs font-label text-label-sm',
+        'inline-flex items-center rounded-sm border px-1.5 py-0.5 font-label text-label-sm',
         tones[tone],
         className,
       )}

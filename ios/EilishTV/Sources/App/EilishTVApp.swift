@@ -85,7 +85,6 @@ struct EilishTVApp: App {
                 }
             }
             .background(Palette.background)
-            .preferredColorScheme(.dark)
         }
     }
 }

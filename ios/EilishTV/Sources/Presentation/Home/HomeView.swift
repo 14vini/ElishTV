@@ -56,12 +56,14 @@ struct HomeView: View {
 
                     VStack(alignment: .leading, spacing: Spacing.section) {
                         continueSection(content.continuing)
+                            .padding(.horizontal, Spacing.md)
                         topSection(content.top)
                         concertNightSection(content.top)
+                            .padding(.horizontal, Spacing.md)
                         erasSection(content.eras)
+                            .padding(.horizontal, Spacing.md)
                         toursAndVideosSection(tours: content.tours, videos: content.videos)
                     }
-                    .padding(.horizontal, Spacing.md)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(.bottom, Spacing.xl)
@@ -225,9 +227,11 @@ struct HomeView: View {
     private func topSection(_ films: [Film]) -> some View {
         VStack(alignment: .leading, spacing: Spacing.sm) {
             SectionHeader(title: "Top 5 on \(Brand.storeName)", aside: "Most Watched", showChevron: true)
+                .padding(.horizontal, Spacing.md)
 
             if films.isEmpty {
                 EmptyStateView(title: "No rankings yet")
+                    .padding(.horizontal, Spacing.md)
             } else {
                 ScrollView(.horizontal, showsIndicators: false) {
                     LazyHStack(spacing: Spacing.md) {
@@ -248,6 +252,7 @@ struct HomeView: View {
                     }
                     .padding(.vertical, Spacing.xs)
                 }
+                .contentMargins(.horizontal, Spacing.md, for: .scrollContent)
             }
         }
     }
@@ -432,9 +437,11 @@ struct HomeView: View {
         let items = videos + tours
         return VStack(alignment: .leading, spacing: Spacing.sm) {
             SectionHeader(title: "The Tours & Videos", aside: "4K Remastered")
+                .padding(.horizontal, Spacing.md)
 
             if items.isEmpty {
                 EmptyStateView(title: "No videos available")
+                    .padding(.horizontal, Spacing.md)
             } else {
                 ScrollView(.horizontal, showsIndicators: false) {
                     LazyHStack(spacing: Spacing.md) {
@@ -451,6 +458,7 @@ struct HomeView: View {
                     }
                     .padding(.vertical, Spacing.xs)
                 }
+                .contentMargins(.horizontal, Spacing.md, for: .scrollContent)
             }
         }
     }

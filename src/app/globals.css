@@ -1,11 +1,15 @@
 @import 'tailwindcss';
 
 /* Design system "Eilish TV+" — tokens do projeto Stitch (Material 3 / cobalt).
-   Tema escuro por padrão em toda tela; tema claro disponível via [data-theme="light"]. */
+   Tema escuro é o padrão; tema claro fica disponível via [data-theme="light"]
+   (alternado pelo ThemeToggle no header e persistido em localStorage). */
 :root,
 [data-theme='dark'] {
+  color-scheme: dark;
   --background: #10131b;
   --surface: #10131b;
+  --surface-dim: #10131b;
+  --surface-bright: #363941;
   --surface-container-lowest: #0b0e15;
   --surface-container-low: #181c23;
   --surface-container: #1c2027;
@@ -23,11 +27,23 @@
   --inverse-on-surface: #2d3038;
   --accent: #0a84ff;
   --error: #ffb4ab;
+
+  --glass-from: rgba(255, 255, 255, 0.11);
+  --glass-to: rgba(255, 255, 255, 0.04);
+  --glass-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.22),
+    inset 0 -1px 0 0 rgba(255, 255, 255, 0.06),
+    0 12px 32px -12px rgba(0, 0, 0, 0.45);
+  --ambient-one: rgba(10, 132, 255, 0.08);
+  --ambient-two: rgba(170, 199, 255, 0.04);
 }
 
 [data-theme='light'] {
+  color-scheme: light;
   --background: #f9f9ff;
   --surface: #f9f9ff;
+  --surface-dim: #d7dae4;
+  --surface-bright: #f9f9ff;
   --surface-container-lowest: #ffffff;
   --surface-container-low: #f1f3fe;
   --surface-container: #ebedf8;
@@ -45,11 +61,22 @@
   --inverse-on-surface: #eef0fb;
   --accent: #0a84ff;
   --error: #ba1a1a;
+
+  --glass-from: rgba(255, 255, 255, 0.74);
+  --glass-to: rgba(255, 255, 255, 0.48);
+  --glass-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.85),
+    inset 0 -1px 0 0 rgba(24, 28, 35, 0.04),
+    0 12px 32px -16px rgba(24, 28, 35, 0.22);
+  --ambient-one: rgba(10, 132, 255, 0.08);
+  --ambient-two: rgba(0, 90, 179, 0.05);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-surface: var(--surface);
+  --color-surface-dim: var(--surface-dim);
+  --color-surface-bright: var(--surface-bright);
   --color-surface-container-lowest: var(--surface-container-lowest);
   --color-surface-container-low: var(--surface-container-low);
   --color-surface-container: var(--surface-container);
@@ -67,6 +94,12 @@
   --color-inverse-on-surface: var(--inverse-on-surface);
   --color-accent: var(--accent);
   --color-error: var(--error);
+
+  /* Cores fixas para conteúdo sobre arte/imagem (não mudam com o tema). */
+  --color-media: #0b0e15;
+  --color-on-media: #e0e2ed;
+  --color-on-media-variant: #c0c6d6;
+  --color-media-primary: #aac7ff;
 
   --font-display: var(--font-instrument-serif), Georgia, serif;
   --font-headline: var(--font-instrument-sans), system-ui, sans-serif;
@@ -108,6 +141,57 @@
   }
 }
 
+@layer components {
+  .liquid-glass {
+    background: linear-gradient(135deg, var(--glass-from) 0%, var(--glass-to) 100%);
+    backdrop-filter: blur(24px) saturate(160%);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+    box-shadow: var(--glass-shadow);
+  }
+
+  /* Variante fixa para controles sobre arte/imagem: mantém o vidro escuro nos dois temas. */
+  .liquid-glass-dark {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.05) 100%);
+    backdrop-filter: blur(24px) saturate(160%);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+    box-shadow:
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.22),
+      inset 0 -1px 0 0 rgba(255, 255, 255, 0.06),
+      0 12px 32px -12px rgba(0, 0, 0, 0.45);
+  }
+
+  .atv-card-frame {
+    transition:
+      transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .group:hover .atv-card-frame,
+  .group:focus-visible .atv-card-frame {
+    transform: scale(1.035) translateY(-2px);
+    box-shadow:
+      0 20px 42px -12px rgba(0, 0, 0, 0.72),
+      0 0 24px -10px rgba(10, 132, 255, 0.2),
+      0 0 0 1px rgba(255, 255, 255, 0.24);
+  }
+
+  .atv-sheen {
+    background: linear-gradient(
+      125deg,
+      rgba(255, 255, 255, 0.18) 0%,
+      rgba(170, 199, 255, 0.05) 28%,
+      rgba(255, 255, 255, 0) 50%
+    );
+    opacity: 0;
+    transition: opacity 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .group:hover .atv-sheen,
+  .group:focus-visible .atv-sheen {
+    opacity: 1;
+  }
+}
+
 @layer utilities {
   .text-display-lg {
     font-size: 32px;
@@ -120,6 +204,12 @@
     line-height: 32px;
     letter-spacing: -0.2px;
     font-weight: 400;
+  }
+  .text-headline-lg {
+    font-size: 28px;
+    line-height: 34px;
+    letter-spacing: -0.3px;
+    font-weight: 600;
   }
   .text-headline-md {
     font-size: 22px;
@@ -177,6 +267,38 @@
   .ease-surface-enter {
     transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
   }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .atv-reveal {
+    animation: appleTvFadeUp 450ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .atv-delay-1 {
+    animation-delay: 60ms;
+  }
+  .atv-delay-2 {
+    animation-delay: 120ms;
+  }
+  .atv-delay-3 {
+    animation-delay: 180ms;
+  }
+  .atv-delay-4 {
+    animation-delay: 240ms;
+  }
+}
+
+@keyframes appleTvFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @media (min-width: 640px) {
@@ -200,5 +322,12 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+  .atv-reveal {
+    animation: none;
+  }
+  .atv-card-frame,
+  .atv-sheen {
+    transition: none;
   }
 }

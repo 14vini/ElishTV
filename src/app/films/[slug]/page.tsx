@@ -1,14 +1,11 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ArrowLeft } from 'lucide-react';
+import { ChevronRight, MoreHorizontal, UnfoldVertical } from 'lucide-react';
 import AppShell from '@/shared/ui/AppShell';
-import Badge from '@/shared/ui/Badge';
-import Button from '@/shared/ui/Button';
+import DetailTopControls from '@/shared/ui/DetailTopControls';
 import FilmActions from '@/shared/ui/FilmActions';
 import MediaCard from '@/shared/ui/MediaCard';
-import Panel from '@/shared/ui/Panel';
-import Row from '@/shared/ui/Row';
 import SectionHeader from '@/shared/ui/SectionHeader';
 import { films, getEra, getFilm } from '@/lib/catalog';
 
@@ -20,6 +17,14 @@ export async function generateMetadata({
   const { slug } = await params;
   const film = getFilm(slug);
   return { title: film ? `${film.title} — Eilish TV+` : 'Eilish TV+' };
+}
+
+function chapterImage(title: string, fallback: string): string {
+  if (title.includes('CHIHIRO')) return '/images/f1e546c3bc.jpg';
+  if (title.includes('LUNCH')) return fallback;
+  if (title.includes('Made For')) return '/images/6975f4ff4b.jpg';
+  if (title.includes('BIRDS')) return '/images/d109da1200.jpg';
+  return fallback;
 }
 
 export default async function FilmDetailPage({
@@ -36,109 +41,213 @@ export default async function FilmDetailPage({
 
   return (
     <AppShell active="home">
-      <section className="relative w-full overflow-hidden rounded-xl border border-outline-variant/20 bg-surface-container-lowest">
+      <section
+        aria-label="Film Overview"
+        className="atv-reveal relative flex min-h-[500px] w-full flex-col justify-between overflow-hidden"
+      >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={film.image}
           alt={film.imageAlt}
           className="absolute inset-0 h-full w-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-surface via-surface/75 to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-r from-surface/95 via-surface/55 to-transparent" />
-        <div className="relative z-10 flex w-full flex-col gap-gutter-md p-gutter-xl">
-          <Link
-            href="/"
-            className="inline-flex w-fit items-center gap-gutter-xs font-label text-label-md text-on-surface-variant transition-colors duration-state-change hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-          >
-            <ArrowLeft className="size-4" aria-hidden="true" />
-            Back to Home
-          </Link>
+        <div className="absolute inset-0 bg-gradient-to-t from-media via-media/55 to-media/30" />
+        <div className="absolute inset-0 bg-gradient-to-r from-media/90 via-media/45 to-transparent" />
 
-          <div className="grid grid-cols-1 items-end gap-gutter-xl lg:grid-cols-12">
-            <div className="flex flex-col gap-gutter-md lg:col-span-7">
-              <h1 className="font-display text-display-lg text-balance text-on-surface">
-                {film.title}
-              </h1>
-              <div className="flex flex-wrap items-center gap-gutter-sm">
-                <span className="font-label text-label-md text-on-surface-variant tabular-nums">
-                  {film.type} · {film.year} · {film.duration}
+        <DetailTopControls title={film.title} />
+
+        <div className="relative z-10 mx-auto grid w-full max-w-[1360px] grid-cols-1 items-end gap-gutter-xl px-gutter-md pb-gutter-xl sm:px-page-margin lg:grid-cols-12">
+          <div className="flex flex-col gap-gutter-md lg:col-span-8">
+            <h1 className="font-display text-display-lg text-balance text-on-media drop-shadow-[0_4px_24px_rgba(0,0,0,0.6)]">
+              {film.title}
+            </h1>
+
+            <div className="flex flex-wrap items-center gap-gutter-sm">
+              <span className="font-label text-label-md text-on-media-variant tabular-nums">
+                {film.type} · Live · {film.year} · {film.duration}
+              </span>
+              <span className="rounded-sm bg-media px-1.5 py-0.5 font-label text-label-sm text-on-media">
+                tv+
+              </span>
+              {film.formats.map((format) => (
+                <span
+                  key={format}
+                  className="rounded-sm border border-white/25 px-1.5 py-0.5 font-label text-label-sm text-on-media-variant"
+                >
+                  {format}
                 </span>
-                {film.formats.map((format) => (
-                  <Badge key={format}>{format}</Badge>
-                ))}
-              </div>
-              <p className="max-w-prose font-body text-body-lg text-pretty text-on-surface-variant">
-                {film.description}
-              </p>
-              <FilmActions title={film.title} />
+              ))}
+              <span className="rounded-sm border border-white/25 px-1.5 py-0.5 font-label text-label-sm text-on-media-variant">
+                SDH
+              </span>
             </div>
 
-            <div className="flex flex-col items-end gap-gutter-sm text-right lg:col-span-5">
-              {film.directors ? (
-                <span className="font-label text-label-md text-on-surface-variant">
-                  Directors: {film.directors}
-                </span>
-              ) : null}
-              {film.venue ? (
-                <span className="font-label text-label-md text-on-surface-variant">
-                  Venue: {film.venue}
-                </span>
-              ) : null}
-              {era ? (
-                <Button href={`/eras?era=${era.id}`} variant="surface">
-                  {era.title}
-                </Button>
-              ) : null}
-            </div>
+            <p className="max-w-prose font-body text-body-lg text-pretty text-on-media-variant">
+              {film.description}
+            </p>
+
+            <FilmActions title={film.title} slug={film.slug} />
+          </div>
+
+          <div className="flex flex-col justify-end gap-gutter-xs lg:col-span-4 lg:items-end lg:text-right">
+            {film.directors ? (
+              <span className="font-label text-label-md text-on-media-variant">
+                Directors: {film.directors}
+              </span>
+            ) : null}
+            {film.venue ? (
+              <span className="font-label text-label-md text-on-media-variant">
+                Venue: {film.venue}
+              </span>
+            ) : null}
           </div>
         </div>
       </section>
 
-      {film.chapters?.length ? (
-        <section className="flex flex-col gap-gutter-md">
-          <SectionHeader title="Setlist Chapters" />
-          <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-4">
-            {film.chapters.map((chapter) => (
-              <Panel key={chapter.number} className="flex flex-col gap-gutter-sm">
-                <span className="font-label text-label-sm text-primary tabular-nums">
-                  {chapter.number} · {chapter.time}
-                </span>
-                <h3 className="font-title text-title-md text-on-surface">{chapter.title}</h3>
-                <p className="font-body text-body-md text-on-surface-variant">
-                  {chapter.description}
-                </p>
-              </Panel>
-            ))}
-          </div>
-        </section>
-      ) : null}
+      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-section px-gutter-md pb-section sm:px-page-margin">
+        {film.chapters?.length ? (
+          <section
+            aria-labelledby="heading-chapters"
+            className="atv-reveal atv-delay-1 flex flex-col gap-gutter-md"
+          >
+            <div className="inline-flex items-center gap-1 text-on-surface">
+              <h2 id="heading-chapters" className="font-headline text-headline-md">
+                Chapters
+              </h2>
+              <UnfoldVertical className="size-5 text-on-surface-variant" aria-hidden="true" />
+            </div>
 
-      {film.cast?.length ? (
-        <section className="flex flex-col gap-gutter-md">
-          <SectionHeader title="Cast & Crew" />
-          <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-3">
-            {film.cast.map((credit) => (
-              <Row key={credit.name} className="rounded-md border border-outline-variant/25 bg-surface-container-low p-gutter-md">
-                <div className="flex flex-col gap-gutter-xs">
-                  <h3 className="font-title text-title-md text-on-surface">{credit.name}</h3>
-                  <p className="font-body text-body-md text-on-surface-variant">{credit.role}</p>
+            <div className="grid grid-cols-1 items-stretch gap-gutter-lg sm:grid-cols-2 lg:grid-cols-4">
+              {film.chapters.map((chapter) => (
+                <Link
+                  key={chapter.number}
+                  href={`/films/${film.slug}/player`}
+                  className="group flex flex-col overflow-hidden rounded-lg border border-outline-variant/25 bg-surface-container transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                >
+                  <div className="relative aspect-video w-full overflow-hidden">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={chapterImage(chapter.title, film.image)}
+                      alt={chapter.title}
+                      className="h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]"
+                    />
+                  </div>
+                  <div className="flex flex-1 flex-col justify-between gap-1 p-gutter-md">
+                    <div className="flex flex-col gap-1">
+                      <span className="font-label text-label-sm text-on-surface-variant">
+                        {chapter.number} · {chapter.time}
+                      </span>
+                      <h3 className="font-title text-title-md text-on-surface">{chapter.title}</h3>
+                      <p className="font-body text-body-md text-on-surface-variant">
+                        {chapter.description}
+                      </p>
+                    </div>
+                    <div className="flex items-center justify-between pt-gutter-sm text-on-surface-variant">
+                      <span className="font-label text-label-sm tabular-nums">
+                        ▶ {chapter.duration ?? chapter.time}
+                      </span>
+                      <MoreHorizontal className="size-4" aria-hidden="true" />
+                    </div>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </section>
+        ) : null}
+
+        {film.cast?.length ? (
+          <section
+            aria-labelledby="heading-credits"
+            className="atv-reveal atv-delay-2 flex flex-col gap-gutter-md"
+          >
+            <div className="inline-flex items-center gap-1 text-on-surface">
+              <h2 id="heading-credits" className="font-headline text-headline-md">
+                Cast &amp; Crew
+              </h2>
+              <ChevronRight className="size-5 text-on-surface-variant" aria-hidden="true" />
+            </div>
+
+            <div className="flex flex-wrap gap-gutter-xl">
+              {film.cast.map((credit) => (
+                <div
+                  key={credit.name}
+                  className="flex w-32 flex-col items-center gap-gutter-sm text-center"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={credit.image ?? film.image}
+                    alt={credit.name}
+                    className="h-24 w-24 rounded-full border border-outline-variant/25 object-cover"
+                  />
+                  <div className="flex flex-col">
+                    <span className="font-title text-title-md text-on-surface">{credit.name}</span>
+                    <span className="font-label text-label-md text-on-surface-variant">
+                      {credit.role}
+                    </span>
+                  </div>
                 </div>
-              </Row>
-            ))}
-          </div>
-        </section>
-      ) : null}
+              ))}
+            </div>
+          </section>
+        ) : null}
 
-      {related.length > 0 ? (
-        <section className="flex flex-col gap-gutter-md">
-          <SectionHeader title="More from This Era" />
-          <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-3">
-            {related.map((item) => (
-              <MediaCard key={item.slug} film={item} />
-            ))}
+        <section
+          aria-label="Playback and Accessibility"
+          className="atv-reveal atv-delay-3 grid grid-cols-1 gap-gutter-lg md:grid-cols-2"
+        >
+          <div className="flex flex-col gap-gutter-sm">
+            <h2 className="font-headline text-headline-md text-on-surface">How to Watch</h2>
+            <Link
+              href={`/films/${film.slug}/player`}
+              className="flex items-center gap-gutter-md rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            >
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-md border border-white/15 bg-media">
+                <span className="font-label text-label-md text-on-media">tv+</span>
+              </div>
+              <div className="flex flex-col">
+                <span className="font-title text-title-md text-on-surface">Play on Eilish TV+</span>
+                <span className="font-label text-label-md text-on-surface-variant">
+                  Included · 4K Dolby Vision · Spatial Audio
+                </span>
+              </div>
+            </Link>
+          </div>
+
+          <div className="flex flex-col gap-gutter-sm">
+            <h2 className="font-headline text-headline-md text-on-surface">
+              Languages &amp; Accessibility
+            </h2>
+            <div className="flex flex-col gap-gutter-sm rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md">
+              <div className="flex flex-col">
+                <span className="font-title text-label-lg text-on-surface">Audio</span>
+                <span className="font-body text-body-md text-on-surface-variant">
+                  English (Dolby Atmos, Spatial Audio, Dolby 5.1)
+                </span>
+              </div>
+              <div className="flex flex-col">
+                <span className="font-title text-label-lg text-on-surface">Subtitles</span>
+                <span className="font-body text-body-md text-on-surface-variant">
+                  English (CC, SDH), Portuguese (Brazil), Spanish
+                </span>
+              </div>
+            </div>
           </div>
         </section>
-      ) : null}
+
+        {related.length > 0 ? (
+          <section
+            aria-label={era ? `More from ${era.title}` : 'More from This Era'}
+            className="atv-reveal atv-delay-4 flex flex-col gap-gutter-md"
+          >
+            <SectionHeader title="More from This Era" />
+            <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-3">
+              {related.map((item) => (
+                <MediaCard key={item.slug} film={item} />
+              ))}
+            </div>
+          </section>
+        ) : null}
+      </div>
     </AppShell>
   );
 }

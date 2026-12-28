@@ -15,7 +15,7 @@ export default function Toast({
       role="status"
       aria-live="polite"
       className={cn(
-        'fixed bottom-gutter-lg right-gutter-lg z-50 flex items-center gap-gutter-sm rounded-md border border-outline-variant/30 bg-surface-container-highest px-gutter-md py-gutter-sm font-label text-label-md text-on-surface shadow-lg transition-opacity duration-surface-enter ease-surface-enter',
+        'liquid-glass fixed bottom-gutter-lg right-gutter-lg z-50 flex items-center gap-gutter-sm rounded-md border border-outline-variant/30 px-gutter-md py-gutter-sm font-label text-label-md text-on-surface shadow-lg transition-opacity duration-surface-enter ease-surface-enter',
         visible ? 'opacity-100' : 'pointer-events-none opacity-0',
       )}
     >

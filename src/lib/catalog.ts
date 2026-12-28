@@ -10,11 +10,14 @@ export interface Chapter {
   time: string;
   title: string;
   description: string;
+  stage?: string;
+  duration?: string;
 }
 
 export interface Credit {
   name: string;
   role: string;
+  image?: string;
 }
 
 export interface Film {
@@ -106,31 +109,39 @@ const tourChapters: Chapter[] = [
     time: '00:00',
     title: 'CHIHIRO',
     description: 'Opening cube descent and laser sequence.',
+    stage: 'Co-op Live',
+    duration: '14m',
   },
   {
     number: 'CHAPTER 02',
     time: '14:20',
     title: 'LUNCH',
     description: 'Full-arena catwalk performance in 3D.',
+    stage: 'Main Stage',
+    duration: '11m',
   },
   {
     number: 'CHAPTER 03',
     time: '48:10',
     title: 'What Was I Made For?',
     description: 'Intimate B-stage acoustic piano arrangement.',
+    stage: 'Acoustic Cube',
+    duration: '16m',
   },
   {
     number: 'CHAPTER 04',
     time: '1:29:05',
     title: 'BIRDS OF A FEATHER',
     description: 'Encore finale with full house chorus.',
+    stage: 'Finale',
+    duration: '19m',
   },
 ];
 
 const tourCast: Credit[] = [
-  { name: 'Billie Eilish', role: 'Performer & Co-Director' },
-  { name: 'James Cameron', role: 'Co-Director & 3D Producer' },
-  { name: 'FINNEAS', role: 'Musical Director & Producer' },
+  { name: 'Billie Eilish', role: 'Performer & Co-Director', image: '/images/bec661407f.jpg' },
+  { name: 'FINNEAS', role: 'Musical Director & Producer', image: '/images/e7f11194a5.jpg' },
+  { name: 'James Cameron', role: 'Co-Director & 3D Producer', image: '/images/b4c4e39290.jpg' },
 ];
 
 export const films: Film[] = [

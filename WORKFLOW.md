@@ -2,7 +2,7 @@
 
 Workflow enxuto de alta qualidade. Sem cerimônia, sem sub-agent por hábito.
 
-PRODUTO: Eilish TV+ — catálogo/streaming visual de Billie Eilish (MVP: Home, Eras, Tours, Search, Film Detail + API para reuso no app SwiftUI nativo futuro) | Next.js 16 App Router, React 19, TS 5 strict, Tailwind 4, next/font/google, lucide-react | restrições: tema escuro em toda tela, sem libs UI externas, rotas/contrato estáveis para SwiftUI | referências visuais: `screens/` (4 screens Stitch: Home, Eras, Search, Film Detail).
+PRODUTO: Eilish TV+ — catálogo/streaming visual de Billie Eilish (MVP: Home, Eras, Tours, Search, Film Detail, Player + API para reuso no app SwiftUI nativo) | Next.js 16 App Router, React 19, TS 5 strict, Tailwind 4, next/font/google, lucide-react | restrições: tema escuro padrão com modo claro alternável, sem libs UI externas, rotas/contrato estáveis para SwiftUI | referências visuais: `screens/` (5 screens Stitch desktop: Home, Eras, Search, Film Detail, Player; 5 mobile para o iOS).
 
 ## Início (sempre)
 1. `git status --short` → preserve trabalho sujo.
@@ -18,7 +18,7 @@ PRODUTO: Eilish TV+ — catálogo/streaming visual de Billie Eilish (MVP: Home, 
 
 ## Invariantes de código
 Preserve funcionalidade; sem rewrites sem justificativa; reuse abstrações; sem deps novas sem ok; sem over-engineering.
-Design system centralizado: tokens claros/escuros, tema escuro em TODA tela, animações respeitando reduzir movimento, cabeçalho padrão do IDE e Preview/Story em toda UI.
+Design system centralizado: tokens claros/escuros, tema escuro como padrão em toda tela com alternância para modo claro, animações respeitando reduzir movimento, cabeçalho padrão do IDE e Preview/Story em toda UI.
 
 ## Validação (ordem de maior ROI)
 `./scripts/verify.sh hygiene` → `all` (build + testes) → `visual` claro+escuro e INSPECIONE as imagens → reviewer só se necessário.

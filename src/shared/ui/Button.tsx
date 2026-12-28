@@ -1,17 +1,20 @@
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
 
-type Variant = 'inverse' | 'surface' | 'accent';
+type Variant = 'inverse' | 'surface' | 'glassDark' | 'accent';
 
 const variants: Record<Variant, string> = {
-  inverse: 'bg-inverse-surface text-inverse-on-surface hover:opacity-90',
+  inverse:
+    'bg-inverse-surface text-inverse-on-surface shadow-[0_8px_24px_-6px_rgba(255,255,255,0.28)] hover:scale-[1.02] active:scale-[0.98]',
   surface:
-    'bg-surface-container-high/85 text-on-surface border border-outline-variant/25 backdrop-blur-md hover:bg-surface-container-highest',
+    'liquid-glass border border-outline-variant/25 text-on-surface hover:bg-on-surface/10',
+  glassDark:
+    'liquid-glass-dark border border-white/20 text-on-media hover:bg-white/15',
   accent: 'bg-accent text-white hover:opacity-90',
 };
 
 const base =
-  'inline-flex items-center justify-center gap-gutter-sm rounded-full px-gutter-lg py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
+  'inline-flex items-center justify-center gap-gutter-sm rounded-full px-gutter-lg py-3 font-label text-label-lg transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
 
 export default function Button({
   children,

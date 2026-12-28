@@ -11,23 +11,27 @@ const tourMeta: Record<string, string> = {
 };
 
 export default function ToursPage() {
+  const tours = getTours();
+
   return (
     <AppShell active="tours">
-      <section className="flex flex-col gap-gutter-xs">
-        <h1 className="font-display text-display-md text-on-surface">The Tours</h1>
-        <p className="font-body text-body-lg text-on-surface-variant">
-          Full-length concert films from every arena and festival stage.
-        </p>
-      </section>
+      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-section px-gutter-md py-gutter-xl sm:px-page-margin">
+        <section className="flex flex-col gap-gutter-xs">
+          <h1 className="font-display text-display-md text-on-surface">The Tours</h1>
+          <p className="font-body text-body-lg text-on-surface-variant">
+            Full-length concert films from every arena and festival stage.
+          </p>
+        </section>
 
-      <section className="flex flex-col gap-gutter-md">
-        <SectionHeader title="Full Concerts" aside={`${getTours().length} Films`} />
-        <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-3">
-          {getTours().map((film) => (
-            <MediaCard key={film.slug} film={film} meta={tourMeta[film.slug]} />
-          ))}
-        </div>
-      </section>
+        <section className="flex flex-col gap-gutter-md">
+          <SectionHeader title="Full Concerts" aside={`${tours.length} Films`} />
+          <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-3">
+            {tours.map((film) => (
+              <MediaCard key={film.slug} film={film} meta={tourMeta[film.slug]} />
+            ))}
+          </div>
+        </section>
+      </div>
     </AppShell>
   );
 }

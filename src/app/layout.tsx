@@ -22,6 +22,8 @@ export const metadata: Metadata = {
   description: brandConfig.description,
 };
 
+const themeScript = `(function(){try{var t=localStorage.getItem('eilish-tv-theme');if(t==='light'||t==='dark'){document.documentElement.dataset.theme=t;}}catch(e){}})();`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
@@ -30,6 +32,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       suppressHydrationWarning
       className={`${display.variable} ${sans.variable}`}
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body className="min-h-screen font-ui antialiased">{children}</body>
     </html>
   );

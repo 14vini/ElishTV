@@ -42,18 +42,21 @@ struct ErasView: View {
                             .font(Typography.bodyMedium)
                             .foregroundStyle(Palette.onSurfaceVariant)
                     }
+                    .padding(.horizontal, Spacing.md)
 
                     eraChips(archive.eras)
 
                     if let era = viewModel.selectedEra {
                         eraBanner(era)
+                            .padding(.horizontal, Spacing.md)
                         filmsSection(viewModel.films(for: era))
+                            .padding(.horizontal, Spacing.md)
                     } else {
                         EmptyStateView(title: "No eras available")
+                            .padding(.horizontal, Spacing.md)
                     }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(.horizontal, Spacing.md)
                 .padding(.top, Spacing.lg)
                 .padding(.bottom, Spacing.xl)
             }
@@ -99,6 +102,7 @@ struct ErasView: View {
             }
             .padding(.vertical, Spacing.xs)
         }
+        .contentMargins(.horizontal, Spacing.md, for: .scrollContent)
     }
 
     private func eraBanner(_ era: Era) -> some View {
