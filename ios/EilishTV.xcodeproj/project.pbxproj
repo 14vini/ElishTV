@@ -35,6 +35,7 @@
 		32F97D1D1EB5848B04D12446 /* FilmDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80B18FD9E14FB58D7786C9D4 /* FilmDetailViewModel.swift */; };
 		EE88A18C2B739F4A8C28F5FE /* FilmDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6348FD8EE1FD59B07831F4D8 /* FilmDetailView.swift */; };
 		51EEB38EB1D290F7AEDDF660 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BC0EBB7E92C193DFAADECE59 /* Assets.xcassets */; };
+		CBC119C132A749617A9725ED /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = ED6F23C4837CC169F68EDD96 /* Alamofire */; };
 	/* End PBXBuildFile section */
 	/* Begin PBXFileReference section */
 		42FC7E1F9BCF165648BD5D4B /* EilishTVApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EilishTVApp.swift"; sourceTree = "<group>"; };
@@ -74,6 +75,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CBC119C132A749617A9725ED /* Alamofire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
