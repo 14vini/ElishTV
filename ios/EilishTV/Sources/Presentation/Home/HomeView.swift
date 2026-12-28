@@ -19,7 +19,6 @@ struct HomeView: View {
     @State private var activeHeroIndex: Int = 0
     @State private var heroScrollPhase: ScrollPhase = .idle
     @State private var verticalOffset: CGFloat = 0
-    @State private var scrollY: CGFloat = 0
     @State private var didAutoPromptServerSettings = false
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
@@ -71,7 +70,6 @@ struct HomeView: View {
         .onScrollGeometryChange(for: CGFloat.self, of: {
             $0.contentOffset.y + $0.contentInsets.top
         }, action: { _, newValue in
-            scrollY = newValue
             verticalOffset = reduceMotion ? 0 : max(-newValue, 0)
         })
         .backgroundExtensionEffect()
@@ -83,8 +81,7 @@ struct HomeView: View {
                         onSelectFilm(film.slug)
                     }
                 },
-                onOpenSettings: onOpenSettings,
-                scrollProgress: min(max(scrollY / 60, 0), 1)
+                onOpenSettings: onOpenSettings
             )
         }
         .onChange(of: reduceMotion) { _, enabled in
