@@ -46,3 +46,26 @@ As rotas de página e os Route Handlers expõem os mesmos recursos; o cliente na
 Tokens CSS centralizados em `src/app/globals.css` (`:root`/`[data-theme='dark']` e `[data-theme='light']`), mapeados para utilitários Tailwind 4 via `@theme inline`. Tema escuro é o padrão em toda tela; o tema claro existe para tokens/QA. Tipografia: `Instrument Serif` (display) + `Instrument Sans` (headline/title/body/label) via `next/font/google`. Animações respeitam `prefers-reduced-motion`.
 
 Imagens em `public/images/` foram extraídas dos HTMLs do Stitch (base64 inline) e convertidas em arquivos locais.
+
+## App iOS (`ios/`)
+
+Projeto Xcode `ios/EilishTV.xcodeproj` (iOS 26.0, `com.eilishtv.app`, Swift 6 strict concurrency, SPM Alamofire 5.12.2). Referências visuais: `screens/*-mobile/` (4 screens iPhone do Stitch).
+
+```
+ios/EilishTV/
+  Info.plist                  # API_BASE_URL (padrão http://localhost:3000/api), NSAllowsLocalNetworking
+  Assets.xcassets/            # AppIcon + AccentColor (#0A84FF)
+  Sources/
+    App/                      # EilishTVApp, APIConfiguration, DesignSystem (tokens), AppContainer (DI), PreviewSupport
+    Domain/                   # Entities, RepositoryProtocol, UseCases, DomainError
+    Data/                     # DTOs + AlamofireEilishRepository + MockEilishRepository (fixture de previews)
+    Presentation/
+      Components/             # AppChrome (AppTab + AppTopBar), MediaCard, SectionHeader, BadgeView, RemoteImage, StateViews
+      Home/ Eras/ Tours/ Search/ FilmDetail/   # View + ViewModel por tela
+```
+
+Fluxo Clean Architecture + MVVM: `View → ViewModel (@MainActor) → UseCase → EilishRepositoryProtocol ← AlamofireEilishRepository`. O `AppContainer` é a composition root injetada na raiz do app; nenhuma View faz networking direto. A navegação usa a TabBar nativa do iOS (`TabView` + `.tabItem`), com `tint` nos tokens do tema escuro. Todas as 5 telas e os componentes compartilhados têm `#Preview` alimentados por `PreviewSupport` + `MockEilishRepository` (funcionam sem backend).
+
+### Configuração para device físico
+
+Por padrão `API_BASE_URL` é `http://localhost:3000/api` (build setting do target, injetado no `Info.plist`). Para testar no iPhone ou simulador na mesma rede, sobrescreva o build setting com o IP LAN do Mac, ex.: `xcodebuild ... API_BASE_URL=http://192.168.18.185:3000/api`, ou edite o valor no Xcode → Target → Build Settings → `API_BASE_URL`; inicie o backend com `npx next dev -H 0.0.0.0`. `NSAllowsLocalNetworking` já está habilitado no `Info.plist`; no iPhone físico é preciso confiar o certificado de desenvolvedor (Developer Mode / Xcode → Settings → Accounts).
