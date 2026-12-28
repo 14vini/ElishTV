@@ -17,7 +17,7 @@ enum RepositoryError: LocalizedError, Sendable {
     var errorDescription: String? {
         switch self {
         case .offline:
-            "Não foi possível conectar ao servidor. Verifique sua conexão e tente novamente."
+            "Não foi possível conectar a \(APIConfiguration.baseURL.absoluteString). Verifique a rede e a URL do servidor."
         case .notFound:
             "O conteúdo solicitado não foi encontrado."
         case .server(let statusCode):
