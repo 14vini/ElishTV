@@ -44,7 +44,6 @@ struct HomeView: View {
             case .loaded(let content):
                 LazyVStack(alignment: .leading, spacing: Spacing.section) {
                     heroCarousel(heroSlides(content))
-                        .padding(.horizontal, -Spacing.md)
                         .frame(height: heroHeight + verticalOffset)
                         .offset(y: -verticalOffset)
 
@@ -79,6 +78,9 @@ struct HomeView: View {
                 scrollProgress: min(max(scrollY / 60, 0), 1)
             )
         }
+        .onChange(of: reduceMotion) { _, enabled in
+            if enabled { verticalOffset = 0 }
+        }
         .task { await viewModel.load() }
         .refreshable { await viewModel.load() }
     }
@@ -91,10 +93,12 @@ struct HomeView: View {
     }
 
     private func heroCarousel(_ slides: [Film]) -> some View {
-        ZStack(alignment: .bottomTrailing) {
+        let currentIndex = min(activeHeroIndex, max(slides.count - 1, 0))
+
+        return ZStack(alignment: .bottomTrailing) {
             AppleTVCarousel {
                 ForEach(Array(slides.enumerated()), id: \.element.id) { index, film in
-                    heroSlide(film, index: index)
+                    heroSlide(film, isActive: currentIndex == index)
                 }
             } scrollProgress: { progress in
                 activeHeroIndex = min(Int(progress.rounded()), max(slides.count - 1, 0))
@@ -103,7 +107,7 @@ struct HomeView: View {
             }
 
             if slides.count > 1 {
-                heroPageDots(active: activeHeroIndex, total: slides.count)
+                heroPageDots(active: currentIndex, total: slides.count)
                     .padding(.trailing, Spacing.lg)
                     .padding(.bottom, Spacing.sm)
                     .allowsHitTesting(false)
@@ -112,9 +116,8 @@ struct HomeView: View {
         .background(Palette.surfaceLowest)
     }
 
-    private func heroSlide(_ film: Film, index: Int) -> some View {
-        let isActive = activeHeroIndex == index
-        let phaseAnimation: Animation? = isActive && !reduceMotion ? .linear(duration: 0.18) : nil
+    private func heroSlide(_ film: Film, isActive: Bool) -> some View {
+        let visible = isActive && heroScrollPhase == .idle
 
         return GeometryReader { proxy in
             ZStack(alignment: .bottomLeading) {
@@ -193,11 +196,9 @@ struct HomeView: View {
                 }
                 .frame(width: proxy.size.width - Spacing.lg * 2, alignment: .leading)
                 .padding(Spacing.lg)
-                .allowsHitTesting(isActive && heroScrollPhase != .interacting)
-                .animation(phaseAnimation) { content in
-                    content.opacity(heroScrollPhase != .interacting ? 1 : 0)
-                }
-                .opacity(isActive ? 1 : 0)
+                .allowsHitTesting(visible)
+                .opacity(visible ? 1 : 0)
+                .animation(reduceMotion ? nil : .linear(duration: 0.18), value: visible)
             }
             .frame(width: proxy.size.width, height: proxy.size.height)
         }
