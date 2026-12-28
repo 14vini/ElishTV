@@ -16,6 +16,11 @@ struct HomeView: View {
     @ScaledMetric(relativeTo: .largeTitle) private var heroHeight: CGFloat = 380
     @ScaledMetric(relativeTo: .body) private var topCardWidth: CGFloat = 220
     @ScaledMetric(relativeTo: .body) private var continueCardWidth: CGFloat = 240
+    @State private var activeHeroIndex: Int = 0
+    @State private var heroScrollPhase: ScrollPhase = .idle
+    @State private var verticalOffset: CGFloat = 0
+    @State private var scrollY: CGFloat = 0
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     init(
         container: AppContainer,
@@ -38,122 +43,176 @@ struct HomeView: View {
                 ErrorStateView(message: message, retry: viewModel.retry)
             case .loaded(let content):
                 LazyVStack(alignment: .leading, spacing: Spacing.section) {
-                    heroSection(content.hero)
-                    topSection(content.top)
-                    continueSection(content.continuing)
-                    erasSection(content.eras)
-                    toursAndVideosSection(tours: content.tours, videos: content.videos)
+                    heroCarousel(heroSlides(content))
+                        .padding(.horizontal, -Spacing.md)
+                        .frame(height: heroHeight + verticalOffset)
+                        .offset(y: -verticalOffset)
+
+                    VStack(alignment: .leading, spacing: Spacing.section) {
+                        topSection(content.top)
+                        continueSection(content.continuing)
+                        erasSection(content.eras)
+                        toursAndVideosSection(tours: content.tours, videos: content.videos)
+                    }
+                    .padding(.horizontal, Spacing.md)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(.horizontal, Spacing.md)
-                .padding(.top, Spacing.md)
                 .padding(.bottom, Spacing.xl)
             }
         }
+        .onScrollGeometryChange(for: CGFloat.self, of: {
+            $0.contentOffset.y + $0.contentInsets.top
+        }, action: { _, newValue in
+            scrollY = newValue
+            verticalOffset = reduceMotion ? 0 : max(-newValue, 0)
+        })
+        .backgroundExtensionEffect()
         .background(Palette.background)
-        .safeAreaInset(edge: .top, spacing: 0) {
-            AppTopBar(
+        .overlay(alignment: .top) {
+            FloatingTopBar(
                 onSurprise: {
                     if let film = viewModel.randomFilm() {
                         onSelectFilm(film.slug)
                     }
                 },
-                onOpenSettings: onOpenSettings
+                onOpenSettings: onOpenSettings,
+                scrollProgress: min(max(scrollY / 60, 0), 1)
             )
         }
         .task { await viewModel.load() }
         .refreshable { await viewModel.load() }
     }
 
-    private func heroSection(_ hero: Film) -> some View {
-        GeometryReader { proxy in
-            let width = proxy.size.width
-            ZStack(alignment: .bottomLeading) {
-                RemoteImage(url: hero.iconURL)
-                    .frame(width: width, height: heroHeight)
+    private func heroSlides(_ content: HomeContent) -> [Film] {
+        var seen = Set<String>()
+        return Array(([content.hero] + content.top)
+            .filter { seen.insert($0.slug).inserted }
+            .prefix(5))
+    }
 
-            LinearGradient(
-                colors: [
-                    Palette.surface.opacity(1),
-                    Palette.surface.opacity(0.65),
-                    Palette.surface.opacity(0)
-                ],
-                startPoint: .bottom,
-                endPoint: .top
-            )
-            .allowsHitTesting(false)
-
-            VStack(alignment: .leading, spacing: Spacing.sm) {
-                HStack(spacing: Spacing.xs) {
-                    BadgeView(hero.badge ?? "NEW FILM")
-                    Text(heroMetadata(hero))
-                        .font(Typography.labelMedium)
-                        .monospacedDigit()
-                        .foregroundStyle(Palette.onSurfaceVariant)
-                        .lineLimit(1)
+    private func heroCarousel(_ slides: [Film]) -> some View {
+        ZStack(alignment: .bottomTrailing) {
+            AppleTVCarousel {
+                ForEach(Array(slides.enumerated()), id: \.element.id) { index, film in
+                    heroSlide(film, index: index)
                 }
-
-                Text(hero.title)
-                    .font(Typography.displayLarge)
-                    .foregroundStyle(Palette.onSurface)
-                    .minimumScaleFactor(0.8)
-                    .fixedSize(horizontal: false, vertical: true)
-
-                Text(hero.description)
-                    .font(Typography.bodyMedium)
-                    .foregroundStyle(Palette.onSurfaceVariant)
-                    .lineLimit(3)
-
-                HStack(spacing: Spacing.sm) {
-                    Button {
-                        onSelectFilm(hero.slug)
-                    } label: {
-                        HStack(spacing: Spacing.xs) {
-                            Image(systemName: "play.fill")
-                                .font(Typography.titleLarge)
-                            Text("Play Film")
-                                .font(Typography.labelLarge)
-                        }
-                        .frame(maxWidth: .infinity)
-                        .padding(.vertical, Spacing.sm)
-                        .background(Palette.inverseSurface)
-                        .foregroundStyle(Palette.inverseOnSurface)
-                        .clipShape(Capsule())
-                    }
-                    .buttonStyle(.plain)
-                    .accessibilityLabel("Play Film")
-
-                    Button {
-                        onSelectFilm(hero.slug)
-                    } label: {
-                        Image(systemName: "plus")
-                            .font(Typography.titleLarge)
-                            .foregroundStyle(Palette.onSurface)
-                            .frame(width: 44, height: 44)
-                            .background(Palette.surfaceContainerHigh)
-                            .clipShape(Circle())
-                            .overlay(
-                                Circle()
-                                    .stroke(Palette.outlineVariant.opacity(0.4), lineWidth: 1)
-                            )
-                    }
-                    .buttonStyle(.plain)
-                    .accessibilityLabel("Add to Up Next")
-                }
-                .padding(.top, Spacing.xs)
+            } scrollProgress: { progress in
+                activeHeroIndex = min(Int(progress.rounded()), max(slides.count - 1, 0))
+            } onScrollPhaseChange: { phase in
+                heroScrollPhase = phase
             }
-            .frame(width: width - Spacing.lg * 2, alignment: .leading)
-            .padding(Spacing.lg)
+
+            if slides.count > 1 {
+                heroPageDots(active: activeHeroIndex, total: slides.count)
+                    .padding(.trailing, Spacing.lg)
+                    .padding(.bottom, Spacing.sm)
+                    .allowsHitTesting(false)
             }
-            .frame(width: width, height: heroHeight)
-            .background(Palette.surfaceLowest)
-            .clipShape(RoundedRectangle(cornerRadius: CornerRadius.xl))
-            .overlay(
-                RoundedRectangle(cornerRadius: CornerRadius.xl)
-                    .stroke(Palette.outlineVariant.opacity(0.2), lineWidth: 1)
-            )
         }
-        .frame(height: heroHeight)
+        .background(Palette.surfaceLowest)
+    }
+
+    private func heroSlide(_ film: Film, index: Int) -> some View {
+        let isActive = activeHeroIndex == index
+        let phaseAnimation: Animation? = isActive && !reduceMotion ? .linear(duration: 0.18) : nil
+
+        return GeometryReader { proxy in
+            ZStack(alignment: .bottomLeading) {
+                RemoteImage(url: film.iconURL)
+                    .frame(width: proxy.size.width, height: proxy.size.height)
+
+                LinearGradient(
+                    colors: [
+                        Palette.surface.opacity(1),
+                        Palette.surface.opacity(0.65),
+                        Palette.surface.opacity(0)
+                    ],
+                    startPoint: .bottom,
+                    endPoint: .top
+                )
+                .allowsHitTesting(false)
+
+                VStack(alignment: .leading, spacing: Spacing.sm) {
+                    HStack(spacing: Spacing.xs) {
+                        BadgeView(film.badge ?? "FEATURED")
+                        Text(heroMetadata(film))
+                            .font(Typography.labelMedium)
+                            .monospacedDigit()
+                            .foregroundStyle(Palette.onSurfaceVariant)
+                            .lineLimit(1)
+                    }
+
+                    Text(film.title)
+                        .font(Typography.displayLarge)
+                        .foregroundStyle(Palette.onSurface)
+                        .minimumScaleFactor(0.8)
+                        .fixedSize(horizontal: false, vertical: true)
+
+                    Text(film.description)
+                        .font(Typography.bodyMedium)
+                        .foregroundStyle(Palette.onSurfaceVariant)
+                        .lineLimit(3)
+
+                    HStack(spacing: Spacing.sm) {
+                        Button {
+                            onSelectFilm(film.slug)
+                        } label: {
+                            HStack(spacing: Spacing.xs) {
+                                Image(systemName: "play.fill")
+                                    .font(Typography.titleLarge)
+                                Text("Play Film")
+                                    .font(Typography.labelLarge)
+                            }
+                            .frame(maxWidth: .infinity)
+                            .padding(.vertical, Spacing.sm)
+                            .background(Palette.inverseSurface)
+                            .foregroundStyle(Palette.inverseOnSurface)
+                            .clipShape(Capsule())
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityLabel("Play Film")
+
+                        Button {
+                            onSelectFilm(film.slug)
+                        } label: {
+                            Image(systemName: "plus")
+                                .font(Typography.titleLarge)
+                                .foregroundStyle(Palette.onSurface)
+                                .frame(width: 44, height: 44)
+                                .background(Palette.surfaceContainerHigh)
+                                .clipShape(Circle())
+                                .overlay(
+                                    Circle()
+                                        .stroke(Palette.outlineVariant.opacity(0.4), lineWidth: 1)
+                                )
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityLabel("Add to Up Next")
+                    }
+                    .padding(.top, Spacing.xs)
+                }
+                .frame(width: proxy.size.width - Spacing.lg * 2, alignment: .leading)
+                .padding(Spacing.lg)
+                .allowsHitTesting(isActive && heroScrollPhase != .interacting)
+                .animation(phaseAnimation) { content in
+                    content.opacity(heroScrollPhase != .interacting ? 1 : 0)
+                }
+                .opacity(isActive ? 1 : 0)
+            }
+            .frame(width: proxy.size.width, height: proxy.size.height)
+        }
+    }
+
+    private func heroPageDots(active: Int, total: Int) -> some View {
+        HStack(spacing: Spacing.xs) {
+            ForEach(0..<total, id: \.self) { index in
+                Capsule()
+                    .fill(index == active ? Palette.onSurface : Palette.onSurface.opacity(0.35))
+                    .frame(width: index == active ? 18 : 6, height: 6)
+                    .animation(reduceMotion ? nil : .easeInOut(duration: 0.2), value: active)
+            }
+        }
+        .accessibilityHidden(true)
     }
 
     private func topSection(_ films: [Film]) -> some View {

@@ -25,6 +25,7 @@
 		D62F4B8CC10AFC6C5E9D882B /* ServerSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3AFA0B4434003191BA8B697 /* ServerSettingsView.swift */; };
 		75961DC4D93F1A5A9364B96B /* APIConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5B9BFABA799E1A1BCA7865A /* APIConfiguration.swift */; };
 		77C998BB470A6033A9B05F4C /* AppChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09B9C89D8A232F9455F6A17A /* AppChrome.swift */; };
+		BFB4C34124471E0333CC887B /* AppleTVCarousel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 260BFF6E50A8168F0A41BBD5 /* AppleTVCarousel.swift */; };
 		7996510DF37A928CEF0EF145 /* AppContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7B31F09D6B94FB754861DD7 /* AppContainer.swift */; };
 		7A44EA36A3CAAC6FE9D1B846 /* UseCases.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA6C43B569539763D0C7933E /* UseCases.swift */; };
 		7D2EC615D94CE41AD9A42680 /* AlamofireEilishRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3B49CC80A2262361AABC90 /* AlamofireEilishRepository.swift */; };
@@ -43,6 +44,7 @@
 /* Begin PBXFileReference section */
 		06904DC6D41B23F3E139D7BA /* ToursView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToursView.swift; sourceTree = "<group>"; };
 		09B9C89D8A232F9455F6A17A /* AppChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppChrome.swift; sourceTree = "<group>"; };
+		260BFF6E50A8168F0A41BBD5 /* AppleTVCarousel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleTVCarousel.swift; sourceTree = "<group>"; };
 		10CE15C9A632DB2340625B46 /* RemoteImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteImage.swift; sourceTree = "<group>"; };
 		184D622BA767586197F8CF9A /* DTOs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DTOs.swift; sourceTree = "<group>"; };
 		19115DBE5ADA4954C1592EF2 /* ErasViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErasViewModel.swift; sourceTree = "<group>"; };
@@ -120,6 +122,7 @@
 			isa = PBXGroup;
 			children = (
 				09B9C89D8A232F9455F6A17A /* AppChrome.swift */,
+				260BFF6E50A8168F0A41BBD5 /* AppleTVCarousel.swift */,
 				479017F069FD352C26212B5E /* BadgeView.swift */,
 				B21006ECD1511A2C190EA561 /* MediaCard.swift */,
 				10CE15C9A632DB2340625B46 /* RemoteImage.swift */,
@@ -318,6 +321,7 @@
 				7D2EC615D94CE41AD9A42680 /* AlamofireEilishRepository.swift in Sources */,
 				0BB25F5AC2F93FD53B1E6F40 /* MockEilishRepository.swift in Sources */,
 				77C998BB470A6033A9B05F4C /* AppChrome.swift in Sources */,
+				BFB4C34124471E0333CC887B /* AppleTVCarousel.swift in Sources */,
 				115F16A9EF5BE82C513D1875 /* BadgeView.swift in Sources */,
 				6C90969350C1691E6861B075 /* MediaCard.swift in Sources */,
 				674BE84B6450660FB56A3F2B /* RemoteImage.swift in Sources */,

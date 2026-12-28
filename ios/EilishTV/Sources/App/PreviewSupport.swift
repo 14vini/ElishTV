@@ -17,4 +17,14 @@ enum PreviewSupport {
     static var heroFilm: Film? {
         MockEilishRepository.shared.cachedFilm(slug: heroSlug)
     }
+
+    static var heroFilms: [Film] {
+        [
+            "hit-me-hard-and-soft-the-tour",
+            "birds-of-a-feather",
+            "live-at-the-o2",
+            "chihiro",
+            "the-worlds-a-little-blurry"
+        ].compactMap { MockEilishRepository.shared.cachedFilm(slug: $0) }
+    }
 }
