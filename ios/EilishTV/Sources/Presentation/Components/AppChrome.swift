@@ -100,15 +100,7 @@ struct FloatingTopBar: View {
                     .accessibilityLabel("Account profile")
             }
         }
-        .padding(.horizontal, Spacing.sm)
-        .padding(.vertical, 6)
-        .glassEffect(.regular.tint(Palette.surfaceContainerHigh.opacity(0.35)), in: .capsule)
-        .overlay(
-            Capsule()
-                .strokeBorder(Palette.onSurface.opacity(0.16), lineWidth: 0.8)
-        )
-        .padding(.horizontal, Spacing.md)
-        .padding(.top, Spacing.xs)
+        .liquidGlassToolbar()
     }
 
     private var profileBadge: some View {
@@ -118,6 +110,39 @@ struct FloatingTopBar: View {
             .frame(width: 32, height: 32)
             .background(Palette.primary)
             .clipShape(Circle())
+    }
+}
+
+/// Material liquid glass reutilizável pelas barras de todas as telas.
+private struct LiquidGlassCapsule: ViewModifier {
+    func body(content: Content) -> some View {
+        content
+            .glassEffect(.regular.interactive(), in: .capsule)
+            .overlay(
+                Capsule()
+                    .strokeBorder(Palette.onSurface.opacity(0.16), lineWidth: 0.8)
+            )
+    }
+}
+
+private struct LiquidGlassToolbar: ViewModifier {
+    func body(content: Content) -> some View {
+        content
+            .padding(.horizontal, Spacing.sm)
+            .padding(.vertical, 6)
+            .modifier(LiquidGlassCapsule())
+            .padding(.horizontal, Spacing.md)
+            .padding(.top, Spacing.xs)
+    }
+}
+
+extension View {
+    func liquidGlassCapsule() -> some View {
+        modifier(LiquidGlassCapsule())
+    }
+
+    func liquidGlassToolbar() -> some View {
+        modifier(LiquidGlassToolbar())
     }
 }
 

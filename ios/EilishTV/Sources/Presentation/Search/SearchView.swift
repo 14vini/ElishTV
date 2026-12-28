@@ -10,11 +10,17 @@ import SwiftUI
 struct SearchView: View {
     @StateObject private var viewModel: SearchViewModel
     private let onSelectFilm: (String) -> Void
+    private let onOpenSettings: (() -> Void)?
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
-    init(container: AppContainer, onSelectFilm: @escaping (String) -> Void) {
+    init(
+        container: AppContainer,
+        onSelectFilm: @escaping (String) -> Void,
+        onOpenSettings: (() -> Void)? = nil
+    ) {
         _viewModel = StateObject(wrappedValue: SearchViewModel(container: container))
         self.onSelectFilm = onSelectFilm
+        self.onOpenSettings = onOpenSettings
     }
 
     var body: some View {
@@ -31,6 +37,9 @@ struct SearchView: View {
             .padding(.bottom, Spacing.xl)
         }
         .background(Palette.background.ignoresSafeArea())
+        .safeAreaInset(edge: .top, spacing: 0) {
+            FloatingTopBar(onOpenSettings: onOpenSettings)
+        }
         .task { await viewModel.load() }
         .task(id: viewModel.searchKey) {
             await viewModel.search(query: viewModel.query, category: viewModel.selectedCategory)
@@ -67,11 +76,7 @@ struct SearchView: View {
             }
             .padding(.horizontal, Spacing.md)
             .padding(.vertical, Spacing.md)
-            .background(Palette.surfaceContainerHigh, in: Capsule())
-            .overlay(
-                Capsule()
-                    .stroke(Palette.outlineVariant, lineWidth: 1)
-            )
+            .liquidGlassCapsule()
         }
     }
 

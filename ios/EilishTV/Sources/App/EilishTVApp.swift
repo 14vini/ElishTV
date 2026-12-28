@@ -63,7 +63,8 @@ struct EilishTVApp: App {
                 NavigationStack {
                     SearchView(
                         container: container,
-                        onSelectFilm: { selectedFilm = FilmRoute(slug: $0) }
+                        onSelectFilm: { selectedFilm = FilmRoute(slug: $0) },
+                        onOpenSettings: { showServerSettings = true }
                     )
                 }
                 .tabItem {

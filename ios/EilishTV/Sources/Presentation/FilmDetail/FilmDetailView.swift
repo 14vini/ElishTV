@@ -90,14 +90,12 @@ struct FilmDetailView: View {
             .buttonStyle(.plain)
             .accessibilityLabel("Share film")
         }
+        .padding(.horizontal, Spacing.sm)
+        .padding(.vertical, 6)
+        .liquidGlassCapsule()
         .padding(.horizontal, Spacing.md)
-        .padding(.vertical, Spacing.sm)
-        .background(Palette.background.opacity(0.85))
-        .overlay(alignment: .bottom) {
-            Rectangle()
-                .fill(Palette.outlineVariant.opacity(0.2))
-                .frame(height: 1)
-        }
+        .padding(.top, Spacing.xs)
+        .background(Palette.background)
     }
 
     private func heroSection(_ film: Film) -> some View {
