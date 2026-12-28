@@ -1,14 +1,19 @@
 import Link from 'next/link';
 import { MonitorPlay } from 'lucide-react';
 import { brandConfig } from '@/lib/brand-config';
-import { cn } from '@/lib/utils';
+import { DEFAULT_ERA_ACCENT } from '@/lib/catalog';
+import { cn, hexToRgba } from '@/lib/utils';
+import EraDitherGradient from './EraDitherGradient';
+import MobileTabBar from './MobileTabBar';
 import SurpriseMeButton from './SurpriseMeButton';
 import ThemeToggle from './ThemeToggle';
 
 const nav = [
   { key: 'home', label: 'Home', href: '/' },
   { key: 'eras', label: 'Eras', href: '/eras' },
-  { key: 'tours', label: 'Tours', href: '/#heading-tours' },
+  { key: 'tours', label: 'Tours', href: '/tours' },
+  { key: 'timeline', label: 'Timeline', href: '/timeline' },
+  { key: 'fans', label: 'Fãs', href: '/fans' },
   { key: 'search', label: 'Search', href: '/search' },
 ];
 
@@ -17,33 +22,35 @@ export default function AppShell({
   active,
   title = brandConfig.storeName,
   mainClassName,
+  accent = DEFAULT_ERA_ACCENT,
 }: {
   children: React.ReactNode;
   active: string;
   title?: string;
   mainClassName?: string;
+  accent?: string;
 }) {
   return (
     <div className="relative flex min-h-screen flex-col bg-background text-on-surface">
-      {/* Subtle Ambient Cinema Stage Lighting */}
+      {/* Subtle Ambient Cinema Stage Lighting tinted by the current era */}
       <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
         <div
           className="absolute inset-0"
           style={{
-            background:
-              'radial-gradient(ellipse 75% 45% at 50% -10%, var(--ambient-one), transparent 70%)',
+            background: `radial-gradient(ellipse 75% 45% at 50% -10%, ${hexToRgba(accent, 0.24)}, transparent 70%)`,
           }}
         />
         <div
           className="absolute inset-0"
           style={{
-            background: 'radial-gradient(circle at 85% 25%, var(--ambient-two), transparent 55%)',
+            background: `radial-gradient(circle at 85% 25%, ${hexToRgba(accent, 0.14)}, transparent 55%)`,
           }}
         />
+        <EraDitherGradient accent={accent} variant="ambient" />
       </div>
 
       <header className="sticky top-0 z-40 border-b border-outline-variant/25 bg-surface/70 shadow-[inset_0_-1px_0_0_rgba(255,255,255,0.06)] backdrop-blur-2xl backdrop-saturate-150">
-        <div className="mx-auto flex min-h-16 max-w-[1360px] flex-wrap items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm sm:h-16 sm:flex-nowrap sm:gap-gutter-lg sm:px-page-margin sm:py-0">
+        <div className="mx-auto flex min-h-14 max-w-[1360px] items-center justify-between gap-gutter-sm px-gutter-md py-gutter-xs sm:h-16 sm:gap-gutter-lg sm:px-page-margin sm:py-0">
           <Link
             href="/"
             className="inline-flex items-center gap-gutter-sm rounded-sm text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
@@ -54,7 +61,7 @@ export default function AppShell({
 
           <nav
             aria-label="Primary navigation"
-            className="liquid-glass order-3 flex w-full items-center gap-gutter-xs overflow-x-auto rounded-full border border-outline-variant/25 p-gutter-xs sm:order-none sm:w-auto"
+            className="liquid-glass hidden w-auto items-center gap-gutter-xs overflow-x-auto rounded-full border border-outline-variant/25 p-gutter-xs md:flex"
           >
             {nav.map((item) => {
               const isActive = item.key === active;
@@ -91,16 +98,24 @@ export default function AppShell({
 
       <main className={cn('flex flex-1 flex-col gap-section', mainClassName)}>{children}</main>
 
-      <footer className="border-t border-outline-variant/20 py-gutter-lg">
+      <footer className="border-t border-outline-variant/20 pt-gutter-lg pb-24 md:pb-gutter-lg">
         <div className="mx-auto flex max-w-[1360px] flex-wrap items-center justify-between gap-gutter-sm px-gutter-md text-on-surface-variant sm:px-page-margin">
           <span className="font-label text-label-md">
             {brandConfig.storeName} · {brandConfig.tagline}
           </span>
+          <Link
+            href="/timeline"
+            className="font-label text-label-md text-on-surface-variant transition-colors hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+          >
+            Linha do tempo
+          </Link>
           <span className="font-label text-label-sm text-on-surface-variant">
             {brandConfig.footerTech}
           </span>
         </div>
       </footer>
+
+      <MobileTabBar active={active} />
     </div>
   );
 }

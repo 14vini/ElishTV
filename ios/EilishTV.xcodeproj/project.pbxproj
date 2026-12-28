@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		AA11BB22CC33DD44EE55F603 /* PlayerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA11BB22CC33DD44EE55F601 /* PlayerViewModel.swift */; };
+		AA11BB22CC33DD44EE55F604 /* PlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA11BB22CC33DD44EE55F602 /* PlayerView.swift */; };
 		0BB25F5AC2F93FD53B1E6F40 /* MockEilishRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 777F63CF27FB8420F941698E /* MockEilishRepository.swift */; };
 		1045DACA470322F7BD46A006 /* ToursViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CC45A04C2AD4C97F03669D8 /* ToursViewModel.swift */; };
 		115F16A9EF5BE82C513D1875 /* BadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 479017F069FD352C26212B5E /* BadgeView.swift */; };
@@ -42,6 +44,8 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		AA11BB22CC33DD44EE55F601 /* PlayerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerViewModel.swift; sourceTree = "<group>"; };
+		AA11BB22CC33DD44EE55F602 /* PlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerView.swift; sourceTree = "<group>"; };
 		06904DC6D41B23F3E139D7BA /* ToursView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToursView.swift; sourceTree = "<group>"; };
 		09B9C89D8A232F9455F6A17A /* AppChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppChrome.swift; sourceTree = "<group>"; };
 		260BFF6E50A8168F0A41BBD5 /* AppleTVCarousel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleTVCarousel.swift; sourceTree = "<group>"; };
@@ -170,6 +174,15 @@
 			path = FilmDetail;
 			sourceTree = "<group>";
 		};
+		AA11BB22CC33DD44EE55F605 /* Player */ = {
+			isa = PBXGroup;
+			children = (
+				AA11BB22CC33DD44EE55F601 /* PlayerViewModel.swift */,
+				AA11BB22CC33DD44EE55F602 /* PlayerView.swift */,
+			);
+			path = Player;
+			sourceTree = "<group>";
+		};
 		D1D0524B025E57AFFF263442 /* App */ = {
 			isa = PBXGroup;
 			children = (
@@ -201,6 +214,7 @@
 				27D3700725DDF0518B87118B /* Tours */,
 				2AAF6F261D71631DBD39747A /* Search */,
 				9A9CB5B17ABC5683BD7E3BB0 /* FilmDetail */,
+				AA11BB22CC33DD44EE55F605 /* Player */,
 			);
 			path = Presentation;
 			sourceTree = "<group>";
@@ -337,6 +351,8 @@
 				F850D125138C68C461B4CACE /* SearchView.swift in Sources */,
 				32F97D1D1EB5848B04D12446 /* FilmDetailViewModel.swift in Sources */,
 				EE88A18C2B739F4A8C28F5FE /* FilmDetailView.swift in Sources */,
+				AA11BB22CC33DD44EE55F603 /* PlayerViewModel.swift in Sources */,
+				AA11BB22CC33DD44EE55F604 /* PlayerView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

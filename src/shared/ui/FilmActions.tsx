@@ -26,7 +26,7 @@ export default function FilmActions({ title, slug }: { title: string; slug: stri
   return (
     <>
       <div className="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
-        <Button href={`/films/${slug}/player`} className="px-gutter-xl">
+        <Button href={`/watch/${slug}`} className="px-gutter-xl">
           <Play className="size-5" fill="currentColor" aria-hidden="true" />
           Play Film
         </Button>

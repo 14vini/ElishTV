@@ -14,6 +14,7 @@ struct FilmDetailView: View {
     @State private var scrollY: CGFloat = 0
     @State private var verticalOffset: CGFloat = 0
     @State private var chaptersExpanded = true
+    @State private var playerRoute: PlayerRoute?
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     init(slug: String, container: AppContainer, onDismiss: @escaping () -> Void) {
@@ -37,7 +38,7 @@ struct FilmDetailView: View {
 
                     VStack(alignment: .leading, spacing: Spacing.section) {
                         if !film.chapters.isEmpty {
-                            chaptersSection(film.chapters)
+                            chaptersSection(film.chapters, film: film)
                         }
                         if !film.cast.isEmpty {
                             castSection(film.cast)
@@ -58,12 +59,22 @@ struct FilmDetailView: View {
         .onChange(of: reduceMotion) { _, enabled in
             if enabled { verticalOffset = 0 }
         }
-        .backgroundExtensionEffect()
-        .background(Palette.background)
+        .scrollEdgeEffectHidden(true, for: .bottom)
+        .background(EraAmbientBackground(eraId: currentFilmEraId))
         .overlay(alignment: .top) { topBar }
         .task { await viewModel.load() }
         .overlay(alignment: .bottom) { toastOverlay }
         .animation(reduceMotion ? nil : .easeInOut(duration: 0.2), value: viewModel.toastMessage)
+        .fullScreenCover(item: $playerRoute) { route in
+            PlayerView(film: route.film, initialChapter: route.chapter) {
+                playerRoute = nil
+            }
+        }
+    }
+
+    private var currentFilmEraId: String? {
+        guard case .loaded(let film) = viewModel.state else { return nil }
+        return film.eraId
     }
 
     private var topBar: some View {
@@ -98,7 +109,7 @@ struct FilmDetailView: View {
                     .font(Typography.titleMedium)
                     .foregroundStyle(Palette.onSurface)
                     .frame(width: 36, height: 36)
-                    .background(Palette.surfaceContainerHigh.opacity(0.55), in: Circle())
+                    .contentShape(Circle())
             }
             .buttonStyle(.plain)
             .accessibilityLabel("Share film")
@@ -179,7 +190,7 @@ struct FilmDetailView: View {
                         .accessibilityLabel("\(Int(progress * 100))% assistido")
                     }
 
-                    actionButtons(isContinuing: isContinuing)
+                    actionButtons(film: film, isContinuing: isContinuing)
                         .padding(.top, Spacing.sm)
                 }
                 .frame(width: width - Spacing.lg * 2, alignment: .leading)
@@ -193,9 +204,9 @@ struct FilmDetailView: View {
         .offset(y: -verticalOffset)
     }
 
-    private func actionButtons(isContinuing: Bool) -> some View {
+    private func actionButtons(film: Film, isContinuing: Bool) -> some View {
         HStack(spacing: Spacing.sm) {
-            Button { viewModel.playFilm() } label: {
+            Button { playerRoute = PlayerRoute(film: film, chapter: nil) } label: {
                 HStack(spacing: Spacing.xs) {
                     Image(systemName: "play.fill")
                     Text(isContinuing ? "Resume" : "Play Film")
@@ -248,7 +259,7 @@ struct FilmDetailView: View {
         return parts.compactMap { $0 }.joined(separator: " · ")
     }
 
-    private func chaptersSection(_ chapters: [Chapter]) -> some View {
+    private func chaptersSection(_ chapters: [Chapter], film: Film) -> some View {
         VStack(alignment: .leading, spacing: Spacing.sm) {
             HStack {
                 Text("Chapters")
@@ -272,7 +283,7 @@ struct FilmDetailView: View {
             if chaptersExpanded {
                 ForEach(chapters) { chapter in
                     HStack(spacing: Spacing.sm) {
-                        Button { viewModel.playChapter(chapter) } label: {
+                        Button { playerRoute = PlayerRoute(film: film, chapter: chapter) } label: {
                             HStack(spacing: Spacing.md) {
                                 VStack(alignment: .leading, spacing: Spacing.xs) {
                                     Text(chapter.number)
@@ -303,7 +314,9 @@ struct FilmDetailView: View {
                         .accessibilityLabel("\(chapter.number) \(chapter.title), \(chapter.time)")
 
                         Menu {
-                            Button("Play Chapter") { viewModel.playChapter(chapter) }
+                            Button("Play Chapter") {
+                                playerRoute = PlayerRoute(film: film, chapter: chapter)
+                            }
                         } label: {
                             Image(systemName: "ellipsis")
                                 .font(Typography.titleMedium)
@@ -358,33 +371,39 @@ struct FilmDetailView: View {
         VStack(alignment: .leading, spacing: Spacing.md) {
             SectionHeader(title: "How to Watch")
 
-            HStack(spacing: Spacing.md) {
-                Text("tv+")
-                    .font(Typography.labelLarge)
-                    .foregroundStyle(Palette.primary)
-                    .padding(.horizontal, Spacing.sm)
-                    .padding(.vertical, Spacing.xs)
-                    .background(Palette.surfaceContainerHigh, in: Capsule())
+            Button {
+                playerRoute = PlayerRoute(film: film, chapter: nil)
+            } label: {
+                HStack(spacing: Spacing.md) {
+                    Text("tv+")
+                        .font(Typography.labelLarge)
+                        .foregroundStyle(Palette.primary)
+                        .padding(.horizontal, Spacing.sm)
+                        .padding(.vertical, Spacing.xs)
+                        .background(Palette.surfaceContainerHigh, in: Capsule())
 
-                VStack(alignment: .leading, spacing: 2) {
-                    Text("Play")
-                        .font(Typography.titleMedium)
-                        .foregroundStyle(Palette.onSurface)
-                    Text("Included · \(film.formats.first ?? "4K") Dolby Vision")
-                        .font(Typography.labelMedium)
-                        .foregroundStyle(Palette.onSurfaceVariant)
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("Play")
+                            .font(Typography.titleMedium)
+                            .foregroundStyle(Palette.onSurface)
+                        Text("Included · \(film.formats.first ?? "4K") Dolby Vision")
+                            .font(Typography.labelMedium)
+                            .foregroundStyle(Palette.onSurfaceVariant)
+                    }
+                    Spacer(minLength: 0)
                 }
-                Spacer(minLength: 0)
+                .padding(Spacing.md)
+                .background(
+                    RoundedRectangle(cornerRadius: CornerRadius.md)
+                        .fill(Palette.surfaceContainerLow)
+                )
+                .overlay(
+                    RoundedRectangle(cornerRadius: CornerRadius.md)
+                        .stroke(Palette.outlineVariant.opacity(0.25), lineWidth: 1)
+                )
             }
-            .padding(Spacing.md)
-            .background(
-                RoundedRectangle(cornerRadius: CornerRadius.md)
-                    .fill(Palette.surfaceContainerLow)
-            )
-            .overlay(
-                RoundedRectangle(cornerRadius: CornerRadius.md)
-                    .stroke(Palette.outlineVariant.opacity(0.25), lineWidth: 1)
-            )
+            .buttonStyle(.plain)
+            .accessibilityLabel("Play on Eilish TV+")
 
             VStack(alignment: .leading, spacing: Spacing.sm) {
                 Text("Languages & Accessibility")

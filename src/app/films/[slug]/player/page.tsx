@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import PlayerStage from '@/shared/ui/PlayerStage';
-import { getFilm } from '@/lib/catalog';
+import { getEraAccent, getFilm } from '@/lib/catalog';
 
 export async function generateMetadata({
   params,
@@ -28,6 +28,7 @@ export default async function PlayerPage({
       image={film.image}
       imageAlt={film.imageAlt}
       backHref={`/films/${film.slug}`}
+      accent={getEraAccent(film.eraId)}
       venue={film.venue}
       totalDuration={film.duration}
       chapters={(film.chapters ?? []).map((chapter) => ({

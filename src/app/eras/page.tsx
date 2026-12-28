@@ -1,10 +1,11 @@
 import Link from 'next/link';
 import AppShell from '@/shared/ui/AppShell';
 import EmptyState from '@/shared/ui/EmptyState';
+import EraDitherGradient from '@/shared/ui/EraDitherGradient';
 import MediaCard from '@/shared/ui/MediaCard';
 import SectionHeader from '@/shared/ui/SectionHeader';
 import { cn } from '@/lib/utils';
-import { eras, getEra, getFilmsByEra } from '@/lib/catalog';
+import { eras, getEra, getEraAccent, getFilmsByEra } from '@/lib/catalog';
 
 export default async function ErasPage({
   searchParams,
@@ -16,11 +17,41 @@ export default async function ErasPage({
   const eraFilms = getFilmsByEra(selected.id);
 
   return (
-    <AppShell active="eras">
+    <AppShell active="eras" accent={getEraAccent(selected.id)}>
+      <section
+        aria-label={`${selected.title} era`}
+        className="relative flex min-h-[380px] w-full items-end overflow-hidden sm:min-h-[460px]"
+      >
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={selected.image}
+          alt={selected.imageAlt}
+          className="absolute inset-0 h-full w-full object-cover"
+        />
+        <EraDitherGradient
+          accent={selected.color}
+          variant="overlay"
+          className="opacity-70 mix-blend-screen"
+        />
+        {/* Scrim for text legibility, strongest on the left where the copy sits */}
+        <div className="absolute inset-0 bg-gradient-to-r from-media/80 via-media/30 to-transparent" />
+        {/* Soft top darkening and bottom fade that melts into the page background */}
+        <div className="absolute inset-0 bg-gradient-to-b from-media/30 via-media/65 via-75% to-surface" />
+        <div className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-sm px-gutter-md pb-24 [text-shadow:0_1px_18px_rgba(11,14,21,0.55)] sm:px-page-margin sm:pb-28">
+          <span className="font-label text-label-sm text-media-primary tabular-nums">
+            {selected.numeral} · {selected.years}
+          </span>
+          <h1 className="font-display text-display-lg text-on-media">{selected.title}</h1>
+          <p className="max-w-2xl font-body text-body-md text-pretty text-on-media-variant sm:text-body-lg">
+            {selected.description}
+          </p>
+        </div>
+      </section>
+
       <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-xl px-gutter-md py-gutter-xl sm:px-page-margin">
         <div className="flex flex-col gap-gutter-md">
           <div className="flex flex-col gap-gutter-xs">
-            <h1 className="font-display text-display-md text-on-surface">Eras Archive</h1>
+            <h2 className="font-display text-display-md text-on-surface">Eras Archive</h2>
             <p className="font-body text-body-lg text-on-surface-variant">
               Every album cycle, world tour, and visual chapter from 2017 to 2026.
             </p>
@@ -50,28 +81,6 @@ export default async function ErasPage({
             })}
           </nav>
         </div>
-
-        <section
-          aria-label={`${selected.title} spotlight`}
-          className="relative flex min-h-[300px] items-end overflow-hidden rounded-xl border border-outline-variant/25 ring-1 ring-white/10 ring-inset shadow-[0_20px_56px_-20px_rgba(10,132,255,0.18)]"
-        >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={selected.image}
-            alt={selected.imageAlt}
-            className="absolute inset-0 h-full w-full object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-media via-media/65 to-transparent" />
-          <div className="relative z-10 flex max-w-2xl flex-col gap-gutter-sm p-gutter-md sm:p-gutter-xl">
-            <span className="font-label text-label-sm text-media-primary tabular-nums">
-              {selected.numeral} · {selected.years}
-            </span>
-            <h2 className="font-display text-display-md text-on-media">{selected.title}</h2>
-            <p className="font-body text-body-md text-pretty text-on-media-variant">
-              {selected.description}
-            </p>
-          </div>
-        </section>
 
         <section className="atv-reveal flex flex-col gap-gutter-md">
           <SectionHeader title="Films & Visuals in This Era" />

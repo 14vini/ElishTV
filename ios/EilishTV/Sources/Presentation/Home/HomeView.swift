@@ -74,8 +74,8 @@ struct HomeView: View {
         }, action: { _, newValue in
             verticalOffset = reduceMotion ? 0 : max(-newValue, 0)
         })
-        .backgroundExtensionEffect()
-        .background(Palette.background)
+        .scrollEdgeEffectHidden(true, for: .bottom)
+        .background(EraAmbientBackground(eraId: activeHeroEraId))
         .overlay(alignment: .top) {
             FloatingTopBar(
                 onSurprise: {
@@ -100,11 +100,18 @@ struct HomeView: View {
             .prefix(5))
     }
 
+    private var activeHeroEraId: String? {
+        guard case .loaded(let content) = viewModel.state else { return nil }
+        let slides = heroSlides(content)
+        guard !slides.isEmpty else { return nil }
+        return slides[min(activeHeroIndex, slides.count - 1)].eraId
+    }
+
     private func heroCarousel(_ slides: [Film]) -> some View {
         let currentIndex = min(activeHeroIndex, max(slides.count - 1, 0))
 
         return ZStack(alignment: .bottomTrailing) {
-            AppleTVCarousel {
+            AppleTVCarousel(slideIDs: slides.map(\.slug), autoAdvance: true) {
                 ForEach(Array(slides.enumerated()), id: \.element.id) { index, film in
                     heroSlide(film, isActive: currentIndex == index)
                 }

@@ -1,20 +1,49 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Check, Play, Plus } from 'lucide-react';
-import type { Film } from '@/lib/catalog';
-import { cn } from '@/lib/utils';
+import { getEraAccent, type Film } from '@/lib/catalog';
+import { cn, hexToRgba } from '@/lib/utils';
 import Button from './Button';
+import EraDitherGradient from './EraDitherGradient';
+
+const AUTO_ADVANCE_MS = 6000;
 
 export default function HeroCarousel({ slides }: { slides: Film[] }) {
   const [activeIndex, setActiveIndex] = useState(0);
   const [upNext, setUpNext] = useState<string[]>([]);
+  const [isHovered, setIsHovered] = useState(false);
+  const [isFocusWithin, setIsFocusWithin] = useState(false);
+  const [resetToken, setResetToken] = useState(0);
+  const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const updatePreference = () => setPrefersReducedMotion(mediaQuery.matches);
+    updatePreference();
+    mediaQuery.addEventListener('change', updatePreference);
+    return () => mediaQuery.removeEventListener('change', updatePreference);
+  }, []);
+
+  useEffect(() => {
+    if (slides.length <= 1 || isHovered || isFocusWithin || prefersReducedMotion) {
+      return;
+    }
+
+    const intervalId = window.setInterval(() => {
+      setActiveIndex((current) => (current + 1) % slides.length);
+    }, AUTO_ADVANCE_MS);
+
+    return () => window.clearInterval(intervalId);
+  }, [slides.length, isHovered, isFocusWithin, prefersReducedMotion, resetToken]);
 
   if (slides.length === 0) {
     return null;
   }
 
   const safeIndex = Math.min(activeIndex, slides.length - 1);
+  const activeFilm = slides[safeIndex];
+  const accent = getEraAccent(activeFilm.eraId);
 
   const toggleUpNext = (slug: string) => {
     setUpNext((current) =>
@@ -22,10 +51,25 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
     );
   };
 
+  const selectSlide = (index: number) => {
+    setActiveIndex(index);
+    setResetToken((token) => token + 1);
+  };
+
   return (
+    <>
     <section
       aria-label="Featured Concert Film"
       aria-roledescription="carousel"
+      onMouseEnter={() => setIsHovered(true)}
+      onMouseLeave={() => setIsHovered(false)}
+      onFocus={() => setIsFocusWithin(true)}
+      onBlur={(event) => {
+        const nextFocused = event.relatedTarget;
+        if (!(nextFocused instanceof Node) || !event.currentTarget.contains(nextFocused)) {
+          setIsFocusWithin(false);
+        }
+      }}
       className="relative grid min-h-[540px] w-full overflow-hidden"
     >
       {slides.map((film, index) => {
@@ -61,7 +105,8 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                     tv+
                   </span>
                   <span className="font-label text-label-md text-on-media-variant tabular-nums">
-                    {film.type} · Live · {film.year} · {film.duration}
+                    {film.type}
+                    {film.type === 'Concert Film' ? ' · Live' : ''} · {film.year} · {film.duration}
                   </span>
                 </div>
 
@@ -74,7 +119,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                 </p>
 
                 <div className="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
-                  <Button href={`/films/${film.slug}/player`}>
+                  <Button href={`/watch/${film.slug}`}>
                     <Play className="size-5" fill="currentColor" aria-hidden="true" />
                     Play
                   </Button>
@@ -107,7 +152,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                     <button
                       key={slide.slug}
                       type="button"
-                      onClick={() => setActiveIndex(slideIndex)}
+                      onClick={() => selectSlide(slideIndex)}
                       aria-label={`Show slide ${slideIndex + 1}: ${slide.title}`}
                       aria-current={isDotActive ? 'true' : undefined}
                       className="inline-flex h-6 items-center justify-center px-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
@@ -130,5 +175,24 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
         );
       })}
     </section>
+    <div
+      aria-hidden="true"
+      className="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
+    >
+      <div
+        className="absolute inset-0"
+        style={{
+          background: `radial-gradient(ellipse 75% 45% at 50% -10%, ${hexToRgba(accent, 0.24)}, transparent 70%)`,
+        }}
+      />
+      <div
+        className="absolute inset-0"
+        style={{
+          background: `radial-gradient(circle at 85% 25%, ${hexToRgba(accent, 0.14)}, transparent 55%)`,
+        }}
+      />
+      <EraDitherGradient accent={accent} variant="ambient" />
+    </div>
+    </>
   );
 }

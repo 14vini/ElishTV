@@ -7,7 +7,7 @@ import DetailTopControls from '@/shared/ui/DetailTopControls';
 import FilmActions from '@/shared/ui/FilmActions';
 import MediaCard from '@/shared/ui/MediaCard';
 import SectionHeader from '@/shared/ui/SectionHeader';
-import { films, getEra, getFilm } from '@/lib/catalog';
+import { films, getEra, getEraAccent, getFilm } from '@/lib/catalog';
 
 export async function generateMetadata({
   params,
@@ -40,7 +40,7 @@ export default async function FilmDetailPage({
   const related = films.filter((item) => item.slug !== film.slug && item.eraId === film.eraId).slice(0, 3);
 
   return (
-    <AppShell active="home">
+    <AppShell active="home" accent={getEraAccent(film.eraId)}>
       <section
         aria-label="Film Overview"
         className="atv-reveal relative flex min-h-[500px] w-full flex-col justify-between overflow-hidden"
@@ -64,7 +64,8 @@ export default async function FilmDetailPage({
 
             <div className="flex flex-wrap items-center gap-gutter-sm">
               <span className="font-label text-label-md text-on-media-variant tabular-nums">
-                {film.type} · Live · {film.year} · {film.duration}
+                {film.type}
+                {film.type === 'Concert Film' ? ' · Live' : ''} · {film.year} · {film.duration}
               </span>
               <span className="rounded-sm bg-media px-1.5 py-0.5 font-label text-label-sm text-on-media">
                 tv+
@@ -198,7 +199,7 @@ export default async function FilmDetailPage({
           <div className="flex flex-col gap-gutter-sm">
             <h2 className="font-headline text-headline-md text-on-surface">How to Watch</h2>
             <Link
-              href={`/films/${film.slug}/player`}
+              href={`/watch/${film.slug}`}
               className="flex items-center gap-gutter-md rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
               <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-md border border-white/15 bg-media">

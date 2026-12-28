@@ -1,5 +1,7 @@
+import type { CSSProperties } from 'react';
 import Link from 'next/link';
-import { cn } from '@/lib/utils';
+import { cn, hexToRgba } from '@/lib/utils';
+import EraDitherGradient from './EraDitherGradient';
 
 export default function PosterCard({
   href,
@@ -12,6 +14,7 @@ export default function PosterCard({
   align = 'left',
   subtitleFirst = false,
   subtitleTone = 'muted',
+  accent,
   className,
 }: {
   href: string;
@@ -24,6 +27,7 @@ export default function PosterCard({
   align?: 'left' | 'center';
   subtitleFirst?: boolean;
   subtitleTone?: 'muted' | 'primary';
+  accent?: string;
   className?: string;
 }) {
   const subtitleNode = subtitle ? (
@@ -45,13 +49,33 @@ export default function PosterCard({
         className,
       )}
     >
-      <div className="atv-card-frame relative aspect-[2/3] w-full overflow-hidden rounded-lg border border-outline-variant/25 bg-surface-container">
+      <div
+        className={cn(
+          'atv-card-frame relative aspect-[2/3] w-full overflow-hidden rounded-lg border border-outline-variant/25 bg-surface-container',
+          accent && 'atv-card-era',
+        )}
+        style={
+          accent
+            ? ({
+                '--era-glow': hexToRgba(accent, 0.55),
+                '--era-ring': hexToRgba(accent, 0.35),
+              } as CSSProperties)
+            : undefined
+        }
+      >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={image}
           alt={imageAlt}
           className="absolute inset-0 h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]"
         />
+        {accent ? (
+          <EraDitherGradient
+            accent={accent}
+            variant="card"
+            className="opacity-80 mix-blend-screen"
+          />
+        ) : null}
         <div className="absolute inset-0 bg-gradient-to-t from-media via-transparent to-media/75" />
         <div className="atv-sheen pointer-events-none absolute inset-0" />
         {rank !== undefined ? (

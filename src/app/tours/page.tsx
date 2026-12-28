@@ -1,7 +1,8 @@
+import Link from 'next/link';
 import AppShell from '@/shared/ui/AppShell';
 import MediaCard from '@/shared/ui/MediaCard';
 import SectionHeader from '@/shared/ui/SectionHeader';
-import { getTours } from '@/lib/catalog';
+import { getTours, tours } from '@/lib/catalog';
 
 const tourMeta: Record<string, string> = {
   'hit-me-hard-and-soft-the-tour': '2024 — 2026 · Manchester 3D',
@@ -11,7 +12,7 @@ const tourMeta: Record<string, string> = {
 };
 
 export default function ToursPage() {
-  const tours = getTours();
+  const concertFilms = getTours();
 
   return (
     <AppShell active="tours">
@@ -19,14 +20,44 @@ export default function ToursPage() {
         <section className="flex flex-col gap-gutter-xs">
           <h1 className="font-display text-display-md text-on-surface">The Tours</h1>
           <p className="font-body text-body-lg text-on-surface-variant">
-            Full-length concert films from every arena and festival stage.
+            Todas as turnês de Billie Eilish, do EP à arena
           </p>
         </section>
 
-        <section className="flex flex-col gap-gutter-md">
-          <SectionHeader title="Full Concerts" aside={`${tours.length} Films`} />
+        <section aria-label="Turnês" className="flex flex-col gap-gutter-md">
+          <SectionHeader title="Turnês" aside={`${tours.length} Turnês`} />
           <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-3">
-            {tours.map((film) => (
+            {tours.map((tour) => (
+              <Link
+                key={tour.slug}
+                href={`/tours/${tour.slug}`}
+                className="group flex flex-col gap-gutter-sm rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              >
+                <div className="atv-card-frame relative aspect-video w-full overflow-hidden rounded-lg border border-outline-variant/25 bg-surface-container">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={tour.image}
+                    alt={tour.imageAlt}
+                    className="h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]"
+                  />
+                  <div className="atv-sheen pointer-events-none absolute inset-0" />
+                </div>
+                <header className="flex flex-col gap-gutter-xs px-gutter-xs">
+                  <h3 className="font-title text-title-md text-on-surface">{tour.title}</h3>
+                  <p className="font-label text-label-md text-on-surface-variant tabular-nums">{tour.years}</p>
+                  <p className="line-clamp-3 font-body text-body-md text-on-surface-variant">
+                    {tour.description}
+                  </p>
+                </header>
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        <section aria-label="Concert films" className="flex flex-col gap-gutter-md">
+          <SectionHeader title="Concert films" aside={`${concertFilms.length} Films`} />
+          <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-3">
+            {concertFilms.map((film) => (
               <MediaCard key={film.slug} film={film} meta={tourMeta[film.slug]} />
             ))}
           </div>

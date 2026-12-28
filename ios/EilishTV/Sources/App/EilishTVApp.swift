@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import UIKit
 
 struct FilmRoute: Identifiable {
     let slug: String
@@ -19,6 +20,20 @@ struct EilishTVApp: App {
     @State private var selectedFilm: FilmRoute?
     @State private var showServerSettings = false
     @State private var serverConfigVersion = 0
+
+    init() {
+        // Mantém a TabView nativa, mas com a barra inferior opaca (sem o vidro/blur
+        // do iOS 26): o efeito liquid glass fica restrito à toolbar do topo.
+        let opaqueBackground = UIColor { traits in
+            traits.userInterfaceStyle == .dark ? UIColor(hex: 0x10131B) : UIColor(hex: 0xF9F9FF)
+        }
+        let appearance = UITabBarAppearance()
+        appearance.configureWithOpaqueBackground()
+        appearance.backgroundColor = opaqueBackground
+        UITabBar.appearance().standardAppearance = appearance
+        UITabBar.appearance().scrollEdgeAppearance = appearance
+        UITabBar.appearance().backgroundColor = opaqueBackground
+    }
 
     var body: some Scene {
         WindowGroup {

@@ -16,13 +16,13 @@ import {
 
 const tourOrder = [
   'hit-me-hard-and-soft-the-tour',
-  'happier-than-ever-the-world-tour',
+  'live-at-the-o2',
   'happier-than-ever-a-love-letter-to-los-angeles',
 ];
 
 const tourMeta: Record<string, string> = {
   'hit-me-hard-and-soft-the-tour': '2024 — 2026 · Manchester 3D',
-  'happier-than-ever-the-world-tour': '2022 — 2023 · The O2 London',
+  'live-at-the-o2': '2023 · The O2 London',
   'happier-than-ever-a-love-letter-to-los-angeles': '2021 · Hollywood Bowl',
 };
 
@@ -40,9 +40,9 @@ export default function Home() {
 
   const continuing = getContinueWatching().slice(0, 3);
   const top = getTopFilms();
-  const tours = getTours()
-    .filter((film) => film.slug !== 'live-at-the-o2')
-    .sort((a, b) => tourOrder.indexOf(a.slug) - tourOrder.indexOf(b.slug));
+  const tours = getTours().sort(
+    (a, b) => tourOrder.indexOf(a.slug) - tourOrder.indexOf(b.slug),
+  );
   const videos = getMusicVideos();
 
   return (
@@ -93,6 +93,7 @@ export default function Home() {
                 subtitle={era.years}
                 subtitleFirst
                 subtitleTone="primary"
+                accent={era.color}
                 badge="tv+"
               />
             ))}

@@ -1,0 +1,40 @@
+import Link from 'next/link';
+import { Clapperboard, Home, Search, Sparkles, Users } from 'lucide-react';
+import { cn } from '@/lib/utils';
+
+const tabs = [
+  { key: 'home', label: 'Home', href: '/', icon: Home },
+  { key: 'eras', label: 'Eras', href: '/eras', icon: Sparkles },
+  { key: 'tours', label: 'Tours', href: '/tours', icon: Clapperboard },
+  { key: 'fans', label: 'Fãs', href: '/fans', icon: Users },
+  { key: 'search', label: 'Search', href: '/search', icon: Search },
+];
+
+export default function MobileTabBar({ active }: { active: string }) {
+  return (
+    <nav
+      aria-label="Mobile navigation"
+      className="liquid-glass fixed inset-x-4 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-50 grid grid-cols-5 items-center gap-1 rounded-full border border-outline-variant/25 p-1.5 md:hidden"
+    >
+      {tabs.map(({ key, label, href, icon: Icon }) => {
+        const isActive = key === active;
+        return (
+          <Link
+            key={key}
+            href={href}
+            aria-current={isActive ? 'page' : undefined}
+            className={cn(
+              'flex min-h-11 min-w-11 flex-col items-center justify-center gap-0.5 rounded-full px-2 py-1.5 font-label text-[10px] leading-none transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
+              isActive
+                ? 'bg-surface-container-highest text-primary'
+                : 'text-on-surface-variant hover:text-on-surface',
+            )}
+          >
+            <Icon className="size-5 shrink-0" strokeWidth={isActive ? 2.25 : 1.75} aria-hidden="true" />
+            <span>{label}</span>
+          </Link>
+        );
+      })}
+    </nav>
+  );
+}

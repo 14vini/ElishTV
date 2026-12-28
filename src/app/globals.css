@@ -175,6 +175,21 @@
       0 0 0 1px rgba(255, 255, 255, 0.24);
   }
 
+  /* Era-tinted card frame: keeps the era glow/ring on hover without losing the lift animation. */
+  .atv-card-era {
+    box-shadow:
+      0 18px 42px -18px var(--era-glow, rgba(10, 132, 255, 0.55)),
+      0 0 0 1px var(--era-ring, rgba(10, 132, 255, 0.35));
+  }
+
+  .group:hover .atv-card-era,
+  .group:focus-visible .atv-card-era {
+    box-shadow:
+      0 20px 42px -12px rgba(0, 0, 0, 0.72),
+      0 0 28px -8px var(--era-glow, rgba(10, 132, 255, 0.55)),
+      0 0 0 1px var(--era-ring, rgba(255, 255, 255, 0.24));
+  }
+
   .atv-sheen {
     background: linear-gradient(
       125deg,

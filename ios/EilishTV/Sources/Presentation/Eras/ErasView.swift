@@ -61,7 +61,8 @@ struct ErasView: View {
                 .padding(.bottom, Spacing.xl)
             }
         }
-        .background(Palette.background)
+        .scrollEdgeEffectHidden(true, for: .bottom)
+        .background(EraAmbientBackground(eraId: viewModel.selectedEra?.id))
         .safeAreaInset(edge: .top, spacing: 0) {
             AppTopBar(
                 onSurprise: {
@@ -86,14 +87,19 @@ struct ErasView: View {
                             viewModel.selectEra(era.id)
                         }
                     } label: {
-                        Text(era.title)
-                            .font(Typography.labelMedium)
-                            .lineLimit(1)
-                            .padding(.horizontal, Spacing.md)
-                            .padding(.vertical, Spacing.sm)
-                            .background(isSelected ? Palette.inverseSurface : Palette.surfaceContainer)
-                            .foregroundStyle(isSelected ? Palette.inverseOnSurface : Palette.onSurfaceVariant)
-                            .clipShape(Capsule())
+                        HStack(spacing: 6) {
+                            Circle()
+                                .fill(EraTheme.accent(for: era.id))
+                                .frame(width: 6, height: 6)
+                            Text(era.title)
+                                .font(Typography.labelMedium)
+                                .lineLimit(1)
+                        }
+                        .padding(.horizontal, Spacing.md)
+                        .padding(.vertical, Spacing.sm)
+                        .background(isSelected ? Palette.inverseSurface : Palette.surfaceContainer)
+                        .foregroundStyle(isSelected ? Palette.inverseOnSurface : Palette.onSurfaceVariant)
+                        .clipShape(Capsule())
                     }
                     .buttonStyle(.plain)
                     .accessibilityLabel(era.title)
@@ -106,40 +112,44 @@ struct ErasView: View {
     }
 
     private func eraBanner(_ era: Era) -> some View {
-        GeometryReader { proxy in
+        let accent = EraTheme.accent(for: era.id)
+        return GeometryReader { proxy in
             let width = proxy.size.width
             ZStack(alignment: .bottomLeading) {
                 RemoteImage(url: era.iconURL)
                     .frame(width: width, height: bannerHeight)
 
-            LinearGradient(
-                colors: [
-                    Palette.surface.opacity(1),
-                    Palette.surface.opacity(0.7),
-                    Palette.surface.opacity(0)
-                ],
-                startPoint: .bottom,
-                endPoint: .top
-            )
-            .allowsHitTesting(false)
+                EraDitherGradient(accent: accent, intensity: 0.55, cellSize: 3)
+                    .frame(width: width, height: bannerHeight)
 
-            VStack(alignment: .leading, spacing: Spacing.xs) {
-                Text("\(era.numeral) · \(era.years)")
-                    .font(Typography.labelSmall)
-                    .monospacedDigit()
-                    .foregroundStyle(Palette.primary)
-                Text(era.title)
-                    .font(Typography.displayMedium)
-                    .foregroundStyle(Palette.onSurface)
-                    .minimumScaleFactor(0.8)
-                    .fixedSize(horizontal: false, vertical: true)
-                Text(era.description)
-                    .font(Typography.bodyMedium)
-                    .foregroundStyle(Palette.onSurfaceVariant)
-                    .lineLimit(4)
-            }
-            .frame(width: width - Spacing.md * 2, alignment: .leading)
-            .padding(Spacing.md)
+                LinearGradient(
+                    colors: [
+                        Palette.surface.opacity(1),
+                        Palette.surface.opacity(0.7),
+                        Palette.surface.opacity(0)
+                    ],
+                    startPoint: .bottom,
+                    endPoint: .top
+                )
+                .allowsHitTesting(false)
+
+                VStack(alignment: .leading, spacing: Spacing.xs) {
+                    Text("\(era.numeral) · \(era.years)")
+                        .font(Typography.labelSmall)
+                        .monospacedDigit()
+                        .foregroundStyle(Palette.primary)
+                    Text(era.title)
+                        .font(Typography.displayMedium)
+                        .foregroundStyle(Palette.onSurface)
+                        .minimumScaleFactor(0.8)
+                        .fixedSize(horizontal: false, vertical: true)
+                    Text(era.description)
+                        .font(Typography.bodyMedium)
+                        .foregroundStyle(Palette.onSurfaceVariant)
+                        .lineLimit(4)
+                }
+                .frame(width: width - Spacing.md * 2, alignment: .leading)
+                .padding(Spacing.md)
             }
             .frame(width: width, height: bannerHeight)
             .background(Palette.surfaceContainerLow)
@@ -148,6 +158,7 @@ struct ErasView: View {
                 RoundedRectangle(cornerRadius: CornerRadius.lg)
                     .stroke(Palette.outlineVariant.opacity(0.25), lineWidth: 1)
             )
+            .shadow(color: accent.opacity(0.35), radius: 18, y: 10)
         }
         .frame(height: bannerHeight)
     }

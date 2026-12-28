@@ -19,7 +19,9 @@ import {
   Volume2,
   VolumeX,
 } from 'lucide-react';
-import { cn } from '@/lib/utils';
+import { DEFAULT_ERA_ACCENT } from '@/lib/catalog';
+import { cn, hexToRgba } from '@/lib/utils';
+import EraDitherGradient from './EraDitherGradient';
 
 export interface PlayerChapter {
   number: string;
@@ -35,6 +37,7 @@ export interface PlayerStageProps {
   image: string;
   imageAlt: string;
   backHref: string;
+  accent?: string;
   venue?: string;
   totalDuration: string;
   chapters: PlayerChapter[];
@@ -76,6 +79,7 @@ export default function PlayerStage({
   image,
   imageAlt,
   backHref,
+  accent = DEFAULT_ERA_ACCENT,
   venue,
   totalDuration,
   chapters,
@@ -127,6 +131,14 @@ export default function PlayerStage({
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={image} alt={imageAlt} className="absolute inset-0 h-full w-full object-cover" />
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-media/75 via-transparent to-media/90" />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0"
+        style={{
+          background: `radial-gradient(ellipse 80% 50% at 50% -10%, ${hexToRgba(accent, 0.28)}, transparent 70%)`,
+        }}
+      />
+      <EraDitherGradient accent={accent} variant="ambient" />
 
       <header className="relative z-20 mx-auto flex w-full max-w-[1360px] flex-wrap items-center justify-between gap-gutter-md px-gutter-md pt-gutter-lg sm:px-page-margin">
         <div className="flex items-center gap-gutter-md">

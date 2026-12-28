@@ -81,9 +81,9 @@ struct FloatingTopBar: View {
                             .font(Typography.labelMedium)
                     }
                     .foregroundStyle(Palette.onSurface)
-                    .padding(.horizontal, Spacing.sm)
+                    .padding(.horizontal, Spacing.xs)
                     .padding(.vertical, 6)
-                    .background(Palette.surfaceContainerHigh.opacity(0.45), in: Capsule())
+                    .contentShape(Capsule())
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel("Surprise Me")
@@ -124,9 +124,9 @@ private struct LiquidGlassCapsule: ViewModifier {
 private struct LiquidGlassToolbar: ViewModifier {
     func body(content: Content) -> some View {
         content
-            .padding(.horizontal, Spacing.sm)
-            .padding(.vertical, 6)
-//            .modifier(LiquidGlassCapsule())
+            .padding(.horizontal, Spacing.md)
+            .padding(.vertical, 8)
+            .modifier(LiquidGlassCapsule())
             .padding(.horizontal, Spacing.md)
             .padding(.top, Spacing.xs)
     }
