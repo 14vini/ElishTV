@@ -38,7 +38,7 @@ struct ErasView: View {
                         Text("Eras Archive")
                             .font(Typography.displayMedium)
                             .foregroundStyle(Palette.onSurface)
-                        Text(Brand.tagline)
+                        Text("Every album cycle, tour, and visual chapter from 2017 to 2026.")
                             .font(Typography.bodyMedium)
                             .foregroundStyle(Palette.onSurfaceVariant)
                     }

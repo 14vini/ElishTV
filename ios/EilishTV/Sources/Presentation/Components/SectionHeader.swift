@@ -11,17 +11,20 @@ struct SectionHeader: View {
     private let title: String
     private let aside: String?
     private let actionTitle: String?
+    private let showChevron: Bool
     private let action: (() -> Void)?
 
     init(
         title: String,
         aside: String? = nil,
         actionTitle: String? = nil,
+        showChevron: Bool = false,
         action: (() -> Void)? = nil
     ) {
         self.title = title
         self.aside = aside
         self.actionTitle = actionTitle
+        self.showChevron = showChevron
         self.action = action
     }
 
@@ -49,6 +52,16 @@ struct SectionHeader: View {
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel(actionTitle)
+            }
+
+            if showChevron {
+                Button(action: action ?? {}) {
+                    Image(systemName: "chevron.right")
+                        .font(Typography.labelMedium)
+                        .foregroundStyle(Palette.primary)
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel("See All")
             }
         }
     }

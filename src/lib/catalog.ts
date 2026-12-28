@@ -283,14 +283,14 @@ export const browseCategories: BrowseCategory[] = [
   {
     slug: 'concert-films',
     title: 'Concert Films',
-    subtitle: '3 Full-Length Tours',
+    subtitle: '3 Tours',
     image: '/images/78927586d3.jpg',
     imageAlt: 'Concert Films',
   },
   {
     slug: 'music-videos',
     title: 'Music Videos',
-    subtitle: '28 Official Visuals',
+    subtitle: '28 Visuals',
     image: '/images/f1e546c3bc.jpg',
     imageAlt: 'Music Videos',
   },
@@ -304,7 +304,7 @@ export const browseCategories: BrowseCategory[] = [
   {
     slug: 'live-sessions',
     title: 'Live Sessions',
-    subtitle: 'Tiny Desk, SNL & BBC',
+    subtitle: 'SNL & BBC',
     image: '/images/7f26c5ce34.jpg',
     imageAlt: 'Live Sessions',
   },
@@ -318,7 +318,7 @@ export const browseCategories: BrowseCategory[] = [
   {
     slug: 'spatial-audio-visuals',
     title: 'Spatial Audio',
-    subtitle: 'Dolby Atmos Mixes',
+    subtitle: 'Dolby Atmos',
     image: '/images/bec661407f.jpg',
     imageAlt: 'Spatial Audio Visuals',
   },

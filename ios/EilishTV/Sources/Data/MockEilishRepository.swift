@@ -56,12 +56,12 @@ struct MockEilishRepository: EilishRepositoryProtocol {
         ]
 
         categories = [
-            BrowseCategory(slug: "concert-films", title: "Concert Films", subtitle: "3 Full-Length Tours", image: "/images/78927586d3.jpg", imageAlt: "Concert Films"),
-            BrowseCategory(slug: "music-videos", title: "Music Videos", subtitle: "28 Official Visuals", image: "/images/f1e546c3bc.jpg", imageAlt: "Music Videos"),
+            BrowseCategory(slug: "concert-films", title: "Concert Films", subtitle: "3 Tours", image: "/images/78927586d3.jpg", imageAlt: "Concert Films"),
+            BrowseCategory(slug: "music-videos", title: "Music Videos", subtitle: "28 Visuals", image: "/images/f1e546c3bc.jpg", imageAlt: "Music Videos"),
             BrowseCategory(slug: "documentaries", title: "Documentaries", subtitle: "Behind the Music", image: "/images/e7f11194a5.jpg", imageAlt: "Documentaries"),
-            BrowseCategory(slug: "live-sessions", title: "Live Sessions", subtitle: "Tiny Desk, SNL & BBC", image: "/images/7f26c5ce34.jpg", imageAlt: "Live Sessions"),
+            BrowseCategory(slug: "live-sessions", title: "Live Sessions", subtitle: "SNL & BBC", image: "/images/7f26c5ce34.jpg", imageAlt: "Live Sessions"),
             BrowseCategory(slug: "awards-performances", title: "Awards Performances", subtitle: "Oscars & Grammys", image: "/images/6975f4ff4b.jpg", imageAlt: "Awards Performances"),
-            BrowseCategory(slug: "spatial-audio-visuals", title: "Spatial Audio", subtitle: "Dolby Atmos Mixes", image: "/images/bec661407f.jpg", imageAlt: "Spatial Audio Visuals")
+            BrowseCategory(slug: "spatial-audio-visuals", title: "Spatial Audio", subtitle: "Dolby Atmos", image: "/images/bec661407f.jpg", imageAlt: "Spatial Audio Visuals")
         ]
 
         films = [

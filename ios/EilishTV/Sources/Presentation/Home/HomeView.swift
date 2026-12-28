@@ -15,7 +15,6 @@ struct HomeView: View {
     private let onOpenSettings: (() -> Void)?
     @ScaledMetric(relativeTo: .largeTitle) private var heroHeight: CGFloat = 380
     @ScaledMetric(relativeTo: .body) private var topCardWidth: CGFloat = 220
-    @ScaledMetric(relativeTo: .body) private var continueCardWidth: CGFloat = 240
     @State private var activeHeroIndex: Int = 0
     @State private var heroScrollPhase: ScrollPhase = .idle
     @State private var verticalOffset: CGFloat = 0
@@ -56,8 +55,9 @@ struct HomeView: View {
                         .offset(y: -verticalOffset)
 
                     VStack(alignment: .leading, spacing: Spacing.section) {
-                        topSection(content.top)
                         continueSection(content.continuing)
+                        topSection(content.top)
+                        concertNightSection(content.top)
                         erasSection(content.eras)
                         toursAndVideosSection(tours: content.tours, videos: content.videos)
                     }
@@ -224,7 +224,7 @@ struct HomeView: View {
 
     private func topSection(_ films: [Film]) -> some View {
         VStack(alignment: .leading, spacing: Spacing.sm) {
-            SectionHeader(title: "Top 5 on \(Brand.storeName)", aside: "Most Watched")
+            SectionHeader(title: "Top 5 on \(Brand.storeName)", aside: "Most Watched", showChevron: true)
 
             if films.isEmpty {
                 EmptyStateView(title: "No rankings yet")
@@ -254,33 +254,130 @@ struct HomeView: View {
 
     private func continueSection(_ films: [Film]) -> some View {
         VStack(alignment: .leading, spacing: Spacing.sm) {
-            SectionHeader(title: "Continue Watching", aside: "Up Next")
+            SectionHeader(title: "Continue Watching on \(Brand.storeName)", showChevron: true) {
+                if let first = films.first { onSelectFilm(first.slug) }
+            }
 
             if films.isEmpty {
                 EmptyStateView(title: "Nothing in progress")
             } else {
-                ScrollView(.horizontal, showsIndicators: false) {
-                    LazyHStack(spacing: Spacing.md) {
-                        ForEach(films) { film in
-                            Button {
-                                onSelectFilm(film.slug)
-                            } label: {
-                                MediaCard(film: film, showProgress: true)
-                                    .frame(width: continueCardWidth)
+                VStack(spacing: Spacing.sm) {
+                    ForEach(films.prefix(3)) { film in
+                        continueRow(film)
+                    }
+                }
+            }
+        }
+    }
+
+    private func continueRow(_ film: Film) -> some View {
+        HStack(spacing: Spacing.xs) {
+            Button { onSelectFilm(film.slug) } label: {
+                HStack(spacing: Spacing.md) {
+                    ZStack(alignment: .bottomLeading) {
+                        RemoteImage(url: film.iconURL)
+                            .frame(width: 92, height: 58)
+                            .clipShape(RoundedRectangle(cornerRadius: CornerRadius.sm))
+                        Text("tv+")
+                            .font(Typography.labelSmall)
+                            .foregroundStyle(Palette.onSurface)
+                            .padding(.horizontal, 4)
+                            .background(Palette.surface.opacity(0.75), in: Capsule())
+                            .padding(4)
+                    }
+
+                    VStack(alignment: .leading, spacing: Spacing.xs) {
+                        Text(film.title)
+                            .font(Typography.titleMedium)
+                            .foregroundStyle(Palette.onSurface)
+                            .lineLimit(1)
+                        HStack(spacing: Spacing.xs) {
+                            if film.progress != nil {
+                                Image(systemName: "play.fill")
+                                    .font(.caption2)
+                                    .foregroundStyle(Palette.primary)
                             }
-                            .buttonStyle(.plain)
-                            .accessibilityLabel(film.title)
+                            Text(film.remaining ?? "In Watchlist")
+                                .font(Typography.labelMedium)
+                                .foregroundStyle(Palette.onSurfaceVariant)
                         }
                     }
-                    .padding(.vertical, Spacing.xs)
+                    Spacer(minLength: 0)
                 }
+                .padding(.vertical, Spacing.xs)
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel(film.title)
+
+            Menu {
+                Button("Play Film") { onSelectFilm(film.slug) }
+                Button("Details", systemImage: "info.circle") { onSelectFilm(film.slug) }
+            } label: {
+                Image(systemName: "ellipsis")
+                    .font(Typography.titleMedium)
+                    .foregroundStyle(Palette.onSurfaceVariant)
+                    .frame(width: 32, height: 32)
+            }
+            .accessibilityLabel("More options for \(film.title)")
+        }
+        .padding(.horizontal, Spacing.sm)
+        .padding(.vertical, 6)
+        .background(
+            RoundedRectangle(cornerRadius: CornerRadius.md)
+                .fill(Palette.surfaceContainerLow)
+        )
+        .overlay(
+            RoundedRectangle(cornerRadius: CornerRadius.md)
+                .stroke(Palette.outlineVariant.opacity(0.25), lineWidth: 1)
+        )
+    }
+
+    private func concertNightSection(_ films: [Film]) -> some View {
+        Group {
+            if let film = films.first(where: { $0.slug == "happier-than-ever-a-love-letter-to-los-angeles" }) {
+                Button { onSelectFilm(film.slug) } label: {
+                    ZStack(alignment: .bottomLeading) {
+                        RemoteImage(url: film.iconURL)
+                        LinearGradient(
+                            colors: [Palette.surface.opacity(0), Palette.surface.opacity(0.96)],
+                            startPoint: .top,
+                            endPoint: .bottom
+                        )
+                        .allowsHitTesting(false)
+
+                        VStack(alignment: .leading, spacing: Spacing.xs) {
+                            Text("Make It a Concert Night")
+                                .font(Typography.labelMedium)
+                                .foregroundStyle(Palette.primary)
+                            Text("A Love Letter to Los Angeles")
+                                .font(Typography.displayMedium)
+                                .foregroundStyle(Palette.onSurface)
+                                .lineLimit(2)
+                            Text("\(film.type) · Hollywood Bowl · Live")
+                                .font(Typography.labelMedium)
+                                .foregroundStyle(Palette.onSurfaceVariant)
+                            Text("#1 Concert Film on \(Brand.storeName)")
+                                .font(Typography.labelSmall)
+                                .foregroundStyle(Palette.primary)
+                        }
+                        .padding(Spacing.lg)
+                    }
+                    .frame(height: 220)
+                    .clipShape(RoundedRectangle(cornerRadius: CornerRadius.lg))
+                    .overlay(
+                        RoundedRectangle(cornerRadius: CornerRadius.lg)
+                            .stroke(Palette.outlineVariant.opacity(0.3), lineWidth: 1)
+                    )
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel("Make It a Concert Night: A Love Letter to Los Angeles")
             }
         }
     }
 
     private func erasSection(_ eras: [Era]) -> some View {
         VStack(alignment: .leading, spacing: Spacing.sm) {
-            SectionHeader(title: "Explore by Era", actionTitle: "See All") {
+            SectionHeader(title: "Explore by Era", showChevron: true) {
                 onOpenEras?()
             }
 

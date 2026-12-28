@@ -13,6 +13,7 @@ struct FilmDetailView: View {
     @ScaledMetric(relativeTo: .largeTitle) private var heroHeight: CGFloat = 540
     @State private var scrollY: CGFloat = 0
     @State private var verticalOffset: CGFloat = 0
+    @State private var chaptersExpanded = true
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     init(slug: String, container: AppContainer, onDismiss: @escaping () -> Void) {
@@ -41,6 +42,7 @@ struct FilmDetailView: View {
                         if !film.cast.isEmpty {
                             castSection(film.cast)
                         }
+                        howToWatchSection(film)
                     }
                     .padding(.horizontal, Spacing.md)
                 }
@@ -248,31 +250,69 @@ struct FilmDetailView: View {
 
     private func chaptersSection(_ chapters: [Chapter]) -> some View {
         VStack(alignment: .leading, spacing: Spacing.sm) {
-            SectionHeader(title: "Setlist Chapters")
+            HStack {
+                Text("Chapters")
+                    .font(Typography.titleLarge)
+                    .foregroundStyle(Palette.onSurface)
+                Spacer(minLength: Spacing.sm)
+                Button {
+                    withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.2)) {
+                        chaptersExpanded.toggle()
+                    }
+                } label: {
+                    Image(systemName: chaptersExpanded ? "chevron.up" : "chevron.down")
+                        .font(Typography.labelLarge)
+                        .foregroundStyle(Palette.primary)
+                        .frame(width: 32, height: 32)
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel(chaptersExpanded ? "Collapse chapters" : "Expand chapters")
+            }
 
-            ForEach(chapters) { chapter in
-                Button { viewModel.playChapter(chapter) } label: {
-                    HStack(spacing: Spacing.md) {
-                        VStack(alignment: .leading, spacing: Spacing.xs) {
-                            Text("\(chapter.number) · \(chapter.time)")
-                                .font(Typography.labelSmall)
-                                .foregroundStyle(Palette.primary)
-                                .monospacedDigit()
-                            Text(chapter.title)
-                                .font(Typography.titleMedium)
-                                .foregroundStyle(Palette.onSurface)
-                            Text(chapter.description)
-                                .font(Typography.bodyMedium)
-                                .foregroundStyle(Palette.onSurfaceVariant)
-                                .fixedSize(horizontal: false, vertical: true)
+            if chaptersExpanded {
+                ForEach(chapters) { chapter in
+                    HStack(spacing: Spacing.sm) {
+                        Button { viewModel.playChapter(chapter) } label: {
+                            HStack(spacing: Spacing.md) {
+                                VStack(alignment: .leading, spacing: Spacing.xs) {
+                                    Text(chapter.number)
+                                        .font(Typography.labelSmall)
+                                        .foregroundStyle(Palette.primary)
+                                        .monospacedDigit()
+                                    Text(chapter.title)
+                                        .font(Typography.titleMedium)
+                                        .foregroundStyle(Palette.onSurface)
+                                    Text(chapter.description)
+                                        .font(Typography.bodyMedium)
+                                        .foregroundStyle(Palette.onSurfaceVariant)
+                                        .fixedSize(horizontal: false, vertical: true)
+                                }
+                                Spacer(minLength: 0)
+                                HStack(spacing: Spacing.xs) {
+                                    Image(systemName: "play.fill")
+                                        .font(.caption2)
+                                        .foregroundStyle(Palette.primary)
+                                    Text(chapter.time)
+                                        .font(Typography.labelSmall)
+                                        .monospacedDigit()
+                                        .foregroundStyle(Palette.onSurfaceVariant)
+                                }
+                            }
                         }
-                        Spacer(minLength: 0)
-                        Image(systemName: "play.circle")
-                            .font(.title2)
-                            .foregroundStyle(Palette.onSurfaceVariant)
+                        .buttonStyle(.plain)
+                        .accessibilityLabel("\(chapter.number) \(chapter.title), \(chapter.time)")
+
+                        Menu {
+                            Button("Play Chapter") { viewModel.playChapter(chapter) }
+                        } label: {
+                            Image(systemName: "ellipsis")
+                                .font(Typography.titleMedium)
+                                .foregroundStyle(Palette.onSurfaceVariant)
+                                .frame(width: 28, height: 32)
+                        }
+                        .accessibilityLabel("More options for \(chapter.title)")
                     }
                     .padding(Spacing.md)
-                    .frame(maxWidth: .infinity, alignment: .leading)
                     .background(
                         RoundedRectangle(cornerRadius: CornerRadius.md)
                             .fill(Palette.surfaceContainerLow)
@@ -282,15 +322,13 @@ struct FilmDetailView: View {
                             .stroke(Palette.outlineVariant.opacity(0.25), lineWidth: 1)
                     )
                 }
-                .buttonStyle(.plain)
-                .accessibilityLabel("\(chapter.number) \(chapter.title), \(chapter.time)")
             }
         }
     }
 
     private func castSection(_ cast: [Credit]) -> some View {
         VStack(alignment: .leading, spacing: Spacing.sm) {
-            SectionHeader(title: "Cast & Crew")
+            SectionHeader(title: "Cast & Crew", showChevron: true)
 
             ForEach(cast) { credit in
                 HStack(alignment: .firstTextBaseline, spacing: Spacing.sm) {
@@ -314,6 +352,63 @@ struct FilmDetailView: View {
                 )
             }
         }
+    }
+
+    private func howToWatchSection(_ film: Film) -> some View {
+        VStack(alignment: .leading, spacing: Spacing.md) {
+            SectionHeader(title: "How to Watch")
+
+            HStack(spacing: Spacing.md) {
+                Text("tv+")
+                    .font(Typography.labelLarge)
+                    .foregroundStyle(Palette.primary)
+                    .padding(.horizontal, Spacing.sm)
+                    .padding(.vertical, Spacing.xs)
+                    .background(Palette.surfaceContainerHigh, in: Capsule())
+
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Play")
+                        .font(Typography.titleMedium)
+                        .foregroundStyle(Palette.onSurface)
+                    Text("Included · \(film.formats.first ?? "4K") Dolby Vision")
+                        .font(Typography.labelMedium)
+                        .foregroundStyle(Palette.onSurfaceVariant)
+                }
+                Spacer(minLength: 0)
+            }
+            .padding(Spacing.md)
+            .background(
+                RoundedRectangle(cornerRadius: CornerRadius.md)
+                    .fill(Palette.surfaceContainerLow)
+            )
+            .overlay(
+                RoundedRectangle(cornerRadius: CornerRadius.md)
+                    .stroke(Palette.outlineVariant.opacity(0.25), lineWidth: 1)
+            )
+
+            VStack(alignment: .leading, spacing: Spacing.sm) {
+                Text("Languages & Accessibility")
+                    .font(Typography.titleMedium)
+                    .foregroundStyle(Palette.onSurface)
+
+                accessibilityRow("Audio", value: "English (Dolby Atmos, Spatial Audio, Dolby 5.1)")
+                accessibilityRow("Subtitles", value: "English (CC, SDH), Portuguese (Brazil), Spanish")
+            }
+        }
+    }
+
+    private func accessibilityRow(_ label: String, value: String) -> some View {
+        VStack(alignment: .leading, spacing: 2) {
+            Text(label)
+                .font(Typography.labelMedium)
+                .foregroundStyle(Palette.primary)
+            Text(value)
+                .font(Typography.bodyMedium)
+                .foregroundStyle(Palette.onSurfaceVariant)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .padding(Spacing.sm)
     }
 
     private var toastOverlay: some View {

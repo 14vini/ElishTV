@@ -118,10 +118,6 @@ private struct LiquidGlassCapsule: ViewModifier {
     func body(content: Content) -> some View {
         content
             .glassEffect(.regular.interactive(), in: .capsule)
-            .overlay(
-                Capsule()
-                    .strokeBorder(Palette.onSurface.opacity(0.16), lineWidth: 0.8)
-            )
     }
 }
 
@@ -130,7 +126,7 @@ private struct LiquidGlassToolbar: ViewModifier {
         content
             .padding(.horizontal, Spacing.sm)
             .padding(.vertical, 6)
-            .modifier(LiquidGlassCapsule())
+//            .modifier(LiquidGlassCapsule())
             .padding(.horizontal, Spacing.md)
             .padding(.top, Spacing.xs)
     }
