@@ -69,7 +69,7 @@ struct ToursView: View {
             }
         }
         .scrollEdgeEffectHidden(true, for: .bottom)
-        .background(EraAmbientBackground(eraId: nil))
+        .background(Palette.background)
         .safeAreaInset(edge: .top, spacing: 0) {
             AppTopBar(
                 onSurprise: {

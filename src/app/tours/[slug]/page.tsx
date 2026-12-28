@@ -9,6 +9,15 @@ import MediaCard from '@/shared/ui/MediaCard';
 import SectionHeader from '@/shared/ui/SectionHeader';
 import { getEra, getEraAccent, getFilmsByEra, getTour } from '@/lib/catalog';
 
+const MONTHS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+
+function formatDate(iso: string): string {
+  const [year, month, day] = iso.split('-').map(Number);
+  if (!month) return String(year);
+  if (!day) return `${MONTHS[month - 1]} ${year}`;
+  return `${String(day).padStart(2, '0')} ${MONTHS[month - 1]} ${year}`;
+}
+
 export async function generateMetadata({
   params,
 }: {
@@ -31,6 +40,17 @@ export default async function TourPage({
   const era = getEra(tour.eraId);
   const accent = getEraAccent(tour.eraId);
   const eraFilms = getFilmsByEra(tour.eraId);
+  const facts: { label: string; value: string }[] = [];
+  if (tour.startDate) {
+    facts.push({ label: 'Início', value: formatDate(tour.startDate) });
+  }
+  if (tour.endDate) {
+    facts.push({ label: 'Encerramento', value: formatDate(tour.endDate) });
+  }
+  if (tour.shows) {
+    facts.push({ label: 'Shows', value: String(tour.shows) });
+  }
+  facts.push({ label: 'Era', value: era?.title ?? tour.years });
 
   return (
     <AppShell active="tours" accent={accent}>
@@ -43,7 +63,7 @@ export default async function TourPage({
         <div className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-md px-gutter-md pt-gutter-xl pb-gutter-xl sm:px-page-margin">
           <Link
             href="/tours"
-            className="inline-flex w-fit items-center gap-gutter-xs rounded-full border border-white/20 bg-media/40 px-gutter-md py-2 font-label text-label-md text-on-media backdrop-blur-md transition-colors hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            className="inline-flex w-fit items-center gap-gutter-xs rounded-full border border-white/20 bg-media/40 px-gutter-md py-2 font-label text-label-md text-on-media transition-colors hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
           >
             <ChevronLeft className="size-4" aria-hidden="true" />
             Turnês
@@ -63,10 +83,41 @@ export default async function TourPage({
       </section>
 
       <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-section px-gutter-md pb-section sm:px-page-margin">
+        <section aria-label="Sobre a turnê" className="flex flex-col gap-gutter-md">
+          <dl className="grid grid-cols-2 gap-gutter-md rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md sm:grid-cols-4">
+            {facts.map((fact) => (
+              <div key={fact.label} className="flex flex-col gap-gutter-xs">
+                <dt className="font-label text-label-sm text-on-surface-variant">{fact.label}</dt>
+                <dd className="font-title text-title-md text-on-surface tabular-nums">{fact.value}</dd>
+              </div>
+            ))}
+          </dl>
+          {tour.highlights && tour.highlights.length > 0 ? (
+            <div className="flex flex-col gap-gutter-sm">
+              <h2 className="font-title text-title-md text-on-surface">Shows e marcos</h2>
+              <ul className="grid gap-gutter-sm sm:grid-cols-2">
+                {tour.highlights.map((highlight) => (
+                  <li
+                    key={highlight}
+                    className="flex items-center gap-gutter-sm rounded-md border border-outline-variant/25 bg-surface-container px-gutter-md py-gutter-sm font-body text-body-md text-on-surface"
+                  >
+                    <span
+                      className="size-2 shrink-0 rounded-full"
+                      style={{ backgroundColor: accent }}
+                      aria-hidden="true"
+                    />
+                    {highlight}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
+        </section>
+
         <section aria-label="Filmes e vídeos desta era" className="flex flex-col gap-gutter-md">
           <SectionHeader title="Filmes e vídeos desta era" aside={`${eraFilms.length} títulos`} />
           {eraFilms.length > 0 ? (
-            <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-2 gap-gutter-md sm:grid-cols-3 lg:grid-cols-4">
               {eraFilms.map((film) => (
                 <MediaCard key={film.slug} film={film} />
               ))}

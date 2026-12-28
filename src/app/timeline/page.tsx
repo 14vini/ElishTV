@@ -6,6 +6,8 @@ const MONTHS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', '
 
 function formatDate(iso: string): string {
   const [year, month, day] = iso.split('-').map(Number);
+  if (!month) return String(year);
+  if (!day) return `${MONTHS[month - 1]} ${year}`;
   return `${String(day).padStart(2, '0')} ${MONTHS[month - 1]} ${year}`;
 }
 
@@ -44,11 +46,16 @@ export default function TimelinePage() {
                 </time>
                 <h2 className="font-title text-title-md text-on-surface">{event.title}</h2>
                 <p className="font-body text-body-md text-on-surface-variant">{event.description}</p>
-                {event.filmSlug || event.eraId ? (
+                {event.filmSlug || event.eraId || event.tourSlug ? (
                   <div className="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
                     {event.filmSlug ? (
                       <Link href={`/watch/${event.filmSlug}`} className={linkClass}>
                         Assistir
+                      </Link>
+                    ) : null}
+                    {event.tourSlug ? (
+                      <Link href={`/tours/${event.tourSlug}`} className={linkClass}>
+                        Ver turnê
                       </Link>
                     ) : null}
                     {event.eraId ? (

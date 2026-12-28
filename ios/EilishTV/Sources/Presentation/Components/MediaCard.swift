@@ -25,15 +25,15 @@ struct MediaCard: View {
             ZStack {
                 RemoteImage(url: film.iconURL)
 
-                LinearGradient(
-                    colors: [Palette.surface.opacity(0.85), Palette.surface.opacity(0)],
-                    startPoint: .bottom,
-                    endPoint: .top
-                )
-                .allowsHitTesting(false)
+                if rank != nil {
+                    LinearGradient(
+                        colors: [Palette.surface.opacity(0.85), Palette.surface.opacity(0)],
+                        startPoint: .bottom,
+                        endPoint: .top
+                    )
+                    .allowsHitTesting(false)
 
-                if let rank {
-                    Text(String(rank))
+                    Text(String(rank ?? 0))
                         .font(Typography.displayMedium)
                         .monospacedDigit()
                         .foregroundStyle(Palette.onSurface)

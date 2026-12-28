@@ -1,11 +1,11 @@
+import Link from 'next/link';
 import AppShell from '@/shared/ui/AppShell';
-import ContinueWatchingCard from '@/shared/ui/ContinueWatchingCard';
+import ContentRow from '@/shared/ui/ContentRow';
 import HeroCarousel from '@/shared/ui/HeroCarousel';
 import MediaCard from '@/shared/ui/MediaCard';
-import PosterCard from '@/shared/ui/PosterCard';
-import SectionHeader from '@/shared/ui/SectionHeader';
 import {
   eras,
+  films,
   getContinueWatching,
   getFilm,
   getMusicVideos,
@@ -38,91 +38,74 @@ export default function Home() {
     }
   }
 
-  const continuing = getContinueWatching().slice(0, 3);
-  const top = getTopFilms();
+  const continuing = getContinueWatching();
+  const top = getTopFilms().slice(0, 10);
   const tours = getTours().sort(
     (a, b) => tourOrder.indexOf(a.slug) - tourOrder.indexOf(b.slug),
   );
   const videos = getMusicVideos();
+  const interviews = films.filter((film) => film.type === 'Interview');
 
   return (
-    <AppShell active="home">
+    <AppShell active="home" overHero>
       <HeroCarousel slides={heroSlides} />
 
       <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-section px-gutter-md pb-section sm:px-page-margin">
-        <section className="atv-reveal atv-delay-1 flex flex-col gap-gutter-md">
-          <SectionHeader
-            title="Continue Watching on Eilish TV+"
-            href={continuing[0] ? `/films/${continuing[0].slug}` : '/search'}
-          />
-          <div className="grid grid-cols-1 gap-gutter-lg md:grid-cols-3">
-            {continuing.map((film) => (
-              <ContinueWatchingCard key={film.slug} film={film} />
-            ))}
-          </div>
-        </section>
+        <ContentRow title="Continuar assistindo">
+          {continuing.map((film) => (
+            <MediaCard key={film.slug} film={film} showProgress />
+          ))}
+        </ContentRow>
 
-        <section className="atv-reveal atv-delay-2 flex flex-col gap-gutter-md">
-          <SectionHeader title="Top 5 on Eilish TV+" href="/search" />
-          <div className="grid grid-cols-2 gap-gutter-lg sm:grid-cols-3 lg:grid-cols-5">
-            {top.map((film, index) => (
-              <PosterCard
-                key={film.slug}
-                href={`/films/${film.slug}`}
-                image={film.image}
-                imageAlt={film.imageAlt}
-                title={film.title}
-                subtitle={`${film.type} · ${film.year}`}
-                rank={index + 1}
-                align="center"
-              />
-            ))}
-          </div>
-        </section>
+        <ContentRow title="Top 10 no Eilish TV+">
+          {top.map((film, index) => (
+            <MediaCard key={film.slug} film={film} rank={index + 1} />
+          ))}
+        </ContentRow>
 
-        <section className="atv-reveal atv-delay-3 flex flex-col gap-gutter-md">
-          <SectionHeader title="Explore by Era" href="/eras" />
-          <div className="grid grid-cols-2 gap-gutter-lg sm:grid-cols-4">
-            {eras.map((era) => (
-              <PosterCard
-                key={era.id}
-                href={`/eras?era=${era.id}`}
-                image={era.image}
-                imageAlt={era.imageAlt}
-                title={era.title}
-                subtitle={era.years}
-                subtitleFirst
-                subtitleTone="primary"
-                accent={era.color}
-                badge="tv+"
-              />
-            ))}
-          </div>
-        </section>
+        <ContentRow title="Turnês e concertos" href="/tours">
+          {tours.map((film) => (
+            <MediaCard key={film.slug} film={film} meta={tourMeta[film.slug]} />
+          ))}
+        </ContentRow>
 
-        <section
-          id="heading-tours"
-          className="atv-reveal atv-delay-4 flex scroll-mt-20 flex-col gap-gutter-md"
-        >
-          <SectionHeader
-            title="Make It a Concert Night"
-            href={tours[0] ? `/films/${tours[0].slug}` : '/search'}
-          />
-          <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-3">
-            {tours.map((film) => (
-              <MediaCard key={film.slug} film={film} meta={tourMeta[film.slug]} />
-            ))}
-          </div>
-        </section>
+        <ContentRow title="Videoclipes" href="/search">
+          {videos.map((film) => (
+            <MediaCard key={film.slug} film={film} />
+          ))}
+        </ContentRow>
 
-        <section className="atv-reveal atv-delay-4 flex flex-col gap-gutter-md">
-          <SectionHeader title="Iconic Music Videos" href="/search" />
-          <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-4">
-            {videos.map((film) => (
-              <MediaCard key={film.slug} film={film} />
-            ))}
-          </div>
-        </section>
+        <ContentRow title="Entrevistas" href="/search">
+          {interviews.map((film) => (
+            <MediaCard key={film.slug} film={film} />
+          ))}
+        </ContentRow>
+
+        <ContentRow title="Explorar por era" href="/eras">
+          {eras.map((era) => (
+            <Link
+              key={era.id}
+              href={`/eras?era=${era.id}`}
+              className="group flex flex-col gap-gutter-sm rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            >
+              <div className="atv-card-frame relative aspect-video w-full overflow-hidden rounded-md border border-outline-variant/25 bg-surface-container">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={era.image}
+                  alt={era.imageAlt}
+                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]"
+                />
+                <div className="atv-sheen pointer-events-none absolute inset-0" />
+              </div>
+              <div className="flex flex-col gap-gutter-xs px-gutter-xs">
+                <h3 className="line-clamp-1 font-title text-title-md text-on-surface">{era.title}</h3>
+                <p className="font-label text-label-md text-on-surface-variant tabular-nums">
+                  {era.numeral} · {era.years}
+                </p>
+              </div>
+            </Link>
+          ))}
+        </ContentRow>
       </div>
     </AppShell>
   );

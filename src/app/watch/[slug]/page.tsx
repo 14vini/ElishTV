@@ -3,8 +3,9 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ChevronLeft, ExternalLink, Search } from 'lucide-react';
 import AppShell from '@/shared/ui/AppShell';
+import ContentRow from '@/shared/ui/ContentRow';
 import MediaCard from '@/shared/ui/MediaCard';
-import SectionHeader from '@/shared/ui/SectionHeader';
+import YouTubePlayer from '@/shared/ui/YouTubePlayer';
 import { getEra, getEraAccent, getFilm, getFilmsByEra, getWatchTarget } from '@/lib/catalog';
 
 export async function generateMetadata({
@@ -19,24 +20,6 @@ export async function generateMetadata({
 
 const primaryButton =
   'inline-flex min-h-11 items-center justify-center gap-gutter-xs rounded-full bg-primary px-gutter-lg py-2 font-label text-label-lg text-on-primary transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
-
-const secondaryButton =
-  'inline-flex min-h-11 items-center justify-center gap-gutter-xs rounded-full border border-outline-variant/25 bg-surface-container px-gutter-lg py-2 font-label text-label-lg text-on-surface transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
-
-function Embed({ src, title }: { src: string; title: string }) {
-  return (
-    <div className="relative aspect-video w-full overflow-hidden rounded-lg border border-outline-variant/25 bg-media">
-      <iframe
-        src={src}
-        title={title}
-        className="absolute inset-0 h-full w-full"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowFullScreen
-        referrerPolicy="strict-origin-when-cross-origin"
-      />
-    </div>
-  );
-}
 
 export default async function WatchPage({
   params,
@@ -86,30 +69,16 @@ export default async function WatchPage({
 
         {target.kind === 'youtube' && target.youtubeId ? (
           <section aria-label="Player" className="flex flex-col gap-gutter-md">
-            <Embed
-              src={`https://www.youtube-nocookie.com/embed/${target.youtubeId}`}
-              title={`${film.title} — YouTube`}
-            />
-            <div>
-              <a
-                href={target.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={secondaryButton}
-              >
-                Abrir no YouTube
-                <ExternalLink className="size-4" aria-hidden="true" />
-              </a>
-            </div>
+            <YouTubePlayer videoId={target.youtubeId} title={`${film.title} — YouTube`} />
           </section>
         ) : (
           <section
             aria-label="Player"
-            className="relative isolate flex min-h-[320px] overflow-hidden rounded-lg border border-outline-variant/25 bg-media sm:min-h-[420px]"
+            className="relative isolate flex aspect-video w-full overflow-hidden rounded-lg border border-outline-variant/25 bg-media"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={film.image} alt={film.imageAlt} className="absolute inset-0 h-full w-full object-cover" />
-            <div className="absolute inset-0 bg-gradient-to-t from-media via-media/60 to-media/20" />
+            <div className="absolute inset-0 bg-gradient-to-t from-media/90 via-transparent to-transparent" />
             <div className="relative z-10 flex w-full flex-col items-start justify-end gap-gutter-md p-gutter-lg">
               <p className="font-body text-body-md text-on-media-variant">{note}</p>
               <a
@@ -134,8 +103,8 @@ export default async function WatchPage({
             <h2 id="heading-trailer" className="font-headline text-headline-md text-on-surface">
               Trailer oficial
             </h2>
-            <Embed
-              src={`https://www.youtube-nocookie.com/embed/${target.trailerYoutubeId}`}
+            <YouTubePlayer
+              videoId={target.trailerYoutubeId}
               title={`Trailer oficial — ${film.title}`}
             />
           </section>
@@ -160,14 +129,11 @@ export default async function WatchPage({
         </section>
 
         {related.length > 0 ? (
-          <section aria-label="Mais da era" className="flex flex-col gap-gutter-md">
-            <SectionHeader title="Mais da era" />
-            <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-3">
-              {related.map((item) => (
-                <MediaCard key={item.slug} film={item} />
-              ))}
-            </div>
-          </section>
+          <ContentRow title="Mais da era">
+            {related.map((item) => (
+              <MediaCard key={item.slug} film={item} />
+            ))}
+          </ContentRow>
         ) : null}
       </div>
     </AppShell>

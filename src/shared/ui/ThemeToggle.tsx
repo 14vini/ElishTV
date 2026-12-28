@@ -31,7 +31,7 @@ export default function ThemeToggle() {
       onClick={toggle}
       aria-label={isLight ? 'Switch to dark mode' : 'Switch to light mode'}
       title={isLight ? 'Switch to dark mode' : 'Switch to light mode'}
-      className="liquid-glass inline-flex size-9 items-center justify-center rounded-full border border-outline-variant/25 text-on-surface transition-colors duration-state-change ease-state-change hover:bg-on-surface/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+      className="inline-flex size-9 items-center justify-center rounded-full border border-outline-variant/25 text-on-surface transition-colors duration-state-change ease-state-change hover:bg-on-surface/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
     >
       {isLight ? (
         <Moon className="size-4" aria-hidden="true" />

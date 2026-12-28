@@ -36,7 +36,7 @@ export default async function SearchPage({
               aside={`${results.length} ${results.length === 1 ? 'title' : 'titles'}`}
             />
             {results.length > 0 ? (
-              <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-4">
+              <div className="grid grid-cols-2 gap-gutter-md sm:grid-cols-3 lg:grid-cols-4">
                 {results.map((film) => (
                   <MediaCard key={film.slug} film={film} />
                 ))}
@@ -52,26 +52,28 @@ export default async function SearchPage({
 
         <section className="flex flex-col gap-gutter-md">
           <SectionHeader title="Browse Categories" />
-          <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-2 gap-gutter-md sm:grid-cols-3 lg:grid-cols-4">
             {browseCategories.map((item) => (
               <Link
                 key={item.slug}
                 href={`/search?category=${item.slug}`}
-                className="atv-card-frame group relative flex aspect-video items-end overflow-hidden rounded-lg border border-outline-variant/25 p-gutter-lg ring-1 ring-inset ring-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                className="group flex flex-col gap-gutter-sm rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
               >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={item.image}
-                  alt={item.imageAlt}
-                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-media/95 via-media/45 to-transparent" />
-                <div className="relative z-10 flex flex-col gap-gutter-xs">
-                  <h3 className="font-headline text-title-lg text-on-media">{item.title}</h3>
-                  <p className="font-label text-label-md text-on-media-variant tabular-nums">
+                <div className="atv-card-frame relative aspect-video w-full overflow-hidden rounded-lg border border-outline-variant/25 bg-surface-container">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={item.image}
+                    alt={item.imageAlt}
+                    className="h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]"
+                  />
+                  <div className="atv-sheen pointer-events-none absolute inset-0" />
+                </div>
+                <header className="flex flex-col gap-gutter-xs px-gutter-xs">
+                  <h3 className="font-title text-title-md text-on-surface">{item.title}</h3>
+                  <p className="font-label text-label-md text-on-surface-variant tabular-nums">
                     {item.subtitle}
                   </p>
-                </div>
+                </header>
               </Link>
             ))}
           </div>

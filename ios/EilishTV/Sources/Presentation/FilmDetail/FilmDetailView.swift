@@ -60,7 +60,7 @@ struct FilmDetailView: View {
             if enabled { verticalOffset = 0 }
         }
         .scrollEdgeEffectHidden(true, for: .bottom)
-        .background(EraAmbientBackground(eraId: currentFilmEraId))
+        .background(Palette.background)
         .overlay(alignment: .top) { topBar }
         .task { await viewModel.load() }
         .overlay(alignment: .bottom) { toastOverlay }
@@ -70,11 +70,6 @@ struct FilmDetailView: View {
                 playerRoute = nil
             }
         }
-    }
-
-    private var currentFilmEraId: String? {
-        guard case .loaded(let film) = viewModel.state else { return nil }
-        return film.eraId
     }
 
     private var topBar: some View {

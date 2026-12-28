@@ -37,7 +37,7 @@ struct SearchView: View {
             .padding(.bottom, Spacing.xl)
         }
         .scrollEdgeEffectHidden(true, for: .bottom)
-        .background(EraAmbientBackground(eraId: nil).ignoresSafeArea())
+        .background(Palette.background)
         .safeAreaInset(edge: .top, spacing: 0) {
             FloatingTopBar(onOpenSettings: onOpenSettings)
         }

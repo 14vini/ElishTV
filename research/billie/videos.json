@@ -1,0 +1,352 @@
+[
+  {
+    "id": "vid-ocean-eyes-mv",
+    "title": "ocean eyes (Official Music Video)",
+    "type": "music video",
+    "year": "2016",
+    "date": "2016-03-24",
+    "youtubeId": "viimfQi_pUw",
+    "source": "https://www.youtube.com/watch?v=viimfQi_pUw",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-bellyache-mv",
+    "title": "Bellyache (Official Music Video)",
+    "type": "music video",
+    "year": null,
+    "date": null,
+    "youtubeId": "gBRi6aZJGj4",
+    "source": "https://www.youtube.com/playlist?list=PLNiDl4mPNqeVUC8DhGFgvdy1nS1IcP-wg",
+    "confidence": "partial"
+  },
+  {
+    "id": "vid-six-feet-under-homemade",
+    "title": "Six Feet Under (homemade video, directed by Eilish)",
+    "type": "music video",
+    "year": "2016",
+    "date": "2016-06-30",
+    "youtubeId": null,
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "unverified"
+  },
+  {
+    "id": "vid-bored-13-reasons",
+    "title": "Bored (13 Reasons Why)",
+    "type": "music video",
+    "year": "2017",
+    "date": "2017-06-26",
+    "youtubeId": null,
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "unverified"
+  },
+  {
+    "id": "vid-bury-a-friend-mv",
+    "title": "bury a friend (Official Music Video, dir. Michael Chaves)",
+    "type": "music video",
+    "year": "2019",
+    "date": "2019-01-30",
+    "youtubeId": "HUHC9tYz8ik",
+    "source": "https://www.youtube.com/watch?v=HUHC9tYz8ik",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-bad-guy-mv",
+    "title": "bad guy (Official Music Video, dir. Dave Meyers)",
+    "type": "music video",
+    "year": "2019",
+    "date": "2019-03-29",
+    "youtubeId": "DyDfgMOUjCI",
+    "source": "https://www.youtube.com/watch?v=DyDfgMOUjCI",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-everything-i-wanted-mv",
+    "title": "everything i wanted (Official Music Video, dir. Billie Eilish)",
+    "type": "music video",
+    "year": "2020",
+    "date": "2020-01-23",
+    "youtubeId": "EgBJmlPo8Xw",
+    "source": "https://www.youtube.com/watch?v=EgBJmlPo8Xw",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-no-time-to-die-mv",
+    "title": "No Time To Die (Official Music Video, dir. Daniel Kleinman)",
+    "type": "music video",
+    "year": "2020",
+    "date": "2020-10-01",
+    "youtubeId": "BboMpayJomw",
+    "source": "https://www.youtube.com/watch?v=BboMpayJomw",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-therefore-i-am-mv",
+    "title": "Therefore I Am (Official Music Video, dir. Billie Eilish)",
+    "type": "music video",
+    "year": "2020",
+    "date": "2020-11-12",
+    "youtubeId": "RUQl6YcMalg",
+    "source": "https://www.youtube.com/watch?v=RUQl6YcMalg",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-your-power-mv",
+    "title": "Your Power (Official Music Video)",
+    "type": "music video",
+    "year": "2021",
+    "date": "2021-04-29",
+    "youtubeId": "fzeWc3zh01g",
+    "source": "https://www.youtube.com/watch?v=fzeWc3zh01g",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-lost-cause-mv",
+    "title": "Lost Cause (Official Music Video)",
+    "type": "music video",
+    "year": "2021",
+    "date": null,
+    "youtubeId": "S2dRcipMCpw",
+    "source": "https://www.youtube.com/watch?v=S2dRcipMCpw",
+    "confidence": "partial"
+  },
+  {
+    "id": "vid-nda-mv",
+    "title": "NDA (Official Music Video, self-directed, one take)",
+    "type": "music video",
+    "year": "2021",
+    "date": "2021-07-08",
+    "youtubeId": "OORBa32WFcM",
+    "source": "https://www.youtube.com/watch?v=OORBa32WFcM",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-happier-than-ever-mv",
+    "title": "Happier Than Ever (Official Music Video, dir. Billie Eilish)",
+    "type": "music video",
+    "year": "2021",
+    "date": "2021-07-30",
+    "youtubeId": "5GJWxDKyk3A",
+    "source": "https://www.youtube.com/watch?v=5GJWxDKyk3A",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-happier-than-ever-disney-performance",
+    "title": "Happier Than Ever (from Disney's Happier Than Ever: A Love Letter To LA)",
+    "type": "live performance",
+    "year": "2021",
+    "date": "2021-09-10",
+    "youtubeId": "b_rn7bwD8qQ",
+    "source": "https://www.youtube.com/watch?v=b_rn7bwD8qQ",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-getting-older-lyric",
+    "title": "Getting Older (Official Lyric Video)",
+    "type": "lyric video",
+    "year": "2021",
+    "date": "2021-07-29",
+    "youtubeId": "7AS9r_E0PY4",
+    "source": "https://www.youtube.com/watch?v=7AS9r_E0PY4",
+    "confidence": "partial"
+  },
+  {
+    "id": "vid-oxytocin-lyric",
+    "title": "Oxytocin (Official Lyric Video)",
+    "type": "lyric video",
+    "year": "2021",
+    "date": "2021-07-29",
+    "youtubeId": "Fcd8UbutjIg",
+    "source": "https://www.youtube.com/watch?v=Fcd8UbutjIg",
+    "confidence": "partial"
+  },
+  {
+    "id": "vid-male-fantasy",
+    "title": "Male Fantasy (album track; no video ID found)",
+    "type": "music video",
+    "year": "2021",
+    "date": null,
+    "youtubeId": null,
+    "source": "https://en.wikipedia.org/wiki/Hit_Me_Hard_and_Soft:_The_Tour",
+    "confidence": "unverified"
+  },
+  {
+    "id": "vid-lovely-khalid",
+    "title": "Lovely (with Khalid)",
+    "type": "music video",
+    "year": "2018",
+    "date": "2018-04-19",
+    "youtubeId": null,
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "unverified"
+  },
+  {
+    "id": "vid-the-30th-live-singapore",
+    "title": "The 30th (Live From Singapore's Cloud Forest)",
+    "type": "live performance",
+    "year": "2022",
+    "date": null,
+    "youtubeId": "WyrZYGmoaFM",
+    "source": "https://www.youtube.com/watch?v=WyrZYGmoaFM",
+    "confidence": "partial"
+  },
+  {
+    "id": "vid-tv-lyric",
+    "title": "TV (Official Lyric Video)",
+    "type": "lyric video",
+    "year": "2022",
+    "date": null,
+    "youtubeId": "_JGGLJMpVks",
+    "source": "https://www.youtube.com/watch?v=_JGGLJMpVks",
+    "confidence": "partial"
+  },
+  {
+    "id": "vid-skinny-mv",
+    "title": "SKINNY (Official Music Video)",
+    "type": "music video",
+    "year": "2024",
+    "date": null,
+    "youtubeId": "odWXjxtfbcM",
+    "source": "https://www.youtube.com/watch?v=odWXjxtfbcM",
+    "confidence": "partial"
+  },
+  {
+    "id": "vid-lunch-mv",
+    "title": "LUNCH (Official Music Video, dir. Billie Eilish)",
+    "type": "music video",
+    "year": "2024",
+    "date": "2024-05-17",
+    "youtubeId": "MB3VkzPdgLA",
+    "source": "https://www.youtube.com/watch?v=MB3VkzPdgLA",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-chihiro-mv",
+    "title": "CHIHIRO (Official Music Video, dir. Billie Eilish)",
+    "type": "music video",
+    "year": "2024",
+    "date": "2024-06-06",
+    "youtubeId": "BY_XwvKogC8",
+    "source": "https://www.youtube.com/watch?v=BY_XwvKogC8",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-chihiro-lyric",
+    "title": "CHIHIRO (Official Lyric Video)",
+    "type": "lyric video",
+    "year": "2024",
+    "date": "2024-05-17",
+    "youtubeId": "e_AZJzYe7CU",
+    "source": "https://www.youtube.com/watch?v=e_AZJzYe7CU",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-birds-of-a-feather-mv",
+    "title": "BIRDS OF A FEATHER (Official Music Video, dir. Aidan Zamiri)",
+    "type": "music video",
+    "year": "2024",
+    "date": "2024-09-27",
+    "youtubeId": "V9PVRfjEBTI",
+    "source": "https://www.youtube.com/watch?v=V9PVRfjEBTI",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-birds-of-a-feather-lyric",
+    "title": "BIRDS OF A FEATHER (Official Lyric Video)",
+    "type": "lyric video",
+    "year": "2024",
+    "date": "2024-05-17",
+    "youtubeId": "d5gf9dXbPi0",
+    "source": "https://www.youtube.com/watch?v=d5gf9dXbPi0",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-oxytocin-live-hmhas-tour",
+    "title": "Billie performing 'Oxytocin' from HIT ME HARD AND SOFT: THE TOUR",
+    "type": "live performance",
+    "year": "2026",
+    "date": "2026-07-31",
+    "youtubeId": "gLua1cMI9Bg",
+    "source": "https://musicdataverse.com/entity/youtube%3Avideo%3AgLua1cMI9Bg",
+    "confidence": "partial"
+  },
+  {
+    "id": "vid-what-was-i-made-for-mv",
+    "title": "What Was I Made For? (Official Music Video, dir. Billie Eilish)",
+    "type": "music video",
+    "year": "2023",
+    "date": "2023-07-13",
+    "youtubeId": "cW8VLC9nnTo",
+    "source": "https://www.youtube.com/watch?v=cW8VLC9nnTo",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-what-was-i-made-for-lyric",
+    "title": "What Was I Made For? (Official Lyric Video)",
+    "type": "lyric video",
+    "year": "2023",
+    "date": "2023-07-17",
+    "youtubeId": "dpnTd9Dx2OM",
+    "source": "https://www.youtube.com/watch?v=dpnTd9Dx2OM",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-snl-bad-guy-2019",
+    "title": "bad guy (Live From Saturday Night Live, 2019)",
+    "type": "live performance",
+    "year": "2019",
+    "date": "2019-09-28",
+    "youtubeId": "Jn1Uwsg3eRQ",
+    "source": "https://www.universal-music.co.jp/billie-eilish/news/2019-09-30",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-snl-what-was-i-made-for-2023",
+    "title": "What Was I Made For? (SNL, Dec 16 2023)",
+    "type": "live performance",
+    "year": "2023",
+    "date": "2023-12-16",
+    "youtubeId": "9zvnKOf3gf4",
+    "source": "https://www.npr.org/2024/05/20/1252448986/snl-musical-guests-ranked-season-49",
+    "confidence": "verified"
+  },
+  {
+    "id": "vid-wildflower-mv",
+    "title": "WILDFLOWER (official music video)",
+    "type": "music video",
+    "year": "2024",
+    "date": null,
+    "youtubeId": null,
+    "source": "https://www.grammy.com/songs/wildflower/",
+    "confidence": "unverified"
+  },
+  {
+    "id": "vid-guess-charli-xcx-remix",
+    "title": "Guess (Charli XCX feat. Billie Eilish remix)",
+    "type": "music video",
+    "year": "2024",
+    "date": "2024-08",
+    "youtubeId": null,
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "unverified"
+  },
+  {
+    "id": "vid-hmhas-live-3d-trailer",
+    "title": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D) trailer",
+    "type": "film trailer",
+    "year": "2026",
+    "date": null,
+    "youtubeId": null,
+    "source": "https://en.wikipedia.org/wiki/Hit_Me_Hard_and_Soft:_The_Tour",
+    "confidence": "unverified"
+  },
+  {
+    "id": "vid-vf-same-interview-2024",
+    "title": "Billie Eilish: Same Interview, The Eighth Year (Vanity Fair)",
+    "type": "interview",
+    "year": "2024",
+    "date": "2024-12-18",
+    "youtubeId": "PsHx7bMIFC4",
+    "source": "https://www.youtube.com/watch?v=PsHx7bMIFC4",
+    "confidence": "verified"
+  }
+]

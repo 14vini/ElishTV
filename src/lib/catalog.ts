@@ -528,6 +528,203 @@ export const films: Film[] = [
     ],
     categorySlugs: ['interviews'],
   },
+  {
+    slug: 'everything-i-wanted',
+    title: 'everything i wanted',
+    type: 'Music Video',
+    year: 2020,
+    duration: '4m 48s',
+    eraId: 'when-we-all-fall-asleep',
+    image: '/images/real-wwafas-brits-2020.jpg',
+    imageAlt: 'everything i wanted music video',
+    description:
+      "Official music video for 'everything i wanted', directed by Billie Eilish and released on January 23, 2020.",
+    formats: ['4K'],
+    directors: 'Billie Eilish',
+    cast: [{ name: 'Billie Eilish', role: 'Performer & Director', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['music-videos'],
+  },
+  {
+    slug: 'no-time-to-die',
+    title: 'No Time To Die',
+    type: 'Music Video',
+    year: 2020,
+    duration: '3m 59s',
+    eraId: 'when-we-all-fall-asleep',
+    image: '/images/real-wwafas-2019.jpg',
+    imageAlt: 'No Time To Die music video',
+    description:
+      "Official music video for 'No Time To Die', the theme song for the 25th James Bond film, directed by Daniel Kleinman and released on October 1, 2020.",
+    formats: ['4K'],
+    directors: 'Daniel Kleinman',
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['music-videos'],
+  },
+  {
+    slug: 'therefore-i-am',
+    title: 'Therefore I Am',
+    type: 'Music Video',
+    year: 2020,
+    duration: '4m 59s',
+    eraId: 'when-we-all-fall-asleep',
+    image: '/images/real-wwafas-coachella-2019.jpg',
+    imageAlt: 'Therefore I Am music video',
+    description:
+      "Official music video for 'Therefore I Am', directed by Billie Eilish and released on November 12, 2020.",
+    formats: ['4K'],
+    directors: 'Billie Eilish',
+    cast: [{ name: 'Billie Eilish', role: 'Performer & Director', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['music-videos'],
+  },
+  {
+    slug: 'your-power',
+    title: 'Your Power',
+    type: 'Music Video',
+    year: 2021,
+    duration: '4m 22s',
+    eraId: 'happier-than-ever',
+    image: '/images/real-happier-o2-2022-b.jpg',
+    imageAlt: 'Your Power music video',
+    description:
+      "Official music video for 'Your Power', directed by Billie Eilish and released on April 29, 2021.",
+    formats: ['4K'],
+    directors: 'Billie Eilish',
+    cast: [{ name: 'Billie Eilish', role: 'Performer & Director', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['music-videos'],
+  },
+  {
+    slug: 'nda',
+    title: 'NDA',
+    type: 'Music Video',
+    year: 2021,
+    duration: '3m 37s',
+    eraId: 'happier-than-ever',
+    image: '/images/real-happier-o2-2022.jpg',
+    imageAlt: 'NDA music video',
+    description:
+      "Official music video for 'NDA', self-directed by Billie Eilish in a single take and released on July 8, 2021.",
+    formats: ['4K'],
+    directors: 'Billie Eilish',
+    cast: [{ name: 'Billie Eilish', role: 'Performer & Director', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['music-videos'],
+  },
+  {
+    slug: 'happier-than-ever',
+    title: 'Happier Than Ever',
+    type: 'Music Video',
+    year: 2021,
+    duration: '5m 15s',
+    eraId: 'happier-than-ever',
+    image: '/images/real-happier-o2-2022-c.jpg',
+    imageAlt: 'Happier Than Ever music video',
+    description:
+      "Official music video for 'Happier Than Ever', directed by Billie Eilish and released on July 30, 2021.",
+    formats: ['4K'],
+    directors: 'Billie Eilish',
+    cast: [{ name: 'Billie Eilish', role: 'Performer & Director', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['music-videos'],
+  },
+  {
+    slug: 'lunch',
+    title: 'LUNCH',
+    type: 'Music Video',
+    year: 2024,
+    duration: '3m 23s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-o2.jpg',
+    imageAlt: 'LUNCH music video',
+    description:
+      "Official music video for 'LUNCH', directed by Billie Eilish and released on May 17, 2024.",
+    formats: ['4K'],
+    directors: 'Billie Eilish',
+    cast: [{ name: 'Billie Eilish', role: 'Performer & Director', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['music-videos'],
+  },
+  {
+    slug: 'skinny',
+    title: 'SKINNY',
+    type: 'Music Video',
+    year: 2024,
+    duration: '3m 40s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-detroit.jpg',
+    imageAlt: 'SKINNY music video',
+    description: "Official music video for 'SKINNY', from HIT ME HARD AND SOFT (2024).",
+    formats: ['4K'],
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['music-videos'],
+  },
+  {
+    slug: 'snl-bad-guy-2019',
+    title: 'bad guy (Live From Saturday Night Live)',
+    type: 'Live Session',
+    year: 2019,
+    duration: '3m 37s',
+    eraId: 'when-we-all-fall-asleep',
+    image: '/images/real-wwafas-coachella-2019.jpg',
+    imageAlt: 'bad guy live on Saturday Night Live',
+    badge: 'SATURDAY NIGHT LIVE',
+    description:
+      "Billie Eilish performs 'bad guy' live on Saturday Night Live, in the season 45 premiere hosted by Woody Harrelson on September 28, 2019.",
+    formats: ['HD'],
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['live-sessions', 'awards-performances'],
+  },
+  {
+    slug: 'snl-what-was-i-made-for-2023',
+    title: 'What Was I Made For? (from Saturday Night Live, 2023)',
+    type: 'Live Session',
+    year: 2023,
+    duration: '3m 57s',
+    eraId: 'happier-than-ever',
+    image: '/images/real-happier-o2-2022-c.jpg',
+    imageAlt: 'What Was I Made For? live on Saturday Night Live',
+    badge: 'SATURDAY NIGHT LIVE',
+    description:
+      "Billie Eilish and FINNEAS perform 'What Was I Made For?' live on Saturday Night Live on December 16, 2023, in the episode hosted by Kate McKinnon.",
+    formats: ['HD'],
+    cast: [
+      { name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' },
+      { name: 'FINNEAS', role: 'Piano', image: '/images/real-finneas.jpg' },
+    ],
+    categorySlugs: ['live-sessions', 'awards-performances'],
+  },
+  {
+    slug: 'what-was-i-made-for-oscars-2024',
+    title: 'What Was I Made For? (Live From The Oscars 2024)',
+    type: 'Awards Performance',
+    year: 2024,
+    duration: '3m 10s',
+    eraId: 'happier-than-ever',
+    image: '/images/real-happier-o2-2022-b.jpg',
+    imageAlt: 'What Was I Made For? at the Oscars 2024',
+    badge: 'OSCARS 2024',
+    description:
+      "Billie Eilish and FINNEAS perform 'What Was I Made For?' at the 96th Academy Awards, where the song won Best Original Song.",
+    formats: ['HD'],
+    cast: [
+      { name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' },
+      { name: 'FINNEAS', role: 'Piano', image: '/images/real-finneas.jpg' },
+    ],
+    categorySlugs: ['awards-performances', 'live-sessions'],
+  },
+  {
+    slug: 'vanity-fair-same-interview-tenth-year',
+    title: 'A Look Back at 10 Years of Billie Eilish',
+    type: 'Interview',
+    year: 2026,
+    duration: '10m 55s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-o2.jpg',
+    imageAlt: 'A Look Back at 10 Years of Billie Eilish',
+    badge: 'VANITY FAIR',
+    description:
+      "Vanity Fair's tenth annual Time Capsule interview, filmed on October 18, 2026 and released on December 8, 2026, looking back at a decade of the series with Joe Sabia.",
+    formats: ['HD'],
+    directors: 'Joe Sabia',
+    cast: [{ name: 'Billie Eilish', role: 'Interviewee', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['interviews'],
+  },
 ];
 
 export const browseCategories: BrowseCategory[] = [
@@ -601,6 +798,20 @@ const watchSources: Record<string, WatchSource> = {
   'birds-of-a-feather': { youtubeId: 'V9PVRfjEBTI' },
   'live-at-the-o2': {},
   chihiro: { youtubeId: 'BY_XwvKogC8' },
+  'ocean-eyes': { youtubeId: 'viimfQi_pUw' },
+  'bury-a-friend': { youtubeId: 'HUHC9tYz8ik' },
+  'everything-i-wanted': { youtubeId: 'EgBJmlPo8Xw' },
+  'no-time-to-die': { youtubeId: 'BboMpayJomw' },
+  'therefore-i-am': { youtubeId: 'RUQl6YcMalg' },
+  'your-power': { youtubeId: 'fzeWc3zh01g' },
+  nda: { youtubeId: 'OORBa32WFcM' },
+  'happier-than-ever': { youtubeId: '5GJWxDKyk3A' },
+  lunch: { youtubeId: 'MB3VkzPdgLA' },
+  skinny: { youtubeId: 'odWXjxtfbcM' },
+  'snl-bad-guy-2019': { youtubeId: 'Jn1Uwsg3eRQ' },
+  'snl-what-was-i-made-for-2023': { youtubeId: '9zvnKOf3gf4' },
+  'what-was-i-made-for-oscars-2024': { youtubeId: '1rL1EHELPAk' },
+  'vanity-fair-same-interview-tenth-year': { youtubeId: 'KYTr1BAa9bU' },
   'the-worlds-a-little-blurry': {
     platform: 'Apple TV+',
     externalUrl:
@@ -621,7 +832,7 @@ const watchSources: Record<string, WatchSource> = {
   'vanity-fair-same-interview-eighth-year': { youtubeId: 'PsHx7bMIFC4' },
   'vanity-fair-career-timeline': { youtubeId: 'GZLay3ULIn4' },
   'npr-tiny-desk-concert': { youtubeId: 'fOAIrUZbOwo' },
-  'zane-lowe-hmhas-interview': { externalUrl: 'https://zanelowe.com/podcasts' },
+  'zane-lowe-hmhas-interview': { youtubeId: 'R-ZIRAmO60c' },
 };
 
 /** Onde o vídeo toca: YouTube embutido quando há ID oficial; senão a plataforma original ou busca no YouTube. */
@@ -668,6 +879,10 @@ export interface Tour {
   image: string;
   imageAlt: string;
   description: string;
+  startDate?: string;
+  endDate?: string;
+  shows?: number;
+  highlights?: string[];
 }
 
 export const tours: Tour[] = [
@@ -679,7 +894,8 @@ export const tours: Tour[] = [
     image: '/images/real-dontsmile-2017.jpg',
     imageAlt: "Don't Smile at Me Tour",
     description:
-      'Primeira turnê headline de Billie Eilish, em apoio ao EP don\'t smile at me (2017): 17 shows, 12 na América do Norte e 5 na Europa.',
+      "Primeira turnê headline de Billie Eilish, em apoio ao EP don't smile at me (2017): 17 shows, 12 na América do Norte e 5 na Europa.",
+    shows: 17,
   },
   {
     slug: 'wheres-my-mind-tour',
@@ -688,7 +904,7 @@ export const tours: Tour[] = [
     eraId: 'dont-smile-at-me',
     image: '/images/real-dontsmile-2018.jpg',
     imageAlt: "Where's My Mind Tour",
-    description: 'Segunda turnê headline, em apoio ao EP don\'t smile at me, com shows na América do Norte e na Europa.',
+    description: "Segunda turnê headline, em apoio ao EP don't smile at me, com shows na América do Norte e na Europa.",
   },
   {
     slug: '1-by-1-tour',
@@ -697,7 +913,8 @@ export const tours: Tour[] = [
     eraId: 'dont-smile-at-me',
     image: '/images/real-dontsmile-2018.jpg',
     imageAlt: '1 by 1 Tour',
-    description: 'Terceira turnê, iniciada em Oakland em outubro de 2018 e encerrada em Barcelona em março de 2019.',
+    description: 'Terceira turnê, iniciada em Oakland em 20 de outubro de 2018 e encerrada em Barcelona em março de 2019.',
+    startDate: '2018-10-20',
   },
   {
     slug: 'when-we-all-fall-asleep-tour',
@@ -706,7 +923,16 @@ export const tours: Tour[] = [
     eraId: 'when-we-all-fall-asleep',
     image: '/images/real-wwafas-2019.jpg',
     imageAlt: 'When We All Fall Asleep Tour',
-    description: 'Quarta turnê, em apoio ao álbum de estreia, com início em 13 de abril de 2019 em Indio, Califórnia.',
+    description:
+      'Quarta turnê, em apoio ao álbum de estreia, com 66 shows entre abril e novembro de 2019. Começou no Coachella, em Indio, e terminou no Corona Capital, na Cidade do México.',
+    startDate: '2019-04-13',
+    endDate: '2019-11-17',
+    shows: 66,
+    highlights: [
+      'Empire Polo Club, Indio (Coachella, abertura)',
+      'Olympiapark, Berlim (Lollapalooza Berlin)',
+      'Autódromo Hermanos Rodríguez, Cidade do México (Corona Capital, encerramento)',
+    ],
   },
   {
     slug: 'where-do-we-go-world-tour',
@@ -715,7 +941,9 @@ export const tours: Tour[] = [
     eraId: 'when-we-all-fall-asleep',
     image: '/images/real-wwafas-brits-2020.jpg',
     imageAlt: 'Where Do We Go? World Tour',
-    description: 'Primeira turnê em arenas, em apoio a WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?, com início em Miami em março de 2020.',
+    description:
+      'Primeira turnê em arenas, em apoio a WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?, iniciada em Miami em 9 de março de 2020 e interrompida dias depois pela pandemia de COVID-19.',
+    startDate: '2020-03-09',
   },
   {
     slug: 'happier-than-ever-world-tour',
@@ -724,7 +952,17 @@ export const tours: Tour[] = [
     eraId: 'happier-than-ever',
     image: '/images/real-happier-o2-2022.jpg',
     imageAlt: 'Happier Than Ever, The World Tour',
-    description: 'Sexta turnê headline e primeira turnê completa em arenas, iniciada em 3 de fevereiro de 2022, com passagem por The O2 em Londres.',
+    description:
+      'Sexta turnê headline e primeira turnê completa em arenas, com 88 shows entre fevereiro de 2022 e abril de 2023. Passou por Madison Square Garden, The O2 em Londres e o Kia Forum.',
+    startDate: '2022-02-03',
+    endDate: '2023-04-02',
+    shows: 88,
+    highlights: [
+      'Smoothie King Center, Nova Orleans (abertura)',
+      'Madison Square Garden, Nova York',
+      'The O2, Londres (gravada para Live at the O2)',
+      'Kia Forum, Inglewood (Hometown Encore)',
+    ],
   },
   {
     slug: 'hit-me-hard-and-soft-tour',
@@ -734,20 +972,258 @@ export const tours: Tour[] = [
     image: '/images/real-hmhas-tour-o2.jpg',
     imageAlt: 'HIT ME HARD AND SOFT: The Tour',
     description:
-      'Sétima turnê headline, anunciada em 29 de abril de 2024, iniciada em 29 de setembro de 2024 e encerrada em 23 de novembro de 2025. Gravada em Manchester (Co-op Live) para o filme 3D de 2026.',
+      'Sétima turnê headline, anunciada em 29 de abril de 2024, com 106 shows entre 29 de setembro de 2024 e 23 de novembro de 2025. Gravada em Manchester (Co-op Live) para o filme 3D de 2026, com bilheteria de US$ 276,6 milhões.',
+    startDate: '2024-09-29',
+    endDate: '2025-11-23',
+    shows: 106,
+    highlights: [
+      'Videotron Centre, Quebec City (abertura)',
+      'Madison Square Garden, Nova York',
+      'Kia Forum, Inglewood',
+      'The O2, Londres (seis noites em julho de 2025)',
+      'Co-op Live, Manchester (gravada para o filme 3D)',
+      'Chase Center, São Francisco (encerramento)',
+    ],
   },
 ];
 
+export interface NotableShow {
+  date: string;
+  title: string;
+  venue: string;
+  description: string;
+  eraId?: string;
+  announced?: boolean;
+}
+
+/** Shows avulsos e festivais conferidos em fontes públicas. */
+export const notableShows: NotableShow[] = [
+  {
+    date: '2019-04-13',
+    title: 'Coachella 2019',
+    venue: 'Empire Polo Club, Indio',
+    description: 'Show de abertura da When We All Fall Asleep Tour.',
+    eraId: 'when-we-all-fall-asleep',
+  },
+  {
+    date: '2019-09-07',
+    title: 'Lollapalooza Berlin 2019',
+    venue: 'Olympiapark, Berlim',
+    description: 'Festival alemão, durante a turnê de estreia.',
+    eraId: 'when-we-all-fall-asleep',
+  },
+  {
+    date: '2019-10-19',
+    title: 'We Can Survive 2019',
+    venue: 'Hollywood Bowl, Los Angeles',
+    description: 'Festival beneficente no Hollywood Bowl.',
+    eraId: 'when-we-all-fall-asleep',
+  },
+  {
+    date: '2019-11-17',
+    title: 'Corona Capital 2019',
+    venue: 'Autódromo Hermanos Rodríguez, Cidade do México',
+    description: 'Último show da When We All Fall Asleep Tour.',
+    eraId: 'when-we-all-fall-asleep',
+  },
+  {
+    date: '2021',
+    title: 'Happier Than Ever: A Love Letter to Los Angeles',
+    venue: 'Hollywood Bowl, Los Angeles',
+    description: 'Concerto filmado no Hollywood Bowl sem público, lançado no Disney+.',
+    eraId: 'happier-than-ever',
+  },
+  {
+    date: '2022-04-16',
+    title: 'Coachella 2022 (headliner)',
+    venue: 'Empire Polo Club, Indio',
+    description: 'Billie Eilish é headliner do festival, com shows em 16 e 23 de abril.',
+    eraId: 'happier-than-ever',
+  },
+  {
+    date: '2022-06-10',
+    title: 'The O2 Arena, Londres',
+    venue: 'The O2, Londres',
+    description: 'Sequência de shows entre 10 e 16 de junho, gravada para Billie Eilish: Live at the O2.',
+    eraId: 'happier-than-ever',
+  },
+  {
+    date: '2022-06-24',
+    title: 'Glastonbury 2022 (headliner)',
+    venue: 'Worthy Farm, Pilton',
+    description: 'Billie Eilish se torna a headliner mais jovem do festival até então.',
+    eraId: 'happier-than-ever',
+  },
+  {
+    date: '2022-12-13',
+    title: 'Happier Than Ever, The Hometown Encore',
+    venue: 'Kia Forum, Inglewood',
+    description: 'Três shows em casa, de 13 a 16 de dezembro.',
+    eraId: 'happier-than-ever',
+  },
+  {
+    date: '2024-08-11',
+    title: 'Cerimônia de encerramento das Olimpíadas de 2024',
+    venue: 'Belmont Shore, Long Beach',
+    description: 'Apresentação na transição para Los Angeles 2028.',
+    eraId: 'hit-me-hard-and-soft',
+  },
+  {
+    date: '2025-07-19',
+    title: 'Co-op Live, Manchester',
+    venue: 'Co-op Live, Manchester',
+    description: 'Shows de 19 a 23 de julho, gravados para o filme 3D de 2026.',
+    eraId: 'hit-me-hard-and-soft',
+  },
+  {
+    date: '2027-06-23',
+    title: 'Glastonbury Festival 2027 (headliner)',
+    venue: 'Worthy Farm, Pilton',
+    description: 'Headliner anunciada em 18 de novembro de 2026.',
+    eraId: 'hit-me-hard-and-soft',
+    announced: true,
+  },
+  {
+    date: '2027-06-30',
+    title: 'Roskilde Festival 2027 (headliner)',
+    venue: 'Roskilde, Dinamarca',
+    description: 'Headliner anunciada em novembro de 2026.',
+    eraId: 'hit-me-hard-and-soft',
+    announced: true,
+  },
+  {
+    date: '2027-07-03',
+    title: 'BST Hyde Park 2027 (headliner)',
+    venue: 'Hyde Park, Londres',
+    description: 'Headliner anunciada em novembro de 2026.',
+    eraId: 'hit-me-hard-and-soft',
+    announced: true,
+  },
+];
+
+export interface NewsItem {
+  date: string;
+  title: string;
+  outlet: string;
+  url: string;
+}
+
+/** Notícias recentes conferidas em fontes públicas (2024–2026). */
+export const news: NewsItem[] = [
+  {
+    date: '2026-12-16',
+    title: "Billie Eilish Debuts Shortest Haircut Yet, Copper Blonde Bob",
+    outlet: 'E! Online',
+    url: 'https://www.eonline.com/news/1438891/billie-eilish-debuts-shortest-haircut-yet-copper-blonde-bob-pics',
+  },
+  {
+    date: '2026-12-09',
+    title: "Billie Eilish reflects on fame and a decade in music in 10th annual 'Time Capsule' interview",
+    outlet: 'NME',
+    url: 'https://www.nme.com/news/music/billie-eilish-fame-decade-in-music-time-capsule-interview-started-literally-child-3978324',
+  },
+  {
+    date: '2026-12-08',
+    title: 'Billie Eilish Is All Grown Up in Tenth Time Capsule Video',
+    outlet: 'Vanity Fair',
+    url: 'https://www.vanityfair.com/story/billie-eilish-time-capsule-video-year-ten',
+  },
+  {
+    date: '2026-11-23',
+    title: 'Festival news: Billie Eilish unveils more summer headline slots (Roskilde and BST Hyde Park)',
+    outlet: 'IQ Magazine',
+    url: 'https://www.iqmagazine.com/2026/11/festival-news-billie-eilish-unveils-more-summer-headline-slots',
+  },
+  {
+    date: '2026-11-18',
+    title: 'Sam Fender, Harry Styles and Billie Eilish to be youngest Glastonbury headliners of 21st century',
+    outlet: 'The Guardian',
+    url: 'https://www.theguardian.com/music/billie-eilish',
+  },
+  {
+    date: '2026-04-29',
+    title: 'Billie Eilish puts Manchester at centre of new 3D concert film',
+    outlet: 'BBC News',
+    url: 'https://www.bbc.com/news/topics/c9l124j857kt',
+  },
+  {
+    date: '2026-02-02',
+    title: "Billie Eilish Wins Song of the Year for 'Wildflower' at 2026 Grammys",
+    outlet: 'Pitchfork',
+    url: 'https://pitchfork.com/news/billie-eilish-wins-song-of-the-year-for-wildflower-at-2026-grammys/',
+  },
+  {
+    date: '2026-02-01',
+    title: 'Billie Eilish Wins Her Third Song of the Year Grammy',
+    outlet: 'The New York Times',
+    url: 'https://www.nytimes.com/2026/02/01/arts/music/billie-eilish-song-of-the-year-grammy.html',
+  },
+  {
+    date: '2025-02-05',
+    title: 'Meghan Markle Scored Some Billie Eilish Merch to Help a Teen Girl Affected by the LA Wildfires',
+    outlet: 'Vanity Fair',
+    url: 'https://www.vanityfair.com/topic/billie-eilish',
+  },
+  {
+    date: '2024-12-19',
+    title: "Billie Eilish Vanity Fair interview: 'Fruitvale Station,' Charli XCX",
+    outlet: 'USA Today',
+    url: 'https://www.usatoday.com/story/entertainment/music/2024/12/19/billie-eilish-vanity-fair-interview-year-8/77084945007/',
+  },
+  {
+    date: '2024-10-20',
+    title: 'Watch SNL cold open with host Michael Keaton, Billie Eilish performs',
+    outlet: 'The Boston Globe',
+    url: 'https://www.bostonglobe.com/2024/10/20/arts/billie-eilish-snl-michael-keaton',
+  },
+  {
+    date: '2024-09-27',
+    title: "Billie Eilish 'Birds of a Feather' Music Video Gets Paranormal",
+    outlet: 'Billboard',
+    url: 'https://www.billboard.com/music/music-news/billie-eilish-birds-of-a-feather-music-video-1235786878/',
+  },
+  {
+    date: '2024-05-21',
+    title: 'Billie Eilish & FINNEAS: HIT ME HARD AND SOFT Interview (Zane Lowe, Apple Music)',
+    outlet: 'Apple Music',
+    url: 'https://www.youtube.com/watch?v=R-ZIRAmO60c',
+  },
+  {
+    date: '2024-05-17',
+    title: 'Hit Me Hard and Soft released (third studio album)',
+    outlet: 'Wikipedia (citing Billboard, CNN)',
+    url: 'https://en.wikipedia.org/wiki/Billie_Eilish',
+  },
+];
 export interface TimelineEvent {
   date: string;
   title: string;
   description: string;
   eraId?: string;
   filmSlug?: string;
+  tourSlug?: string;
 }
 
-/** Eventos conferidos em fontes públicas (Wikipedia, Apple Music, Vanity Fair, NPR, Setlist). */
+/** Eventos conferidos em fontes públicas (Wikipedia, Apple Music, Vanity Fair, NPR, Grammy, Pitchfork). */
 export const timeline: TimelineEvent[] = [
+  {
+    date: '2001-12-18',
+    title: 'Nascimento em Los Angeles',
+    description: "Billie Eilish Pirate Baird O'Connell nasce em Los Angeles, Califórnia, filha de Maggie Baird e Patrick O'Connell.",
+  },
+  {
+    date: '2016-03-24',
+    title: 'ocean eyes (videoclipe)',
+    description: "Videoclipe oficial de 'ocean eyes', dirigido por Megan Thompson.",
+    eraId: 'dont-smile-at-me',
+    filmSlug: 'ocean-eyes',
+  },
+  {
+    date: '2017-02-24',
+    title: 'Bellyache',
+    description: 'Single lançado antes do EP de estreia.',
+    eraId: 'dont-smile-at-me',
+  },
   {
     date: '2017-08-11',
     title: "don't smile at me",
@@ -756,27 +1232,128 @@ export const timeline: TimelineEvent[] = [
   },
   {
     date: '2017-10-18',
-    title: 'Primeira entrevista da série Same Interview',
-    description: 'A Vanity Fair começa a série que repete as mesmas perguntas a cada ano.',
+    title: 'Primeira sessão do Same Interview',
+    description: 'A Vanity Fair grava com Billie, então com 15 anos, a primeira rodada das mesmas perguntas que repetiria a cada ano.',
+  },
+  {
+    date: '2018-04-19',
+    title: 'Lovely (com Khalid)',
+    description: 'Single em parceria com Khalid.',
+    eraId: 'dont-smile-at-me',
+  },
+  {
+    date: '2018-10-20',
+    title: '1 by 1 Tour',
+    description: 'Terceira turnê headline começa em Oakland.',
+    eraId: 'dont-smile-at-me',
+    tourSlug: '1-by-1-tour',
+  },
+  {
+    date: '2018-11-06',
+    title: 'Same Interview, One Year Apart',
+    description: 'Segundo ano da série da Vanity Fair, dirigida e entrevistada por Joe Sabia.',
+    eraId: 'dont-smile-at-me',
     filmSlug: 'vanity-fair-same-interview-second-year',
+  },
+  {
+    date: '2019-01-30',
+    title: 'bury a friend',
+    description: 'Single e videoclipe dirigido por Michael Chaves, do álbum de estreia.',
+    eraId: 'when-we-all-fall-asleep',
+    filmSlug: 'bury-a-friend',
   },
   {
     date: '2019-03-29',
     title: 'WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?',
-    description: 'Álbum de estreia, com bad guy, ocean eyes e when the party\'s over.',
+    description: 'Álbum de estreia, com bad guy, bury a friend e when the party’s over.',
     eraId: 'when-we-all-fall-asleep',
   },
   {
+    date: '2019-03-29',
+    title: 'bad guy (videoclipe)',
+    description: 'Videoclipe dirigido por Dave Meyers, lançado no mesmo dia do álbum.',
+    eraId: 'when-we-all-fall-asleep',
+    filmSlug: 'bad-guy',
+  },
+  {
+    date: '2019-04-13',
+    title: 'When We All Fall Asleep Tour',
+    description: 'Turnê de estreia começa no Coachella, em Indio, Califórnia.',
+    eraId: 'when-we-all-fall-asleep',
+    tourSlug: 'when-we-all-fall-asleep-tour',
+  },
+  {
+    date: '2019-08',
+    title: 'bad guy chega ao nº 1 da Billboard Hot 100',
+    description: 'Primeiro single de Billie Eilish a liderar o Hot 100.',
+  },
+  {
+    date: '2019-09-07',
+    title: 'Lollapalooza Berlin',
+    description: 'Festival no Olympiapark, em Berlim, durante a turnê de estreia.',
+    eraId: 'when-we-all-fall-asleep',
+  },
+  {
+    date: '2019-09-28',
+    title: 'Estreia no Saturday Night Live',
+    description: "Billie Eilish canta 'bad guy' no SNL, apresentado por Woody Harrelson.",
+    filmSlug: 'snl-bad-guy-2019',
+  },
+  {
+    date: '2019-11-13',
+    title: 'everything i wanted',
+    description: 'Single e videoclipe dirigido por Billie Eilish.',
+    filmSlug: 'everything-i-wanted',
+  },
+  {
+    date: '2019-11-17',
+    title: 'Corona Capital encerra a turnê de estreia',
+    description: 'Último show da When We All Fall Asleep Tour, na Cidade do México, após 66 apresentações.',
+    eraId: 'when-we-all-fall-asleep',
+    tourSlug: 'when-we-all-fall-asleep-tour',
+  },
+  {
     date: '2019-11-25',
-    title: 'Terceiro ano do Same Interview',
-    description: 'Entrevista da Vanity Fair acompanha a ascensão da artista até a terceira turnê.',
+    title: 'Same Interview, The Third Year',
+    description: 'Terceiro ano da série da Vanity Fair, após o álbum de estreia.',
+    eraId: 'when-we-all-fall-asleep',
     filmSlug: 'vanity-fair-same-interview-third-year',
+  },
+  {
+    date: '2020',
+    title: 'Cinco vitórias no Grammy',
+    description: 'Billie Eilish leva cinco prêmios no 62º Grammy Awards, incluindo Álbum, Gravação, Canção e Artista Revelação.',
   },
   {
     date: '2020-03-09',
     title: 'Where Do We Go? World Tour',
-    description: 'Início da primeira turnê em arenas, em Miami.',
+    description: 'Turnê em arenas começa em Miami e é interrompida dias depois pela pandemia de COVID-19.',
     eraId: 'when-we-all-fall-asleep',
+    tourSlug: 'where-do-we-go-world-tour',
+  },
+  {
+    date: '2020-10-01',
+    title: 'No Time To Die',
+    description: 'Videoclipe do tema de James Bond, dirigido por Daniel Kleinman.',
+    filmSlug: 'no-time-to-die',
+  },
+  {
+    date: '2020-11-12',
+    title: 'Therefore I Am',
+    description: 'Single e videoclipe dirigido por Billie Eilish.',
+    filmSlug: 'therefore-i-am',
+  },
+  {
+    date: '2020-11-30',
+    title: 'Same Interview, The Fourth Year',
+    description: 'Quarto ano da série, depois de cinco Grammys e da adoção do cachorro Shark.',
+    eraId: 'when-we-all-fall-asleep',
+    filmSlug: 'vanity-fair-same-interview-fourth-year',
+  },
+  {
+    date: '2021',
+    title: 'Dois Grammys no 63º Grammy Awards',
+    description: 'Billie Eilish vence em duas categorias, incluindo Gravação do Ano.',
   },
   {
     date: '2021-02-26',
@@ -785,26 +1362,86 @@ export const timeline: TimelineEvent[] = [
     filmSlug: 'the-worlds-a-little-blurry',
   },
   {
+    date: '2021-04-29',
+    title: 'Your Power',
+    description: 'Single e videoclipe dirigido por Billie Eilish.',
+    eraId: 'happier-than-ever',
+    filmSlug: 'your-power',
+  },
+  {
+    date: '2021-07-08',
+    title: 'NDA',
+    description: 'Single e videoclipe dirigido por Billie Eilish em uma única tomada.',
+    eraId: 'happier-than-ever',
+    filmSlug: 'nda',
+  },
+  {
     date: '2021-07-30',
     title: 'Happier Than Ever',
-    description: 'Segundo álbum de estúdio.',
+    description: 'Segundo álbum de estúdio e videoclipe oficial dirigido por Billie Eilish, lançados no mesmo dia.',
     eraId: 'happier-than-ever',
+    filmSlug: 'happier-than-ever',
   },
   {
     date: '2021-09-03',
     title: 'Happier Than Ever: A Love Letter to Los Angeles',
-    description: 'Concerto no Hollywood Bowl com as 16 faixas do álbum, estreia no Disney+.',
+    description: 'Concerto no Hollywood Bowl com as 16 faixas do álbum, lançado no Disney+.',
+    eraId: 'happier-than-ever',
     filmSlug: 'happier-than-ever-a-love-letter-to-los-angeles',
   },
   {
-    date: '2022-03-27',
-    title: 'Oscar de Melhor Canção Original',
-    description: 'Vitória por "No Time to Die", com FINNEAS, na cerimônia do Oscar 2022.',
+    date: '2021-09',
+    title: 'Estreia no Met Gala como co-presidente',
+    description: "Billie Eilish participa pela primeira vez do Met Gala, como co-presidente da edição 'In America: A Lexicon of Fashion'.",
+  },
+  {
+    date: '2021-11-30',
+    title: 'Same Interview, The Fifth Year',
+    description: 'Quinto ano da série da Vanity Fair.',
+    eraId: 'happier-than-ever',
+    filmSlug: 'vanity-fair-same-interview-fifth-year',
   },
   {
     date: '2022-02-03',
     title: 'Happier Than Ever, The World Tour',
-    description: 'Início da primeira turnê completa em arenas.',
+    description: 'Turnê começa em Nova Orleans e passa por arenas na América do Norte, Europa e Oceania.',
+    eraId: 'happier-than-ever',
+    tourSlug: 'happier-than-ever-world-tour',
+  },
+  {
+    date: '2022-03-27',
+    title: "Oscar de Melhor Canção Original por 'No Time to Die'",
+    description: 'Billie Eilish e FINNEAS vencem o Oscar de Melhor Canção Original.',
+  },
+  {
+    date: '2022-04-16',
+    title: 'Headliner do Coachella',
+    description: 'Billie Eilish é headliner do Coachella Valley Music and Arts Festival.',
+    eraId: 'happier-than-ever',
+  },
+  {
+    date: '2022-06-24',
+    title: 'Headliner do Glastonbury',
+    description: 'Billie Eilish se torna a headliner mais jovem do festival até então.',
+    eraId: 'happier-than-ever',
+  },
+  {
+    date: '2022-07-21',
+    title: 'Guitar Songs',
+    description: "EP surpresa com 'TV' e 'The 30th'.",
+    eraId: 'happier-than-ever',
+  },
+  {
+    date: '2022-11-28',
+    title: 'Same Interview, The Sixth Year',
+    description: 'Sexto ano da série da Vanity Fair.',
+    eraId: 'happier-than-ever',
+    filmSlug: 'vanity-fair-same-interview-sixth-year',
+  },
+  {
+    date: '2022-12-13',
+    title: 'Hometown Encore no Kia Forum',
+    description: 'Três shows em Inglewood, de 13 a 16 de dezembro.',
     eraId: 'happier-than-ever',
   },
   {
@@ -814,10 +1451,30 @@ export const timeline: TimelineEvent[] = [
     filmSlug: 'live-at-the-o2',
   },
   {
+    date: '2023-04-02',
+    title: 'Fim da Happier Than Ever, The World Tour',
+    description: 'A turnê termina após 88 shows.',
+    eraId: 'happier-than-ever',
+    tourSlug: 'happier-than-ever-world-tour',
+  },
+  {
     date: '2023-07-13',
     title: 'What Was I Made For?',
     description: 'Videoclipe oficial, dirigido por Billie Eilish, da trilha do filme Barbie.',
+    eraId: 'happier-than-ever',
     filmSlug: 'what-was-i-made-for',
+  },
+  {
+    date: '2023-12-16',
+    title: "SNL: 'What Was I Made For?'",
+    description: 'Billie Eilish e FINNEAS apresentam a canção no Saturday Night Live.',
+    eraId: 'happier-than-ever',
+    filmSlug: 'snl-what-was-i-made-for-2023',
+  },
+  {
+    date: '2024',
+    title: "Oscar de Melhor Canção Original por 'What Was I Made For?'",
+    description: 'Billie Eilish e FINNEAS vencem o Oscar pela segunda vez, com a canção de Barbie.',
   },
   {
     date: '2024-05-17',
@@ -826,40 +1483,108 @@ export const timeline: TimelineEvent[] = [
     eraId: 'hit-me-hard-and-soft',
   },
   {
+    date: '2024-05-21',
+    title: 'Entrevista com Zane Lowe',
+    description: 'Billie Eilish e FINNEAS conversam com Zane Lowe sobre HIT ME HARD AND SOFT.',
+    eraId: 'hit-me-hard-and-soft',
+    filmSlug: 'zane-lowe-hmhas-interview',
+  },
+  {
     date: '2024-06-06',
     title: 'CHIHIRO',
     description: 'Videoclipe oficial, dirigido por Billie Eilish.',
+    eraId: 'hit-me-hard-and-soft',
     filmSlug: 'chihiro',
+  },
+  {
+    date: '2024-08-11',
+    title: 'Olimpíadas de 2024: cerimônia de encerramento',
+    description: 'Billie Eilish se apresenta na transição para Los Angeles 2028, em Long Beach.',
+    eraId: 'hit-me-hard-and-soft',
   },
   {
     date: '2024-09-27',
     title: 'BIRDS OF A FEATHER',
     description: 'Videoclipe oficial, dirigido por Aidan Zamiri.',
+    eraId: 'hit-me-hard-and-soft',
     filmSlug: 'birds-of-a-feather',
   },
   {
     date: '2024-09-29',
     title: 'HIT ME HARD AND SOFT: The Tour',
-    description: 'Início da sétima turnê headline.',
+    description: 'Sétima turnê headline começa em Quebec City.',
     eraId: 'hit-me-hard-and-soft',
+    tourSlug: 'hit-me-hard-and-soft-tour',
   },
   {
-    date: '2024-12-12',
-    title: 'NPR Music Tiny Desk Concert',
-    description: 'Apresentação intimista para a NPR Music.',
-    filmSlug: 'npr-tiny-desk-concert',
+    date: '2024-10-03',
+    title: 'Vanity Fair: a carreira em 22 minutos',
+    description: "Billie Eilish passa pela própria carreira, de 'ocean eyes' a 'Barbie'.",
+    eraId: 'hit-me-hard-and-soft',
+    filmSlug: 'vanity-fair-career-timeline',
+  },
+  {
+    date: '2024-12-18',
+    title: 'Same Interview, The Eighth Year',
+    description: 'Oitavo ano da série, com trechos da sessão de 2023, que não foi lançada.',
+    eraId: 'hit-me-hard-and-soft',
+    filmSlug: 'vanity-fair-same-interview-eighth-year',
+  },
+  {
+    date: '2025-07-19',
+    title: 'Shows em Manchester gravados para o filme 3D',
+    description: 'As apresentações no Co-op Live, entre 19 e 23 de julho, são gravadas para o filme codirigido por James Cameron.',
+    eraId: 'hit-me-hard-and-soft',
+    tourSlug: 'hit-me-hard-and-soft-tour',
   },
   {
     date: '2025-11-23',
-    title: 'Último show da turnê HIT ME HARD AND SOFT',
-    description: 'Encerramento da turnê em San Francisco.',
+    title: 'Fim da HIT ME HARD AND SOFT: The Tour',
+    description: 'A turnê termina no Chase Center, em São Francisco, após 106 shows.',
+    eraId: 'hit-me-hard-and-soft',
+    tourSlug: 'hit-me-hard-and-soft-tour',
+  },
+  {
+    date: '2026-02-01',
+    title: "Grammy de Canção do Ano por 'Wildflower'",
+    description: 'Billie Eilish conquista o terceiro Grammy de Canção do Ano.',
+  },
+  {
+    date: '2026-05-01',
+    title: 'HIT ME HARD AND SOFT: The Tour (Live)',
+    description: 'Álbum ao vivo da turnê é lançado.',
     eraId: 'hit-me-hard-and-soft',
   },
   {
     date: '2026-05-08',
     title: 'HIT ME HARD AND SOFT: The Tour (Live in 3D)',
     description: 'Estreia nos cinemas do filme 3D, codirigido com James Cameron.',
+    eraId: 'hit-me-hard-and-soft',
     filmSlug: 'hit-me-hard-and-soft-the-tour',
+  },
+  {
+    date: '2026-10-18',
+    title: 'Décima sessão do Same Interview',
+    description: 'Billie Eilish grava com Joe Sabia o décimo ano da série da Vanity Fair.',
+  },
+  {
+    date: '2026-11-18',
+    title: 'Headliner do Glastonbury 2027',
+    description: 'Billie Eilish é anunciada como uma das headliners do festival.',
+    eraId: 'hit-me-hard-and-soft',
+  },
+  {
+    date: '2026-11-23',
+    title: 'Festivais de 2027: Roskilde e BST Hyde Park',
+    description: 'Billie Eilish é anunciada como headliner do Roskilde Festival e do BST Hyde Park.',
+    eraId: 'hit-me-hard-and-soft',
+  },
+  {
+    date: '2026-12-08',
+    title: 'A Look Back at 10 Years of Billie Eilish',
+    description: 'Décimo ano da série Time Capsule, da Vanity Fair, lançado com Joe Sabia.',
+    eraId: 'hit-me-hard-and-soft',
+    filmSlug: 'vanity-fair-same-interview-tenth-year',
   },
 ];
 

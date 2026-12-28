@@ -36,7 +36,7 @@ export default async function ErasPage({
         {/* Scrim for text legibility, strongest on the left where the copy sits */}
         <div className="absolute inset-0 bg-gradient-to-r from-media/80 via-media/30 to-transparent" />
         {/* Soft top darkening and bottom fade that melts into the page background */}
-        <div className="absolute inset-0 bg-gradient-to-b from-media/30 via-media/65 via-75% to-surface" />
+        <div className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-surface to-transparent" />
         <div className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-sm px-gutter-md pb-24 [text-shadow:0_1px_18px_rgba(11,14,21,0.55)] sm:px-page-margin sm:pb-28">
           <span className="font-label text-label-sm text-media-primary tabular-nums">
             {selected.numeral} · {selected.years}
@@ -85,7 +85,7 @@ export default async function ErasPage({
         <section className="atv-reveal flex flex-col gap-gutter-md">
           <SectionHeader title="Films & Visuals in This Era" />
           {eraFilms.length > 0 ? (
-            <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-2 gap-gutter-md sm:grid-cols-3 lg:grid-cols-4">
               {eraFilms.map((film) => (
                 <MediaCard key={film.slug} film={film} />
               ))}

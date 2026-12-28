@@ -1,11 +1,11 @@
 'use client';
 
+import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { Check, Play, Plus } from 'lucide-react';
-import { getEraAccent, type Film } from '@/lib/catalog';
-import { cn, hexToRgba } from '@/lib/utils';
+import type { Film } from '@/lib/catalog';
+import { cn } from '@/lib/utils';
 import Button from './Button';
-import EraDitherGradient from './EraDitherGradient';
 
 const AUTO_ADVANCE_MS = 6000;
 
@@ -42,8 +42,6 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
   }
 
   const safeIndex = Math.min(activeIndex, slides.length - 1);
-  const activeFilm = slides[safeIndex];
-  const accent = getEraAccent(activeFilm.eraId);
 
   const toggleUpNext = (slug: string) => {
     setUpNext((current) =>
@@ -57,7 +55,6 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
   };
 
   return (
-    <>
     <section
       aria-label="Featured Concert Film"
       aria-roledescription="carousel"
@@ -70,7 +67,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
           setIsFocusWithin(false);
         }
       }}
-      className="relative grid min-h-[540px] w-full overflow-hidden"
+      className="relative grid min-h-[560px] w-full overflow-hidden bg-media text-on-media md:min-h-[680px]"
     >
       {slides.map((film, index) => {
         const isActive = index === safeIndex;
@@ -95,8 +92,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
               alt={film.imageAlt}
               className="absolute inset-0 h-full w-full object-cover"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-media via-media/45 to-media/20" />
-            <div className="absolute inset-0 bg-gradient-to-r from-media/85 via-media/35 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-media via-transparent to-transparent" />
 
             <div className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-lg px-gutter-md pb-gutter-xl pt-gutter-xl sm:px-page-margin md:flex-row md:items-end md:justify-between">
               <div className="flex max-w-2xl flex-col gap-gutter-md">
@@ -110,7 +106,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                   </span>
                 </div>
 
-                <h1 className="font-display text-display-lg text-balance text-on-media drop-shadow-[0_4px_24px_rgba(0,0,0,0.6)]">
+                <h1 className="font-display text-display-lg text-balance text-on-media">
                   {film.title}
                 </h1>
 
@@ -123,17 +119,20 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                     <Play className="size-5" fill="currentColor" aria-hidden="true" />
                     Play
                   </Button>
-                  <Button href={`/films/${film.slug}`} variant="glassDark">
+                  <Link
+                    href={`/films/${film.slug}`}
+                    className="inline-flex items-center justify-center rounded-full border border-white/25 bg-white/10 px-gutter-lg py-3 font-label text-label-lg text-on-media transition-colors duration-state-change ease-state-change hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                  >
                     More Info
-                  </Button>
+                  </Link>
                   <button
                     type="button"
                     aria-label="Add to Up Next"
                     aria-pressed={isAdded}
                     onClick={() => toggleUpNext(film.slug)}
                     className={cn(
-                      'liquid-glass-dark inline-flex size-11 items-center justify-center rounded-full border border-white/20 text-on-media transition-colors duration-state-change ease-state-change hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
-                      isAdded && 'border-white/40 bg-white/15',
+                      'inline-flex size-11 items-center justify-center rounded-full border border-white/25 bg-white/10 text-on-media transition-colors duration-state-change ease-state-change hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
+                      isAdded && 'bg-white/20',
                     )}
                   >
                     {isAdded ? (
@@ -175,24 +174,5 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
         );
       })}
     </section>
-    <div
-      aria-hidden="true"
-      className="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
-    >
-      <div
-        className="absolute inset-0"
-        style={{
-          background: `radial-gradient(ellipse 75% 45% at 50% -10%, ${hexToRgba(accent, 0.24)}, transparent 70%)`,
-        }}
-      />
-      <div
-        className="absolute inset-0"
-        style={{
-          background: `radial-gradient(circle at 85% 25%, ${hexToRgba(accent, 0.14)}, transparent 55%)`,
-        }}
-      />
-      <EraDitherGradient accent={accent} variant="ambient" />
-    </div>
-    </>
   );
 }

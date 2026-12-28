@@ -1,0 +1,821 @@
+[
+  {
+    "id": "tl-birth",
+    "date": "2001-12-18",
+    "title": "Born Billie Eilish Pirate Baird O'Connell in Los Angeles, California",
+    "category": "life",
+    "summary": "Daughter of actress and teacher Maggie Baird and actor Patrick O'Connell. Her middle name Eilish was taken from a documentary about Irish conjoined twins.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-family-finneas",
+    "date": null,
+    "title": "Brother Finneas O'Connell as collaborator",
+    "category": "life",
+    "summary": "Older brother, songwriter, producer and live performer on all her albums. Birth date not confirmed in sources checked.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "partial"
+  },
+  {
+    "id": "tl-homeschool-ukulele",
+    "date": "2007",
+    "title": "Started ukulele at six; joins the Los Angeles Children's Chorus at eight",
+    "category": "life",
+    "summary": "Wikipedia says she started ukulele at age six and joined the chorus at eight. The year is calculated from her birth date.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "partial"
+  },
+  {
+    "id": "tl-first-real-song",
+    "date": "2013",
+    "title": "First 'real' song, about the zombie apocalypse, written at age 11",
+    "category": "music",
+    "summary": "Written for her mother's songwriting class, inspired by The Walking Dead. The year is derived from her birth date.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "partial"
+  },
+  {
+    "id": "tl-2015-first-songs",
+    "date": "2015",
+    "title": "First recordings with Finneas: 'She's Broken' and 'Fingers Crossed'",
+    "category": "music",
+    "summary": "Eilish and Finneas began recording together at age 13 and posted the first songs on SoundCloud.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-ocean-eyes-release",
+    "date": "2015-11-18",
+    "title": "'Ocean Eyes' released (SoundCloud)",
+    "category": "music",
+    "summary": "Written, mixed and produced by Finneas, originally for his band The Slightlys. It was given to Eilish for a dance-class choreography and became her breakout song.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-dance-injury",
+    "date": "2016",
+    "title": "Dance injury ends her dance career; she focuses on music",
+    "category": "life",
+    "summary": "A growth-plate injury shortly after 'Ocean Eyes' ended her dance career. Wikipedia places it in 2016.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-apple-platoon",
+    "date": "2016-01",
+    "title": "Signed to Platoon (Apple Music's A&R company)",
+    "category": "press",
+    "summary": "Deal arranged by Finneas and his manager. Platoon specializes in developing artists before a major-label deal.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-ocean-eyes-mv",
+    "date": "2016-03-24",
+    "title": "'Ocean Eyes' official music video (directed by Megan Thompson)",
+    "category": "music",
+    "summary": "Premiered on Eilish's official YouTube channel.",
+    "source": "https://www.youtube.com/watch?v=viimfQi_pUw",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-signed-darkroom",
+    "date": "2016-08",
+    "title": "Signed to Darkroom and Interscope Records",
+    "category": "press",
+    "summary": "Signed by Justin Lubliner, who had first heard 'Ocean Eyes' in 2015.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-six-feet-under",
+    "date": "2016-06-23",
+    "title": "'Six Feet Under' released (second single)",
+    "category": "music",
+    "summary": "Released on SoundCloud. Homemade video directed by Eilish and edited by her mother, released June 30 2016.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-ep-ocean-eyes-remixes",
+    "date": "2017-01-14",
+    "title": "Remix EPs for 'Ocean Eyes' and 'Six Feet Under'",
+    "category": "music",
+    "summary": "Two EPs of remixes released on the same day.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-bellyache",
+    "date": "2017-02-24",
+    "title": "'Bellyache' released",
+    "category": "music",
+    "summary": "Single released after the 'Ocean Eyes' remixes. Video released March 22 2017.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-bored-13-reasons-why",
+    "date": "2017-03-30",
+    "title": "'Bored' released for the Netflix series 13 Reasons Why",
+    "category": "film",
+    "summary": "Song for the soundtrack of Netflix's 13 Reasons Why. The video followed on June 26 2017.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-sxsw-up-next-2017",
+    "date": "2017-03",
+    "title": "Showcased by Apple Music at SXSW",
+    "category": "press",
+    "summary": "Apple Music showcased Eilish at South by Southwest in March 2017.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-up-next-2017-09",
+    "date": "2017-09",
+    "title": "Apple Music 'Up Next' artist; Up Next Session EP and Beats 1 interview",
+    "category": "press",
+    "summary": "Apple Music named her its Up Next artist, with a short documentary, a live session EP and a Zane Lowe interview on Beats 1.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-dont-smile-at-me-ep",
+    "date": "2017-08-11",
+    "title": "Debut EP 'Don't Smile at Me' released",
+    "category": "music",
+    "summary": "Charted in several countries. Reached number 14 on the US Billboard 200 as a sleeper hit.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-dont-smile-at-me-tour",
+    "date": "2017-10",
+    "title": "Don't Smile at Me Tour begins",
+    "category": "tour",
+    "summary": "Headline tour in support of the EP, which started in October 2017.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "partial"
+  },
+  {
+    "id": "tl-vf-same-interview-2017",
+    "date": "2017-10-18",
+    "title": "First Vanity Fair 'Same Interview' session",
+    "category": "press",
+    "summary": "Eilish, age 15, answered the questions that would be repeated in the annual series (see interviews.json).",
+    "source": "https://www.vanityfair.com/video/watch/billie-eilish-same-interview-one-year-apart",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-vincestaples-burn",
+    "date": "2017-12-15",
+    "title": "'&Burn' remix with Vince Staples released",
+    "category": "music",
+    "summary": "Remix of 'Watch', included on the expanded edition of Don't Smile at Me.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-wheres-my-mind-tour",
+    "date": "2018-02",
+    "title": "Where's My Mind Tour begins",
+    "category": "tour",
+    "summary": "Second headline tour, which concluded in April 2018.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-blohsh",
+    "date": "2018-03",
+    "title": "Launched the clothing line Blōhsh",
+    "category": "press",
+    "summary": "Clothing merchandise line.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-lovely-khalid",
+    "date": "2018-04-19",
+    "title": "'Lovely' with Khalid released",
+    "category": "music",
+    "summary": "Added to the soundtrack for the second season of 13 Reasons Why.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-vf-same-interview-2018",
+    "date": "2018-10-18",
+    "title": "Second Vanity Fair 'Same Interview' session; 1 by 1 Tour begins",
+    "category": "press",
+    "summary": "Video released Nov 6 2018. The 1 by 1 Tour began in October 2018 and ran until March 2019.",
+    "source": "https://www.youtube.com/watch?v=Cm0MGnuRnH0",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-next-management-2018-10",
+    "date": "2018-10",
+    "title": "Signed with Next Management for fashion and beauty endorsements",
+    "category": "press",
+    "summary": "Talent contract for endorsements.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-forbes-30-under-30-2018",
+    "date": "2018-11",
+    "title": "Named to Forbes 30 Under 30",
+    "category": "award",
+    "summary": "Placed on the Forbes 30 Under 30 list in November 2018.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-bury-a-friend-single",
+    "date": "2019-01-30",
+    "title": "'bury a friend' single and video released",
+    "category": "music",
+    "summary": "Third single from the debut album. Video directed by Michael Chaves.",
+    "source": "https://www.youtube.com/watch?v=HUHC9tYz8ik",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-youtube-snippet-2019-02",
+    "date": "2019-02",
+    "title": "YouTube documentary miniseries 'A Snippet Into Billie's Mind'",
+    "category": "film",
+    "summary": "Documentary miniseries made with YouTube.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-album-wwafawdwg",
+    "date": "2019-03-29",
+    "title": "Debut album 'When We All Fall Asleep, Where Do We Go?' released",
+    "category": "music",
+    "summary": "Debuted at number one on the US Billboard 200 and the UK Albums Chart. Eilish became the first artist born in the 2000s to top the US chart.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-bad-guy-mv",
+    "date": "2019-03-29",
+    "title": "'bad guy' music video released (directed by Dave Meyers)",
+    "category": "music",
+    "summary": "Released the same day as the album.",
+    "source": "https://www.youtube.com/watch?v=DyDfgMOUjCI",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-wwafawdwg-tour-start",
+    "date": "2019-04-13",
+    "title": "When We All Fall Asleep Tour begins at Coachella",
+    "category": "tour",
+    "summary": "Opened at Empire Polo Club, Indio. The tour ran until Nov 17 2019 in Mexico City.",
+    "source": "https://en.wikipedia.org/wiki/When_We_All_Fall_Asleep_Tour",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-bad-guy-no1",
+    "date": "2019-08",
+    "title": "'bad guy' reaches number one on the Billboard Hot 100",
+    "category": "award",
+    "summary": "Ended Lil Nas X's 19-week run at number one with 'Old Town Road'. Eilish was the first artist born in the 2000s to top the Hot 100.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-snl-debut-2019",
+    "date": "2019-09-28",
+    "title": "SNL debut as musical guest, hosted by Woody Harrelson",
+    "category": "press",
+    "summary": "Performed 'bad guy' and an acoustic 'i love you' with FINNEAS.",
+    "source": "https://pitchfork.com/news/watch-billie-eilish-perform-bad-guy-and-i-love-you-on-snl",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-lollapalooza-berlin-2019",
+    "date": "2019-09-07",
+    "title": "Lollapalooza Berlin 2019",
+    "category": "tour",
+    "summary": "Performed at Olympiapark, Berlin, during the When We All Fall Asleep Tour.",
+    "source": "https://en.wikipedia.org/wiki/When_We_All_Fall_Asleep_Tour",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-where-do-we-go-announced",
+    "date": "2019-09-27",
+    "title": "Announced the Where Do We Go? World Tour",
+    "category": "tour",
+    "summary": "Arena tour announced for 2020, starting in Miami on March 9 2020.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-corona-capital-2019",
+    "date": "2019-11-17",
+    "title": "Corona Capital 2019 in Mexico City, final show of the When We All Fall Asleep Tour",
+    "category": "tour",
+    "summary": "Her Mexico debut. The Everything I Wanted performance was a live debut.",
+    "source": "https://www.setlist.fm/setlist/billie-eilish/2019/autodromo-hermanos-rodriguez-mexico-city-mexico-4b9a9346.html",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-woman-of-the-year-2019",
+    "date": "2019-11",
+    "title": "Named Billboard's Woman of the Year",
+    "category": "award",
+    "summary": "Youngest recipient in the award's history, at age 17.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-grammy-nominations-2019",
+    "date": "2019-11-20",
+    "title": "Six Grammy nominations, including Record and Song of the Year",
+    "category": "award",
+    "summary": "Youngest artist nominated in all four General Field categories, at age 17.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-everything-i-wanted-single",
+    "date": "2019-11-13",
+    "title": "'everything i wanted' single released",
+    "category": "music",
+    "summary": "Next single after the album. Video directed by Eilish, released Jan 23 2020.",
+    "source": "https://www.youtube.com/watch?v=EgBJmlPo8Xw",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-no-time-to-die-announced",
+    "date": "2020-01-14",
+    "title": "Announced as performer of the James Bond theme 'No Time to Die'",
+    "category": "music",
+    "summary": "Youngest artist to write and perform a Bond theme. Co-written with FINNEAS.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-grammy-2020",
+    "date": "2020",
+    "title": "Five Grammy wins at the 62nd Annual Grammy Awards",
+    "category": "award",
+    "summary": "Record of the Year, Song of the Year, Album of the Year, Best New Artist and Best Pop Vocal Album, per the 2020 Vanity Fair video ('Five Grammys') and Wikipedia's account of the four General Field wins.",
+    "source": "https://www.youtube.com/watch?v=hS2x1zl4rn0",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-where-do-we-go-tour-start",
+    "date": "2020-03-09",
+    "title": "Where Do We Go? World Tour begins in Miami; cut short by COVID-19",
+    "category": "tour",
+    "summary": "Three shows (Miami, Orlando Mar 10, Raleigh Mar 12) before the tour was cancelled.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-no-time-to-die-mv",
+    "date": "2020-10-01",
+    "title": "'No Time to Die' official music video released (directed by Daniel Kleinman)",
+    "category": "music",
+    "summary": "Interweaves footage of Eilish with the upcoming film.",
+    "source": "https://www.youtube.com/watch?v=BboMpayJomw",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-my-future",
+    "date": "2020-07-30",
+    "title": "'My Future' single with animated video",
+    "category": "music",
+    "summary": "Her first original release after 'No Time to Die'.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-not-my-responsibility-2020",
+    "date": "2020-05",
+    "title": "'Not My Responsibility' short film uploaded to YouTube",
+    "category": "film",
+    "summary": "Short film about body shaming, first shown live in Miami in March 2020 and uploaded to YouTube in May 2020.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-therefore-i-am",
+    "date": "2020-11-12",
+    "title": "'Therefore I Am' single and music video released",
+    "category": "music",
+    "summary": "Directed by Eilish. Later a US top-ten single and a number-two Hot 100 hit.",
+    "source": "https://www.youtube.com/watch?v=RUQl6YcMalg",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-billboard-awards-2020",
+    "date": "2020-10-24",
+    "title": "Three Billboard Music Awards",
+    "category": "award",
+    "summary": "Top Female Artist, Top Billboard 200 Album and Top New Artist.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-world-little-blurry",
+    "date": "2021-02-26",
+    "title": "'Billie Eilish: The World's a Little Blurry' documentary released",
+    "category": "film",
+    "summary": "Directed by R. J. Cutler, released on Apple TV+ and in select theaters.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-grammy-2021",
+    "date": "2021",
+    "title": "Two Grammy wins at the 63rd Annual Grammy Awards",
+    "category": "award",
+    "summary": "Best Song Written for Visual Media (No Time to Die) and Record of the Year (Everything I Wanted).",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-album-happier-than-ever",
+    "date": "2021-07-30",
+    "title": "Second album 'Happier Than Ever' released",
+    "category": "music",
+    "summary": "Debuted at number one on the US Billboard 200 and produced several top-ten singles, including 'My Future', 'Therefore I Am' and 'Your Power'.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-happier-than-ever-mv",
+    "date": "2021-07-30",
+    "title": "'Happier Than Ever' official music video (directed by Eilish)",
+    "category": "music",
+    "summary": "Released the same day as the album.",
+    "source": "https://www.youtube.com/watch?v=5GJWxDKyk3A",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-british-vogue-2021-06",
+    "date": "2021-06",
+    "title": "Cover of British Vogue's June 2021 issue",
+    "category": "press",
+    "summary": "Photoshoot by Craig McDean focusing on corsets.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-met-gala-2021",
+    "date": "2021-09",
+    "title": "Met Gala debut as co-chair (In America: A Lexicon of Fashion)",
+    "category": "press",
+    "summary": "Youngest Met Gala co-chair and the first person born in the 21st century to hold that role. Wore an Oscar de la Renta gown, on the condition that the house stop using real fur.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-love-letter-la",
+    "date": "2021-09-03",
+    "title": "'Happier Than Ever: A Love Letter to Los Angeles' released on Disney+",
+    "category": "film",
+    "summary": "Concert film of the full album, shot at the Hollywood Bowl without an audience. Directed by Robert Rodriguez and Patrick Osborne.",
+    "source": "https://en.wikipedia.org/wiki/Happier_Than_Ever:_A_Love_Letter_to_Los_Angeles",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-oscar-2022",
+    "date": "2022",
+    "title": "Academy Award for Best Original Song for 'No Time to Die' (94th Academy Awards)",
+    "category": "award",
+    "summary": "First person born in the 21st century to win an Academy Award.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-happier-than-ever-tour-start",
+    "date": "2022-02-03",
+    "title": "Happier Than Ever, The World Tour begins in New Orleans",
+    "category": "tour",
+    "summary": "First full arena tour. Ran until April 2 2023 in Guadalajara, Mexico.",
+    "source": "https://en.wikipedia.org/wiki/Happier_Than_Ever,_The_World_Tour",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-instagram-100m",
+    "date": "2022-02",
+    "title": "Reaches 100 million Instagram followers",
+    "category": "press",
+    "summary": "Youngest person to reach 100 million followers on Instagram, at age 20.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-coachella-2022",
+    "date": "2022-04-16",
+    "title": "Headlines Coachella (2022)",
+    "category": "tour",
+    "summary": "Youngest person to headline Coachella, at age 20. The dates were April 16 and 23.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-glastonbury-2022",
+    "date": "2022-06-24",
+    "title": "Headlines Glastonbury (2022)",
+    "category": "tour",
+    "summary": "Youngest-ever solo headliner at Glastonbury. Performed 'Your Power' as a stand against the overturning of Roe v. Wade.",
+    "source": "https://en.wikipedia.org/wiki/Happier_Than_Ever,_The_World_Tour",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-tv-debut-2022",
+    "date": "2022-06",
+    "title": "Debuted 'TV' live in Manchester",
+    "category": "music",
+    "summary": "Debuted the unreleased ballad in the Manchester show of the Happier Than Ever tour, June 7 2022, about the overturning of Roe v. Wade.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-guitar-songs-2022-07-21",
+    "date": "2022-07-21",
+    "title": "Surprise EP 'Guitar Songs' (TV and The 30th)",
+    "category": "music",
+    "summary": "Two-track EP released without the usual marketing campaign.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-turning-red-2022",
+    "date": "2022",
+    "title": "Three songs for Pixar's Turning Red (as 4*Town)",
+    "category": "film",
+    "summary": "Co-wrote 'Nobody Like U', 'U Know What's Up' and '1 True Love' with FINNEAS, performed by the film's fictional boy band.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-hometown-encore-2022",
+    "date": "2022-12-13",
+    "title": "Happier Than Ever, The Hometown Encore (Kia Forum, three shows)",
+    "category": "tour",
+    "summary": "Three Inglewood shows (Dec 13 to 16 2022) at the end of the tour, with guests such as Labrinth, Dave Grohl, Phoebe Bridgers and Khalid.",
+    "source": "https://en.wikipedia.org/wiki/Happier_Than_Ever,_The_World_Tour",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-bbc-100-women-2022",
+    "date": "2022-12",
+    "title": "Named a BBC 100 Woman",
+    "category": "award",
+    "summary": "Honored in the BBC 100 Women list in December 2022.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-swarm-2023",
+    "date": "2023",
+    "title": "Acting debut in Amazon Prime Video's satirical thriller series 'Swarm' (as Eva)",
+    "category": "film",
+    "summary": "Played the leader of a NXIVM-inspired cult; received positive reviews. Exact premiere date not verified.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "partial"
+  },
+  {
+    "id": "tl-what-was-i-made-for-mv",
+    "date": "2023-07-13",
+    "title": "'What Was I Made For?' single and self-directed music video",
+    "category": "music",
+    "summary": "Barbie soundtrack single, filmed in a single take. Lyric video followed on July 17 2023.",
+    "source": "https://www.youtube.com/watch?v=cW8VLC9nnTo",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-barbie-film-2023",
+    "date": "2023",
+    "title": "'What Was I Made For?' featured in the Barbie film",
+    "category": "film",
+    "summary": "Written after Eilish and Finneas saw unfinished footage. Exact release date not verified in sources checked.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "partial"
+  },
+  {
+    "id": "tl-snl-2023-12-16",
+    "date": "2023-12-16",
+    "title": "SNL musical guest (Kate McKinnon episode)",
+    "category": "press",
+    "summary": "Performed 'What Was I Made For?' and 'Have Yourself a Merry Little Christmas'.",
+    "source": "https://www.npr.org/2024/05/20/1252448986/snl-musical-guests-ranked-season-49",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-oscar-2024",
+    "date": "2024",
+    "title": "Academy Award for Best Original Song for 'What Was I Made For?' (96th Academy Awards)",
+    "category": "award",
+    "summary": "Made Eilish the youngest two-time Academy Award winner. The song also became the tenth to win both an Oscar and a Grammy for Song of the Year.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-grammy-2024",
+    "date": "2024",
+    "title": "Two Grammy wins for 'What Was I Made For?' (Song of the Year and Best Song Written for Visual Media)",
+    "category": "award",
+    "summary": "Grammy.com lists 2024 Song of the Year for the song. Wikipedia lists the two wins.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-hmhas-announced-2024-04-08",
+    "date": "2024-04-08",
+    "title": "Announced third album 'Hit Me Hard and Soft'",
+    "category": "music",
+    "summary": "Album announced in April 2024 and released on May 17 2024.",
+    "source": "https://en.wikipedia.org/wiki/Hit_Me_Hard_and_Soft:_The_Tour",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-hmhas-tour-announced-2024-04-29",
+    "date": "2024-04-29",
+    "title": "Announces Hit Me Hard and Soft: The Tour",
+    "category": "tour",
+    "summary": "Tour announced for September 2024 onward, with 81 dates across North America, Oceania and Europe at first.",
+    "source": "https://en.wikipedia.org/wiki/Hit_Me_Hard_and_Soft:_The_Tour",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-album-hmhas",
+    "date": "2024-05-17",
+    "title": "Third album 'Hit Me Hard and Soft' released",
+    "category": "music",
+    "summary": "Featured 'Birds of a Feather', the Billboard Global 200 number one, which became the most-streamed solo song by a female artist on Spotify.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-100m-monthly-listeners-2024-06",
+    "date": "2024-06",
+    "title": "First time she passes 100 million monthly listeners on Spotify",
+    "category": "press",
+    "summary": "The youngest artist, and third overall after The Weeknd and Taylor Swift, to reach that mark.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-olympics-2024-08-11",
+    "date": "2024-08-11",
+    "title": "Performs at the 2024 Summer Olympics closing ceremony",
+    "category": "press",
+    "summary": "Performed 'Birds of a Feather' at Belmont Shore, Long Beach, for the handover to Los Angeles.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-birds-of-a-feather-mv",
+    "date": "2024-09-27",
+    "title": "'Birds of a Feather' official music video (directed by Aidan Zamiri)",
+    "category": "music",
+    "summary": "Released days before the tour opened.",
+    "source": "https://www.youtube.com/watch?v=V9PVRfjEBTI",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-hmhas-tour-start",
+    "date": "2024-09-29",
+    "title": "Hit Me Hard and Soft: The Tour begins in Quebec City",
+    "category": "tour",
+    "summary": "Seventh headline tour. Ran for 106 shows until Nov 23 2025.",
+    "source": "https://en.wikipedia.org/wiki/Hit_Me_Hard_and_Soft:_The_Tour",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-vf-career-timeline-2024",
+    "date": "2024-10-03",
+    "title": "Vanity Fair career timeline video",
+    "category": "press",
+    "summary": "Walks through her career from 'Ocean Eyes' to 'Barbie' and Hit Me Hard and Soft.",
+    "source": "https://www.vanityfair.com/video/watch/careert-timeline-billie-eilish-breaks-down-her-career-from-ocean-eyes-to-barbie",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-harris-endorsement-2024-09",
+    "date": "2024-09",
+    "title": "Endorses Kamala Harris in the 2024 US presidential election",
+    "category": "press",
+    "summary": "Endorsed with FINNEAS in September 2024. On Nov 3 2024 in Atlanta she urged the audience to support Kamala Harris.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-vf-same-interview-2024",
+    "date": "2024-12-18",
+    "title": "Eighth Vanity Fair 'Same Interview' released",
+    "category": "press",
+    "summary": "Filmed Oct 18 2024. Interviewer Joe Sabia.",
+    "source": "https://www.youtube.com/watch?v=PsHx7bMIFC4",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-sydney-record-2025-02-28",
+    "date": "2025-02-28",
+    "title": "Sets a single-event attendance record at Sydney's Qudos Bank Arena",
+    "category": "tour",
+    "summary": "21,001 attendees, which broke Justin Timberlake's 18-year-old record at the venue.",
+    "source": "https://en.wikipedia.org/wiki/Hit_Me_Hard_and_Soft:_The_Tour",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-o2-london-2025",
+    "date": "2025-07-10",
+    "title": "Six-night residency at The O2 Arena, London (Hit Me Hard and Soft Tour)",
+    "category": "tour",
+    "summary": "Show dates in July 2025 with attendance of 114,763 across London shows (Wikipedia). Shows included Magdalena Bay as support.",
+    "source": "https://en.wikipedia.org/wiki/Hit_Me_Hard_and_Soft:_The_Tour",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-manchester-coop-2025",
+    "date": "2025-07-19",
+    "title": "Manchester Co-op Live shows (filmed for 3D concert film)",
+    "category": "tour",
+    "summary": "Four Manchester shows from July 19 to 23 2025, used for the 3D concert film.",
+    "source": "https://en.wikipedia.org/wiki/Hit_Me_Hard_and_Soft:_The_Tour",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-tour-end-2025-11-23",
+    "date": "2025-11-23",
+    "title": "Hit Me Hard and Soft: The Tour ends at Chase Center, San Francisco",
+    "category": "tour",
+    "summary": "Final of 106 shows. Wikipedia reports $276.6M gross and 1,846,005 attendance.",
+    "source": "https://en.wikipedia.org/wiki/Hit_Me_Hard_and_Soft:_The_Tour",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-wsj-donation-2025-10",
+    "date": "2025-10",
+    "title": "Announces $11.5 million of tour earnings donated to climate and food-equity groups",
+    "category": "press",
+    "summary": "Announced at the Wall Street Journal Innovator Awards, where she also received the Music Innovator Award.",
+    "source": "https://en.wikipedia.org/wiki/Hit_Me_Hard_and_Soft:_The_Tour",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-grammy-2026-song-of-year",
+    "date": "2026-02-01",
+    "title": "Song of the Year Grammy for 'Wildflower' (68th Annual Grammy Awards)",
+    "category": "award",
+    "summary": "Her third Song of the Year win, a record for the category. Her tenth Grammy overall.",
+    "source": "https://www.nytimes.com/2026/02/01/arts/music/billie-eilish-song-of-the-year-grammy.html",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-bell-jar-talks-2026-03",
+    "date": "2026-03",
+    "title": "Reported in 'advanced talks' to play Esther Greenwood in Sarah Polley's The Bell Jar adaptation",
+    "category": "film",
+    "summary": "Report only, not a confirmed casting.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "partial"
+  },
+  {
+    "id": "tl-live-album-2026-05-01",
+    "date": "2026-05-01",
+    "title": "Live album 'Hit Me Hard and Soft: The Tour (Live)' released",
+    "category": "music",
+    "summary": "Recorded at the Manchester shows. A limited vinyl was announced April 16 2026.",
+    "source": "https://en.wikipedia.org/wiki/Hit_Me_Hard_and_Soft:_The_Tour",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-concert-film-2026-05-08",
+    "date": "2026-05-08",
+    "title": "3D concert film 'Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)' released by Paramount",
+    "category": "film",
+    "summary": "Co-directed and co-produced by Eilish and James Cameron. Nominated for Best Music Film at the 69th Grammys.",
+    "source": "https://en.wikipedia.org/wiki/Hit_Me_Hard_and_Soft:_The_Tour",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-vf-same-interview-2026-tenth",
+    "date": "2026-10-18",
+    "title": "Tenth Vanity Fair 'Same Interview' filmed",
+    "category": "press",
+    "summary": "Filmed on Oct 18 2026 and released on Dec 8 2026.",
+    "source": "https://www.vanityfair.com/story/billie-eilish-time-capsule-video-year-ten",
+    "confidence": "verified"
+  },
+  {
+    "id": "tl-glastonbury-2027-announced",
+    "date": "2026-11-18",
+    "title": "Announced as a 2027 Glastonbury headliner, alongside Harry Styles, Sam Fender and Cher",
+    "category": "tour",
+    "summary": "Her second Glastonbury headline. Festival dates June 23 to 27 2027.",
+    "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "confidence": "verified"
+  }
+]

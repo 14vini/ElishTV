@@ -118,7 +118,7 @@ export default async function FilmDetailPage({
               <UnfoldVertical className="size-5 text-on-surface-variant" aria-hidden="true" />
             </div>
 
-            <div className="grid grid-cols-1 items-stretch gap-gutter-lg sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid grid-cols-2 items-stretch gap-gutter-md sm:grid-cols-3 lg:grid-cols-4">
               {film.chapters.map((chapter) => (
                 <Link
                   key={chapter.number}
@@ -241,7 +241,7 @@ export default async function FilmDetailPage({
             className="atv-reveal atv-delay-4 flex flex-col gap-gutter-md"
           >
             <SectionHeader title="More from This Era" />
-            <div className="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-2 gap-gutter-md sm:grid-cols-3 lg:grid-cols-4">
               {related.map((item) => (
                 <MediaCard key={item.slug} film={item} />
               ))}

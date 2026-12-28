@@ -62,7 +62,7 @@ struct ErasView: View {
             }
         }
         .scrollEdgeEffectHidden(true, for: .bottom)
-        .background(EraAmbientBackground(eraId: viewModel.selectedEra?.id))
+        .background(Palette.background)
         .safeAreaInset(edge: .top, spacing: 0) {
             AppTopBar(
                 onSurprise: {
@@ -119,9 +119,6 @@ struct ErasView: View {
                 RemoteImage(url: era.iconURL)
                     .frame(width: width, height: bannerHeight)
 
-                EraDitherGradient(accent: accent, intensity: 0.55, cellSize: 3)
-                    .frame(width: width, height: bannerHeight)
-
                 LinearGradient(
                     colors: [
                         Palette.surface.opacity(1),
@@ -153,12 +150,16 @@ struct ErasView: View {
             }
             .frame(width: width, height: bannerHeight)
             .background(Palette.surfaceContainerLow)
+            .overlay(alignment: .top) {
+                Rectangle()
+                    .fill(accent)
+                    .frame(height: 2)
+            }
             .clipShape(RoundedRectangle(cornerRadius: CornerRadius.lg))
             .overlay(
                 RoundedRectangle(cornerRadius: CornerRadius.lg)
                     .stroke(Palette.outlineVariant.opacity(0.25), lineWidth: 1)
             )
-            .shadow(color: accent.opacity(0.35), radius: 18, y: 10)
         }
         .frame(height: bannerHeight)
     }
