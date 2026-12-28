@@ -11,11 +11,17 @@ import SwiftUI
 struct ErasView: View {
     @StateObject private var viewModel: ErasViewModel
     private let onSelectFilm: (String) -> Void
+    private let onOpenSettings: (() -> Void)?
     @ScaledMetric(relativeTo: .largeTitle) private var bannerHeight: CGFloat = 220
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
-    init(container: AppContainer, onSelectFilm: @escaping (String) -> Void) {
+    init(
+        container: AppContainer,
+        onSelectFilm: @escaping (String) -> Void,
+        onOpenSettings: (() -> Void)? = nil
+    ) {
         self.onSelectFilm = onSelectFilm
+        self.onOpenSettings = onOpenSettings
         _viewModel = StateObject(wrappedValue: ErasViewModel(container: container))
     }
 
@@ -54,11 +60,14 @@ struct ErasView: View {
         }
         .background(Palette.background)
         .safeAreaInset(edge: .top, spacing: 0) {
-            AppTopBar {
-                if let film = viewModel.randomFilm() {
-                    onSelectFilm(film.slug)
-                }
-            }
+            AppTopBar(
+                onSurprise: {
+                    if let film = viewModel.randomFilm() {
+                        onSelectFilm(film.slug)
+                    }
+                },
+                onOpenSettings: onOpenSettings
+            )
         }
         .task { await viewModel.load() }
         .refreshable { await viewModel.load() }

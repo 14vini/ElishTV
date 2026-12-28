@@ -35,9 +35,11 @@ enum AppTab: Hashable, CaseIterable {
 /// Sticky header compartilhado pelas abas do app, no estilo Stitch.
 struct AppTopBar: View {
     private let onSurprise: (() -> Void)?
+    private let onOpenSettings: (() -> Void)?
 
-    init(onSurprise: (() -> Void)? = nil) {
+    init(onSurprise: (() -> Void)? = nil, onOpenSettings: (() -> Void)? = nil) {
         self.onSurprise = onSurprise
+        self.onOpenSettings = onOpenSettings
     }
 
     var body: some View {
@@ -77,13 +79,26 @@ struct AppTopBar: View {
                 .accessibilityLabel("Surprise Me")
             }
 
-            Text(Brand.initials)
-                .font(Typography.labelMedium)
-                .foregroundStyle(Palette.onPrimary)
-                .frame(width: 32, height: 32)
-                .background(Palette.primary)
-                .clipShape(Circle())
-                .accessibilityLabel("Account profile")
+            if let onOpenSettings {
+                Button(action: onOpenSettings) {
+                    Text(Brand.initials)
+                        .font(Typography.labelMedium)
+                        .foregroundStyle(Palette.onPrimary)
+                        .frame(width: 32, height: 32)
+                        .background(Palette.primary)
+                        .clipShape(Circle())
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel("Server settings")
+            } else {
+                Text(Brand.initials)
+                    .font(Typography.labelMedium)
+                    .foregroundStyle(Palette.onPrimary)
+                    .frame(width: 32, height: 32)
+                    .background(Palette.primary)
+                    .clipShape(Circle())
+                    .accessibilityLabel("Account profile")
+            }
         }
         .padding(.horizontal, Spacing.md)
         .padding(.vertical, Spacing.sm)
@@ -98,7 +113,7 @@ struct AppTopBar: View {
 }
 
 #Preview("App Top Bar") {
-    AppTopBar(onSurprise: {})
+    AppTopBar(onSurprise: {}, onOpenSettings: {})
         .background(Palette.background)
         .preferredColorScheme(.dark)
 }

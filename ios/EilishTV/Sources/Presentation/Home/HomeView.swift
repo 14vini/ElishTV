@@ -12,6 +12,7 @@ struct HomeView: View {
     @StateObject private var viewModel: HomeViewModel
     private let onSelectFilm: (String) -> Void
     private let onOpenEras: (() -> Void)?
+    private let onOpenSettings: (() -> Void)?
     @ScaledMetric(relativeTo: .largeTitle) private var heroHeight: CGFloat = 380
     @ScaledMetric(relativeTo: .body) private var topCardWidth: CGFloat = 220
     @ScaledMetric(relativeTo: .body) private var continueCardWidth: CGFloat = 240
@@ -19,10 +20,12 @@ struct HomeView: View {
     init(
         container: AppContainer,
         onSelectFilm: @escaping (String) -> Void,
-        onOpenEras: (() -> Void)? = nil
+        onOpenEras: (() -> Void)? = nil,
+        onOpenSettings: (() -> Void)? = nil
     ) {
         self.onSelectFilm = onSelectFilm
         self.onOpenEras = onOpenEras
+        self.onOpenSettings = onOpenSettings
         _viewModel = StateObject(wrappedValue: HomeViewModel(container: container))
     }
 
@@ -49,11 +52,14 @@ struct HomeView: View {
         }
         .background(Palette.background)
         .safeAreaInset(edge: .top, spacing: 0) {
-            AppTopBar {
-                if let film = viewModel.randomFilm() {
-                    onSelectFilm(film.slug)
-                }
-            }
+            AppTopBar(
+                onSurprise: {
+                    if let film = viewModel.randomFilm() {
+                        onSelectFilm(film.slug)
+                    }
+                },
+                onOpenSettings: onOpenSettings
+            )
         }
         .task { await viewModel.load() }
         .refreshable { await viewModel.load() }

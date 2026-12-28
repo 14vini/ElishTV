@@ -11,9 +11,15 @@ import SwiftUI
 struct ToursView: View {
     @StateObject private var viewModel: ToursViewModel
     private let onSelectFilm: (String) -> Void
+    private let onOpenSettings: (() -> Void)?
 
-    init(container: AppContainer, onSelectFilm: @escaping (String) -> Void) {
+    init(
+        container: AppContainer,
+        onSelectFilm: @escaping (String) -> Void,
+        onOpenSettings: (() -> Void)? = nil
+    ) {
         self.onSelectFilm = onSelectFilm
+        self.onOpenSettings = onOpenSettings
         _viewModel = StateObject(wrappedValue: ToursViewModel(container: container))
     }
 
@@ -64,11 +70,14 @@ struct ToursView: View {
         }
         .background(Palette.background)
         .safeAreaInset(edge: .top, spacing: 0) {
-            AppTopBar {
-                if let film = viewModel.randomFilm() {
-                    onSelectFilm(film.slug)
-                }
-            }
+            AppTopBar(
+                onSurprise: {
+                    if let film = viewModel.randomFilm() {
+                        onSelectFilm(film.slug)
+                    }
+                },
+                onOpenSettings: onOpenSettings
+            )
         }
         .task { await viewModel.load() }
         .refreshable { await viewModel.load() }
