@@ -59,7 +59,7 @@ export default async function ErasPage({
 
           <nav
             aria-label="Filter by era"
-            className="liquid-glass inline-flex w-fit max-w-full flex-wrap items-center gap-gutter-xs self-start rounded-full border border-outline-variant/25 p-gutter-xs"
+            className="no-scrollbar liquid-glass flex w-fit max-w-full flex-nowrap items-center gap-gutter-xs self-start overflow-x-auto rounded-full border border-outline-variant/25 p-gutter-xs"
           >
             {eras.map((era) => {
               const isActive = era.id === selected.id;
@@ -69,7 +69,7 @@ export default async function ErasPage({
                   href={`/eras?era=${era.id}`}
                   aria-current={isActive ? 'page' : undefined}
                   className={cn(
-                    'rounded-full px-gutter-md py-gutter-sm font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
+                    'shrink-0 rounded-full px-gutter-md py-gutter-sm font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
                     isActive
                       ? 'bg-inverse-surface text-inverse-on-surface'
                       : 'text-on-surface-variant hover:text-on-surface',
