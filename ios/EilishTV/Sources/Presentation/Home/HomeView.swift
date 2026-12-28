@@ -20,6 +20,7 @@ struct HomeView: View {
     @State private var heroScrollPhase: ScrollPhase = .idle
     @State private var verticalOffset: CGFloat = 0
     @State private var scrollY: CGFloat = 0
+    @State private var didAutoPromptServerSettings = false
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     init(
@@ -41,6 +42,14 @@ struct HomeView: View {
                 LoadingContentView()
             case .failed(let message):
                 ErrorStateView(message: message, retry: viewModel.retry)
+                    .onAppear {
+                        #if !targetEnvironment(simulator)
+                        if !didAutoPromptServerSettings, message.hasPrefix("Não foi possível conectar") {
+                            didAutoPromptServerSettings = true
+                            onOpenSettings?()
+                        }
+                        #endif
+                    }
             case .loaded(let content):
                 LazyVStack(alignment: .leading, spacing: Spacing.section) {
                     heroCarousel(heroSlides(content))

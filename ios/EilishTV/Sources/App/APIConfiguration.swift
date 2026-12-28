@@ -9,6 +9,8 @@ import Foundation
 
 enum APIConfiguration {
     static let defaultBaseURL = "http://localhost:3000/api"
+    /// Fallback para device físico: IP LAN do Mac no momento do build (editável no app).
+    static let deviceFallbackBaseURL = "http://192.168.0.104:3000/api"
     private static let overrideKey = "API_BASE_URL_OVERRIDE"
 
     /// URL configurada no dispositivo tem precedência sobre o build setting `API_BASE_URL`.
@@ -19,8 +21,16 @@ enum APIConfiguration {
             return override
         }
         let raw = Bundle.main.object(forInfoDictionaryKey: "API_BASE_URL") as? String
-        let trimmed = raw?.trimmingCharacters(in: .whitespacesAndNewlines)
-        return (trimmed?.isEmpty == false ? trimmed : defaultBaseURL) ?? defaultBaseURL
+        let trimmed = raw?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+        #if targetEnvironment(simulator)
+        return trimmed.isEmpty ? defaultBaseURL : trimmed
+        #else
+        // No iPhone, "localhost" aponta para o próprio aparelho: usa o IP LAN do Mac.
+        let isLoopback = trimmed.isEmpty
+            || trimmed.contains("localhost")
+            || trimmed.contains("127.0.0.1")
+        return isLoopback ? deviceFallbackBaseURL : trimmed
+        #endif
     }
 
     static var baseURL: URL {
