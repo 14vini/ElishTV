@@ -2,7 +2,7 @@
 
 Workflow enxuto de alta qualidade. Sem cerimônia, sem sub-agent por hábito.
 
-PRODUTO: <nome, objetivo/MVP, stack, restrições, pasta de referências visuais>
+PRODUTO: Eilish TV+ — catálogo/streaming visual de Billie Eilish (MVP: Home, Eras, Tours, Search, Film Detail + API para reuso no app SwiftUI nativo futuro) | Next.js 16 App Router, React 19, TS 5 strict, Tailwind 4, next/font/google, lucide-react | restrições: tema escuro em toda tela, sem libs UI externas, rotas/contrato estáveis para SwiftUI | referências visuais: `screens/` (4 screens Stitch: Home, Eras, Search, Film Detail).
 
 ## Início (sempre)
 1. `git status --short` → preserve trabalho sujo.

@@ -1,0 +1,204 @@
+@import 'tailwindcss';
+
+/* Design system "Eilish TV+" — tokens do projeto Stitch (Material 3 / cobalt).
+   Tema escuro por padrão em toda tela; tema claro disponível via [data-theme="light"]. */
+:root,
+[data-theme='dark'] {
+  --background: #10131b;
+  --surface: #10131b;
+  --surface-container-lowest: #0b0e15;
+  --surface-container-low: #181c23;
+  --surface-container: #1c2027;
+  --surface-container-high: #262a32;
+  --surface-container-highest: #31353d;
+  --on-surface: #e0e2ed;
+  --on-surface-variant: #c0c6d6;
+  --outline: #8b91a0;
+  --outline-variant: #414754;
+  --primary: #aac7ff;
+  --on-primary: #003064;
+  --primary-container: #3e90ff;
+  --on-primary-container: #001e43;
+  --inverse-surface: #e0e2ed;
+  --inverse-on-surface: #2d3038;
+  --accent: #0a84ff;
+  --error: #ffb4ab;
+}
+
+[data-theme='light'] {
+  --background: #f9f9ff;
+  --surface: #f9f9ff;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f1f3fe;
+  --surface-container: #ebedf8;
+  --surface-container-high: #e5e8f2;
+  --surface-container-highest: #e0e2ed;
+  --on-surface: #181c23;
+  --on-surface-variant: #414754;
+  --outline: #717786;
+  --outline-variant: #c0c6d6;
+  --primary: #005ab3;
+  --on-primary: #ffffff;
+  --primary-container: #0073e0;
+  --on-primary-container: #fefcff;
+  --inverse-surface: #2d3038;
+  --inverse-on-surface: #eef0fb;
+  --accent: #0a84ff;
+  --error: #ba1a1a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-container-lowest: var(--surface-container-lowest);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-high: var(--surface-container-high);
+  --color-surface-container-highest: var(--surface-container-highest);
+  --color-on-surface: var(--on-surface);
+  --color-on-surface-variant: var(--on-surface-variant);
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary-container: var(--on-primary-container);
+  --color-inverse-surface: var(--inverse-surface);
+  --color-inverse-on-surface: var(--inverse-on-surface);
+  --color-accent: var(--accent);
+  --color-error: var(--error);
+
+  --font-display: var(--font-instrument-serif), Georgia, serif;
+  --font-headline: var(--font-instrument-sans), system-ui, sans-serif;
+  --font-title: var(--font-instrument-sans), system-ui, sans-serif;
+  --font-body: var(--font-instrument-sans), system-ui, sans-serif;
+  --font-label: var(--font-instrument-sans), system-ui, sans-serif;
+  --font-ui: var(--font-instrument-sans), system-ui, sans-serif;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 48px;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+}
+
+@layer base {
+  html {
+    background-color: var(--background);
+    color: var(--on-surface);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--on-surface);
+    font-family: var(--font-ui);
+  }
+
+  ::selection {
+    background-color: var(--primary-container);
+    color: var(--on-primary-container);
+  }
+}
+
+@layer utilities {
+  .text-display-lg {
+    font-size: 32px;
+    line-height: 36px;
+    letter-spacing: -0.25px;
+    font-weight: 400;
+  }
+  .text-display-md {
+    font-size: 28px;
+    line-height: 32px;
+    letter-spacing: -0.2px;
+    font-weight: 400;
+  }
+  .text-headline-md {
+    font-size: 22px;
+    line-height: 28px;
+    letter-spacing: -0.2px;
+    font-weight: 600;
+  }
+  .text-title-lg {
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: -0.1px;
+    font-weight: 600;
+  }
+  .text-title-md {
+    font-size: 15px;
+    line-height: 20px;
+    font-weight: 600;
+  }
+  .text-body-lg {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+  }
+  .text-body-md {
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+  }
+  .text-label-lg {
+    font-size: 14px;
+    line-height: 18px;
+    font-weight: 600;
+  }
+  .text-label-md {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.1px;
+    font-weight: 500;
+  }
+  .text-label-sm {
+    font-size: 12px;
+    line-height: 14px;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+  }
+  .duration-state-change {
+    transition-duration: 120ms;
+  }
+  .ease-state-change {
+    transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+  }
+  .duration-surface-enter {
+    transition-duration: 250ms;
+  }
+  .ease-surface-enter {
+    transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+  }
+}
+
+@media (min-width: 640px) {
+  .text-display-lg {
+    font-size: 56px;
+    line-height: 60px;
+    letter-spacing: -0.5px;
+  }
+  .text-display-md {
+    font-size: 40px;
+    line-height: 44px;
+    letter-spacing: -0.25px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
