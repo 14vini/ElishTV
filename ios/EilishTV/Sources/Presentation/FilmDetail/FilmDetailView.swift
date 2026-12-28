@@ -10,6 +10,9 @@ import SwiftUI
 struct FilmDetailView: View {
     @StateObject private var viewModel: FilmDetailViewModel
     private let onDismiss: () -> Void
+    @ScaledMetric(relativeTo: .largeTitle) private var heroHeight: CGFloat = 540
+    @State private var scrollY: CGFloat = 0
+    @State private var verticalOffset: CGFloat = 0
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     init(slug: String, container: AppContainer, onDismiss: @escaping () -> Void) {
@@ -18,21 +21,20 @@ struct FilmDetailView: View {
     }
 
     var body: some View {
-        VStack(spacing: 0) {
-            topBar
-
+        ScrollView(.vertical, showsIndicators: false) {
             switch viewModel.state {
             case .idle, .loading:
                 ProgressView()
                     .tint(Palette.primary)
-                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    .frame(maxWidth: .infinity, minHeight: 400)
             case .failed(let message):
                 ErrorStateView(message: message, retry: viewModel.retry)
-                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    .padding(.top, 120)
             case .loaded(let film):
-                ScrollView {
+                LazyVStack(alignment: .leading, spacing: Spacing.section) {
+                    immersiveHero(film)
+
                     VStack(alignment: .leading, spacing: Spacing.section) {
-                        heroSection(film)
                         if !film.chapters.isEmpty {
                             chaptersSection(film.chapters)
                         }
@@ -40,14 +42,23 @@ struct FilmDetailView: View {
                             castSection(film.cast)
                         }
                     }
-                    .frame(maxWidth: .infinity, alignment: .leading)
                     .padding(.horizontal, Spacing.md)
-                    .padding(.top, Spacing.md)
-                    .padding(.bottom, Spacing.xl)
                 }
+                .padding(.bottom, Spacing.xl)
             }
         }
-        .background(Palette.background.ignoresSafeArea())
+        .onScrollGeometryChange(for: CGFloat.self, of: {
+            $0.contentOffset.y + $0.contentInsets.top
+        }, action: { _, newValue in
+            scrollY = newValue
+            verticalOffset = reduceMotion ? 0 : max(-newValue, 0)
+        })
+        .onChange(of: reduceMotion) { _, enabled in
+            if enabled { verticalOffset = 0 }
+        }
+        .backgroundExtensionEffect()
+        .background(Palette.background)
+        .overlay(alignment: .top) { topBar }
         .task { await viewModel.load() }
         .overlay(alignment: .bottom) { toastOverlay }
         .animation(reduceMotion ? nil : .easeInOut(duration: 0.2), value: viewModel.toastMessage)
@@ -85,92 +96,116 @@ struct FilmDetailView: View {
                     .font(Typography.titleMedium)
                     .foregroundStyle(Palette.onSurface)
                     .frame(width: 36, height: 36)
-                    .background(Palette.surfaceContainerHigh, in: Circle())
+                    .background(Palette.surfaceContainerHigh.opacity(0.55), in: Circle())
             }
             .buttonStyle(.plain)
             .accessibilityLabel("Share film")
         }
-        .padding(.horizontal, Spacing.sm)
-        .padding(.vertical, 6)
-        .liquidGlassCapsule()
-        .padding(.horizontal, Spacing.md)
-        .padding(.top, Spacing.xs)
-        .background(Palette.background)
+        .liquidGlassToolbar()
     }
 
-    private func heroSection(_ film: Film) -> some View {
-        VStack(alignment: .leading, spacing: Spacing.md) {
-            GeometryReader { proxy in
-                let width = proxy.size.width
-                ZStack(alignment: .bottomLeading) {
-                    RemoteImage(url: film.iconURL, contentMode: .fill)
-                        .frame(width: width, height: 320)
+    private func immersiveHero(_ film: Film) -> some View {
+        let isContinuing = film.progress != nil
+        let contentOpacity = reduceMotion ? 1 : max(1 - scrollY / (heroHeight * 0.65), 0)
+
+        return GeometryReader { proxy in
+            let width = proxy.size.width
+            ZStack(alignment: .bottomLeading) {
+                RemoteImage(url: film.iconURL)
+                    .frame(width: width, height: proxy.size.height)
 
                 LinearGradient(
-                    colors: [
-                        Palette.background.opacity(0.05),
-                        Palette.background.opacity(0.5),
-                        Palette.background.opacity(0.98)
+                    stops: [
+                        .init(color: Palette.surface.opacity(0.55), location: 0),
+                        .init(color: Palette.surface.opacity(0.05), location: 0.28),
+                        .init(color: Palette.surface.opacity(0.65), location: 0.6),
+                        .init(color: Palette.surface.opacity(1), location: 1)
                     ],
                     startPoint: .top,
                     endPoint: .bottom
                 )
+                .allowsHitTesting(false)
 
                 VStack(alignment: .leading, spacing: Spacing.sm) {
+                    HStack(spacing: Spacing.xs) {
+                        BadgeView(isContinuing ? "CONTINUE WATCHING" : (film.badge ?? film.type.uppercased()))
+                        if isContinuing, let remaining = film.remaining {
+                            Text(remaining)
+                                .font(Typography.labelMedium)
+                                .monospacedDigit()
+                                .foregroundStyle(Palette.onSurfaceVariant)
+                        }
+                    }
+
                     Text(film.title)
                         .font(Typography.displayLarge)
                         .foregroundStyle(Palette.onSurface)
+                        .minimumScaleFactor(0.8)
                         .fixedSize(horizontal: false, vertical: true)
-                    Text("\(film.type) · \(String(film.year)) · \(film.duration)")
+
+                    Text(heroMetadata(film))
                         .font(Typography.labelMedium)
-                        .foregroundStyle(Palette.onSurfaceVariant)
                         .monospacedDigit()
-                }
-                .frame(width: width - Spacing.md * 2, alignment: .leading)
-                .padding(Spacing.md)
-                }
-                .frame(width: width, height: 320)
-                .clipShape(RoundedRectangle(cornerRadius: CornerRadius.lg))
-                .overlay(
-                    RoundedRectangle(cornerRadius: CornerRadius.lg)
-                        .stroke(Palette.outlineVariant.opacity(0.25), lineWidth: 1)
-                )
-            }
-            .frame(height: 320)
+                        .foregroundStyle(Palette.onSurfaceVariant)
 
-            if !film.formats.isEmpty {
-                ScrollView(.horizontal, showsIndicators: false) {
-                    HStack(spacing: Spacing.sm) {
-                        ForEach(film.formats, id: \.self) { format in
-                            BadgeView(format)
+                    Text(film.description)
+                        .font(Typography.bodyMedium)
+                        .foregroundStyle(Palette.onSurfaceVariant)
+                        .lineLimit(3)
+
+                    if !film.formats.isEmpty {
+                        HStack(spacing: Spacing.sm) {
+                            ForEach(film.formats, id: \.self) { format in
+                                BadgeView(format)
+                            }
                         }
+                        .padding(.top, Spacing.xs)
                     }
+
+                    if let progress = film.progress {
+                        GeometryReader { bar in
+                            ZStack(alignment: .leading) {
+                                Capsule()
+                                    .fill(Palette.onSurface.opacity(0.28))
+                                Capsule()
+                                    .fill(Palette.primary)
+                                    .frame(width: bar.size.width * min(max(progress, 0), 1))
+                            }
+                        }
+                        .frame(height: 4)
+                        .padding(.top, Spacing.xs)
+                        .accessibilityLabel("\(Int(progress * 100))% assistido")
+                    }
+
+                    actionButtons(isContinuing: isContinuing)
+                        .padding(.top, Spacing.sm)
                 }
+                .frame(width: width - Spacing.lg * 2, alignment: .leading)
+                .padding(Spacing.lg)
+                .opacity(contentOpacity)
+                .allowsHitTesting(contentOpacity > 0.5)
             }
-
-            Text(film.description)
-                .font(Typography.bodyMedium)
-                .foregroundStyle(Palette.onSurfaceVariant)
-
-            actionButtons
+            .frame(width: width, height: proxy.size.height)
         }
+        .frame(height: heroHeight + verticalOffset)
+        .offset(y: -verticalOffset)
     }
 
-    private var actionButtons: some View {
+    private func actionButtons(isContinuing: Bool) -> some View {
         HStack(spacing: Spacing.sm) {
             Button { viewModel.playFilm() } label: {
                 HStack(spacing: Spacing.xs) {
                     Image(systemName: "play.fill")
-                    Text("Play Film")
+                    Text(isContinuing ? "Resume" : "Play Film")
+                        .font(Typography.labelLarge)
                 }
-                .font(Typography.labelLarge)
                 .foregroundStyle(Palette.inverseOnSurface)
                 .frame(maxWidth: .infinity)
                 .padding(.vertical, 14)
                 .background(Palette.inverseSurface, in: Capsule())
             }
             .buttonStyle(.plain)
-            .accessibilityLabel("Play Film")
+            .accessibilityLabel(isContinuing ? "Resume" : "Play Film")
 
             Button { viewModel.playTrailer() } label: {
                 Text("Trailer")
@@ -178,7 +213,7 @@ struct FilmDetailView: View {
                     .foregroundStyle(Palette.onSurface)
                     .padding(.horizontal, Spacing.md)
                     .padding(.vertical, 14)
-                    .background(Palette.surfaceContainerHigh, in: Capsule())
+                    .background(Palette.surfaceContainerHigh.opacity(0.8), in: Capsule())
                     .overlay(
                         Capsule()
                             .stroke(Palette.outlineVariant.opacity(0.4), lineWidth: 1)
@@ -192,7 +227,7 @@ struct FilmDetailView: View {
                     .font(Typography.titleLarge)
                     .foregroundStyle(Palette.onSurface)
                     .frame(width: 44, height: 44)
-                    .background(Palette.surfaceContainerHigh, in: Circle())
+                    .background(Palette.surfaceContainerHigh.opacity(0.8), in: Circle())
                     .overlay(
                         Circle()
                             .stroke(Palette.outlineVariant.opacity(0.4), lineWidth: 1)
@@ -204,6 +239,11 @@ struct FilmDetailView: View {
                 viewModel.isInUpNext ? "Remove this film from Up Next" : "Add this film to Up Next"
             )
         }
+    }
+
+    private func heroMetadata(_ film: Film) -> String {
+        let parts: [String?] = [String(film.year), film.duration, film.formats.first]
+        return parts.compactMap { $0 }.joined(separator: " · ")
     }
 
     private func chaptersSection(_ chapters: [Chapter]) -> some View {
@@ -299,6 +339,15 @@ struct FilmDetailView: View {
 #Preview("Film Detail") {
     FilmDetailView(
         slug: PreviewSupport.heroSlug,
+        container: PreviewSupport.container,
+        onDismiss: {}
+    )
+    .preferredColorScheme(.dark)
+}
+
+#Preview("Film Detail · Continue Watching") {
+    FilmDetailView(
+        slug: "live-at-the-o2",
         container: PreviewSupport.container,
         onDismiss: {}
     )
