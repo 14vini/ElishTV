@@ -193,8 +193,12 @@ try {
     await click("document.querySelector('a[href^=\"/watch/\"]')");
     await waitFor("location.pathname === '/watch/birds-of-a-feather'");
     await waitFor("document.body.innerText.includes('Voltar aos detalhes')");
-    const immersive = await evaluate("!document.querySelector('header') && !document.querySelector('nav[aria-label=\"Mobile navigation\"]')");
-    expect(immersive, 'YouTube watch page should use the immersive full-screen layout');
+    await waitFor("Boolean(document.querySelector('button[aria-label^=\"Reproduzir \"]'))");
+    const layout = await evaluate(
+      "(() => { const header = Boolean(document.querySelector('header')); const btn = document.querySelector('button[aria-label^=\"Reproduzir \"]'); const rect = btn ? btn.getBoundingClientRect() : null; const huge = Boolean(document.querySelector('.h-dvh')); return { header, huge, width: rect ? Math.round(rect.width) : 0, height: rect ? Math.round(rect.height) : 0 }; })()",
+    );
+    expect(layout.header && !layout.huge, `YouTube watch page should use the compact normal layout: ${JSON.stringify(layout)}`);
+    expect(layout.width <= 1000 && layout.width >= 320, `Player width should be compact (<=1000px), got ${layout.width}`);
     await screenshot('desktop-watch-youtube');
     await click("document.querySelector('button[aria-label^=\"Reproduzir \"]')");
     await waitFor("Boolean(document.querySelector('iframe[src*=\"youtube\"], [role=\"alert\"]'))", 12000);
@@ -260,12 +264,26 @@ try {
 
   await scenario('desktop-clips-organization', async () => {
     await goto('/videos', "document.body.innerText.includes('Videoclipes')");
+    await waitFor("Boolean(document.querySelector('section[aria-label=\"Palco do clipe selecionado\"]'))");
     await waitFor("document.querySelectorAll('main a[href^=\"/watch/\"]').length >= 20");
     const modes = await evaluate(
       "['Todos','Por era','Por álbum'].every((label) => Array.from(document.querySelectorAll('main button')).some((b) => b.innerText.trim().startsWith(label)))",
     );
     expect(modes, 'Missing gallery mode buttons (Todos / Por era / Por álbum)');
     await screenshot('desktop-videos-clips');
+    // Hovering a card in the drawer should select it in the Apple TV-style stage.
+    const cardRect = await evaluate(
+      "(() => { const card = Array.from(document.querySelectorAll('main a[href^=\"/watch/\"]')).find((a) => (a.getAttribute('aria-label') || '').includes('CHIHIRO')); if (!card) return null; card.scrollIntoView({ block: 'center' }); const r = card.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2 }; })()",
+    );
+    expect(cardRect, 'CHIHIRO clip card not found in drawer');
+    await mouseMove(10, 10);
+    await sleep(250);
+    await mouseMove(cardRect.x, cardRect.y);
+    await waitFor(
+      "Array.from(document.querySelectorAll('section[aria-label=\"Palco do clipe selecionado\"] h2')).some((h) => h.innerText.includes('CHIHIRO'))",
+      5000,
+    );
+    await screenshot('desktop-videos-clips-stage');
     await click("Array.from(document.querySelectorAll('main button')).find(b => b.innerText.trim() === 'Por era')");
     await waitFor("document.body.innerText.includes('ERA IV')");
     await click("Array.from(document.querySelectorAll('main button')).find(b => b.innerText.trim() === 'Por álbum')");
@@ -281,6 +299,8 @@ try {
       "(() => { const imgs = Array.from(document.querySelectorAll('main img[src*=\"/images/covers/\"]')); return imgs.length >= 5 && imgs[0].complete && imgs[0].naturalWidth > 0; })()",
     );
     await screenshot('desktop-music-albums');
+    const hasClipAction = await evaluate("document.querySelectorAll('a[aria-label^=\"Assistir ao clipe\"]').length >= 1");
+    expect(hasClipAction, 'Album tracklist should expose a Clipe/Assistir action');
     await click("Array.from(document.querySelectorAll('[role=\"tab\"]')).find(b => b.innerText.includes('Todas as músicas'))");
     await waitFor("document.querySelectorAll('[role=\"tabpanel\"] li').length >= 50");
     const songsText = await evaluate("document.querySelector('[role=\"tabpanel\"]')?.innerText || ''");
@@ -289,7 +309,7 @@ try {
     expect(externalLinks >= 50, `Expected YouTube/Spotify/Apple links per song, got ${externalLinks}`);
     await screenshot('desktop-music-songs');
     await click("Array.from(document.querySelectorAll('[role=\"tab\"]')).find(b => b.innerText.includes('Singles'))");
-    await waitFor("document.body.innerText.includes('Sam Smith') || document.body.innerText.includes('Khalid') || document.querySelectorAll('[role=\"tabpanel\"] li').length >= 10");
+    await waitFor("document.querySelectorAll('[role=\"tabpanel\"] li').length >= 10");
   });
 
   await scenario('desktop-eras-color-covers', async () => {
@@ -312,7 +332,7 @@ try {
   });
 
   await scenario('desktop-tour-preview-hover', async () => {
-    await goto('/tours', "document.body.innerText.includes('The Tours')");
+    await goto('/tours', "document.body.innerText.includes('Arquivo de shows')");
     const rect = await evaluate(
       "(() => { const card = document.querySelector('main a[href=\"/tours/hit-me-hard-and-soft-tour\"]'); if (!card) return null; card.scrollIntoView({ block: 'center' }); const r = card.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2 }; })()",
     );
@@ -417,7 +437,7 @@ try {
     await setViewport(390, 844, true);
     await goto('/', "document.body.innerText.includes('Continuar assistindo')");
     const tabs = await evaluate("Array.from(document.querySelectorAll('nav[aria-label=\"Mobile navigation\"] a')).map(a => a.innerText.trim())");
-    expect(tabs.length === 6, `Expected 6 mobile tabs, got ${tabs.length}`);
+    expect(tabs.length === 5, `Expected 5 mobile tabs, got ${tabs.length}`);
     expect(tabs.join(',').includes('Início') && tabs.join(',').includes('Shows') && tabs.join(',').includes('Música'), 'Mobile tabs labels missing');
     const homeOverflow = await evaluate('document.documentElement.scrollWidth - window.innerWidth');
     expect(homeOverflow <= 1, `Home horizontal overflow ${homeOverflow}px`);

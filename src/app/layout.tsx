@@ -1,5 +1,12 @@
 import type { Metadata } from 'next';
-import { Instrument_Sans, Instrument_Serif } from 'next/font/google';
+import {
+  Anton,
+  Bebas_Neue,
+  Cormorant_Garamond,
+  Instrument_Sans,
+  Instrument_Serif,
+  Space_Grotesk,
+} from 'next/font/google';
 import { brandConfig } from '@/lib/brand-config';
 import './globals.css';
 
@@ -17,6 +24,36 @@ const sans = Instrument_Sans({
   display: 'swap',
 });
 
+/* Fontes características de cada era (contrato em src/lib/era-brand.ts). */
+const eraDsm = Space_Grotesk({
+  subsets: ['latin'],
+  weight: ['500', '700'],
+  variable: '--font-era-dsm',
+  display: 'swap',
+});
+
+const eraWwafa = Anton({
+  subsets: ['latin'],
+  weight: '400',
+  variable: '--font-era-wwafa',
+  display: 'swap',
+});
+
+const eraHte = Cormorant_Garamond({
+  subsets: ['latin'],
+  weight: '600',
+  style: 'italic',
+  variable: '--font-era-hte',
+  display: 'swap',
+});
+
+const eraHmhas = Bebas_Neue({
+  subsets: ['latin'],
+  weight: '400',
+  variable: '--font-era-hmhas',
+  display: 'swap',
+});
+
 export const metadata: Metadata = {
   title: brandConfig.storeName,
   description: brandConfig.description,
@@ -30,7 +67,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       lang={brandConfig.locale}
       data-theme="dark"
       suppressHydrationWarning
-      className={`${display.variable} ${sans.variable}`}
+      className={`${display.variable} ${sans.variable} ${eraDsm.variable} ${eraWwafa.variable} ${eraHte.variable} ${eraHmhas.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />

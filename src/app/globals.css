@@ -145,11 +145,11 @@
 
   --spacing-gutter-xs: 4px;
   --spacing-gutter-sm: 8px;
-  --spacing-gutter-md: 16px;
-  --spacing-gutter-lg: 24px;
-  --spacing-gutter-xl: 32px;
-  --spacing-section: 48px;
-  --spacing-page-margin: 48px;
+  --spacing-gutter-md: 14px;
+  --spacing-gutter-lg: 20px;
+  --spacing-gutter-xl: 28px;
+  --spacing-section: 42px;
+  --spacing-page-margin: 40px;
 
   --radius-sm: 6px;
   --radius-md: 12px;
@@ -479,52 +479,52 @@
 
 @layer utilities {
   .text-display-lg {
-    font-size: 32px;
-    line-height: 36px;
+    font-size: 30px;
+    line-height: 34px;
     letter-spacing: -0.25px;
     font-weight: 400;
   }
   .text-display-md {
-    font-size: 28px;
-    line-height: 32px;
+    font-size: 26px;
+    line-height: 30px;
     letter-spacing: -0.2px;
     font-weight: 400;
   }
   .text-headline-lg {
-    font-size: 28px;
-    line-height: 34px;
+    font-size: 24px;
+    line-height: 30px;
     letter-spacing: -0.3px;
     font-weight: 600;
   }
   .text-headline-md {
-    font-size: 22px;
-    line-height: 28px;
+    font-size: 20px;
+    line-height: 26px;
     letter-spacing: -0.2px;
     font-weight: 600;
   }
   .text-title-lg {
-    font-size: 18px;
-    line-height: 24px;
+    font-size: 16px;
+    line-height: 22px;
     letter-spacing: -0.1px;
     font-weight: 600;
   }
   .text-title-md {
-    font-size: 15px;
-    line-height: 20px;
+    font-size: 14px;
+    line-height: 19px;
     font-weight: 600;
   }
   .text-body-lg {
-    font-size: 16px;
-    line-height: 24px;
+    font-size: 15px;
+    line-height: 23px;
     font-weight: 400;
   }
   .text-body-md {
-    font-size: 14px;
-    line-height: 20px;
+    font-size: 13px;
+    line-height: 19px;
     font-weight: 400;
   }
   .text-label-lg {
-    font-size: 14px;
+    font-size: 13px;
     line-height: 18px;
     font-weight: 600;
   }
@@ -536,8 +536,8 @@
   }
   .text-label-sm {
     font-size: 12px;
-    line-height: 14px;
-    letter-spacing: 0.5px;
+    line-height: 15px;
+    letter-spacing: 0.4px;
     font-weight: 500;
   }
   .duration-state-change {
@@ -573,6 +573,82 @@
   .atv-delay-4 {
     animation-delay: 240ms;
   }
+}
+
+/* Títulos de era/álbum: tipografia e cor derivadas da identidade de cada era.
+   Contrato: getEraTitleClass() em src/lib/era-brand.ts retorna `era-title era-font-<id>`.
+   Ficam fora de @layer para vencerem as utilities de tipografia (font-weight/line-height)
+   quando combinados com .text-headline-* / .text-display-* em qualquer página.
+   A mistura com --on-surface mantém o texto legível nos dois temas: escuro 62%
+   (acentos claros sobre fundo escuro) e light 48% (acentos pastéis como o pêssego
+   de Happier Than Ever precisam de mais --on-surface para passar de 4.5:1). */
+.era-title {
+  --era-title-mix: 62%;
+  color: color-mix(
+    in srgb,
+    var(--era-accent, var(--accent)) var(--era-title-mix),
+    var(--on-surface)
+  );
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+
+[data-theme='light'] .era-title {
+  --era-title-mix: 48%;
+}
+
+.era-font-dont-smile-at-me {
+  font-family: var(--font-era-dsm), var(--font-ui);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  text-transform: lowercase;
+  line-height: 0.98;
+}
+
+.era-font-when-we-all-fall-asleep {
+  font-family: var(--font-era-wwafa), var(--font-headline);
+  font-weight: 400;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+  line-height: 0.95;
+}
+
+.era-font-happier-than-ever {
+  font-family: var(--font-era-hte), Georgia, serif;
+  font-style: italic;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1;
+}
+
+.era-font-hit-me-hard-and-soft {
+  font-family: var(--font-era-hmhas), var(--font-headline);
+  font-weight: 400;
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+  line-height: 0.92;
+}
+
+/* Tamanho do título no hero: cada fonte tem largura/altura diferentes.
+   Clamp responsivo para caber o maior título de cada era em 390px e 1440px. */
+.hero-era-title {
+  font-size: clamp(2rem, 5.2vw, 3.7rem);
+}
+
+.hero-era-title.era-font-dont-smile-at-me {
+  font-size: clamp(2.15rem, 5.8vw, 4.25rem);
+}
+
+.hero-era-title.era-font-when-we-all-fall-asleep {
+  font-size: clamp(1.85rem, 5.2vw, 3.7rem);
+}
+
+.hero-era-title.era-font-happier-than-ever {
+  font-size: clamp(1.75rem, 4.8vw, 3.4rem);
+}
+
+.hero-era-title.era-font-hit-me-hard-and-soft {
+  font-size: clamp(2rem, 5.6vw, 4.1rem);
 }
 
 @keyframes appleTvFadeUp {
@@ -669,13 +745,13 @@
 
 @media (min-width: 640px) {
   .text-display-lg {
-    font-size: 56px;
-    line-height: 60px;
-    letter-spacing: -0.5px;
+    font-size: 48px;
+    line-height: 52px;
+    letter-spacing: -0.45px;
   }
   .text-display-md {
-    font-size: 40px;
-    line-height: 44px;
+    font-size: 36px;
+    line-height: 40px;
     letter-spacing: -0.25px;
   }
 }

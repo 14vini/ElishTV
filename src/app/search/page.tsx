@@ -8,7 +8,7 @@ import { browseCategories, searchCatalog } from '@/lib/catalog';
 import { cn } from '@/lib/utils';
 
 const chipClass =
-  'rounded-full px-gutter-md py-gutter-sm font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
+  'shrink-0 rounded-full px-3.5 py-1.5 font-label text-label-md whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
 
 export default async function SearchPage({
   searchParams,
@@ -29,11 +29,11 @@ export default async function SearchPage({
 
   return (
     <AppShell active="search">
-      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-section px-gutter-md py-gutter-xl sm:px-page-margin">
-        <section className="flex max-w-2xl flex-col gap-gutter-lg">
-          <div className="flex flex-col gap-gutter-xs">
+      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-lg px-gutter-md py-gutter-lg sm:px-page-margin">
+        <section className="flex max-w-2xl flex-col gap-gutter-sm">
+          <div className="flex flex-col gap-1">
             <h1 className="font-display text-display-md text-on-surface">Buscar</h1>
-            <p className="font-body text-body-lg text-on-surface-variant">
+            <p className="max-w-prose font-body text-body-lg text-on-surface-variant">
               Encontre filmes, clipes, sessões ao vivo, entrevistas e documentários.
             </p>
           </div>
@@ -47,7 +47,7 @@ export default async function SearchPage({
               aria-current={!category ? 'page' : undefined}
               className={cn(
                 chipClass,
-                'shrink-0 border',
+                'border',
                 !category
                   ? 'border-transparent bg-inverse-surface text-inverse-on-surface'
                   : 'border-outline-variant/25 text-on-surface-variant hover:text-on-surface',
@@ -64,7 +64,7 @@ export default async function SearchPage({
                   aria-current={isActive ? 'page' : undefined}
                   className={cn(
                     chipClass,
-                    'shrink-0 border',
+                    'border',
                     isActive
                       ? 'border-transparent bg-inverse-surface text-inverse-on-surface'
                       : 'border-outline-variant/25 text-on-surface-variant hover:text-on-surface',
@@ -78,15 +78,15 @@ export default async function SearchPage({
         </section>
 
         {hasFilter ? (
-          <section className="flex flex-col gap-gutter-md">
+          <section className="flex flex-col gap-gutter-sm">
             <SectionHeader
               title={activeCategory ? activeCategory.title : 'Resultados'}
               aside={`${results.length} ${results.length === 1 ? 'título' : 'títulos'}`}
             />
             {results.length > 0 ? (
-              <div className="grid grid-cols-2 gap-gutter-md sm:grid-cols-3 lg:grid-cols-4">
+              <div className="grid grid-cols-2 gap-gutter-sm sm:grid-cols-3 sm:gap-gutter-md lg:grid-cols-4">
                 {results.map((film) => (
-                  <MediaCard key={film.slug} film={film} />
+                  <MediaCard key={film.slug} film={film} className="h-full" />
                 ))}
               </div>
             ) : (
@@ -98,27 +98,28 @@ export default async function SearchPage({
           </section>
         ) : null}
 
-        <section className="flex flex-col gap-gutter-md">
+        <section className="flex flex-col gap-gutter-sm">
           <SectionHeader title="Explorar categorias" />
-          <div className="grid grid-cols-2 gap-gutter-md sm:grid-cols-3 lg:grid-cols-4">
+          <div className="grid grid-cols-2 gap-gutter-sm sm:grid-cols-3 sm:gap-gutter-md lg:grid-cols-4">
             {browseCategories.map((item) => (
               <Link
                 key={item.slug}
                 href={`/search?category=${item.slug}`}
-                className="group flex flex-col gap-gutter-sm rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                className="group flex flex-col gap-2 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
               >
                 <div className="atv-card-frame relative aspect-video w-full overflow-hidden rounded-lg border border-outline-variant/25 bg-surface-container">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={item.image}
                     alt={item.imageAlt}
+                    loading="lazy"
                     className="h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]"
                   />
                   <div className="atv-sheen pointer-events-none absolute inset-0" />
                 </div>
-                <header className="flex flex-col gap-gutter-xs px-gutter-xs">
+                <header className="flex flex-col gap-0.5 px-gutter-xs">
                   <h3 className="font-title text-title-md text-on-surface">{item.title}</h3>
-                  <p className="font-label text-label-md text-on-surface-variant tabular-nums">
+                  <p className="font-label text-label-sm text-on-surface-variant tabular-nums">
                     {item.subtitle}
                   </p>
                 </header>

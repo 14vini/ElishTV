@@ -14,9 +14,8 @@ const nav = [
   { key: 'shows', label: 'Shows', href: '/shows' },
   { key: 'videos', label: 'Vídeos', href: '/videos' },
   { key: 'music', label: 'Música', href: '/music' },
-  { key: 'news', label: 'Notícias', href: '/news' },
   { key: 'eras', label: 'Eras', href: '/eras' },
-  { key: 'fans', label: 'Fãs', href: '/fans' },
+  { key: 'news', label: 'Notícias', href: '/news' },
 ];
 
 const focusRing =
@@ -102,7 +101,7 @@ export default function HeaderShell({
             ? 'liquid-glass atv-header-scrolled border-outline-variant/25 text-on-surface'
             : onMedia
               ? 'border-transparent text-on-media'
-              : 'border-transparent text-on-surface',
+              : 'liquid-glass border-outline-variant/20 text-on-surface',
         )}
       >
         <Link
@@ -143,7 +142,7 @@ export default function HeaderShell({
                 href={item.href}
                 aria-current={isActive ? 'page' : undefined}
                 className={cn(
-                  'relative z-10 whitespace-nowrap rounded-full px-4 py-1.5 font-label text-label-lg transition-colors duration-state-change ease-state-change',
+                  'relative z-10 whitespace-nowrap rounded-full px-3 py-1.5 font-label text-label-lg transition-colors duration-state-change ease-state-change xl:px-4',
                   focusRing,
                   isActive
                     ? cn('text-inverse-on-surface', pill ? null : 'bg-inverse-surface')

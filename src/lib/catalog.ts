@@ -4,7 +4,9 @@ export type FilmType =
   | 'Documentary'
   | 'Live Session'
   | 'Awards Performance'
-  | 'Interview';
+  | 'Interview'
+  | 'Trailer'
+  | 'Behind the Scenes';
 
 export interface Chapter {
   number: string;
@@ -886,13 +888,633 @@ export const films: Film[] = [
     cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
     categorySlugs: ['music-videos'],
   },
+  // ── Amazon Music · Songline (2024) ────────────────────────────────────────
+  {
+    slug: 'wildflower-amazon-songline',
+    title: "WILDFLOWER (Live Performance from Amazon Music's Songline)",
+    type: 'Live Session',
+    year: 2024,
+    duration: '4m 48s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-detroit.jpg',
+    imageAlt: "Billie Eilish performing WILDFLOWER for Amazon Music's Songline",
+    badge: 'AMAZON MUSIC · SONGLINE',
+    description:
+      "Performance intimista de 'WILDFLOWER' para a série Songline, do Amazon Music, com Billie Eilish e FINNEAS. Lançada no canal oficial de Billie Eilish em 29 de julho de 2024.",
+    formats: ['4K', 'HD'],
+    cast: [
+      { name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' },
+      { name: 'FINNEAS', role: 'Performer & Producer', image: '/images/real-finneas.jpg' },
+    ],
+    categorySlugs: ['live-sessions'],
+  },
+  {
+    slug: 'birds-of-a-feather-amazon-songline',
+    title: "BIRDS OF A FEATHER (Live Performance from Amazon Music's Songline)",
+    type: 'Live Session',
+    year: 2024,
+    duration: '4m 03s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-oslo.jpg',
+    imageAlt: "Billie Eilish performing BIRDS OF A FEATHER for Amazon Music's Songline",
+    badge: 'AMAZON MUSIC · SONGLINE',
+    description:
+      "Performance intimista de 'BIRDS OF A FEATHER' para a série Songline, do Amazon Music, com Billie Eilish e FINNEAS. Lançada no canal oficial de Billie Eilish em 4 de outubro de 2024.",
+    formats: ['4K', 'HD'],
+    cast: [
+      { name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' },
+      { name: 'FINNEAS', role: 'Performer & Producer', image: '/images/real-finneas.jpg' },
+    ],
+    categorySlugs: ['live-sessions'],
+  },
+  {
+    slug: 'lamour-de-ma-vie-amazon-songline',
+    title: "L'AMOUR DE MA VIE (Live Performance from Amazon Music's Songline)",
+    type: 'Live Session',
+    year: 2024,
+    duration: '3m 23s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-o2.jpg',
+    imageAlt: "Billie Eilish performing L'AMOUR DE MA VIE for Amazon Music's Songline",
+    badge: 'AMAZON MUSIC · SONGLINE',
+    description:
+      "Performance intimista de 'L'AMOUR DE MA VIE' para a série Songline, do Amazon Music, com Billie Eilish e FINNEAS. Lançada no canal oficial de Billie Eilish em 5 de agosto de 2024.",
+    formats: ['4K', 'HD'],
+    cast: [
+      { name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' },
+      { name: 'FINNEAS', role: 'Performer & Producer', image: '/images/real-finneas.jpg' },
+    ],
+    categorySlugs: ['live-sessions'],
+  },
+  {
+    slug: 'skinny-amazon-songline',
+    title: "SKINNY (Live Performance from Amazon Music's Songline)",
+    type: 'Live Session',
+    year: 2024,
+    duration: '3m 37s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-detroit.jpg',
+    imageAlt: "Billie Eilish performing SKINNY for Amazon Music's Songline",
+    badge: 'AMAZON MUSIC · SONGLINE',
+    description:
+      "Performance intimista de 'SKINNY' para a série Songline, do Amazon Music, com Billie Eilish e FINNEAS. Lançada no canal oficial de Billie Eilish em 3 de dezembro de 2024.",
+    formats: ['4K', 'HD'],
+    cast: [
+      { name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' },
+      { name: 'FINNEAS', role: 'Performer & Producer', image: '/images/real-finneas.jpg' },
+    ],
+    categorySlugs: ['live-sessions'],
+  },
+  {
+    slug: 'wildflower-colors',
+    title: 'WILDFLOWER (COLORS Performance)',
+    type: 'Live Session',
+    year: 2025,
+    duration: '4m 18s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-o2.jpg',
+    imageAlt: 'Billie Eilish performing WILDFLOWER in the COLORS series',
+    badge: 'COLORS',
+    description:
+      "Performance de 'WILDFLOWER' no formato minimalista da série COLORS, lançada no canal oficial de Billie Eilish em 18 de setembro de 2025.",
+    formats: ['4K', 'HD'],
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['live-sessions'],
+  },
+  // ── Apple Music (Artist of the Year 2024 / Apple Music Live 2022) ─────────
+  {
+    slug: 'the-greatest-apple-music-aoty-2024',
+    title: "THE GREATEST (Live from Apple Music's Artist of the Year 2024)",
+    type: 'Live Session',
+    year: 2024,
+    duration: '6m 15s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-o2.jpg',
+    imageAlt: "Billie Eilish performing THE GREATEST at Apple Music's Artist of the Year 2024",
+    badge: 'APPLE MUSIC',
+    description:
+      "Billie Eilish, eleita Artista do Ano de 2024 pela Apple Music, apresenta 'THE GREATEST' em performance ao vivo. Publicado em 19 de dezembro de 2024.",
+    formats: ['4K', 'DOLBY ATMOS'],
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['live-sessions', 'spatial-audio-visuals'],
+  },
+  {
+    slug: 'birds-of-a-feather-apple-music-aoty-2024',
+    title: "BIRDS OF A FEATHER (Live from Apple Music's Artist of the Year 2024)",
+    type: 'Live Session',
+    year: 2024,
+    duration: '4m 34s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-oslo.jpg',
+    imageAlt: "Billie Eilish performing BIRDS OF A FEATHER at Apple Music's Artist of the Year 2024",
+    badge: 'APPLE MUSIC',
+    description:
+      "Billie Eilish, eleita Artista do Ano de 2024 pela Apple Music, apresenta 'BIRDS OF A FEATHER' em performance ao vivo. Publicado em 17 de dezembro de 2024.",
+    formats: ['4K', 'DOLBY ATMOS'],
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['live-sessions', 'spatial-audio-visuals'],
+  },
+  {
+    slug: 'lamour-de-ma-vie-apple-music-aoty-2024',
+    title: "L'AMOUR DE MA VIE (Live Performance) | Apple Music 2024 Artist of the Year",
+    type: 'Live Session',
+    year: 2024,
+    duration: '3m 44s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-detroit.jpg',
+    imageAlt: "Billie Eilish and FINNEAS performing L'AMOUR DE MA VIE for Apple Music",
+    badge: 'APPLE MUSIC',
+    description:
+      "Billie Eilish e FINNEAS apresentam 'L'AMOUR DE MA VIE', de HIT ME HARD AND SOFT, na performance de Artista do Ano de 2024 da Apple Music. Publicado no canal da Apple Music em 17 de dezembro de 2024.",
+    formats: ['4K', 'DOLBY ATMOS'],
+    cast: [
+      { name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' },
+      { name: 'FINNEAS', role: 'Performer', image: '/images/real-finneas.jpg' },
+    ],
+    categorySlugs: ['live-sessions', 'spatial-audio-visuals'],
+  },
+  {
+    slug: 'therefore-i-am-apple-music-live-2022',
+    title: 'Therefore I Am (Apple Music Live 2022)',
+    type: 'Live Session',
+    year: 2022,
+    duration: '3m 05s',
+    eraId: 'happier-than-ever',
+    image: '/images/real-happier-o2-2022.jpg',
+    imageAlt: 'Billie Eilish performing Therefore I Am for Apple Music Live 2022',
+    badge: 'APPLE MUSIC',
+    description:
+      "Billie Eilish apresenta 'Therefore I Am' na série Apple Music Live. Publicado no canal da Apple Music em 30 de setembro de 2022.",
+    formats: ['4K', 'DOLBY ATMOS'],
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['live-sessions', 'spatial-audio-visuals'],
+  },
+  // ── Amazon Prime Video ────────────────────────────────────────────────────
+  {
+    slug: 'prime-day-show',
+    title: 'Prime Day Show x Billie Eilish',
+    type: 'Concert Film',
+    year: 2021,
+    duration: '27m',
+    eraId: 'happier-than-ever',
+    image: '/images/real-happier-o2-2022-b.jpg',
+    imageAlt: 'Prime Day Show x Billie Eilish, especial musical da Amazon Prime Video',
+    badge: 'AMAZON PRIME VIDEO',
+    description:
+      "Especial musical da Amazon Music para o Prime Day, em três partes com Billie Eilish, H.E.R. e Kid Cudi. No episódio de Billie Eilish, performances de faixas de Happier Than Ever ganham vida em um bairro parisiense cinematográfico, sob a direção de Billie Eilish e Sam Wrench. Estreou na Amazon Prime Video em 17 de junho de 2021.",
+    formats: ['HD'],
+    directors: 'Billie Eilish, Sam Wrench',
+    cast: [{ name: 'Billie Eilish', role: 'Performer & Co-Director', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['concert-films', 'live-sessions'],
+  },
+  {
+    slug: 'my-future-prime-day-show',
+    title: 'my future (Prime Day Show x Billie Eilish)',
+    type: 'Live Session',
+    year: 2021,
+    duration: '3m 16s',
+    eraId: 'happier-than-ever',
+    image: '/images/real-happier-o2-2022-c.jpg',
+    imageAlt: 'Billie Eilish performing my future on the Prime Day Show',
+    badge: 'PRIME DAY SHOW',
+    description:
+      "Performance de 'my future' no Prime Day Show x Billie Eilish, publicada no canal oficial de Billie Eilish em 17 de junho de 2021, mesmo dia da estreia na Amazon Prime Video.",
+    formats: ['HD'],
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['live-sessions'],
+  },
+  // ── Trailers oficiais ────────────────────────────────────────────────────
+  {
+    slug: 'the-worlds-a-little-blurry-official-trailer',
+    title: "Billie Eilish: The World's a Little Blurry — Official Trailer",
+    type: 'Trailer',
+    year: 2020,
+    duration: '1m 55s',
+    eraId: 'when-we-all-fall-asleep',
+    image: '/images/real-wwafas-coachella-2019.jpg',
+    imageAlt: "Official trailer for Billie Eilish: The World's a Little Blurry",
+    badge: 'TRAILER OFICIAL',
+    description:
+      "Trailer oficial do documentário Billie Eilish: The World's a Little Blurry, publicado no canal oficial de Billie Eilish em 15 de dezembro de 2020. O filme estreou nos cinemas e na Apple TV+ em 26 de fevereiro de 2021.",
+    formats: ['HD'],
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['trailers', 'documentaries'],
+  },
+  {
+    slug: 'live-at-the-o2-official-trailer',
+    title: 'Billie Eilish: Live at the O2 (Extended Cut) — Trailer',
+    type: 'Trailer',
+    year: 2022,
+    duration: '1m 02s',
+    eraId: 'happier-than-ever',
+    image: '/images/real-happier-o2-2022.jpg',
+    imageAlt: 'Official trailer for Billie Eilish: Live at the O2 (Extended Cut)',
+    badge: 'TRAILER OFICIAL',
+    description:
+      "Trailer oficial de Billie Eilish: Live at the O2 (Extended Cut), dirigido por Sam Wrench e filmado no The O2, em Londres. Publicado no canal oficial de Billie Eilish em 16 de dezembro de 2022, antes da exibição nos cinemas em 27 de janeiro de 2023.",
+    formats: ['HD'],
+    directors: 'Sam Wrench',
+    venue: 'The O2, London',
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['trailers', 'concert-films'],
+  },
+  {
+    slug: 'hit-me-hard-and-soft-tour-official-trailer',
+    title: 'HIT ME HARD AND SOFT: The Tour (Live in 3D) — Official Trailer',
+    type: 'Trailer',
+    year: 2025,
+    duration: '3m 02s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-o2.jpg',
+    imageAlt: 'Official trailer for HIT ME HARD AND SOFT: The Tour (Live in 3D)',
+    badge: 'TRAILER OFICIAL',
+    description:
+      "Trailer oficial do filme-concerto em 3D dirigido por James Cameron e Billie Eilish, publicado no canal oficial de Billie Eilish em 10 de dezembro de 2025, com estreia marcada nos cinemas para 8 de maio de 2026.",
+    formats: ['4K', 'DOLBY VISION', 'DOLBY ATMOS', '3D'],
+    directors: 'James Cameron, Billie Eilish',
+    venue: 'Co-op Live, Manchester',
+    cast: [
+      { name: 'Billie Eilish', role: 'Performer & Co-Director', image: '/images/real-billie.jpg' },
+      { name: 'James Cameron', role: 'Co-Director', image: '/images/real-james-cameron.jpg' },
+    ],
+    categorySlugs: ['trailers', 'concert-films'],
+  },
+  {
+    slug: 'prime-day-show-official-trailer',
+    title: 'Prime Day Show 2021 — Billie Eilish, H.E.R. e Kid Cudi (Trailer)',
+    type: 'Trailer',
+    year: 2021,
+    duration: '1m 25s',
+    eraId: 'happier-than-ever',
+    image: '/images/real-happier-o2-2022-b.jpg',
+    imageAlt: 'Trailer do Prime Day Show 2021 com Billie Eilish, H.E.R. e Kid Cudi',
+    badge: 'TRAILER OFICIAL',
+    description:
+      "Trailer oficial do Prime Day Show 2021, publicado pelo canal Prime Video Brasil em 14 de junho de 2021, apresentando os três especiais com Billie Eilish, H.E.R. e Kid Cudi.",
+    formats: ['HD'],
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['trailers'],
+  },
+  // ── Entrevistas e mídia ───────────────────────────────────────────────────
+  {
+    slug: 'chicken-shop-date',
+    title: 'Billie Eilish | Chicken Shop Date',
+    type: 'Interview',
+    year: 2024,
+    duration: '8m 00s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-detroit.jpg',
+    imageAlt: 'Billie Eilish on Chicken Shop Date with Amelia Dimoldenberg',
+    badge: 'CHICKEN SHOP DATE',
+    description:
+      'Billie Eilish é a convidada de Amelia Dimoldenberg em um episódio de Chicken Shop Date, publicado no canal oficial da série em 12 de julho de 2024.',
+    formats: ['HD'],
+    directors: 'Amelia Dimoldenberg',
+    cast: [
+      { name: 'Billie Eilish', role: 'Interviewee', image: '/images/real-billie.jpg' },
+      { name: 'Amelia Dimoldenberg', role: 'Host' },
+    ],
+    categorySlugs: ['interviews'],
+  },
+  {
+    slug: 'cbeebies-bedtime-story',
+    title: "Billie Eilish Reads 'This Moose Belongs to Me' | CBeebies Bedtime Stories",
+    type: 'Interview',
+    year: 2024,
+    duration: '4m 39s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-oslo.jpg',
+    imageAlt: 'Billie Eilish reading This Moose Belongs to Me on CBeebies Bedtime Stories',
+    badge: 'CBeebies',
+    description:
+      "Billie Eilish lê o livro infantil 'This Moose Belongs to Me', de Oliver Jeffers, no CBeebies Bedtime Stories, da BBC, publicado em 19 de julho de 2024.",
+    formats: ['HD'],
+    cast: [{ name: 'Billie Eilish', role: 'Leitora', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['interviews'],
+  },
+  {
+    slug: 'a-snippet-into-billies-mind',
+    title: "A Snippet into Billie's Mind (Artist Spotlight Stories)",
+    type: 'Documentary',
+    year: 2019,
+    duration: '6m 34s',
+    eraId: 'when-we-all-fall-asleep',
+    image: '/images/real-wwafas-2019.jpg',
+    imageAlt: "Billie Eilish in A Snippet into Billie's Mind",
+    badge: 'YOUTUBE MUSIC',
+    description:
+      "Mini-documentário produzido em colaboração com o YouTube Music que encerra a série 'A Snippet into Billie's Mind', explorando as inspirações por trás de WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?. Publicado no canal oficial de Billie Eilish em 28 de maio de 2019.",
+    formats: ['HD'],
+    cast: [
+      { name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' },
+      { name: 'FINNEAS', role: 'Producer', image: '/images/real-finneas.jpg' },
+    ],
+    categorySlugs: ['documentaries', 'behind-the-scenes'],
+  },
+  {
+    slug: 'a-snippet-into-billies-mind-xanny',
+    title: "A Snippet into Billie's Mind — xanny",
+    type: 'Behind the Scenes',
+    year: 2019,
+    duration: '4m 42s',
+    eraId: 'when-we-all-fall-asleep',
+    image: '/images/real-wwafas-coachella-2019.jpg',
+    imageAlt: "A Snippet into Billie's Mind — xanny",
+    badge: "A SNIPPET INTO BILLIE'S MIND",
+    description:
+      "Episódio da série 'A Snippet into Billie's Mind', do YouTube Music, sobre a inspiração e o processo criativo de 'xanny', de WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?. Publicado em 11 de abril de 2019.",
+    formats: ['HD'],
+    cast: [
+      { name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' },
+      { name: 'FINNEAS', role: 'Producer', image: '/images/real-finneas.jpg' },
+    ],
+    categorySlugs: ['behind-the-scenes', 'interviews'],
+  },
+  {
+    slug: 'a-snippet-into-billies-mind-bury-a-friend',
+    title: "A Snippet into Billie's Mind — bury a friend",
+    type: 'Behind the Scenes',
+    year: 2019,
+    duration: '3m 30s',
+    eraId: 'when-we-all-fall-asleep',
+    image: '/images/real-wwafas-2019.jpg',
+    imageAlt: "A Snippet into Billie's Mind — bury a friend",
+    badge: "A SNIPPET INTO BILLIE'S MIND",
+    description:
+      "Episódio da série 'A Snippet into Billie's Mind', do YouTube Music, sobre a inspiração e o processo criativo de 'bury a friend', de WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?. Publicado em 22 de fevereiro de 2019.",
+    formats: ['HD'],
+    cast: [
+      { name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' },
+      { name: 'FINNEAS', role: 'Producer', image: '/images/real-finneas.jpg' },
+    ],
+    categorySlugs: ['behind-the-scenes', 'interviews'],
+  },
+  {
+    slug: 'a-snippet-into-billies-mind-wish-you-were-gay',
+    title: "A Snippet into Billie's Mind — wish you were gay",
+    type: 'Behind the Scenes',
+    year: 2019,
+    duration: '3m 26s',
+    eraId: 'when-we-all-fall-asleep',
+    image: '/images/real-wwafas-coachella-2019.jpg',
+    imageAlt: "A Snippet into Billie's Mind — wish you were gay",
+    badge: "A SNIPPET INTO BILLIE'S MIND",
+    description:
+      "Episódio da série 'A Snippet into Billie's Mind', do YouTube Music, sobre a inspiração e o processo criativo de 'wish you were gay', de WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?. Publicado em 4 de março de 2019.",
+    formats: ['HD'],
+    cast: [
+      { name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' },
+      { name: 'FINNEAS', role: 'Producer', image: '/images/real-finneas.jpg' },
+    ],
+    categorySlugs: ['behind-the-scenes', 'interviews'],
+  },
+  {
+    slug: 'vogue-beauty-secrets',
+    title: "Billie Eilish's Post-Show Beauty Routine | Beauty Secrets | Vogue",
+    type: 'Interview',
+    year: 2022,
+    duration: '11m 38s',
+    eraId: 'happier-than-ever',
+    image: '/images/real-happier-o2-2022-c.jpg',
+    imageAlt: "Billie Eilish's Post-Show Beauty Routine for Vogue",
+    badge: 'VOGUE',
+    description:
+      'Em meio à Happier Than Ever, The World Tour, Billie Eilish mostra à Vogue sua rotina de beleza pós-show. Publicado em 14 de julho de 2022.',
+    formats: ['HD'],
+    cast: [{ name: 'Billie Eilish', role: 'Interviewee', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['interviews'],
+  },
+  {
+    slug: 'vogue-off-the-cuff',
+    title: 'Billie Eilish & Alex Wolff Ask Rapid-Fire Questions | Off the Cuff | Vogue',
+    type: 'Interview',
+    year: 2024,
+    duration: '13m 25s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-oslo.jpg',
+    imageAlt: 'Billie Eilish and Alex Wolff on Off the Cuff for Vogue',
+    badge: 'VOGUE',
+    description:
+      'Billie Eilish e Alex Wolff respondem a perguntas rápidas e revisitam fotos antigas no quadro Off the Cuff, da Vogue, publicado em 14 de junho de 2024.',
+    formats: ['HD'],
+    cast: [
+      { name: 'Billie Eilish', role: 'Interviewee', image: '/images/real-billie.jpg' },
+      { name: 'Alex Wolff', role: 'Interviewee' },
+    ],
+    categorySlugs: ['interviews'],
+  },
+  // ── Performances, premiações e TV ────────────────────────────────────────
+  {
+    slug: 'no-time-to-die-oscars-2022',
+    title: 'No Time To Die (Live From The Oscars 2022)',
+    type: 'Awards Performance',
+    year: 2022,
+    duration: '4m 16s',
+    eraId: 'when-we-all-fall-asleep',
+    image: '/images/real-wwafas-2019.jpg',
+    imageAlt: 'Billie Eilish and FINNEAS performing No Time To Die at the Oscars 2022',
+    badge: 'OSCARS 2022',
+    description:
+      "Billie Eilish e FINNEAS apresentam 'No Time To Die' na 94ª cerimônia do Oscar, onde a música venceu a categoria de Melhor Canção Original. Publicado no canal BillieEilishVEVO em 28 de março de 2022.",
+    formats: ['HD'],
+    cast: [
+      { name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' },
+      { name: 'FINNEAS', role: 'Piano', image: '/images/real-finneas.jpg' },
+    ],
+    categorySlugs: ['awards-performances', 'live-sessions'],
+  },
+  {
+    slug: 'happier-than-ever-grammys-2022',
+    title: 'Happier Than Ever (64th GRAMMY Awards Performance)',
+    type: 'Awards Performance',
+    year: 2022,
+    duration: '5m 12s',
+    eraId: 'happier-than-ever',
+    image: '/images/real-happier-o2-2022-b.jpg',
+    imageAlt: 'Billie Eilish performing Happier Than Ever at the 64th GRAMMY Awards',
+    badge: 'GRAMMYs 2022',
+    description:
+      "Billie Eilish performa 'Happier Than Ever' na 64ª cerimônia do GRAMMY Awards, em Las Vegas. Publicado no canal BillieEilishVEVO em 18 de abril de 2022.",
+    formats: ['HD'],
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['awards-performances', 'live-sessions'],
+  },
+  {
+    slug: 'birds-of-a-feather-grammys-2025',
+    title: 'BIRDS OF A FEATHER (Live From The GRAMMYs 2025)',
+    type: 'Awards Performance',
+    year: 2025,
+    duration: '3m 40s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-detroit.jpg',
+    imageAlt: 'Billie Eilish performing BIRDS OF A FEATHER at the 67th GRAMMY Awards',
+    badge: 'GRAMMYs 2025',
+    description:
+      "Billie Eilish performa 'BIRDS OF A FEATHER' na 67ª cerimônia do GRAMMY Awards. Publicado no canal BillieEilishVEVO em 17 de fevereiro de 2025.",
+    formats: ['HD'],
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['awards-performances', 'live-sessions'],
+  },
+  {
+    slug: 'wildflower-ihartradio-2025',
+    title: 'WILDFLOWER (Live From The iHeartRadio Music Awards, 2025)',
+    type: 'Awards Performance',
+    year: 2025,
+    duration: '4m 27s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-oslo.jpg',
+    imageAlt: 'Billie Eilish performing WILDFLOWER at the 2025 iHeartRadio Music Awards',
+    badge: 'iHEARTRADIO 2025',
+    description:
+      "Billie Eilish performa 'WILDFLOWER' no iHeartRadio Music Awards 2025. Publicado no canal BillieEilishVEVO em 19 de março de 2025.",
+    formats: ['HD'],
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['awards-performances', 'live-sessions'],
+  },
+  {
+    slug: 'no-time-to-die-brits-2020',
+    title: 'No Time To Die (Live From The BRIT Awards, London)',
+    type: 'Awards Performance',
+    year: 2020,
+    duration: '4m 15s',
+    eraId: 'when-we-all-fall-asleep',
+    image: '/images/real-wwafas-brits-2020.jpg',
+    imageAlt: 'Billie Eilish performing No Time To Die at the BRIT Awards 2020',
+    badge: 'BRIT AWARDS 2020',
+    description:
+      "Billie Eilish apresenta 'No Time To Die' no BRIT Awards 2020, em Londres. Publicado no canal BillieEilishVEVO em 18 de fevereiro de 2020.",
+    formats: ['HD'],
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['awards-performances', 'live-sessions'],
+  },
+  {
+    slug: 'nda-coachella-2022',
+    title: 'NDA (Live at Coachella 2022)',
+    type: 'Live Session',
+    year: 2022,
+    duration: '3m 09s',
+    eraId: 'happier-than-ever',
+    image: '/images/real-happier-o2-2022-c.jpg',
+    imageAlt: 'Billie Eilish performing NDA at Coachella 2022',
+    badge: 'COACHELLA 2022',
+    description:
+      "Billie Eilish performa 'NDA' em sua apresentação como headliner no Coachella 2022. Publicado no canal oficial de Billie Eilish em 29 de abril de 2022.",
+    formats: ['HD'],
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['live-sessions'],
+  },
+  {
+    slug: 'happier-than-ever-glastonbury-2022',
+    title: 'Happier Than Ever (Glastonbury 2022)',
+    type: 'Live Session',
+    year: 2022,
+    duration: '5m 02s',
+    eraId: 'happier-than-ever',
+    image: '/images/real-happier-o2-2022.jpg',
+    imageAlt: 'Billie Eilish performing Happier Than Ever at Glastonbury 2022',
+    badge: 'GLASTONBURY 2022',
+    description:
+      "Performance de 'Happier Than Ever' no show headline de Billie Eilish no Pyramid Stage do Glastonbury 2022, publicada pelo canal BBC Music.",
+    formats: ['HD'],
+    venue: 'Worthy Farm, Pilton',
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['live-sessions'],
+  },
+  {
+    slug: 'bury-a-friend-glastonbury-2019',
+    title: 'bury a friend (Glastonbury 2019)',
+    type: 'Live Session',
+    year: 2019,
+    duration: '3m 20s',
+    eraId: 'when-we-all-fall-asleep',
+    image: '/images/real-wwafas-coachella-2019.jpg',
+    imageAlt: 'Billie Eilish performing bury a friend at Glastonbury 2019',
+    badge: 'GLASTONBURY 2019',
+    description:
+      "Performance de 'bury a friend' no Glastonbury 2019, publicada pelo canal BBC Music em 30 de junho de 2019.",
+    formats: ['HD'],
+    venue: 'Worthy Farm, Pilton',
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['live-sessions'],
+  },
+  {
+    slug: 'getting-older-live-lounge',
+    title: 'Getting Older (BBC Radio 1 Live Lounge)',
+    type: 'Live Session',
+    year: 2021,
+    duration: '4m 53s',
+    eraId: 'happier-than-ever',
+    image: '/images/real-happier-o2-2022-b.jpg',
+    imageAlt: 'Billie Eilish performing Getting Older in the BBC Radio 1 Live Lounge',
+    badge: 'BBC RADIO 1',
+    description:
+      "Billie Eilish performa 'Getting Older' no Live Lounge da BBC Radio 1. Publicado no canal BBCRadio1VEVO em 5 de agosto de 2021.",
+    formats: ['HD'],
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['live-sessions'],
+  },
+  // ── Bastidores e séries do canal oficial ─────────────────────────────────
+  {
+    slug: 'road-to-opening-night',
+    title: 'Happier Than Ever, The World Tour (Road to Opening Night)',
+    type: 'Behind the Scenes',
+    year: 2022,
+    duration: '12m 32s',
+    eraId: 'happier-than-ever',
+    image: '/images/real-happier-o2-2022.jpg',
+    imageAlt: 'Happier Than Ever, The World Tour — Road to Opening Night',
+    badge: 'ROAD TO OPENING NIGHT',
+    description:
+      'Mini-documentário dos bastidores dos ensaios e da preparação para a abertura da Happier Than Ever, The World Tour, publicado no canal oficial de Billie Eilish em 3 de março de 2022.',
+    formats: ['HD'],
+    cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    categorySlugs: ['documentaries', 'behind-the-scenes'],
+  },
+  {
+    slug: 'wildflower-billie-by-finneas',
+    title: 'WILDFLOWER (BILLIE BY FINNEAS)',
+    type: 'Live Session',
+    year: 2024,
+    duration: '4m 21s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-detroit.jpg',
+    imageAlt: 'Billie Eilish and FINNEAS performing WILDFLOWER — Billie by Finneas',
+    badge: 'BILLIE BY FINNEAS',
+    description:
+      "Versão ao vivo de 'WILDFLOWER', de HIT ME HARD AND SOFT, na série BILLIE BY FINNEAS, com FINNEAS. Lançada em 22 de maio de 2024.",
+    formats: ['4K', 'HD'],
+    cast: [
+      { name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' },
+      { name: 'FINNEAS', role: 'Performer & Producer', image: '/images/real-finneas.jpg' },
+    ],
+    categorySlugs: ['live-sessions', 'behind-the-scenes'],
+  },
+  {
+    slug: 'birds-of-a-feather-billie-by-finneas',
+    title: 'BIRDS OF A FEATHER (BILLIE BY FINNEAS)',
+    type: 'Live Session',
+    year: 2024,
+    duration: '3m 30s',
+    eraId: 'hit-me-hard-and-soft',
+    image: '/images/real-hmhas-tour-oslo.jpg',
+    imageAlt: 'Billie Eilish and FINNEAS performing BIRDS OF A FEATHER — Billie by Finneas',
+    badge: 'BILLIE BY FINNEAS',
+    description:
+      "Versão ao vivo de 'BIRDS OF A FEATHER', de HIT ME HARD AND SOFT, na série BILLIE BY FINNEAS, com FINNEAS. Lançada em 22 de maio de 2024.",
+    formats: ['4K', 'HD'],
+    cast: [
+      { name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' },
+      { name: 'FINNEAS', role: 'Performer & Producer', image: '/images/real-finneas.jpg' },
+    ],
+    categorySlugs: ['live-sessions', 'behind-the-scenes'],
+  },
 ];
 
 export const browseCategories: BrowseCategory[] = [
   {
     slug: 'concert-films',
     title: 'Concert Films',
-    subtitle: '3 Full-Length Films',
+    subtitle: 'Concert Films & Especiais',
     image: '/images/real-hmhas-tour-o2.jpg',
     imageAlt: 'Concert Films',
   },
@@ -920,9 +1542,23 @@ export const browseCategories: BrowseCategory[] = [
   {
     slug: 'live-sessions',
     title: 'Live Sessions',
-    subtitle: 'Live at The O2',
+    subtitle: 'Songline, COLORS, Apple Music & mais',
     image: '/images/real-happier-o2-2022.jpg',
     imageAlt: 'Live Sessions',
+  },
+  {
+    slug: 'trailers',
+    title: 'Trailers & Especiais',
+    subtitle: 'Primeiros olhares oficiais',
+    image: '/images/real-hmhas-tour-o2.jpg',
+    imageAlt: 'Trailers & Especiais',
+  },
+  {
+    slug: 'behind-the-scenes',
+    title: 'Behind the Scenes',
+    subtitle: 'Bastidores, making of & séries',
+    image: '/images/real-wwafas-coachella-2019.jpg',
+    imageAlt: 'Behind the Scenes',
   },
   {
     slug: 'spatial-audio-visuals',
@@ -933,6 +1569,12 @@ export const browseCategories: BrowseCategory[] = [
   },
 ];
 
+export interface OtherPlatformLink {
+  platform: string;
+  label: string;
+  url: string;
+}
+
 export interface WatchTarget {
   kind: 'youtube' | 'external' | 'search';
   platform: string;
@@ -940,6 +1582,7 @@ export interface WatchTarget {
   url: string;
   youtubeId?: string;
   trailerYoutubeId?: string;
+  otherPlatforms?: OtherPlatformLink[];
   verified: boolean;
 }
 
@@ -948,6 +1591,8 @@ interface WatchSource {
   trailerYoutubeId?: string;
   externalUrl?: string;
   platform?: string;
+  externalLabel?: string;
+  otherPlatforms?: OtherPlatformLink[];
 }
 
 /** IDs e URLs só entram aqui quando confirmados em fonte oficial (canal oficial, site da plataforma ou página do artista). */
@@ -955,9 +1600,10 @@ const watchSources: Record<string, WatchSource> = {
   'hit-me-hard-and-soft-the-tour': {
     platform: 'Paramount+',
     externalUrl: 'https://www.paramountplus.com',
+    trailerYoutubeId: 'WY1zGdMyWZQ',
   },
   'birds-of-a-feather': { youtubeId: 'V9PVRfjEBTI' },
-  'live-at-the-o2': {},
+  'live-at-the-o2': { trailerYoutubeId: 'LPY4jB2F9Go' },
   chihiro: { youtubeId: 'BY_XwvKogC8' },
   'ocean-eyes': { youtubeId: 'viimfQi_pUw' },
   'bury-a-friend': { youtubeId: 'HUHC9tYz8ik' },
@@ -988,6 +1634,14 @@ const watchSources: Record<string, WatchSource> = {
     platform: 'Apple TV+',
     externalUrl:
       'https://tv.apple.com/us/movie/billie-eilish-the-worlds-a-little-blurry/umc.cmc.5waz3hfo9r1133t8arap8b6nq',
+    trailerYoutubeId: 'n7VHYBkCbF4',
+    otherPlatforms: [
+      {
+        platform: 'Amazon Prime Video',
+        label: 'Alugar/comprar no Prime Video',
+        url: 'https://www.primevideo.com/detail/Billie-Eilish-The-World%E2%80%99s-A-Little-Blurry/0NMAQ14ALHYI35Y9SHEC5R0355',
+      },
+    ],
   },
   'happier-than-ever-a-love-letter-to-los-angeles': {
     platform: 'Disney+',
@@ -1005,6 +1659,54 @@ const watchSources: Record<string, WatchSource> = {
   'vanity-fair-career-timeline': { youtubeId: 'GZLay3ULIn4' },
   'npr-tiny-desk-concert': { youtubeId: 'fOAIrUZbOwo' },
   'zane-lowe-hmhas-interview': { youtubeId: 'R-ZIRAmO60c' },
+  // Amazon Music · Songline (2024)
+  'wildflower-amazon-songline': { youtubeId: 'xAWDqdpOlu8' },
+  'birds-of-a-feather-amazon-songline': { youtubeId: 'YH6HJb_F-LE' },
+  'lamour-de-ma-vie-amazon-songline': { youtubeId: 'GLpdY-57Dro' },
+  'skinny-amazon-songline': { youtubeId: 'WnSrPwTi_7A' },
+  // COLORS & Apple Music
+  'wildflower-colors': { youtubeId: '210Uq0WmBDI' },
+  'the-greatest-apple-music-aoty-2024': { youtubeId: 'rATtPCVsDtk' },
+  'birds-of-a-feather-apple-music-aoty-2024': { youtubeId: '4te_d5JtvE8' },
+  'lamour-de-ma-vie-apple-music-aoty-2024': { youtubeId: 'UPeEeGHydWs' },
+  'therefore-i-am-apple-music-live-2022': { youtubeId: 'Vr-jfqR27VI' },
+  // Amazon Prime Video
+  'prime-day-show': {
+    platform: 'Amazon Prime Video',
+    externalUrl:
+      'https://press.aboutamazon.com/2021/6/amazon-announces-the-prime-day-show-featuring-groundbreaking-artists-billie-eilish-h-e-r-and-kid-cudi-in-a-three-part-musical-event-for-fans-around-the-world',
+    externalLabel: 'Ver anúncio oficial no Amazon',
+    trailerYoutubeId: 'kirGB5sGLlA',
+  },
+  'my-future-prime-day-show': { youtubeId: 'b-5Ugpc22mE' },
+  // Trailers oficiais
+  'the-worlds-a-little-blurry-official-trailer': { youtubeId: 'n7VHYBkCbF4' },
+  'live-at-the-o2-official-trailer': { youtubeId: 'LPY4jB2F9Go' },
+  'hit-me-hard-and-soft-tour-official-trailer': { youtubeId: 'WY1zGdMyWZQ' },
+  'prime-day-show-official-trailer': { youtubeId: 'kirGB5sGLlA' },
+  // Entrevistas e mídia
+  'chicken-shop-date': { youtubeId: 'Zt_snmlE8Dg' },
+  'cbeebies-bedtime-story': { youtubeId: '6HCPywSATtg' },
+  'a-snippet-into-billies-mind': { youtubeId: 'kOIVaJgv5zE' },
+  'a-snippet-into-billies-mind-xanny': { youtubeId: 'Ms5yMta2p9A' },
+  'a-snippet-into-billies-mind-bury-a-friend': { youtubeId: 'kvo_R9eKpVc' },
+  'a-snippet-into-billies-mind-wish-you-were-gay': { youtubeId: 'Zm_s6_QTJG0' },
+  'vogue-beauty-secrets': { youtubeId: 'yis52iAkYlQ' },
+  'vogue-off-the-cuff': { youtubeId: 'UB1ykIbMU0E' },
+  // Performances, premiações e TV
+  'no-time-to-die-oscars-2022': { youtubeId: '77UFV6FaDPo' },
+  'happier-than-ever-grammys-2022': { youtubeId: 'H_hgw-V-wBI' },
+  'birds-of-a-feather-grammys-2025': { youtubeId: 'ceOjTNrMHj4' },
+  'wildflower-ihartradio-2025': { youtubeId: 'hJeNfNtbUeY' },
+  'no-time-to-die-brits-2020': { youtubeId: '2I1ZU5g1QNo' },
+  'nda-coachella-2022': { youtubeId: '1TfDbTGTvcg' },
+  'happier-than-ever-glastonbury-2022': { youtubeId: 'MK6Pj6bZ5X0' },
+  'bury-a-friend-glastonbury-2019': { youtubeId: 'mWgUNsjy8-Q' },
+  'getting-older-live-lounge': { youtubeId: 'sQUNW7qI9zY' },
+  // Bastidores e séries do canal oficial
+  'road-to-opening-night': { youtubeId: '-1U6jv6SzWY' },
+  'wildflower-billie-by-finneas': { youtubeId: 'IWKyykQBRKo' },
+  'birds-of-a-feather-billie-by-finneas': { youtubeId: '1IUCyniCWzg' },
 };
 
 /** Onde o vídeo toca: YouTube embutido quando há ID oficial; senão a plataforma original ou busca no YouTube. */
@@ -1018,6 +1720,7 @@ export function getWatchTarget(film: Film): WatchTarget {
       url: `https://www.youtube.com/watch?v=${source.youtubeId}`,
       youtubeId: source.youtubeId,
       trailerYoutubeId: source.trailerYoutubeId,
+      otherPlatforms: source.otherPlatforms,
       verified: true,
     };
   }
@@ -1026,9 +1729,10 @@ export function getWatchTarget(film: Film): WatchTarget {
     return {
       kind: 'external',
       platform,
-      label: `Assistir no ${platform}`,
+      label: source.externalLabel ?? `Assistir no ${platform}`,
       url: source.externalUrl,
       trailerYoutubeId: source.trailerYoutubeId,
+      otherPlatforms: source.otherPlatforms,
       verified: true,
     };
   }
@@ -1039,8 +1743,29 @@ export function getWatchTarget(film: Film): WatchTarget {
     label: 'Procurar no YouTube',
     url: `https://www.youtube.com/results?search_query=${query}`,
     trailerYoutubeId: source.trailerYoutubeId,
+    otherPlatforms: source.otherPlatforms,
     verified: false,
   };
+}
+
+export interface FilmArtwork {
+  src: string;
+  fallbackSrc?: string;
+}
+
+/**
+ * Arte real relacionada ao vídeo: usa a thumbnail oficial do YouTube quando existe
+ * ID verificado (vídeo principal ou trailer); senão cai na foto do catálogo.
+ */
+export function getFilmArtwork(film: Film, target: WatchTarget = getWatchTarget(film)): FilmArtwork {
+  const videoId = target.youtubeId ?? target.trailerYoutubeId;
+  if (videoId) {
+    return {
+      src: `https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`,
+      fallbackSrc: `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`,
+    };
+  }
+  return { src: film.image };
 }
 
 export interface Tour {

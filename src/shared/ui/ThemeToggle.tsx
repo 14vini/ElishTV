@@ -1,14 +1,17 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useLayoutEffect, useState } from 'react';
 import { Moon, Sun } from 'lucide-react';
 
 const STORAGE_KEY = 'eilish-tv-theme';
 
+const useIsomorphicLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect;
+
 export default function ThemeToggle() {
   const [theme, setTheme] = useState<'dark' | 'light' | null>(null);
 
-  useEffect(() => {
+  // Read the theme before paint so the icon never flashes the wrong state on route changes.
+  useIsomorphicLayoutEffect(() => {
     setTheme(document.documentElement.dataset.theme === 'light' ? 'light' : 'dark');
   }, []);
 

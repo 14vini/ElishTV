@@ -3,6 +3,7 @@ import {
   films,
   getEra,
   getEraAccent,
+  getFilmArtwork,
   getWatchTarget,
   type Era,
   type Film,
@@ -120,14 +121,9 @@ export function getVideoReleaseDate(film: Film): string {
 
 /** Miniatura 16:9 do clipe: YouTube (maxres → hqdefault) quando há ID oficial; senão a arte do catálogo. */
 export function getMusicVideoThumbnail(film: Film): { src: string; fallbackSrc?: string } {
-  const target = getWatchTarget(film);
-  if (target.kind === 'youtube' && target.youtubeId) {
-    return {
-      src: `https://i.ytimg.com/vi/${target.youtubeId}/maxresdefault.jpg`,
-      fallbackSrc: `https://i.ytimg.com/vi/${target.youtubeId}/hqdefault.jpg`,
-    };
-  }
-  return { src: film.image };
+  // Usa a mesma arte real do catálogo (ID oficial do YouTube ou imagem local de fallback).
+  const { src, fallbackSrc } = getFilmArtwork(film);
+  return fallbackSrc ? { src, fallbackSrc } : { src };
 }
 
 export function getMusicVideoAlbum(film: Film): MusicVideoAlbum {
@@ -184,6 +180,7 @@ export function groupVideosByEra(): EraVideoGroup[] {
 
 export interface AlbumVideoGroup {
   album: MusicVideoAlbum;
+  accent: string;
   videos: Film[];
 }
 
@@ -199,6 +196,7 @@ export function groupVideosByAlbum(): AlbumVideoGroup[] {
 
   return ALBUM_ORDER.filter((id) => byAlbum.has(id)).map((id) => ({
     album: ALBUM_META[id],
+    accent: getEra(id) ? getEraAccent(id) : DEFAULT_ERA_ACCENT,
     videos: byAlbum.get(id) ?? [],
   }));
 }
@@ -217,6 +215,12 @@ export interface MusicVideoCard {
   albumKind: string;
   albumYear: string;
   accent: string;
+  /** ID oficial no YouTube, quando o clipe toca no player incorporado. */
+  youtubeId?: string;
+  description: string;
+  directors?: string;
+  /** Registro completo do catálogo (para metadados e links do palco). */
+  film: Film;
 }
 
 export interface MusicVideoEraGroup {
@@ -230,6 +234,9 @@ export interface MusicVideoEraGroup {
 
 export interface MusicVideoAlbumGroup {
   albumId: string;
+  /** Era associada ao álbum (vazio em "Singles e trilhas"). */
+  eraId?: string;
+  accent: string;
   title: string;
   kind: string;
   year: string;
@@ -245,6 +252,7 @@ export interface MusicVideoLibrary {
 export function toMusicVideoCard(film: Film): MusicVideoCard {
   const { src, fallbackSrc } = getMusicVideoThumbnail(film);
   const album = getMusicVideoAlbum(film);
+  const target = getWatchTarget(film);
   return {
     slug: film.slug,
     title: film.title,
@@ -259,6 +267,10 @@ export function toMusicVideoCard(film: Film): MusicVideoCard {
     albumKind: album.kind,
     albumYear: album.year,
     accent: getEraAccent(film.eraId),
+    youtubeId: target.kind === 'youtube' ? target.youtubeId : undefined,
+    description: film.description,
+    directors: film.directors,
+    film,
   };
 }
 
@@ -273,13 +285,18 @@ export function createMusicVideoLibrary(): MusicVideoLibrary {
     videos: videos.map(toMusicVideoCard),
   }));
 
-  const albumGroups: MusicVideoAlbumGroup[] = groupVideosByAlbum().map(({ album, videos }) => ({
-    albumId: album.id,
-    title: album.title,
-    kind: album.kind,
-    year: album.year,
-    videos: videos.map(toMusicVideoCard),
-  }));
+  const albumGroups: MusicVideoAlbumGroup[] = groupVideosByAlbum().map(({ album, accent, videos }) => {
+    const era = getEra(album.id);
+    return {
+      albumId: album.id,
+      eraId: era?.id,
+      accent,
+      title: album.title,
+      kind: album.kind,
+      year: album.year,
+      videos: videos.map(toMusicVideoCard),
+    };
+  });
 
   const total = eraGroups.reduce((sum, group) => sum + group.videos.length, 0);
   return { total, eraGroups, albumGroups };

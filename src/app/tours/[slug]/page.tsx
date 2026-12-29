@@ -9,6 +9,7 @@ import MediaCard from '@/shared/ui/MediaCard';
 import SectionHeader from '@/shared/ui/SectionHeader';
 import YouTubePreview from '@/shared/ui/YouTubePreview';
 import { getEra, getEraAccent, getFilmsByEra, getTour } from '@/lib/catalog';
+import { getEraTitleClass } from '@/lib/era-brand';
 import { getTourPreview } from '@/lib/tour-previews';
 
 const MONTHS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
@@ -56,7 +57,10 @@ export default async function TourPage({
 
   return (
     <AppShell active="tours" accent={accent}>
-      <section className="atv-reveal relative flex min-h-[520px] w-full flex-col justify-end overflow-hidden">
+      <section
+        className="atv-reveal relative flex min-h-[440px] w-full flex-col justify-end overflow-hidden"
+        style={{ '--era-accent': accent } as React.CSSProperties}
+      >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={tour.image} alt={tour.imageAlt} className="absolute inset-0 h-full w-full object-cover" />
         {(() => {
@@ -74,16 +78,19 @@ export default async function TourPage({
         <EraDitherGradient accent={accent} variant="overlay" className="z-[2] opacity-50" />
         <div className="absolute inset-0 z-[3] bg-gradient-to-t from-background via-background/70 to-background/20" />
 
-        <div className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-md px-gutter-md pt-gutter-xl pb-gutter-xl sm:px-page-margin">
+        <div className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-sm px-gutter-md pt-gutter-lg pb-gutter-lg sm:px-page-margin">
           <Link
             href="/tours"
-            className="inline-flex w-fit items-center gap-gutter-xs rounded-full border border-white/20 bg-media/40 px-gutter-md py-2 font-label text-label-md text-on-media transition-colors hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            className="inline-flex w-fit items-center gap-1 rounded-full border border-white/20 bg-media/40 px-gutter-md py-1.5 font-label text-label-md text-on-media transition-colors hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
           >
             <ChevronLeft className="size-4" aria-hidden="true" />
             Turnês
           </Link>
 
-          <h1 className="font-display text-display-lg text-balance text-on-surface drop-shadow-[0_4px_24px_rgba(0,0,0,0.4)]">
+          <h1
+            className={`text-balance text-display-md ${getEraTitleClass(tour.eraId)} drop-shadow-[0_4px_24px_rgba(0,0,0,0.45)]`}
+            style={{ '--era-accent': accent } as React.CSSProperties}
+          >
             {tour.title}
           </h1>
           <p className="font-label text-label-md text-on-surface-variant tabular-nums">
@@ -96,24 +103,24 @@ export default async function TourPage({
         </div>
       </section>
 
-      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-section px-gutter-md pb-section sm:px-page-margin">
-        <section aria-label="Sobre a turnê" className="flex flex-col gap-gutter-md">
-          <dl className="grid grid-cols-2 gap-gutter-md rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md sm:grid-cols-4">
+      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-lg px-gutter-md pt-gutter-lg pb-gutter-lg sm:px-page-margin">
+        <section aria-label="Sobre a turnê" className="flex flex-col gap-gutter-sm">
+          <dl className="grid grid-cols-2 gap-gutter-sm rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md sm:grid-cols-4">
             {facts.map((fact) => (
-              <div key={fact.label} className="flex flex-col gap-gutter-xs">
+              <div key={fact.label} className="flex min-w-0 flex-col gap-0.5">
                 <dt className="font-label text-label-sm text-on-surface-variant">{fact.label}</dt>
-                <dd className="font-title text-title-md text-on-surface tabular-nums">{fact.value}</dd>
+                <dd className="truncate font-title text-title-md text-on-surface tabular-nums">{fact.value}</dd>
               </div>
             ))}
           </dl>
           {tour.highlights && tour.highlights.length > 0 ? (
-            <div className="flex flex-col gap-gutter-sm">
+            <div className="flex flex-col gap-gutter-xs">
               <h2 className="font-title text-title-md text-on-surface">Shows e marcos</h2>
-              <ul className="grid gap-gutter-sm sm:grid-cols-2">
+              <ul className="grid gap-gutter-xs sm:grid-cols-2">
                 {tour.highlights.map((highlight) => (
                   <li
                     key={highlight}
-                    className="flex items-center gap-gutter-sm rounded-md border border-outline-variant/25 bg-surface-container px-gutter-md py-gutter-sm font-body text-body-md text-on-surface"
+                    className="flex items-center gap-gutter-sm rounded-md border border-outline-variant/25 bg-surface-container px-gutter-md py-2 font-body text-body-md text-on-surface"
                   >
                     <span
                       className="size-2 shrink-0 rounded-full"
@@ -128,10 +135,10 @@ export default async function TourPage({
           ) : null}
         </section>
 
-        <section aria-label="Filmes e vídeos desta era" className="flex flex-col gap-gutter-md">
+        <section aria-label="Filmes e vídeos desta era" className="flex flex-col gap-gutter-sm">
           <SectionHeader title="Filmes e vídeos desta era" aside={`${eraFilms.length} títulos`} />
           {eraFilms.length > 0 ? (
-            <div className="grid grid-cols-2 gap-gutter-md sm:grid-cols-3 lg:grid-cols-4">
+            <div className="grid grid-cols-2 gap-gutter-sm sm:grid-cols-3 sm:gap-gutter-md lg:grid-cols-4">
               {eraFilms.map((film) => (
                 <MediaCard key={film.slug} film={film} />
               ))}
@@ -143,7 +150,7 @@ export default async function TourPage({
 
         <Link
           href={`/eras?era=${tour.eraId}`}
-          className="inline-flex w-fit items-center gap-1 font-label text-label-lg text-on-surface transition-opacity hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+          className="inline-flex min-h-10 w-fit items-center gap-1 rounded-full border border-outline-variant/25 bg-surface-container px-gutter-md font-label text-label-md text-on-surface transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
         >
           Ver a era {era?.title ?? ''}
           <ChevronRight className="size-4 text-on-surface-variant" aria-hidden="true" />

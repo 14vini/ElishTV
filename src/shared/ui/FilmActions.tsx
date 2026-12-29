@@ -31,13 +31,13 @@ export default function FilmActions({
 
   return (
     <>
-      <div className="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
-        <Button href={`/watch/${slug}`} className="px-gutter-xl">
-          <Play className="size-5" fill="currentColor" aria-hidden="true" />
+      <div className="flex flex-wrap items-center gap-gutter-sm pt-1">
+        <Button href={`/watch/${slug}`} className="px-gutter-lg py-2.5">
+          <Play className="size-4" fill="currentColor" aria-hidden="true" />
           Assistir
         </Button>
         {trailerYoutubeId ? (
-          <Button variant="glassDark" href={`/watch/${slug}#trailer`}>
+          <Button variant="glassDark" href={`/watch/${slug}#trailer`} className="px-gutter-lg py-2.5">
             Assistir trailer
           </Button>
         ) : null}
@@ -49,10 +49,10 @@ export default function FilmActions({
             setAdded((value) => !value);
             notify(added ? 'Removido da Minha lista' : 'Adicionado à Minha lista');
           }}
-          className="liquid-glass-dark inline-flex size-11 items-center justify-center rounded-full border border-white/20 text-on-media transition-colors duration-state-change ease-state-change hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+          className="liquid-glass-dark inline-flex size-10 items-center justify-center rounded-full border border-white/20 text-on-media transition-colors duration-state-change ease-state-change hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
         >
           <Plus
-            className={`size-5 transition-transform duration-state-change ${added ? 'rotate-45' : ''}`}
+            className={`size-4 transition-transform duration-state-change ${added ? 'rotate-45' : ''}`}
             aria-hidden="true"
           />
         </button>

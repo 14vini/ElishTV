@@ -322,7 +322,7 @@ export default function ContentRow({
             )}
           >
             {Children.map(children, (child) => (
-              <div className="w-[72vw] shrink-0 snap-start sm:w-[320px] lg:w-[360px]">{child}</div>
+              <div className="w-[72vw] shrink-0 snap-start sm:w-[300px] lg:w-[330px]">{child}</div>
             ))}
           </div>
         </div>

@@ -13,11 +13,11 @@ export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   title: 'Notícias — Eilish TV+',
-  description: 'Feed de notícias de Billie Eilish em tempo real (Google News RSS) com filtro de idioma.',
+  description: 'Feed de notícias de Billie Eilish com filtro de idioma.',
 };
 
 const chipClass =
-  'rounded-full px-gutter-md py-gutter-sm font-label text-label-lg whitespace-nowrap transition-[color,background-color,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] active:scale-[0.95] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
+  'rounded-full px-3.5 py-1.5 font-label text-label-md whitespace-nowrap transition-[color,background-color,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] active:scale-[0.95] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
 
 function normalizeLang(value: string | undefined): NewsLanguage {
   return value === 'en' || value === 'es' ? value : 'pt';
@@ -35,23 +35,17 @@ export default async function NewsPage({
 
   return (
     <AppShell active="news">
-      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-section px-gutter-md py-gutter-xl sm:px-page-margin">
+      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-lg px-gutter-md py-gutter-lg sm:px-page-margin">
         <section className="flex flex-col gap-gutter-sm">
           <h1 className="font-display text-display-md text-on-surface">Notícias</h1>
           <p className="max-w-prose font-body text-body-lg text-on-surface-variant">
-            Feed de notícias de Billie Eilish em tempo real, com filtro de idioma. Fonte:{' '}
-            {data.source === 'newsapi'
-              ? 'NewsAPI'
-              : data.source === 'google-news'
-                ? 'Google News RSS'
-                : 'arquivo local'}
-            .
+            Últimas notícias de Billie Eilish, com filtro de idioma.
           </p>
 
           <div className="flex flex-wrap items-center gap-gutter-sm">
             <nav
               aria-label="Filtrar notícias por idioma"
-              className="flex w-fit max-w-full flex-nowrap items-center gap-1 overflow-x-auto rounded-full border border-outline-variant/25 p-1"
+              className="no-scrollbar flex w-fit max-w-full flex-nowrap items-center gap-1 overflow-x-auto rounded-full border border-outline-variant/25 p-1"
             >
               {newsLanguages.map((item) => {
                 const active = item.code === language;
@@ -81,25 +75,25 @@ export default async function NewsPage({
           </div>
 
           {data.message ? (
-            <p className="rounded-lg border border-outline-variant/25 bg-surface-container px-gutter-md py-gutter-sm font-label text-label-md text-on-surface">
+            <p className="rounded-lg border border-outline-variant/25 bg-surface-container px-gutter-md py-2 font-label text-label-md text-on-surface">
               {data.message}
             </p>
           ) : null}
         </section>
 
-        <section aria-label="Notícias" className="flex flex-col gap-gutter-md">
+        <section aria-label="Notícias" className="flex flex-col gap-gutter-sm">
           <Reveal>
             <SectionHeader title="Últimas notícias" aside={`${data.articles.length} matérias`} />
           </Reveal>
           {data.articles.length > 0 ? (
-            <div key={language} className="atv-soft-enter grid gap-gutter-md sm:grid-cols-2 lg:grid-cols-3">
+            <div key={language} className="atv-soft-enter grid gap-gutter-sm sm:grid-cols-2 lg:grid-cols-3">
               {data.articles.map((item, index) => (
-                <Reveal key={item.id} delay={(index % 3) * 60}>
+                <Reveal key={item.id} delay={(index % 3) * 60} className="h-full">
                   <a
                     href={item.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="atv-lift group flex h-full flex-col gap-gutter-sm rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                    className="atv-lift group flex h-full flex-col gap-2 rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                   >
                     <div className="flex items-center justify-between gap-gutter-sm">
                       <span className="font-label text-label-sm text-on-surface-variant tabular-nums">
@@ -111,33 +105,33 @@ export default async function NewsPage({
                       />
                     </div>
                     <h2 className="font-title text-title-md text-balance text-on-surface">{item.title}</h2>
-                    <p className="mt-auto font-label text-label-md text-on-surface-variant">{item.outlet}</p>
+                    <p className="mt-auto font-label text-label-sm text-on-surface-variant">{item.outlet}</p>
                   </a>
                 </Reveal>
               ))}
             </div>
           ) : (
-            <p className="rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-lg font-body text-body-md text-on-surface-variant">
+            <p className="rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md font-body text-body-md text-on-surface-variant">
               Nenhuma notícia encontrada neste idioma agora.
             </p>
           )}
         </section>
 
-        <section id="redes" aria-label="Redes e postagens oficiais" className="flex flex-col gap-gutter-md scroll-mt-24">
+        <section id="redes" aria-label="Redes e postagens oficiais" className="flex scroll-mt-24 flex-col gap-gutter-sm">
           <Reveal>
             <SectionHeader title="Redes e postagens oficiais" aside={`${socialAccounts.length} perfis`} />
           </Reveal>
           <p className="max-w-prose font-body text-body-md text-on-surface-variant">{socialNote}</p>
-          <div className="grid gap-gutter-md sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-gutter-sm sm:grid-cols-2 lg:grid-cols-3">
             {socialAccounts.map((account, index) => (
-              <Reveal key={account.network} delay={(index % 3) * 60}>
+              <Reveal key={account.network} delay={(index % 3) * 60} className="h-full">
                 <a
                   href={account.url}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="atv-lift group flex h-full items-start justify-between gap-gutter-sm rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                 >
-                  <span className="flex flex-col gap-gutter-xs">
+                  <span className="flex flex-col gap-0.5">
                     <span className="font-title text-title-md text-on-surface">{account.network}</span>
                     <span className="font-label text-label-md text-on-surface-variant">{account.handle}</span>
                     <span className="font-body text-body-md text-on-surface-variant">{account.description}</span>

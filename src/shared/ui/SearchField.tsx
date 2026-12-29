@@ -3,7 +3,6 @@
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Search } from 'lucide-react';
-import Input from './Input';
 
 export default function SearchField({
   initialQuery,
@@ -36,7 +35,7 @@ export default function SearchField({
         navigate(value);
       }}
     >
-      <Input
+      <input
         type="search"
         value={value}
         placeholder="Filmes, clipes, turnês e eras"
@@ -45,11 +44,12 @@ export default function SearchField({
           setValue(event.target.value);
           navigate(event.target.value);
         }}
+        className="liquid-glass w-full rounded-full border border-outline-variant/25 py-3 pl-gutter-md pr-12 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:text-body-lg"
       />
       <button
         type="submit"
         aria-label="Buscar"
-        className="absolute right-3 inline-flex size-9 items-center justify-center rounded-full text-on-surface-variant transition-colors duration-state-change hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+        className="absolute right-4 inline-flex size-9 items-center justify-center rounded-full text-on-surface-variant transition-colors duration-state-change hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
       >
         <Search className="size-5" aria-hidden="true" />
       </button>

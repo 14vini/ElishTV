@@ -5,12 +5,14 @@ import {
   useEffect,
   useRef,
   useState,
+  type CSSProperties,
   type KeyboardEvent,
   type MouseEvent,
   type PointerEvent,
 } from 'react';
-import { Check, ChevronLeft, ChevronRight, Play, Plus } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Play } from 'lucide-react';
 import { getEraAccent, type Film } from '@/lib/catalog';
+import { getEraTitleClass } from '@/lib/era-brand';
 import { cn } from '@/lib/utils';
 import Button from './Button';
 
@@ -31,7 +33,6 @@ type SwipeState = {
 
 export default function HeroCarousel({ slides }: { slides: Film[] }) {
   const [activeIndex, setActiveIndex] = useState(0);
-  const [upNext, setUpNext] = useState<string[]>([]);
   const [isHovered, setIsHovered] = useState(false);
   const [isFocusWithin, setIsFocusWithin] = useState(false);
   const [resetToken, setResetToken] = useState(0);
@@ -88,12 +89,6 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
 
   const safeIndex = Math.min(activeIndex, slides.length - 1);
   const showDotProgress = slides.length > 1 && !prefersReducedMotion;
-
-  const toggleUpNext = (slug: string) => {
-    setUpNext((current) =>
-      current.includes(slug) ? current.filter((item) => item !== slug) : [...current, slug],
-    );
-  };
 
   const selectSlide = (index: number) => {
     setActiveIndex(index);
@@ -231,12 +226,12 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
   }
 
   const heroArrowClass =
-    'liquid-glass-dark pointer-events-none absolute top-1/2 z-20 inline-flex size-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-white/25 text-on-media opacity-0 transition-[opacity,scale,border-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:pointer-events-auto group-hover:opacity-100 focus-visible:pointer-events-auto focus-visible:opacity-100 hover:scale-105 hover:border-white/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent active:scale-95 sm:size-11';
+    'liquid-glass-dark pointer-events-none absolute top-1/2 z-20 inline-flex size-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-white/25 text-on-media opacity-0 transition-[opacity,scale,border-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:pointer-events-auto group-hover:opacity-100 group-focus-within:pointer-events-auto group-focus-within:opacity-100 focus-visible:pointer-events-auto focus-visible:opacity-100 hover:scale-105 hover:border-white/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent active:scale-95 sm:size-10';
 
   return (
     <section
       ref={sectionRef}
-      aria-label="Featured Concert Film"
+      aria-label="Filme em destaque"
       aria-roledescription="carousel"
       tabIndex={0}
       onKeyDown={handleKeyDown}
@@ -263,11 +258,10 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
       onPointerLeave={handlePointerLeave}
       onDragStart={(event) => event.preventDefault()}
       onClickCapture={handleClickCapture}
-      className="group relative grid min-h-[560px] w-full touch-pan-y select-none overflow-hidden bg-background text-on-surface focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-accent md:min-h-[680px]"
+      className="group relative grid min-h-[470px] w-full touch-pan-y select-none overflow-hidden bg-background text-on-surface focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-accent md:min-h-[560px]"
     >
       {slides.map((film, index) => {
         const isActive = index === safeIndex;
-        const isAdded = upNext.includes(film.slug);
 
         return (
           <div
@@ -295,10 +289,13 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
 
-            <div className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-lg px-gutter-md pb-gutter-xl pt-gutter-xl sm:px-page-margin md:flex-row md:items-end md:justify-between">
+            <div className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-3 px-gutter-md pb-gutter-lg pt-gutter-xl sm:px-page-margin md:flex-row md:items-end md:justify-between md:gap-gutter-lg md:pb-gutter-xl">
               <div
                 key={isActive ? `copy-${safeIndex}` : 'copy-idle'}
-                className={cn('flex max-w-2xl flex-col gap-gutter-md', isActive && 'atv-copy-enter')}
+                className={cn(
+                  'flex max-w-2xl flex-col gap-3 sm:gap-4',
+                  isActive && 'atv-copy-enter',
+                )}
               >
                 <div className="flex flex-wrap items-center gap-gutter-sm">
                   <span className="rounded-sm bg-media/75 px-1.5 py-0.5 font-label text-label-sm text-on-media">
@@ -310,45 +307,36 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                   </span>
                 </div>
 
-                <h1 className="font-display text-display-lg text-balance text-on-surface">
+                <h1
+                  className={cn('hero-era-title', getEraTitleClass(film.eraId))}
+                  style={{ '--era-accent': getEraAccent(film.eraId) } as CSSProperties}
+                >
                   {film.title}
                 </h1>
 
-                <p className="max-w-prose font-body text-body-lg text-pretty text-on-surface-variant">
+                <p className="max-w-prose font-body text-body-md text-pretty text-on-surface-variant sm:text-body-lg">
                   {film.description}
                 </p>
 
-                <div className="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
-                  <Button href={`/watch/${film.slug}`}>
-                    <Play className="size-5" fill="currentColor" aria-hidden="true" />
+                <div className="flex flex-wrap items-center gap-3 pt-1">
+                  <Button href={`/watch/${film.slug}`} className="gap-2 px-5 py-2.5">
+                    <Play className="size-4" fill="currentColor" aria-hidden="true" />
                     Play
                   </Button>
                   <Link
                     href={`/films/${film.slug}`}
-                    className="inline-flex items-center justify-center rounded-full border border-outline-variant/40 bg-surface-container/70 px-gutter-lg py-3 font-label text-label-lg text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                    className="inline-flex items-center justify-center rounded-full border border-outline-variant/40 bg-surface-container/70 px-5 py-2.5 font-label text-label-lg text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                   >
                     More Info
                   </Link>
-                  <button
-                    type="button"
-                    aria-label="Add to Up Next"
-                    aria-pressed={isAdded}
-                    onClick={() => toggleUpNext(film.slug)}
-                    className={cn(
-                      'inline-flex size-11 items-center justify-center rounded-full border border-outline-variant/40 bg-surface-container/70 text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
-                      isAdded && 'bg-surface-container-highest',
-                    )}
-                  >
-                    {isAdded ? (
-                      <Check className="size-5" aria-hidden="true" />
-                    ) : (
-                      <Plus className="size-5" aria-hidden="true" />
-                    )}
-                  </button>
                 </div>
               </div>
 
-              <div className="flex items-center gap-1.5 pb-1" role="group" aria-label="Choose slide">
+              <div
+                className="pointer-events-auto flex items-center gap-1.5 pb-1"
+                role="group"
+                aria-label="Escolher slide"
+              >
                 {slides.map((slide, slideIndex) => {
                   const isDotActive = slideIndex === safeIndex;
                   return (

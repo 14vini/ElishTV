@@ -6,9 +6,9 @@ import Button from '@/shared/ui/Button';
 type Status = 'idle' | 'submitting' | 'success' | 'error';
 
 const fieldClass =
-  'w-full rounded-md border border-outline-variant/25 bg-surface-container-lowest px-gutter-md py-3 font-body text-body-lg text-on-surface placeholder:text-on-surface-variant focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
+  'w-full rounded-md border border-outline-variant/25 bg-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
 
-const labelClass = 'font-label text-label-lg text-on-surface';
+const labelClass = 'font-label text-label-md text-on-surface';
 
 export default function FanSubmitForm() {
   const [status, setStatus] = useState<Status>('idle');
@@ -59,9 +59,9 @@ export default function FanSubmitForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="flex flex-col gap-gutter-md rounded-lg border border-outline-variant/25 bg-surface-container-low p-gutter-lg"
+      className="flex flex-col gap-gutter-sm rounded-lg border border-outline-variant/25 bg-surface-container-low p-gutter-md"
     >
-      <div className="grid grid-cols-1 gap-gutter-md sm:grid-cols-2">
+      <div className="grid grid-cols-1 gap-gutter-sm sm:grid-cols-2">
         <div className="flex flex-col gap-gutter-xs">
           <label htmlFor="fan-title" className={labelClass}>
             Título do vídeo

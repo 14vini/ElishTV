@@ -24,7 +24,7 @@ const TABS: { id: VideosTab; label: string; href: string }[] = [
 ];
 
 const tabClass =
-  'inline-flex min-h-10 items-center justify-center rounded-full px-gutter-md font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
+  'inline-flex min-h-11 items-center justify-center rounded-full px-gutter-md font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:min-h-10';
 const tabActive = 'bg-inverse-surface text-inverse-on-surface';
 const tabIdle = 'text-on-surface-variant hover:text-on-surface';
 
@@ -41,19 +41,18 @@ export default async function VideosPage({
 
   return (
     <AppShell active="videos">
-      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-lg px-gutter-md py-gutter-xl sm:px-page-margin">
-        <header className="flex flex-col gap-gutter-md">
-          <div className="flex flex-col gap-gutter-xs">
+      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-lg px-gutter-md py-gutter-lg sm:px-page-margin sm:py-gutter-xl">
+        <header className="flex flex-col gap-gutter-sm sm:flex-row sm:items-end sm:justify-between sm:gap-gutter-md">
+          <div className="flex flex-col gap-1">
             <h1 className="font-display text-display-md text-on-surface">Vídeos</h1>
-            <p className="max-w-prose font-body text-body-lg text-on-surface-variant">
-              Todos os clipes oficiais organizados por era e álbum, e os uploads do canal oficial
-              @BillieEilish.
+            <p className="max-w-prose font-body text-body-md text-on-surface-variant sm:text-body-lg">
+              Clipes oficiais em gavetas 3D e os uploads do canal oficial @BillieEilish.
             </p>
           </div>
 
           <nav
             aria-label="Seções de vídeos"
-            className="no-scrollbar flex w-fit max-w-full flex-nowrap items-center gap-1 overflow-x-auto rounded-full border border-outline-variant/25 p-1"
+            className="no-scrollbar flex w-fit max-w-full shrink-0 flex-nowrap items-center gap-1 overflow-x-auto rounded-full border border-outline-variant/25 bg-surface-container/50 p-1"
           >
             {TABS.map((item) => {
               const active = activeTab === item.id;
@@ -76,17 +75,17 @@ export default async function VideosPage({
             <MusicVideosGallery library={library} />
           </div>
         ) : (
-          <div className="atv-soft-enter flex flex-col gap-section">
+          <div className="atv-soft-enter flex flex-col gap-gutter-lg">
             <section className="flex flex-wrap items-center justify-between gap-gutter-md">
               <div className="flex min-w-0 flex-1 basis-64 flex-col gap-gutter-sm">
                 {data.source === 'youtube-api' ? (
-                  <p className="font-label text-label-md text-on-surface-variant">
-                    Fonte: YouTube Data API v3 · atualizado em{' '}
+                  <p className="font-label text-label-md text-on-surface-variant tabular-nums">
+                    Catálogo do canal oficial · atualizado em{' '}
                     {new Date(data.fetchedAt).toLocaleString('pt-BR')}
-                    {data.stale ? ' (cache)' : ''}
+                    {data.stale ? ' · cache' : ''}
                   </p>
                 ) : (
-                  <p className="font-label text-label-md text-on-surface-variant">
+                  <p className="font-label text-label-md text-on-surface-variant tabular-nums">
                     Catálogo verificado do canal oficial · {data.videos.length} vídeos disponíveis no
                     arquivo local.
                   </p>

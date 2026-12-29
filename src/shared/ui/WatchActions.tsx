@@ -8,11 +8,11 @@ import { cn } from '@/lib/utils';
 type CopyState = 'idle' | 'copied' | 'error';
 
 const pillBase =
-  'inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-4 font-label text-label-lg transition-[color,background-color,border-color,opacity,transform,box-shadow] duration-state-change ease-state-change motion-safe:active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background';
+  'inline-flex min-h-11 items-center justify-center gap-1.5 rounded-full px-3.5 font-label text-label-lg whitespace-nowrap transition-[color,background-color,border-color,opacity,transform,box-shadow] duration-state-change ease-state-change motion-safe:active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background';
 const pillPrimary =
   'bg-primary text-on-primary shadow-[0_14px_34px_-16px_rgba(10,132,255,0.85)] hover:opacity-90';
 const pillSecondary =
-  'border border-outline-variant/30 bg-surface-container text-on-surface hover:border-outline-variant/60 hover:bg-surface-container-high';
+  'border border-outline-variant/30 bg-surface-container/70 text-on-surface hover:border-outline-variant/60 hover:bg-surface-container-high';
 
 async function copyToClipboard(text: string): Promise<boolean> {
   if (typeof navigator !== 'undefined' && navigator.clipboard?.writeText) {
@@ -126,7 +126,7 @@ export default function WatchActions({
           href={nextHref}
           className="group/next inline-flex min-h-11 max-w-full items-center gap-1.5 rounded-full border border-transparent px-3 font-label text-label-lg text-on-surface-variant transition-[color,background-color,border-color] duration-state-change ease-state-change hover:border-outline-variant/30 hover:bg-surface-container hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background sm:ml-auto"
         >
-          <span className="max-w-[240px] truncate">Próximo: {nextLabel}</span>
+          <span className="max-w-[200px] truncate sm:max-w-[240px]">Próximo: {nextLabel}</span>
           <ArrowRight
             className="size-4 shrink-0 transition-transform duration-state-change ease-state-change motion-safe:group-hover/next:translate-x-0.5"
             aria-hidden="true"

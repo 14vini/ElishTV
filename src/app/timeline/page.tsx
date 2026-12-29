@@ -12,42 +12,42 @@ function formatDate(iso: string): string {
 }
 
 const linkClass =
-  'inline-flex min-h-11 items-center gap-1 rounded-sm font-label text-label-lg text-on-surface transition-opacity hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
+  'inline-flex min-h-9 items-center gap-1 rounded-full border border-outline-variant/25 bg-surface-container px-3 font-label text-label-md text-on-surface transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
 
 export default function TimelinePage() {
   const events = [...timeline].sort((a, b) => a.date.localeCompare(b.date));
 
   return (
     <AppShell active="timeline">
-      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-section px-gutter-md py-gutter-xl sm:px-page-margin">
-        <section className="flex flex-col gap-gutter-xs">
+      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-lg px-gutter-md py-gutter-lg sm:px-page-margin">
+        <section className="flex flex-col gap-1">
           <h1 className="font-display text-display-md text-on-surface">Linha do tempo</h1>
-          <p className="font-body text-body-lg text-on-surface-variant">
+          <p className="max-w-prose font-body text-body-lg text-on-surface-variant">
             Da estreia no EP aos filmes e turnês, com fontes conferidas.
           </p>
         </section>
 
-        <ol aria-label="Eventos" className="relative flex max-w-3xl flex-col gap-gutter-xl pl-8">
+        <ol aria-label="Eventos" className="relative flex max-w-3xl flex-col gap-gutter-lg pl-7">
           <span
-            className="absolute top-2 bottom-2 left-[10px] w-0.5 bg-outline-variant/40"
+            className="absolute top-2 bottom-2 left-[9px] w-0.5 bg-outline-variant/40"
             aria-hidden="true"
           />
           {events.map((event) => {
             const accent = getEraAccent(event.eraId ?? getFilm(event.filmSlug ?? '')?.eraId);
             return (
-              <li key={`${event.date}-${event.title}`} className="relative flex flex-col gap-gutter-xs">
+              <li key={`${event.date}-${event.title}`} className="relative flex flex-col gap-1">
                 <span
-                  className="absolute top-1.5 -left-[27px] size-3 rounded-full ring-4 ring-background"
+                  className="absolute top-1 -left-[25px] size-3 rounded-full ring-4 ring-background"
                   style={{ backgroundColor: accent }}
                   aria-hidden="true"
                 />
-                <time dateTime={event.date} className="font-label text-label-md text-on-surface-variant tabular-nums">
+                <time dateTime={event.date} className="font-label text-label-sm text-on-surface-variant tabular-nums">
                   {formatDate(event.date)}
                 </time>
-                <h2 className="font-title text-title-md text-on-surface">{event.title}</h2>
+                <h2 className="font-title text-title-lg text-on-surface">{event.title}</h2>
                 <p className="font-body text-body-md text-on-surface-variant">{event.description}</p>
                 {event.filmSlug || event.eraId || event.tourSlug ? (
-                  <div className="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                  <div className="flex flex-wrap items-center gap-2 pt-1">
                     {event.filmSlug ? (
                       <Link href={`/watch/${event.filmSlug}`} className={linkClass}>
                         Assistir

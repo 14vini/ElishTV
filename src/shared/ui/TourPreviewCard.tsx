@@ -1,9 +1,10 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import Link from 'next/link';
 import { Play } from 'lucide-react';
-import type { Tour } from '@/lib/catalog';
+import { getEraAccent, type Tour } from '@/lib/catalog';
+import { getEraTitleClass } from '@/lib/era-brand';
 import { getTourPreview } from '@/lib/tour-previews';
 import { cn } from '@/lib/utils';
 import YouTubePreview from './YouTubePreview';
@@ -105,6 +106,7 @@ export default function TourPreviewCard({
         if (event.currentTarget === event.target) startHoverPreview();
       }}
       onBlur={stopHoverPreview}
+      style={{ '--era-accent': getEraAccent(tour.eraId) } as CSSProperties}
       className={cn(
         'group flex flex-col gap-gutter-sm rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
         className,
@@ -153,8 +155,15 @@ export default function TourPreviewCard({
           </>
         ) : null}
       </div>
-      <header className="flex flex-col gap-gutter-xs px-gutter-xs">
-        <h3 className="font-title text-title-md text-on-surface">{tour.title}</h3>
+      <header className="flex flex-col gap-0.5 px-gutter-xs">
+        <h3
+          className={cn(
+            'line-clamp-2 text-[19px] leading-[1.15] text-balance sm:text-[20px]',
+            getEraTitleClass(tour.eraId),
+          )}
+        >
+          {tour.title}
+        </h3>
         <p className="font-label text-label-md text-on-surface-variant tabular-nums">{meta}</p>
       </header>
     </Link>

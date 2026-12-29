@@ -2,7 +2,7 @@
 
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import type { Film } from '@/lib/catalog';
+import { getFilmArtwork, type Film } from '@/lib/catalog';
 import { cn } from '@/lib/utils';
 
 const useIsomorphicLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect;
@@ -12,39 +12,70 @@ const useIsomorphicLayoutEffect = typeof window !== 'undefined' ? useLayoutEffec
  * - SSR / no-JS: no `data-loaded` attribute, so the image is visible by default.
  * - Client: hidden in a layout effect only when the image is not ready yet, then faded in
  *   on load (covers lazy images below the fold). Images already cached stay visible.
+ * - On error, walks through `fallbackSrc` and `finalFallbackSrc` in order (e.g. YouTube
+ *   maxres → hqdefault → local catalog photo).
  */
 export function CardImage({
   src,
   alt,
   className,
   loading,
+  fallbackSrc,
+  finalFallbackSrc,
 }: {
   src: string;
   alt: string;
   className?: string;
   loading?: 'eager' | 'lazy';
+  fallbackSrc?: string;
+  finalFallbackSrc?: string;
 }) {
   const imgRef = useRef<HTMLImageElement>(null);
   const [loaded, setLoaded] = useState<'true' | 'false' | undefined>(undefined);
+  const [attempt, setAttempt] = useState<{ src: string; index: number }>({ src, index: 0 });
+
+  const chain = [src, fallbackSrc, finalFallbackSrc].filter(
+    (item, index, list): item is string => Boolean(item) && list.indexOf(item) === index,
+  );
+  const index = attempt.src === src ? Math.min(attempt.index, Math.max(chain.length - 1, 0)) : 0;
+  const currentSrc = chain[index] ?? src;
 
   useIsomorphicLayoutEffect(() => {
     const img = imgRef.current;
     if (!img) return;
-    if (img.complete && img.naturalWidth > 0) return;
+    if (img.complete) {
+      // Já carregada (cache) ou com erro anterior à hidratação: resolve sem esperar evento.
+      if (img.naturalWidth > 0) {
+        setLoaded('true');
+        return;
+      }
+      if (index < chain.length - 1) {
+        setAttempt({ src, index: index + 1 });
+        return;
+      }
+      setLoaded('true');
+      return;
+    }
     setLoaded('false');
-  }, [src]);
+  }, [currentSrc, index, chain.length, src]);
 
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
       ref={imgRef}
-      src={src}
+      src={currentSrc}
       alt={alt}
       loading={loading}
       draggable={false}
       data-loaded={loaded}
       onLoad={() => setLoaded('true')}
-      onError={() => setLoaded('true')}
+      onError={() => {
+        if (index < chain.length - 1) {
+          setAttempt({ src, index: index + 1 });
+        } else {
+          setLoaded('true');
+        }
+      }}
       className={cn('atv-card-media', className)}
     />
   );
@@ -65,6 +96,7 @@ export default function MediaCard({
 }) {
   const label = meta ?? `${film.type} · ${film.year} · ${film.duration}`;
   const progress = showProgress && film.progress !== undefined ? film.progress : null;
+  const artwork = getFilmArtwork(film);
 
   return (
     <Link
@@ -75,7 +107,13 @@ export default function MediaCard({
       )}
     >
       <div className="atv-card-frame relative aspect-video w-full overflow-hidden rounded-md border border-outline-variant/25 bg-surface-container">
-        <CardImage src={film.image} alt={film.imageAlt} className="absolute inset-0 h-full w-full object-cover" />
+        <CardImage
+          src={artwork.src}
+          fallbackSrc={artwork.fallbackSrc}
+          finalFallbackSrc={film.image}
+          alt={film.imageAlt}
+          className="absolute inset-0 h-full w-full object-cover"
+        />
         <div className="atv-sheen pointer-events-none absolute inset-0" aria-hidden="true" />
         {rank !== undefined ? (
           <span

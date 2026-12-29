@@ -611,9 +611,12 @@ export default function YouTubePlayer({
                   const step = img.dataset.fallback ?? '0';
                   if (step === '0') {
                     img.dataset.fallback = '1';
-                    img.src = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+                    img.src = `https://i.ytimg.com/vi/${videoId}/sddefault.jpg`;
                   } else if (step === '1') {
                     img.dataset.fallback = '2';
+                    img.src = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+                  } else if (step === '2') {
+                    img.dataset.fallback = '3';
                     img.src = `https://i.ytimg.com/vi/${videoId}/mqdefault.jpg`;
                   } else {
                     img.style.visibility = 'hidden';

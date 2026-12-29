@@ -15,7 +15,7 @@ interface SearchMeta {
 }
 
 const secondaryButton =
-  'inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full border border-outline-variant/25 px-gutter-md font-label text-label-md text-on-surface transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
+  'inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-full border border-outline-variant/25 px-gutter-md font-label text-label-md text-on-surface transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
 
 export default function ShowMedia({
   city,
@@ -104,20 +104,20 @@ export default function ShowMedia({
 
   if (upcoming) {
     return (
-      <section aria-label="Vídeos do show no YouTube" className="flex flex-col gap-gutter-md">
-        <div className="flex flex-col items-start gap-gutter-md rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-lg">
-          <span className="rounded-full bg-accent/15 px-gutter-sm py-1 font-label text-label-sm text-accent">
+      <section aria-label="Vídeos do show no YouTube" className="flex flex-col gap-gutter-sm">
+        <div className="flex flex-col items-start gap-gutter-sm rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md">
+          <span className="rounded-full bg-accent/15 px-3 py-1 font-label text-label-sm text-accent">
             Show futuro
           </span>
           <p className="max-w-prose font-body text-body-md text-on-surface-variant">
-            Este show ainda não aconteceu. Depois da apresentação, a busca automática por vídeos de fãs e o
-            setlist ficam disponíveis aqui. Enquanto isso, você pode ver a agenda da turnê no Site oficial.
+            Este show ainda não aconteceu. Depois da apresentação, a busca por vídeos de fãs e o setlist
+            ficam disponíveis aqui. Enquanto isso, você pode procurar vídeos no YouTube.
           </p>
           <a
             href={`https://www.youtube.com/results?search_query=${encodeURIComponent(defaultQuery)}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-11 items-center gap-gutter-xs rounded-full bg-primary px-gutter-lg py-2 font-label text-label-lg text-on-primary transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            className="inline-flex min-h-10 items-center gap-1.5 rounded-full bg-primary px-gutter-md py-2 font-label text-label-md text-on-primary transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
           >
             Abrir busca no YouTube
             <ExternalLink className="size-4" aria-hidden="true" />
@@ -133,15 +133,15 @@ export default function ShowMedia({
   }
 
   return (
-    <section aria-label="Vídeos do show no YouTube" className="flex flex-col gap-gutter-md">
-      <div className="flex flex-col gap-gutter-md rounded-xl border border-outline-variant/25 bg-surface-container p-gutter-md">
+    <section aria-label="Vídeos do show no YouTube" className="flex flex-col gap-gutter-sm">
+      <div className="flex flex-col gap-gutter-sm rounded-xl border border-outline-variant/25 bg-surface-container p-gutter-md">
         <form onSubmit={handleSubmit} className="flex flex-col gap-gutter-sm sm:flex-row">
           <label htmlFor="show-video-query" className="sr-only">
             Buscar vídeos do show no YouTube
           </label>
           <div className="relative min-w-0 flex-1">
             <Search
-              className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-on-surface-variant"
+              className="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-on-surface-variant"
               aria-hidden="true"
             />
             <input
@@ -150,13 +150,13 @@ export default function ShowMedia({
               value={query}
               onChange={(event) => setQuery(event.currentTarget.value)}
               maxLength={160}
-              className="min-h-11 w-full rounded-full border border-outline-variant/25 bg-surface-container-low py-2 pl-10 pr-gutter-md font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              className="min-h-10 w-full rounded-full border border-outline-variant/25 bg-surface-container-low py-2 pl-10 pr-gutter-md font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             />
           </div>
           <button
             type="submit"
             disabled={loading}
-            className="inline-flex min-h-11 items-center justify-center gap-gutter-xs rounded-full bg-primary px-gutter-lg py-2 font-label text-label-lg text-on-primary transition-opacity hover:opacity-90 disabled:cursor-wait disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-full bg-primary px-gutter-md py-2 font-label text-label-md text-on-primary transition-opacity hover:opacity-90 disabled:cursor-wait disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
           >
             {loading ? (
               <LoaderCircle className="size-4 motion-safe:animate-spin" aria-hidden="true" />
@@ -167,12 +167,12 @@ export default function ShowMedia({
           </button>
         </form>
 
-        <div className="flex flex-wrap items-center gap-x-gutter-md gap-y-gutter-sm">
+        <div className="flex flex-wrap items-center gap-x-gutter-md gap-y-gutter-xs">
           {setlist.length > 0 ? (
-            <div className="flex min-w-0 flex-col gap-1.5 sm:flex-row sm:items-center sm:gap-gutter-sm">
+            <div className="flex min-w-0 flex-col gap-1 sm:flex-row sm:items-center sm:gap-gutter-sm">
               <label
                 htmlFor="show-song-select"
-                className="inline-flex items-center gap-1.5 font-label text-label-md text-on-surface-variant"
+                className="inline-flex items-center gap-1.5 font-label text-label-sm text-on-surface-variant"
               >
                 <ListMusic className="size-4 shrink-0" aria-hidden="true" />
                 Buscar por música do setlist
@@ -187,7 +187,7 @@ export default function ShowMedia({
                     event.currentTarget.value = '';
                     searchSong(value);
                   }}
-                  className="min-h-11 w-full max-w-full cursor-pointer appearance-none rounded-full border border-outline-variant/25 bg-surface-container-low py-2 pl-gutter-md pr-9 font-label text-label-md text-on-surface transition-colors hover:border-outline-variant/50 hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent disabled:cursor-wait disabled:opacity-60"
+                  className="min-h-10 w-full max-w-full cursor-pointer appearance-none rounded-full border border-outline-variant/25 bg-surface-container-low py-2 pl-gutter-md pr-9 font-label text-label-md text-on-surface transition-colors hover:border-outline-variant/50 hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent disabled:cursor-wait disabled:opacity-60"
                 >
                   <option value="">Escolher música…</option>
                   {setlist.map((song, index) => (
@@ -252,7 +252,7 @@ export default function ShowMedia({
                 {videos.length} resultados · vídeos públicos de fãs, não oficiais
               </span>
             </div>
-            <div className="grid grid-cols-2 gap-gutter-md sm:grid-cols-3 lg:grid-cols-4">
+            <div className="grid grid-cols-2 gap-gutter-sm sm:grid-cols-3 sm:gap-gutter-md lg:grid-cols-4">
               {videos.map((video) => {
                 const isActive = video.id === selected.id;
                 return (
@@ -313,23 +313,18 @@ export default function ShowMedia({
           </div>
         </div>
       ) : (
-        <div className="flex flex-col items-start gap-gutter-md rounded-xl border border-outline-variant/25 bg-surface-container p-gutter-lg">
+        <div className="flex flex-col items-start gap-gutter-sm rounded-xl border border-outline-variant/25 bg-surface-container p-gutter-md">
           <p className="max-w-prose font-body text-body-md text-on-surface-variant">
             {meta.source === 'unconfigured'
-              ? 'A busca automática no YouTube precisa de YOUTUBE_API_KEY no .env. Enquanto isso, abra a busca diretamente no YouTube:'
+              ? 'A busca automática de vídeos não está disponível agora. Abra a busca diretamente no YouTube:'
               : meta.message ??
                 `Nenhum vídeo encontrado para “${activeQuery}”. Tente outra busca ou abra o YouTube.`}
           </p>
-          {meta.source === 'unconfigured' ? (
-            <p className="font-label text-label-sm text-on-surface-variant">
-              Cada busca usa a cota diária da YouTube Data API; os resultados ficam em cache por vários dias.
-            </p>
-          ) : null}
           <a
             href={manualSearchUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-11 items-center gap-gutter-xs rounded-full bg-primary px-gutter-lg py-2 font-label text-label-lg text-on-primary transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            className="inline-flex min-h-10 items-center gap-1.5 rounded-full bg-primary px-gutter-md py-2 font-label text-label-md text-on-primary transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
           >
             Abrir busca no YouTube
             <ExternalLink className="size-4" aria-hidden="true" />
@@ -338,8 +333,8 @@ export default function ShowMedia({
       )}
 
       <p className="font-label text-label-sm text-on-surface-variant">
-        Os vídeos são encontrados publicamente no YouTube e não têm vínculo oficial com Billie Eilish. Use o
-        botão “Abrir no YouTube” se o player não carregar.
+        Vídeos públicos do YouTube, sem vínculo oficial com Billie Eilish. Use “Abrir no YouTube” se o player
+        não carregar.
       </p>
     </section>
   );

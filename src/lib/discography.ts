@@ -2,6 +2,8 @@
 // e cruzados com a discografia em inglês da Wikipédia para singles e datas de lançamento.
 // Capas oficiais em /public/images/covers (ver créditos em public/images/CREDITS.md).
 
+import { films, getWatchTarget } from '@/lib/catalog';
+
 export type AlbumKind = 'EP' | 'Album';
 export type SingleKind = 'single' | 'feature' | 'soundtrack';
 export type SongKind = 'track' | SingleKind;
@@ -829,6 +831,77 @@ function normalizeTitle(title: string): string {
     .replace(/[^a-z0-9]+/g, '');
 }
 
+export interface ClipLink {
+  slug: string;
+  videoId: string;
+  url: string;
+}
+
+/**
+ * Chave de casamento entre música e clipe: remove acentos, pontuação e trechos
+ * entre parênteses/colchetes (ex.: "lovely (with Khalid)" → "lovely",
+ * "Guess (Charli xcx feat. Billie Eilish)" → "guess").
+ */
+function normalizeClipTitle(title: string): string {
+  return title
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/^\s*billie\s+eilish\s*[-–—:]\s*/i, '')
+    .replace(/\([^)]*\)|\[[^\]]*\]/g, ' ')
+    .replace(/\s+(?:feat\.?|featuring)\s+.*$/i, ' ')
+    .replace(/[^a-z0-9]+/g, '');
+}
+
+/** Índice dinâmico de clipes oficiais (filmes do tipo Music Video com vídeo no YouTube). */
+function buildClipIndex(): Map<string, ClipLink> {
+  const index = new Map<string, ClipLink>();
+  for (const film of films) {
+    if (film.type !== 'Music Video') continue;
+    const target = getWatchTarget(film);
+    if (target.kind !== 'youtube' || !target.youtubeId) continue;
+    const key = normalizeClipTitle(film.title);
+    if (!key || index.has(key)) continue;
+    index.set(key, {
+      slug: film.slug,
+      videoId: target.youtubeId,
+      url: `https://www.youtube.com/watch?v=${target.youtubeId}`,
+    });
+  }
+  return index;
+}
+
+const clipIndex = buildClipIndex();
+
+/** Retorna o clipe oficial vinculado a uma música, se o filme existir no catálogo. */
+export function getClipForTitle(title: string): ClipLink | undefined {
+  const key = normalizeClipTitle(title);
+  return key ? clipIndex.get(key) : undefined;
+}
+
+/** Preenche os campos de clipe a partir do catálogo, preservando os valores manuais como fallback. */
+function withClip<T extends { title: string; youtubeSlug?: string; youtubeVideoId?: string; youtubeUrl: string }>(
+  item: T,
+): T {
+  const clip = getClipForTitle(item.title);
+  if (!clip) return item;
+  return {
+    ...item,
+    youtubeSlug: clip.slug,
+    youtubeVideoId: clip.videoId,
+    youtubeUrl: clip.url,
+  };
+}
+
+// Vincula automaticamente os clipes oficiais do catálogo a faixas de álbuns/EPs e singles.
+// Assim, qualquer clipe novo adicionado a `films` aparece sozinho na discografia.
+for (const album of albums) {
+  album.tracks = album.tracks.map((track) => withClip(track));
+}
+for (let index = 0; index < singles.length; index += 1) {
+  singles[index] = withClip(singles[index]);
+}
+
 function buildAllSongs(albumList: Album[], singleList: Single[]): AllSong[] {
   const byTitle = new Map<string, AllSong>();
 
@@ -851,6 +924,8 @@ function buildAllSongs(albumList: Album[], singleList: Single[]): AllSong[] {
       duration: earlier.duration ?? later.duration,
       youtubeSlug: earlier.youtubeSlug ?? later.youtubeSlug,
       youtubeVideoId: earlier.youtubeVideoId ?? later.youtubeVideoId,
+      youtubeUrl:
+        earlier.youtubeSlug || earlier.youtubeVideoId ? earlier.youtubeUrl : later.youtubeUrl,
       credit: earlier.credit ?? later.credit,
     });
   };
@@ -903,4 +978,12 @@ function buildAllSongs(albumList: Album[], singleList: Single[]): AllSong[] {
 }
 
 /** Todas as músicas em ordem de lançamento (álbuns/EPs + singles, participações e trilhas). */
-export const allSongs: AllSong[] = buildAllSongs(albums, singles);
+export const allSongs: AllSong[] = buildAllSongs(albums, singles).map((song) => withClip(song));
+
+/** Quantidade de músicas com clipe oficial vinculado no catálogo. */
+export const clipCount: number = allSongs.filter((song) => Boolean(song.youtubeSlug)).length;
+
+/** Helper para checar se uma faixa/single/música tem clipe vinculado. */
+export function hasClip(item: { youtubeSlug?: string }): boolean {
+  return Boolean(item.youtubeSlug);
+}
