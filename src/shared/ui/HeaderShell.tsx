@@ -9,10 +9,10 @@ import ThemeToggle from './ThemeToggle';
 
 const nav = [
   { key: 'home', label: 'Home', href: '/' },
-  { key: 'eras', label: 'Eras', href: '/eras' },
-  { key: 'tours', label: 'Tours', href: '/tours' },
-  { key: 'timeline', label: 'Timeline', href: '/timeline' },
+  { key: 'shows', label: 'Shows', href: '/shows' },
+  { key: 'videos', label: 'Vídeos', href: '/videos' },
   { key: 'news', label: 'Notícias', href: '/news' },
+  { key: 'eras', label: 'Eras', href: '/eras' },
   { key: 'fans', label: 'Fãs', href: '/fans' },
 ];
 
@@ -64,7 +64,7 @@ export default function HeaderShell({
 
         <nav aria-label="Navegação principal" className="hidden min-w-0 flex-1 items-center justify-center gap-1 md:flex">
           {nav.map((item) => {
-            const isActive = item.key === active;
+            const isActive = item.key === active || (active === 'tours' && item.key === 'shows');
             return (
               <Link
                 key={item.key}

@@ -38,7 +38,19 @@ export default function AppShell({
           <span className="font-label text-label-md">
             {brandConfig.storeName} · {brandConfig.tagline}
           </span>
-          <div className="flex items-center gap-gutter-md">
+          <div className="flex flex-wrap items-center gap-gutter-md">
+            <Link
+              href="/videos"
+              className="font-label text-label-md text-on-surface-variant transition-colors hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            >
+              Vídeos
+            </Link>
+            <Link
+              href="/shows"
+              className="font-label text-label-md text-on-surface-variant transition-colors hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            >
+              Shows
+            </Link>
             <Link
               href="/timeline"
               className="font-label text-label-md text-on-surface-variant transition-colors hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"

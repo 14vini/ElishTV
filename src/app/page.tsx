@@ -1,8 +1,11 @@
 import Link from 'next/link';
+import { ArrowUpRight } from 'lucide-react';
 import AppShell from '@/shared/ui/AppShell';
 import ContentRow from '@/shared/ui/ContentRow';
 import HeroCarousel from '@/shared/ui/HeroCarousel';
 import MediaCard from '@/shared/ui/MediaCard';
+import SectionHeader from '@/shared/ui/SectionHeader';
+import VideoTile from '@/shared/ui/VideoTile';
 import {
   eras,
   films,
@@ -13,6 +16,12 @@ import {
   getTours,
   type Film,
 } from '@/lib/catalog';
+import { formatDatePt } from '@/lib/format';
+import { getNews } from '@/lib/server/news';
+import { buildSocialFeed } from '@/lib/server/social';
+import { getOfficialVideos } from '@/lib/server/youtube';
+
+export const dynamic = 'force-dynamic';
 
 const tourOrder = [
   'hit-me-hard-and-soft-the-tour',
@@ -26,7 +35,16 @@ const tourMeta: Record<string, string> = {
   'happier-than-ever-a-love-letter-to-los-angeles': '2021 · Hollywood Bowl',
 };
 
-export default function Home() {
+export default async function Home() {
+  const [officialVideosData, newsData] = await Promise.all([getOfficialVideos(), getNews('pt')]);
+  const officialVideos = officialVideosData.videos;
+  const newsArticles = newsData.articles.slice(0, 4);
+  const social = buildSocialFeed(officialVideos, newsData.articles);
+  const socialPosts = [
+    ...social.posts.filter((post) => post.network === 'youtube').slice(0, 2),
+    ...social.posts.filter((post) => post.network === 'news').slice(0, 2),
+  ];
+
   const heroSlides: Film[] = [];
   for (const film of [getFilm('hit-me-hard-and-soft-the-tour'), ...getTopFilms()]) {
     if (!film || heroSlides.some((slide) => slide.slug === film.slug)) {
@@ -69,7 +87,7 @@ export default function Home() {
           ))}
         </ContentRow>
 
-        <ContentRow title="Videoclipes" href="/search">
+        <ContentRow title="Videoclipes" href="/videos">
           {videos.map((film) => (
             <MediaCard key={film.slug} film={film} />
           ))}
@@ -78,6 +96,12 @@ export default function Home() {
         <ContentRow title="Entrevistas" href="/search">
           {interviews.map((film) => (
             <MediaCard key={film.slug} film={film} />
+          ))}
+        </ContentRow>
+
+        <ContentRow title="Últimos vídeos oficiais" href="/videos">
+          {officialVideos.slice(0, 8).map((video) => (
+            <VideoTile key={video.id} video={video} />
           ))}
         </ContentRow>
 
@@ -106,6 +130,97 @@ export default function Home() {
             </Link>
           ))}
         </ContentRow>
+
+        <section aria-label="Feed de notícias e postagens" className="flex flex-col gap-gutter-md">
+          <SectionHeader
+            title="Do feed"
+            href="/news"
+            aside={
+              newsData.source === 'fallback'
+                ? 'Arquivo local'
+                : newsData.source === 'newsapi'
+                  ? 'NewsAPI'
+                  : 'Google News RSS'
+            }
+          />
+
+          <div className="grid gap-gutter-lg lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
+            <div className="flex flex-col gap-gutter-sm">
+              <div className="flex items-baseline justify-between gap-gutter-sm">
+                <h3 className="font-title text-title-lg text-on-surface">Últimas notícias</h3>
+                <Link
+                  href="/news"
+                  className="font-label text-label-md text-on-surface-variant transition-colors hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                >
+                  Ver todas
+                </Link>
+              </div>
+              <div className="grid gap-gutter-sm sm:grid-cols-2">
+                {newsArticles.map((article) => (
+                  <Link
+                    key={article.id}
+                    href={article.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex flex-col gap-gutter-xs rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                  >
+                    <span className="flex items-center justify-between gap-gutter-sm font-label text-label-sm text-on-surface-variant tabular-nums">
+                      {formatDatePt(article.date)}
+                      <ArrowUpRight
+                        className="size-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                        aria-hidden="true"
+                      />
+                    </span>
+                    <span className="line-clamp-3 font-title text-title-md text-balance text-on-surface">
+                      {article.title}
+                    </span>
+                    <span className="mt-auto font-label text-label-sm text-on-surface-variant">
+                      {article.outlet}
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+
+            <div className="flex flex-col gap-gutter-sm">
+              <div className="flex items-baseline justify-between gap-gutter-sm">
+                <h3 className="font-title text-title-lg text-on-surface">Postagens e atualizações</h3>
+                <Link
+                  href="/news#redes"
+                  className="font-label text-label-md text-on-surface-variant transition-colors hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                >
+                  Redes oficiais
+                </Link>
+              </div>
+              <ul className="flex flex-col gap-1">
+                {socialPosts.map((post) => (
+                  <li key={post.id}>
+                    <Link
+                      href={post.url}
+                      target={post.kind === 'article' ? '_blank' : undefined}
+                      rel={post.kind === 'article' ? 'noopener noreferrer' : undefined}
+                      className="flex items-start gap-gutter-sm rounded-md p-2 transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                    >
+                      <span
+                        className="mt-0.5 shrink-0 rounded-sm bg-surface-container-highest px-1.5 py-0.5 font-label text-[10px] uppercase tracking-wide text-on-surface-variant"
+                      >
+                        {post.network === 'youtube' ? 'YouTube' : 'Notícia'}
+                      </span>
+                      <span className="flex min-w-0 flex-col">
+                        <span className="line-clamp-2 font-label text-label-lg text-on-surface">{post.text}</span>
+                        <span className="line-clamp-1 font-label text-label-sm text-on-surface-variant">
+                          {post.author}
+                          {post.publishedAt ? ` · ${formatDatePt(post.publishedAt.slice(0, 10))}` : ''}
+                        </span>
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              <p className="font-label text-label-sm text-on-surface-variant">{social.note}</p>
+            </div>
+          </div>
+        </section>
       </div>
     </AppShell>
   );

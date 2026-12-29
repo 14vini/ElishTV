@@ -16,7 +16,10 @@ all() {
 
 visual() {
   local routes=("/" "/eras" "/tours" "/search" "/films/hit-me-hard-and-soft-the-tour"
-    "/api/films" "/api/eras" "/api/search?q=chihiro")
+    "/videos" "/shows" "/shows/local-2025-07-19-co-op-live" "/news" "/news?lang=en"
+    "/api/films" "/api/eras" "/api/search?q=chihiro" "/api/youtube/videos"
+    "/api/youtube/search?q=Billie+Eilish+London+2022+full+show" "/api/news?lang=pt"
+    "/api/shows" "/api/shows/local-2025-07-19-co-op-live" "/api/social")
   for route in "${routes[@]}"; do
     local status
     status="$(curl -sS -o /dev/null -w '%{http_code}' "${base_url}${route}")"

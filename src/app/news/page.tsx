@@ -1,55 +1,145 @@
 import type { Metadata } from 'next';
-import { ArrowUpRight } from 'lucide-react';
+import Link from 'next/link';
+import { ArrowUpRight, ExternalLink } from 'lucide-react';
 import AppShell from '@/shared/ui/AppShell';
 import SectionHeader from '@/shared/ui/SectionHeader';
-import { news } from '@/lib/catalog';
+import { formatDatePt, formatIsoDateTime } from '@/lib/format';
+import { getNews, newsLanguages, type NewsLanguage } from '@/lib/server/news';
+import { socialAccounts, socialNote } from '@/lib/server/social';
+import { cn } from '@/lib/utils';
+
+export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   title: 'Notícias — Eilish TV+',
-  description: 'Notícias recentes de Billie Eilish conferidas em fontes públicas (2024–2026).',
+  description: 'Feed de notícias de Billie Eilish em tempo real (Google News RSS) com filtro de idioma.',
 };
 
-const MONTHS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+const chipClass =
+  'rounded-full px-gutter-md py-gutter-sm font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
 
-function formatDate(iso: string): string {
-  const [year, month, day] = iso.split('-').map(Number);
-  if (!month) return String(year);
-  if (!day) return `${MONTHS[month - 1]} ${year}`;
-  return `${String(day).padStart(2, '0')} ${MONTHS[month - 1]} ${year}`;
+function normalizeLang(value: string | undefined): NewsLanguage {
+  return value === 'en' || value === 'es' ? value : 'pt';
 }
 
-export default function NewsPage() {
-  const items = [...news].sort((a, b) => b.date.localeCompare(a.date));
+export default async function NewsPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ lang?: string }>;
+}) {
+  const { lang: rawLang } = await searchParams;
+  const language = normalizeLang(rawLang);
+  const data = await getNews(language);
+  const currentLabel = newsLanguages.find((item) => item.code === language)?.label ?? 'Português';
 
   return (
     <AppShell active="news">
       <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-section px-gutter-md py-gutter-xl sm:px-page-margin">
-        <section className="flex flex-col gap-gutter-xs">
+        <section className="flex flex-col gap-gutter-sm">
           <h1 className="font-display text-display-md text-on-surface">Notícias</h1>
           <p className="max-w-prose font-body text-body-lg text-on-surface-variant">
-            Notícias recentes de Billie Eilish, conferidas em fontes públicas e atualizadas até dezembro de 2026.
+            Feed de notícias de Billie Eilish em tempo real, com filtro de idioma. Fonte:{' '}
+            {data.source === 'newsapi'
+              ? 'NewsAPI'
+              : data.source === 'google-news'
+                ? 'Google News RSS'
+                : 'arquivo local'}
+            .
           </p>
+
+          <div className="flex flex-wrap items-center gap-gutter-sm">
+            <nav
+              aria-label="Filtrar notícias por idioma"
+              className="flex w-fit max-w-full flex-nowrap items-center gap-1 overflow-x-auto rounded-full border border-outline-variant/25 p-1"
+            >
+              {newsLanguages.map((item) => {
+                const active = item.code === language;
+                return (
+                  <Link
+                    key={item.code}
+                    href={`/news?lang=${item.code}`}
+                    aria-current={active ? 'page' : undefined}
+                    className={cn(
+                      chipClass,
+                      active
+                        ? 'bg-inverse-surface text-inverse-on-surface'
+                        : 'text-on-surface-variant hover:text-on-surface',
+                    )}
+                  >
+                    {item.label}
+                  </Link>
+                );
+              })}
+            </nav>
+            {data.source !== 'fallback' ? (
+              <span className="font-label text-label-sm text-on-surface-variant">
+                {currentLabel} · atualizado em {formatIsoDateTime(data.fetchedAt)}
+                {data.stale ? ' (cache)' : ''}
+              </span>
+            ) : null}
+          </div>
+
+          {data.message ? (
+            <p className="rounded-lg border border-outline-variant/25 bg-surface-container px-gutter-md py-gutter-sm font-label text-label-md text-on-surface">
+              {data.message}
+            </p>
+          ) : null}
         </section>
 
         <section aria-label="Notícias" className="flex flex-col gap-gutter-md">
-          <SectionHeader title="Últimas notícias" aside={`${items.length} matérias`} />
+          <SectionHeader title="Últimas notícias" aside={`${data.articles.length} matérias`} />
+          {data.articles.length > 0 ? (
+            <div className="grid gap-gutter-md sm:grid-cols-2 lg:grid-cols-3">
+              {data.articles.map((item) => (
+                <a
+                  key={item.id}
+                  href={item.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex flex-col gap-gutter-sm rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                >
+                  <div className="flex items-center justify-between gap-gutter-sm">
+                    <span className="font-label text-label-sm text-on-surface-variant tabular-nums">
+                      {formatDatePt(item.date)}
+                    </span>
+                    <ArrowUpRight
+                      className="size-4 text-on-surface-variant transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                      aria-hidden="true"
+                    />
+                  </div>
+                  <h2 className="font-title text-title-md text-balance text-on-surface">{item.title}</h2>
+                  <p className="mt-auto font-label text-label-md text-on-surface-variant">{item.outlet}</p>
+                </a>
+              ))}
+            </div>
+          ) : (
+            <p className="rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-lg font-body text-body-md text-on-surface-variant">
+              Nenhuma notícia encontrada neste idioma agora.
+            </p>
+          )}
+        </section>
+
+        <section id="redes" aria-label="Redes e postagens oficiais" className="flex flex-col gap-gutter-md scroll-mt-24">
+          <SectionHeader title="Redes e postagens oficiais" aside={`${socialAccounts.length} perfis`} />
+          <p className="max-w-prose font-body text-body-md text-on-surface-variant">{socialNote}</p>
           <div className="grid gap-gutter-md sm:grid-cols-2 lg:grid-cols-3">
-            {items.map((item) => (
+            {socialAccounts.map((account) => (
               <a
-                key={`${item.date}-${item.title}`}
-                href={item.url}
+                key={account.network}
+                href={account.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex flex-col gap-gutter-sm rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                className="group flex items-start justify-between gap-gutter-sm rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
               >
-                <div className="flex items-center justify-between gap-gutter-sm">
-                  <span className="font-label text-label-sm text-on-surface-variant tabular-nums">
-                    {formatDate(item.date)}
-                  </span>
-                  <ArrowUpRight className="size-4 text-on-surface-variant transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
-                </div>
-                <h2 className="font-title text-title-md text-balance text-on-surface">{item.title}</h2>
-                <p className="mt-auto font-label text-label-md text-on-surface-variant">{item.outlet}</p>
+                <span className="flex flex-col gap-gutter-xs">
+                  <span className="font-title text-title-md text-on-surface">{account.network}</span>
+                  <span className="font-label text-label-md text-on-surface-variant">{account.handle}</span>
+                  <span className="font-body text-body-md text-on-surface-variant">{account.description}</span>
+                </span>
+                <ExternalLink
+                  className="size-4 shrink-0 text-on-surface-variant transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                  aria-hidden="true"
+                />
               </a>
             ))}
           </div>

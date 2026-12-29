@@ -1,13 +1,13 @@
 import Link from 'next/link';
-import { Clapperboard, Home, Search, Sparkles, Users } from 'lucide-react';
+import { CalendarDays, Home, Newspaper, Sparkles, SquarePlay } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 const tabs = [
-  { key: 'home', label: 'Home', href: '/', icon: Home },
+  { key: 'home', label: 'Início', href: '/', icon: Home },
+  { key: 'videos', label: 'Vídeos', href: '/videos', icon: SquarePlay },
+  { key: 'shows', label: 'Shows', href: '/shows', icon: CalendarDays },
+  { key: 'news', label: 'Notícias', href: '/news', icon: Newspaper },
   { key: 'eras', label: 'Eras', href: '/eras', icon: Sparkles },
-  { key: 'tours', label: 'Tours', href: '/tours', icon: Clapperboard },
-  { key: 'fans', label: 'Fãs', href: '/fans', icon: Users },
-  { key: 'search', label: 'Search', href: '/search', icon: Search },
 ];
 
 export default function MobileTabBar({ active }: { active: string }) {
@@ -17,7 +17,7 @@ export default function MobileTabBar({ active }: { active: string }) {
       className="fixed inset-x-4 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-50 grid grid-cols-5 items-center gap-1 rounded-full border border-outline-variant/25 bg-surface-container-high p-1.5 shadow-[0_12px_32px_-12px_rgba(0,0,0,0.45)] md:hidden"
     >
       {tabs.map(({ key, label, href, icon: Icon }) => {
-        const isActive = key === active;
+        const isActive = key === active || (active === 'tours' && key === 'shows');
         return (
           <Link
             key={key}

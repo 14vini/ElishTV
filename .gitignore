@@ -4,6 +4,7 @@ out/
 *.tsbuildinfo
 .DS_Store
 .env*
+!.env.example
 screens/
 prints/
 xcuserdata/
