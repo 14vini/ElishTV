@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import AppShell from '@/shared/ui/AppShell';
 import ContentRow from '@/shared/ui/ContentRow';
+import ContinueWatchingThumb from '@/shared/ui/ContinueWatchingThumb';
 import HeroCarousel from '@/shared/ui/HeroCarousel';
 import MediaCard from '@/shared/ui/MediaCard';
 import Reveal from '@/shared/ui/Reveal';
@@ -65,7 +66,7 @@ export default async function Home() {
       <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-section px-gutter-md pb-section sm:px-page-margin">
         <ContentRow title="Continuar assistindo">
           {continuing.map((film) => (
-            <MediaCard key={film.slug} film={film} showProgress />
+            <ContinueWatchingThumb key={film.slug} film={film} />
           ))}
         </ContentRow>
 

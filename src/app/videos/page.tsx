@@ -24,9 +24,9 @@ const TABS: { id: VideosTab; label: string; href: string }[] = [
 ];
 
 const tabClass =
-  'inline-flex min-h-11 items-center justify-center rounded-full px-gutter-md font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:min-h-10';
-const tabActive = 'bg-inverse-surface text-inverse-on-surface';
-const tabIdle = 'text-on-surface-variant hover:text-on-surface';
+  '-mb-px inline-flex min-h-11 items-center justify-center border-b-2 px-1 font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
+const tabActive = 'border-on-surface text-on-surface';
+const tabIdle = 'border-transparent text-on-surface-variant hover:border-outline-variant/50 hover:text-on-surface';
 
 export default async function VideosPage({
   searchParams,
@@ -52,7 +52,7 @@ export default async function VideosPage({
 
           <nav
             aria-label="Seções de vídeos"
-            className="no-scrollbar flex w-fit max-w-full shrink-0 flex-nowrap items-center gap-1 overflow-x-auto rounded-full border border-outline-variant/25 bg-surface-container/50 p-1"
+            className="no-scrollbar flex w-fit max-w-full shrink-0 flex-nowrap items-center gap-5 overflow-x-auto border-b border-outline-variant/20"
           >
             {TABS.map((item) => {
               const active = activeTab === item.id;

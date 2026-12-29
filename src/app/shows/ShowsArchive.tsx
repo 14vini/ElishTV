@@ -2,16 +2,11 @@
 
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ArrowDownWideNarrow, ArrowUpNarrowWide, ArrowUpRight, CalendarDays, MapPin, Music2 } from 'lucide-react';
+import { ArrowUpRight, CalendarDays, MapPin, Music2 } from 'lucide-react';
 import Reveal from '@/shared/ui/Reveal';
 import { formatDatePt } from '@/lib/format';
 import type { Show, ShowSource } from '@/lib/server/shows';
 import { cn } from '@/lib/utils';
-
-const chipClass =
-  'shrink-0 rounded-full px-3 py-1.5 font-label text-label-md whitespace-nowrap transition-[color,background-color,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] active:scale-[0.95] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
-const chipActive = 'bg-inverse-surface text-inverse-on-surface';
-const chipIdle = 'text-on-surface-variant hover:bg-on-surface/10 hover:text-on-surface';
 
 const SOURCE_LABEL: Record<ShowSource, string> = {
   setlistfm: 'Setlist.fm',
@@ -20,7 +15,7 @@ const SOURCE_LABEL: Record<ShowSource, string> = {
 };
 
 const selectClass =
-  'min-h-10 rounded-full border border-outline-variant/25 bg-surface-container-low px-gutter-md py-1.5 font-label text-label-md text-on-surface transition-[border-color,background-color,box-shadow] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:border-outline/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
+  'min-h-11 w-full min-w-0 rounded-full border border-outline-variant/25 bg-surface-container-low px-gutter-md py-1.5 font-label text-label-md text-on-surface transition-[border-color,background-color,box-shadow] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:border-outline/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:w-auto';
 
 type SortOrder = 'newest' | 'oldest';
 
@@ -72,49 +67,8 @@ export default function ShowsArchive({ shows }: { shows: Show[] }) {
 
   return (
     <div className="flex flex-col gap-gutter-md">
-      <div className="flex flex-col gap-gutter-sm">
-        <nav
-          aria-label="Filtrar por ano"
-          className="no-scrollbar flex w-fit max-w-full flex-nowrap items-center gap-1 overflow-x-auto rounded-full border border-outline-variant/25 p-1"
-        >
-          <button
-            type="button"
-            onClick={() => setYear('all')}
-            aria-pressed={year === 'all'}
-            className={cn(chipClass, year === 'all' ? chipActive : chipIdle)}
-          >
-            Todos os anos
-          </button>
-          {years.map((item) => (
-            <button
-              key={item}
-              type="button"
-              onClick={() => setYear(item)}
-              aria-pressed={year === item}
-              className={cn(chipClass, year === item ? chipActive : chipIdle)}
-            >
-              {item}
-            </button>
-          ))}
-        </nav>
-
-        <div className="flex flex-col gap-gutter-sm sm:flex-row sm:flex-wrap sm:items-center">
-          <label htmlFor="shows-country" className="sr-only">
-            Filtrar por país
-          </label>
-          <select
-            id="shows-country"
-            value={country}
-            onChange={(event) => setCountry(event.currentTarget.value)}
-            className={selectClass}
-          >
-            <option value="all">Todos os países</option>
-            {countries.map((item) => (
-              <option key={item} value={item}>
-                {item}
-              </option>
-            ))}
-          </select>
+      <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center sm:gap-gutter-xs">
+        <div className="col-span-2 min-w-0 sm:max-w-xs sm:flex-1">
           <label htmlFor="shows-query" className="sr-only">
             Filtrar por cidade, local ou turnê
           </label>
@@ -124,36 +78,63 @@ export default function ShowsArchive({ shows }: { shows: Show[] }) {
             value={query}
             onChange={(event) => setQuery(event.currentTarget.value)}
             placeholder="Filtrar por cidade, local ou turnê…"
-            className="min-h-10 w-full rounded-full border border-outline-variant/25 bg-surface-container-low px-gutter-md py-1.5 font-body text-body-md text-on-surface transition-[border-color,background-color,box-shadow] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] placeholder:text-on-surface-variant hover:border-outline/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:max-w-sm"
+            className="min-h-11 w-full rounded-full border border-outline-variant/25 bg-surface-container-low px-gutter-md py-1.5 font-body text-body-md text-on-surface transition-[border-color,background-color,box-shadow] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] placeholder:text-on-surface-variant hover:border-outline/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
           />
-          <div
-            role="group"
-            aria-label="Ordenar shows"
-            className="inline-flex w-fit shrink-0 items-center gap-0.5 rounded-full border border-outline-variant/25 bg-surface-container-low p-1"
-          >
-            <button
-              type="button"
-              onClick={() => setOrder('newest')}
-              aria-pressed={order === 'newest'}
-              className={cn(chipClass, 'inline-flex items-center gap-1', order === 'newest' ? chipActive : chipIdle)}
-            >
-              <ArrowDownWideNarrow className="size-3.5" aria-hidden="true" />
-              Mais recentes
-            </button>
-            <button
-              type="button"
-              onClick={() => setOrder('oldest')}
-              aria-pressed={order === 'oldest'}
-              className={cn(chipClass, 'inline-flex items-center gap-1', order === 'oldest' ? chipActive : chipIdle)}
-            >
-              <ArrowUpNarrowWide className="size-3.5" aria-hidden="true" />
-              Mais antigos
-            </button>
-          </div>
-          <p className="font-label text-label-sm text-on-surface-variant tabular-nums sm:ml-auto" role="status">
-            {filtered.length} de {shows.length} shows
-          </p>
         </div>
+
+        <label htmlFor="shows-year" className="sr-only">
+          Ano
+        </label>
+        <select
+          id="shows-year"
+          value={year}
+          onChange={(event) => setYear(event.currentTarget.value)}
+          className={selectClass}
+        >
+          <option value="all">Todos os anos</option>
+          {years.map((item) => (
+            <option key={item} value={item}>
+              {item}
+            </option>
+          ))}
+        </select>
+
+        <label htmlFor="shows-country" className="sr-only">
+          País
+        </label>
+        <select
+          id="shows-country"
+          value={country}
+          onChange={(event) => setCountry(event.currentTarget.value)}
+          className={selectClass}
+        >
+          <option value="all">Todos os países</option>
+          {countries.map((item) => (
+            <option key={item} value={item}>
+              {item}
+            </option>
+          ))}
+        </select>
+
+        <label htmlFor="shows-order" className="sr-only">
+          Ordem
+        </label>
+        <select
+          id="shows-order"
+          value={order}
+          onChange={(event) => setOrder(event.currentTarget.value as SortOrder)}
+          className={selectClass}
+        >
+          <option value="newest">Mais recentes</option>
+          <option value="oldest">Mais antigos</option>
+        </select>
+
+        <p
+          className="col-span-2 font-label text-label-sm text-on-surface-variant tabular-nums sm:ml-auto"
+          role="status"
+        >
+          {filtered.length} de {shows.length} shows
+        </p>
       </div>
 
       {groups.length === 0 ? (

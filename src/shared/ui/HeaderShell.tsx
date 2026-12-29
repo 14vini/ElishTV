@@ -12,10 +12,9 @@ const useIsomorphicLayoutEffect = typeof window !== 'undefined' ? useLayoutEffec
 const nav = [
   { key: 'home', label: 'Home', href: '/' },
   { key: 'shows', label: 'Shows', href: '/shows' },
-  { key: 'videos', label: 'Vídeos', href: '/videos' },
   { key: 'music', label: 'Música', href: '/music' },
+  { key: 'videos', label: 'Vídeos', href: '/videos' },
   { key: 'eras', label: 'Eras', href: '/eras' },
-  { key: 'news', label: 'Notícias', href: '/news' },
 ];
 
 const focusRing =
@@ -37,7 +36,10 @@ export default function HeaderShell({
   const [pill, setPill] = useState<{ left: number; width: number } | null>(null);
 
   const activeIndex = nav.findIndex(
-    (item) => item.key === active || (active === 'tours' && item.key === 'shows'),
+    (item) =>
+      item.key === active ||
+      (active === 'tours' && item.key === 'shows') ||
+      ((active === 'films' || active === 'watch') && item.key === 'home'),
   );
 
   useEffect(() => {

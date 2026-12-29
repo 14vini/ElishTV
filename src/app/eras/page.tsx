@@ -147,10 +147,10 @@ export default async function ErasPage({
             <SectionHeader title="Filmes e visuais desta era" />
           </Reveal>
           {eraFilms.length > 0 ? (
-            <div className="grid grid-cols-2 gap-gutter-sm sm:grid-cols-3 sm:gap-gutter-md lg:grid-cols-4">
+            <div className="grid grid-cols-2 gap-x-gutter-sm gap-y-gutter-xs sm:grid-cols-3 sm:gap-x-gutter-md sm:gap-y-gutter-sm lg:grid-cols-4">
               {eraFilms.map((film, index) => (
                 <Reveal key={film.slug} delay={(index % 4) * 55} className="h-full">
-                  <MediaCard film={film} className="h-full" />
+                  <MediaCard key={film.slug} film={film} stacked className="h-full" />
                 </Reveal>
               ))}
             </div>

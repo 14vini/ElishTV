@@ -1,46 +1,36 @@
 'use client';
 
 import { useRef, useState, type KeyboardEvent } from 'react';
-import { Disc3, ListMusic, Music2 } from 'lucide-react';
+import { Disc3, ListMusic } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import type { Album, AllSong, Single } from '@/lib/discography';
+import type { Album, AllSong } from '@/lib/discography';
 import AlbumsPanel from './AlbumsPanel';
-import SinglesPanel from './SinglesPanel';
 import SongsPanel from './SongsPanel';
 
-type View = 'albums' | 'singles' | 'songs';
+type View = 'albums' | 'songs';
 
 const VIEWS: Array<{ id: View; label: string; icon: typeof Disc3 }> = [
   { id: 'albums', label: 'Álbuns', icon: Disc3 },
-  { id: 'singles', label: 'Singles & features', icon: Music2 },
-  { id: 'songs', label: 'Todas as músicas', icon: ListMusic },
+  { id: 'songs', label: 'Músicas', icon: ListMusic },
 ];
 
 const tabListClass =
-  'grid w-full grid-cols-2 gap-1 rounded-2xl border border-outline-variant/25 bg-surface-container p-1 sm:inline-flex sm:w-fit sm:items-center sm:rounded-full';
+  'no-scrollbar flex w-fit max-w-full flex-nowrap items-center gap-5 overflow-x-auto border-b border-outline-variant/20';
 
 const tabClass =
-  'inline-flex min-h-10 min-w-0 items-center justify-center gap-1.5 rounded-full px-2.5 font-label text-label-md whitespace-nowrap transition-[color,background-color,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent max-[370px]:gap-1 max-[370px]:px-1.5 max-[370px]:text-[11px] sm:px-4 sm:text-label-lg';
-const tabActive = 'bg-inverse-surface text-inverse-on-surface';
-const tabIdle = 'text-on-surface-variant hover:bg-on-surface/10 hover:text-on-surface';
+  '-mb-px inline-flex min-h-10 min-w-0 items-center justify-center gap-1.5 border-b-2 px-0.5 font-label text-label-lg whitespace-nowrap transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
+const tabActive = 'border-on-surface text-on-surface';
+const tabIdle = 'border-transparent text-on-surface-variant hover:border-outline-variant/50 hover:text-on-surface';
 
 export default function MusicExplorer({
   albums,
-  singles,
   allSongs,
 }: {
   albums: Album[];
-  singles: Single[];
   allSongs: AllSong[];
 }) {
   const [view, setView] = useState<View>('albums');
   const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
-
-  const counts: Record<View, number> = {
-    albums: albums.length,
-    singles: singles.length,
-    songs: allSongs.length,
-  };
 
   function handleTabKeyDown(event: KeyboardEvent<HTMLButtonElement>, index: number) {
     if (
@@ -81,15 +71,10 @@ export default function MusicExplorer({
               tabIndex={isActive ? 0 : -1}
               onClick={() => setView(item.id)}
               onKeyDown={(event) => handleTabKeyDown(event, index)}
-              className={cn(
-                tabClass,
-                isActive ? tabActive : tabIdle,
-                index === 2 && 'col-span-2 sm:col-span-1',
-              )}
+              className={cn(tabClass, isActive ? tabActive : tabIdle)}
             >
               <Icon className="size-4 shrink-0" aria-hidden="true" />
               {item.label}
-              <span className="tabular-nums opacity-70">{counts[item.id]}</span>
             </button>
           );
         })}
@@ -103,7 +88,6 @@ export default function MusicExplorer({
         className="atv-soft-enter flex min-w-0 flex-col gap-4"
       >
         {view === 'albums' ? <AlbumsPanel albums={albums} /> : null}
-        {view === 'singles' ? <SinglesPanel singles={singles} /> : null}
         {view === 'songs' ? <SongsPanel allSongs={allSongs} /> : null}
       </div>
     </div>

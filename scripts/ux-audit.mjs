@@ -325,15 +325,19 @@ try {
     expect(selectedState === 'true', 'Clicked album was not marked as selected');
     await sleep(500);
     await screenshot('desktop-music-album-selected');
-    await click("Array.from(document.querySelectorAll('[role=\"tab\"]')).find(b => b.innerText.includes('Todas as músicas'))");
+    await click("Array.from(document.querySelectorAll('[role=\"tab\"]')).find(b => b.innerText.trim() === 'Músicas')");
+    await waitFor("Boolean(document.querySelector('#songs-type'))");
     await waitFor("document.querySelectorAll('[role=\"tabpanel\"] li').length >= 50");
     const songsText = await evaluate("document.querySelector('[role=\"tabpanel\"]')?.innerText || ''");
     expect(songsText.includes('ocean eyes') && songsText.includes('HIT ME HARD AND SOFT'), 'All songs list missing expected tracks');
     const externalLinks = await evaluate("document.querySelectorAll('[role=\"tabpanel\"] a[href^=\"https://\"]').length");
     expect(externalLinks >= 50, `Expected YouTube/Spotify/Apple links per song, got ${externalLinks}`);
     await screenshot('desktop-music-songs');
-    await click("Array.from(document.querySelectorAll('[role=\"tab\"]')).find(b => b.innerText.includes('Singles'))");
-    await waitFor("document.querySelectorAll('[role=\"tabpanel\"] li').length >= 10");
+    // Extra info lives in compact selects now (type filter: Singles & features).
+    await evaluate(
+      "(() => { const el = document.querySelector('#songs-type'); const setter = Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, 'value').set; setter.call(el, 'other'); el.dispatchEvent(new Event('change', { bubbles: true })); })()",
+    );
+    await waitFor("document.querySelectorAll('[role=\"tabpanel\"] li').length >= 10 && document.querySelectorAll('[role=\"tabpanel\"] li').length < 45");
   });
 
   await scenario('desktop-eras-color-covers', async () => {

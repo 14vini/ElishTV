@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { ArrowUpRight, Clapperboard } from 'lucide-react';
 import AppShell from '@/shared/ui/AppShell';
 import MusicExplorer from './MusicExplorer';
-import { albums, singles, allSongs, clipCount } from '@/lib/discography';
+import { albums, allSongs, clipCount } from '@/lib/discography';
 
 export const dynamic = 'force-static';
 
@@ -58,7 +58,7 @@ export default function MusicPage() {
           </dl>
         </header>
 
-        <MusicExplorer albums={albums} singles={singles} allSongs={allSongs} />
+        <MusicExplorer albums={albums} allSongs={allSongs} />
       </div>
     </AppShell>
   );

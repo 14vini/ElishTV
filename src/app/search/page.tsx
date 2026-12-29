@@ -5,10 +5,6 @@ import MediaCard from '@/shared/ui/MediaCard';
 import SearchField from '@/shared/ui/SearchField';
 import SectionHeader from '@/shared/ui/SectionHeader';
 import { browseCategories, searchCatalog } from '@/lib/catalog';
-import { cn } from '@/lib/utils';
-
-const chipClass =
-  'shrink-0 rounded-full px-3.5 py-1.5 font-label text-label-md whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
 
 export default async function SearchPage({
   searchParams,
@@ -19,13 +15,6 @@ export default async function SearchPage({
   const hasFilter = q.trim().length > 0 || Boolean(category);
   const results = searchCatalog(q, category);
   const activeCategory = browseCategories.find((item) => item.slug === category);
-  const chipHref = (slug?: string) => {
-    const params = new URLSearchParams();
-    if (q.trim()) params.set('q', q.trim());
-    if (slug) params.set('category', slug);
-    const qs = params.toString();
-    return qs ? `/search?${qs}` : '/search';
-  };
 
   return (
     <AppShell active="search">
@@ -38,43 +27,6 @@ export default async function SearchPage({
             </p>
           </div>
           <SearchField initialQuery={q} category={category} />
-          <nav
-            aria-label="Filtrar por categoria"
-            className="no-scrollbar -mx-1 flex w-full flex-nowrap items-center gap-1 overflow-x-auto px-1 py-1"
-          >
-            <Link
-              href={chipHref()}
-              aria-current={!category ? 'page' : undefined}
-              className={cn(
-                chipClass,
-                'border',
-                !category
-                  ? 'border-transparent bg-inverse-surface text-inverse-on-surface'
-                  : 'border-outline-variant/25 text-on-surface-variant hover:text-on-surface',
-              )}
-            >
-              Todos
-            </Link>
-            {browseCategories.map((item) => {
-              const isActive = item.slug === category;
-              return (
-                <Link
-                  key={item.slug}
-                  href={chipHref(item.slug)}
-                  aria-current={isActive ? 'page' : undefined}
-                  className={cn(
-                    chipClass,
-                    'border',
-                    isActive
-                      ? 'border-transparent bg-inverse-surface text-inverse-on-surface'
-                      : 'border-outline-variant/25 text-on-surface-variant hover:text-on-surface',
-                  )}
-                >
-                  {item.title}
-                </Link>
-              );
-            })}
-          </nav>
         </section>
 
         {hasFilter ? (

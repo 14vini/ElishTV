@@ -86,12 +86,15 @@ export default function MediaCard({
   meta,
   rank,
   showProgress = false,
+  stacked = false,
   className,
 }: {
   film: Film;
   meta?: string;
   rank?: number;
   showProgress?: boolean;
+  /** Exibe duas camadas decorativas atrás da miniatura, como uma pilha de cards (usado em /eras). */
+  stacked?: boolean;
   className?: string;
 }) {
   const label = meta ?? `${film.type} · ${film.year} · ${film.duration}`;
@@ -106,35 +109,50 @@ export default function MediaCard({
         className,
       )}
     >
-      <div className="atv-card-frame relative aspect-video w-full overflow-hidden rounded-md border border-outline-variant/25 bg-surface-container">
-        <CardImage
-          src={artwork.src}
-          fallbackSrc={artwork.fallbackSrc}
-          finalFallbackSrc={film.image}
-          alt={film.imageAlt}
-          className="absolute inset-0 h-full w-full object-cover"
-        />
-        <div className="atv-sheen pointer-events-none absolute inset-0" aria-hidden="true" />
-        {rank !== undefined ? (
-          <span
-            aria-hidden="true"
-            className="absolute bottom-gutter-xs left-gutter-md font-display text-display-lg leading-none text-on-media tabular-nums drop-shadow-[0_2px_12px_rgba(0,0,0,0.6)]"
-          >
-            {rank}
-          </span>
+      {/* Wrapper: em modo stacked reserva espaço abaixo para as camadas da pilha (sem layout shift). */}
+      <div className={cn('relative', stacked && 'pb-4')}>
+        {stacked ? (
+          <>
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 z-0 aspect-video translate-x-2 translate-y-3 scale-x-[0.94] rounded-md border border-outline-variant/35 bg-surface-container-high/65 shadow-[0_14px_28px_-22px_rgba(0,0,0,0.6)] motion-safe:transition-[translate,rotate] motion-safe:duration-300 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:translate-x-3 motion-safe:group-hover:translate-y-[13px] motion-safe:group-hover:rotate-[1.25deg] motion-safe:group-focus-visible:translate-x-3 motion-safe:group-focus-visible:translate-y-[13px] motion-safe:group-focus-visible:rotate-[1.25deg]"
+            />
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 z-[5] aspect-video translate-x-1 translate-y-1.5 scale-x-[0.97] rounded-md border border-outline-variant/40 bg-surface-container-high/85 shadow-[0_10px_22px_-20px_rgba(0,0,0,0.55)] motion-safe:transition-[translate,rotate] motion-safe:duration-300 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:translate-x-2 motion-safe:group-hover:translate-y-[7px] motion-safe:group-hover:-rotate-[1.25deg] motion-safe:group-focus-visible:translate-x-2 motion-safe:group-focus-visible:translate-y-[7px] motion-safe:group-focus-visible:-rotate-[1.25deg]"
+            />
+          </>
         ) : null}
-        {progress !== null ? (
-          <div
-            role="progressbar"
-            aria-label="Progresso"
-            aria-valuemin={0}
-            aria-valuemax={100}
-            aria-valuenow={Math.round(progress * 100)}
-            className="absolute inset-x-0 bottom-0 h-1 bg-white/20"
-          >
-            <div className="h-full bg-accent" style={{ width: `${progress * 100}%` }} />
-          </div>
-        ) : null}
+        <div className="atv-card-frame relative z-10 aspect-video w-full overflow-hidden rounded-md border border-outline-variant/25 bg-surface-container">
+          <CardImage
+            src={artwork.src}
+            fallbackSrc={artwork.fallbackSrc}
+            finalFallbackSrc={film.image}
+            alt={film.imageAlt}
+            className="absolute inset-0 h-full w-full object-cover"
+          />
+          <div className="atv-sheen pointer-events-none absolute inset-0" aria-hidden="true" />
+          {rank !== undefined ? (
+            <span
+              aria-hidden="true"
+              className="absolute bottom-gutter-xs left-gutter-md font-display text-display-lg leading-none text-on-media tabular-nums drop-shadow-[0_2px_12px_rgba(0,0,0,0.6)]"
+            >
+              {rank}
+            </span>
+          ) : null}
+          {progress !== null ? (
+            <div
+              role="progressbar"
+              aria-label="Progresso"
+              aria-valuemin={0}
+              aria-valuemax={100}
+              aria-valuenow={Math.round(progress * 100)}
+              className="absolute inset-x-0 bottom-0 h-1 bg-white/20"
+            >
+              <div className="h-full bg-accent" style={{ width: `${progress * 100}%` }} />
+            </div>
+          ) : null}
+        </div>
       </div>
       <div className="flex flex-col gap-gutter-xs px-gutter-xs">
         <h3 className="line-clamp-1 font-title text-title-md text-on-surface">{film.title}</h3>
