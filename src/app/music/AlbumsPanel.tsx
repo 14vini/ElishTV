@@ -236,7 +236,7 @@ export default function AlbumsPanel({ albums }: { albums: Album[] }) {
         <div
           role="radiogroup"
           aria-label="Escolher lançamento"
-          className="no-scrollbar -mx-1 flex snap-x snap-mandatory gap-4 overflow-x-auto px-1 pt-2 pr-10 pb-2 sm:mx-0 sm:grid sm:grid-cols-3 sm:gap-x-5 sm:gap-y-5 sm:overflow-visible sm:px-0 sm:pr-10 lg:grid-cols-5 lg:pr-14"
+          className="no-scrollbar -mx-1 flex snap-x snap-mandatory gap-4 overflow-x-auto px-1 pt-2 pr-10 pb-2 sm:mx-0 sm:grid sm:grid-cols-3 sm:gap-x-5 sm:gap-y-5 sm:overflow-visible sm:px-0 sm:pr-16 lg:grid-cols-5"
         >
           {albums.map((album, index) => {
             const isSelected = album.slug === selected.slug;
@@ -267,7 +267,7 @@ export default function AlbumsPanel({ albums }: { albums: Album[] }) {
                       className={cn(
                         styles.sleeveDisc,
                         isSelected && styles.sleeveDiscActive,
-                        'vinylGrooves absolute top-[7%] right-0 aspect-square w-[82%] rounded-full border border-white/15 shadow-[0_18px_36px_-16px_rgba(0,0,0,0.85)]',
+                        'vinylGrooves absolute top-[7%] left-[7%] aspect-square w-[86%] rounded-full border border-white/15 shadow-[0_18px_36px_-16px_rgba(0,0,0,0.85)]',
                       )}
                       style={{
                         backgroundColor: `color-mix(in srgb, ${albumAccent} 30%, #0b0e15)`,
@@ -300,12 +300,12 @@ export default function AlbumsPanel({ albums }: { albums: Album[] }) {
                     </span>
                     <span
                       className={cn(
-                        'relative z-10 block aspect-square w-[88%] overflow-hidden rounded-xl border bg-surface-container-lowest p-1 motion-safe:transition-transform motion-safe:duration-500 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:-translate-y-1',
+                        'relative z-10 block aspect-square w-full overflow-hidden rounded-xl border bg-surface-container-lowest motion-safe:transition-transform motion-safe:duration-500 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:-translate-y-1',
                         isSelected ? styles.sleeveSelected : 'border-outline-variant/20',
                       )}
                       style={isSelected ? { '--album-accent': albumAccent } as CSSProperties : undefined}
                     >
-                      {/* Capa original sempre inteira (object-contain), sem corte. */}
+                      {/* Capa original preenchendo o card inteiro, sem corte nem padding. */}
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={album.cover}
@@ -315,7 +315,7 @@ export default function AlbumsPanel({ albums }: { albums: Album[] }) {
                         loading="lazy"
                         decoding="async"
                         draggable={false}
-                        className="h-full w-full object-contain"
+                        className="h-full w-full object-cover"
                       />
                     </span>
                   </span>
@@ -380,17 +380,17 @@ export default function AlbumsPanel({ albums }: { albums: Album[] }) {
               </div>
 
               <div className="relative mx-auto flex aspect-square w-full max-w-[240px] items-center justify-center sm:max-w-[268px]">
-                <div className="relative flex aspect-square w-[84%] items-center justify-center rounded-full border border-white/15 bg-black/55 p-2.5 shadow-[0_28px_60px_-20px_rgba(0,0,0,0.9)]">
+                <div className="flex aspect-square w-[84%] shrink-0 items-center justify-center rounded-full border border-white/15 bg-black/55 p-2.5 shadow-[0_28px_60px_-20px_rgba(0,0,0,0.9)]">
                   <div
                     className={cn(
                       styles.vinylSpinAlways,
-                      'vinylGrooves relative flex h-full w-full items-center justify-center rounded-full border border-white/10',
+                      'vinylGrooves relative flex aspect-square w-full shrink-0 items-center justify-center rounded-full border border-white/10',
                     )}
                     style={{
                       backgroundColor: `color-mix(in srgb, ${accent} 38%, #0b0e15)`,
                     }}
                   >
-                    <div className="relative aspect-square w-[38%] overflow-hidden rounded-full border-2 border-white/25 shadow-inner">
+                    <div className="absolute top-1/2 left-1/2 aspect-square w-[38%] -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-full border-2 border-white/25 shadow-inner">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={selected.cover}

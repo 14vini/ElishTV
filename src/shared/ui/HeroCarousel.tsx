@@ -9,12 +9,17 @@ import {
   type KeyboardEvent,
   type MouseEvent,
   type PointerEvent,
+  type SyntheticEvent,
 } from 'react';
-import { ChevronLeft, ChevronRight, Play } from 'lucide-react';
-import { getEraAccent, type Film } from '@/lib/catalog';
+import { ChevronLeft, ChevronRight, Play, Volume2 } from 'lucide-react';
+import { getEraAccent, getFilmArtwork, getWatchTarget, type Film } from '@/lib/catalog';
 import { getEraTitleClass } from '@/lib/era-brand';
 import { cn } from '@/lib/utils';
 import Button from './Button';
+import YouTubePreview, {
+  type PreviewStatus,
+  type YouTubePreviewHandle,
+} from './YouTubePreview';
 
 const AUTO_ADVANCE_MS = 6000;
 const SWIPE_DISTANCE_PX = 48;
@@ -31,18 +36,31 @@ type SwipeState = {
   moved: boolean;
 };
 
+function handleHeroArtworkError(
+  event: SyntheticEvent<HTMLImageElement>,
+  film: Film,
+  fallbackSrc?: string,
+) {
+  const img = event.currentTarget;
+  const step = img.dataset.fallback ?? '0';
+  if (fallbackSrc && step === '0') {
+    img.dataset.fallback = '1';
+    img.src = fallbackSrc;
+  } else if (step !== '2') {
+    img.dataset.fallback = '2';
+    img.src = film.image;
+  }
+}
+
 export default function HeroCarousel({ slides }: { slides: Film[] }) {
   const [activeIndex, setActiveIndex] = useState(0);
-  const [isHovered, setIsHovered] = useState(false);
-  const [isFocusWithin, setIsFocusWithin] = useState(false);
   const [resetToken, setResetToken] = useState(0);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
-  const wasPausedRef = useRef(false);
+  const [previewStatus, setPreviewStatus] = useState<PreviewStatus>('idle');
   const swipeRef = useRef<SwipeState | null>(null);
   const suppressClickRef = useRef(false);
   const sectionRef = useRef<HTMLElement>(null);
-
-  const isPaused = isHovered || isFocusWithin;
+  const activePreviewRef = useRef<YouTubePreviewHandle>(null);
 
   // Home background follows the era of the active slide (smoothly via .era-surface).
   useEffect(() => {
@@ -55,6 +73,14 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
   }, [activeIndex, slides]);
 
   useEffect(() => {
+    if (slides.length === 0) return;
+    const film = slides[Math.min(activeIndex, slides.length - 1)];
+    const target = getWatchTarget(film);
+    const hasPreview = Boolean(target.youtubeId ?? target.trailerYoutubeId);
+    setPreviewStatus(hasPreview ? 'loading' : 'idle');
+  }, [activeIndex, slides]);
+
+  useEffect(() => {
     const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
     const updatePreference = () => setPrefersReducedMotion(mediaQuery.matches);
     updatePreference();
@@ -62,17 +88,9 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
     return () => mediaQuery.removeEventListener('change', updatePreference);
   }, []);
 
-  // When hover/focus pauses the carousel, the auto-advance timer restarts from zero on resume;
-  // bump resetToken so the active dot's progress bar restarts in sync with it.
+  // O carrossel sempre avança sozinho (como na Netflix); só para em reduced-motion.
   useEffect(() => {
-    if (wasPausedRef.current && !isPaused) {
-      setResetToken((token) => token + 1);
-    }
-    wasPausedRef.current = isPaused;
-  }, [isPaused]);
-
-  useEffect(() => {
-    if (slides.length <= 1 || isPaused || prefersReducedMotion) {
+    if (slides.length <= 1 || prefersReducedMotion) {
       return;
     }
 
@@ -81,7 +99,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
     }, AUTO_ADVANCE_MS);
 
     return () => window.clearInterval(intervalId);
-  }, [slides.length, isPaused, prefersReducedMotion, resetToken]);
+  }, [slides.length, prefersReducedMotion, resetToken]);
 
   if (slides.length === 0) {
     return null;
@@ -235,21 +253,6 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
       aria-roledescription="carousel"
       tabIndex={0}
       onKeyDown={handleKeyDown}
-      onMouseEnter={() => setIsHovered(true)}
-      onMouseLeave={() => setIsHovered(false)}
-      onFocus={(event) => {
-        // A pointer click that focuses the section itself shouldn't pause auto-advance;
-        // keyboard focus (:focus-visible) and any inner control focus still do.
-        const target = event.target as HTMLElement;
-        if (target === event.currentTarget && !target.matches(':focus-visible')) return;
-        setIsFocusWithin(true);
-      }}
-      onBlur={(event) => {
-        const nextFocused = event.relatedTarget;
-        if (!(nextFocused instanceof Node) || !event.currentTarget.contains(nextFocused)) {
-          setIsFocusWithin(false);
-        }
-      }}
       onPointerDown={handlePointerDown}
       onPointerMove={handlePointerMove}
       onPointerUp={handlePointerUp}
@@ -262,6 +265,9 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
     >
       {slides.map((film, index) => {
         const isActive = index === safeIndex;
+        const artwork = getFilmArtwork(film);
+        const target = getWatchTarget(film);
+        const previewId = target.youtubeId ?? target.trailerYoutubeId;
 
         return (
           <div
@@ -278,16 +284,29 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={film.image}
+              src={artwork.src}
               alt={film.imageAlt}
               draggable={false}
+              onError={(event) => handleHeroArtworkError(event, film, artwork.fallbackSrc)}
               className={cn(
                 'atv-kenburns absolute inset-0 h-full w-full object-cover',
                 isActive && 'atv-kenburns-active',
               )}
-              style={isActive && isPaused ? { animationPlayState: 'paused' } : undefined}
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
+            {previewId ? (
+              <YouTubePreview
+                ref={isActive ? activePreviewRef : undefined}
+                videoId={previewId}
+                title={film.title}
+                active={isActive}
+                respectReducedMotion
+                className="z-[1]"
+                onStatusChange={(status) => {
+                  if (isActive) setPreviewStatus(status);
+                }}
+              />
+            ) : null}
+            <div className="absolute inset-0 z-[2] bg-gradient-to-t from-background via-background/80 to-transparent" />
 
             <div className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-3 px-gutter-md pb-gutter-lg pt-gutter-xl sm:px-page-margin md:flex-row md:items-end md:justify-between md:gap-gutter-lg md:pb-gutter-xl">
               <div
@@ -305,6 +324,12 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                     {film.type}
                     {film.type === 'Concert Film' ? ' · Live' : ''} · {film.year} · {film.duration}
                   </span>
+                  {isActive && previewId && previewStatus === 'playing' ? (
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-media/70 px-2.5 py-1 font-label text-label-sm text-on-media">
+                      <Volume2 className="size-3.5" aria-hidden="true" />
+                      Prévia em vídeo
+                    </span>
+                  ) : null}
                 </div>
 
                 <h1
@@ -329,6 +354,16 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                   >
                     More Info
                   </Link>
+                  {isActive && previewId && previewStatus === 'blocked' ? (
+                    <button
+                      type="button"
+                      onClick={() => activePreviewRef.current?.enableSound()}
+                      className="inline-flex items-center justify-center gap-2 rounded-full border border-outline-variant/40 bg-media/85 px-5 py-2.5 font-label text-label-lg text-on-media transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                    >
+                      <Volume2 className="size-4" aria-hidden="true" />
+                      Ativar som
+                    </button>
+                  ) : null}
                 </div>
               </div>
 
@@ -361,7 +396,6 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                           <span
                             key={`${safeIndex}-${resetToken}`}
                             className="hero-dot-progress absolute inset-0 origin-left rounded-full bg-on-surface"
-                            style={{ animationPlayState: isPaused ? 'paused' : 'running' }}
                           />
                         ) : isDotActive ? (
                           <span className="absolute inset-0 rounded-full bg-on-surface" />

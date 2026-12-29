@@ -154,7 +154,7 @@
 }
 
 .sleeveDiscActive {
-  transform: translate3d(16%, 0, 0);
+  transform: translate3d(14%, 0, 0);
 }
 
 .vinylSpin {
@@ -174,13 +174,13 @@
 
   .vinylCard:hover .sleeveDisc,
   .vinylCard:focus-visible .sleeveDisc {
-    transform: translate3d(28%, 0, 0);
+    transform: translate3d(30%, 0, 0);
     box-shadow: 0 26px 46px -16px rgba(0, 0, 0, 0.9);
   }
 
   .vinylCard:hover .sleeveDiscActive,
   .vinylCard:focus-visible .sleeveDiscActive {
-    transform: translate3d(31%, 0, 0);
+    transform: translate3d(32%, 0, 0);
   }
 
   .vinylCard:hover .vinylSpin,
@@ -275,7 +275,7 @@
   .vinylCard:focus-visible .sleeveDisc,
   .vinylCard:hover .sleeveDiscActive,
   .vinylCard:focus-visible .sleeveDiscActive {
-    transform: translate3d(16%, 0, 0);
+    transform: translate3d(14%, 0, 0);
     box-shadow: none;
   }
 

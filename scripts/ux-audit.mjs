@@ -171,6 +171,25 @@ try {
   await send('Runtime.enable');
   await setViewport(1440, 1000, false);
 
+  await scenario('desktop-hero-autoplay-sound', async () => {
+    await goto('/', "document.body.innerText.includes('Continuar assistindo')");
+    await waitFor(
+      "Boolean(document.querySelector('main iframe[src*=\"youtube\"]'))",
+      9000,
+    );
+    const heroIframe = await evaluate(
+      "document.querySelector('main iframe[src*=\"youtube\"]')?.getAttribute('src') || ''",
+    );
+    expect(!/[?&]mute=1/.test(heroIframe), `Hero preview should request audio (not muted): ${heroIframe.slice(0, 140)}`);
+    const slideBefore = await evaluate(
+      "document.querySelector('button[aria-label^=\"Show slide \"][aria-current=\"true\"]')?.getAttribute('aria-label') || ''",
+    );
+    await waitFor(
+      `document.querySelector('button[aria-label^="Show slide "][aria-current="true"]')?.getAttribute('aria-label') !== ${JSON.stringify(slideBefore)}`,
+      8500,
+    );
+  });
+
   await scenario('desktop-home-hero', async () => {
     await goto('/', "document.body.innerText.includes('Continuar assistindo')");
     const headerCapsule = await evaluate("Boolean(document.querySelector('header'))");

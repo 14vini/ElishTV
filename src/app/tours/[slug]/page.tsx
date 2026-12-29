@@ -70,6 +70,7 @@ export default async function TourPage({
               videoId={preview.youtubeId}
               title={preview.label}
               active
+              muted
               respectReducedMotion
               className="z-[1]"
             />

@@ -1,11 +1,26 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import {
+  forwardRef,
+  useEffect,
+  useImperativeHandle,
+  useRef,
+  useState,
+} from 'react';
 import { cn } from '@/lib/utils';
+
+export type PreviewStatus = 'idle' | 'loading' | 'playing' | 'blocked' | 'error';
+
+export interface YouTubePreviewHandle {
+  enableSound: () => void;
+}
 
 interface YTPreviewPlayer {
   playVideo(): void;
+  pauseVideo?(): void;
   mute(): void;
+  unMute(): void;
+  setVolume?(volume: number): void;
   destroy(): void;
   getPlayerState?(): number;
 }
@@ -34,6 +49,7 @@ interface YTPreviewWindow extends Window {
 
 const API_SRC = 'https://www.youtube.com/iframe_api';
 let previewApiPromise: Promise<YTPreviewNamespace> | null = null;
+let audioUnlockedByGesture = false;
 
 function loadPreviewApi(): Promise<YTPreviewNamespace> {
   const w = window as YTPreviewWindow;
@@ -71,34 +87,87 @@ function loadPreviewApi(): Promise<YTPreviewNamespace> {
 }
 
 /**
- * Prévia em vídeo estilo Netflix: iframe do YouTube mudo, em loop, autoplay e sem controles.
- * Só aparece quando o player confirma o estado PLAYING; se falhar (ex.: embed bloqueado),
- * fica invisível e a capa/imagem por baixo continua visível.
+ * Prévia em vídeo estilo Netflix com som (sem controles e sem a marca do YouTube):
+ * - tenta autoplay com áudio; se o navegador bloquear, o componente pai mostra um
+ *   botão "Ativar som" que chama enableSound() dentro de um gesto do usuário;
+ * - o iframe é ampliado/recortado dentro do frame para esconder a marca do YouTube;
+ * - se o player falhar, a capa/imagem por baixo continua visível.
  */
-export default function YouTubePreview({
-  videoId,
-  title,
-  active,
-  className,
-  respectReducedMotion = false,
-}: {
-  videoId: string;
-  title: string;
-  active: boolean;
-  className?: string;
-  respectReducedMotion?: boolean;
-}) {
+const YouTubePreview = forwardRef<
+  YouTubePreviewHandle,
+  {
+    videoId: string;
+    title: string;
+    active: boolean;
+    className?: string;
+    respectReducedMotion?: boolean;
+    muted?: boolean;
+    onStatusChange?: (status: PreviewStatus) => void;
+  }
+>(function YouTubePreview(
+  {
+    videoId,
+    title,
+    active,
+    className,
+    respectReducedMotion = false,
+    muted = false,
+    onStatusChange,
+  },
+  ref,
+) {
   const frameRef = useRef<HTMLDivElement>(null);
   const playerRef = useRef<YTPreviewPlayer | null>(null);
+  const playingRef = useRef(false);
+  const blockedTimerRef = useRef<number | null>(null);
+  const onStatusRef = useRef(onStatusChange);
   const [playing, setPlaying] = useState(false);
+
+  onStatusRef.current = onStatusChange;
+
+  function report(status: PreviewStatus) {
+    onStatusRef.current?.(status);
+  }
+
+  useEffect(() => {
+    function unlock() {
+      audioUnlockedByGesture = true;
+    }
+    window.addEventListener('pointerdown', unlock, { passive: true });
+    window.addEventListener('keydown', unlock);
+    window.addEventListener('touchstart', unlock, { passive: true });
+    return () => {
+      window.removeEventListener('pointerdown', unlock);
+      window.removeEventListener('keydown', unlock);
+      window.removeEventListener('touchstart', unlock);
+    };
+  }, []);
+
+  useImperativeHandle(ref, () => ({
+    enableSound() {
+      audioUnlockedByGesture = true;
+      const player = playerRef.current;
+      if (!player) return;
+      try {
+        player.unMute();
+        player.setVolume?.(100);
+        player.playVideo();
+      } catch {
+        // Se o player ainda não estiver pronto, o efeito tenta novamente no onReady.
+      }
+    },
+  }));
 
   useEffect(() => {
     if (!active) {
       setPlaying(false);
+      playingRef.current = false;
+      report('idle');
       return;
     }
     if (respectReducedMotion && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       setPlaying(false);
+      report('idle');
       return;
     }
     const frame = frameRef.current;
@@ -109,17 +178,26 @@ export default function YouTubePreview({
     mount.style.width = '100%';
     mount.style.height = '100%';
     frame.replaceChildren(mount);
+    report('loading');
+
+    const clearBlockedTimer = () => {
+      if (blockedTimerRef.current !== null) {
+        window.clearTimeout(blockedTimerRef.current);
+        blockedTimerRef.current = null;
+      }
+    };
 
     loadPreviewApi()
       .then((YT) => {
         if (cancelled) return;
+        const wantsSound = !muted;
         playerRef.current = new YT.Player(mount, {
           videoId,
           width: '100%',
           height: '100%',
           playerVars: {
             autoplay: 1,
-            mute: 1,
+            mute: wantsSound ? 0 : 1,
             controls: 0,
             loop: 1,
             playlist: videoId,
@@ -135,28 +213,54 @@ export default function YouTubePreview({
             onReady: (event) => {
               if (cancelled) return;
               try {
-                event.target.mute();
+                if (wantsSound) {
+                  event.target.unMute();
+                  event.target.setVolume?.(100);
+                } else {
+                  event.target.mute();
+                }
                 event.target.playVideo();
               } catch {
-                // Autoplay bloqueado: a imagem de capa permanece.
+                // tratado abaixo pelo timer de bloqueio
+              }
+              if (wantsSound) {
+                clearBlockedTimer();
+                blockedTimerRef.current = window.setTimeout(() => {
+                  if (cancelled || playingRef.current) return;
+                  report('blocked');
+                }, 1500);
               }
             },
             onStateChange: (event) => {
               if (cancelled) return;
-              if (event.data === 1) setPlaying(true);
+              if (event.data === 1) {
+                playingRef.current = true;
+                setPlaying(true);
+                clearBlockedTimer();
+                report('playing');
+              }
             },
             onError: () => {
-              if (!cancelled) setPlaying(false);
+              if (cancelled) return;
+              playingRef.current = false;
+              setPlaying(false);
+              clearBlockedTimer();
+              report('error');
             },
           },
         });
       })
       .catch(() => {
-        if (!cancelled) setPlaying(false);
+        if (cancelled) return;
+        playingRef.current = false;
+        setPlaying(false);
+        report('error');
       });
 
     return () => {
       cancelled = true;
+      clearBlockedTimer();
+      playingRef.current = false;
       setPlaying(false);
       try {
         playerRef.current?.destroy();
@@ -166,7 +270,7 @@ export default function YouTubePreview({
       playerRef.current = null;
       frame.replaceChildren();
     };
-  }, [active, videoId, respectReducedMotion]);
+  }, [active, videoId, muted, respectReducedMotion]);
 
   return (
     <div
@@ -174,10 +278,13 @@ export default function YouTubePreview({
       aria-label={`Prévia em vídeo: ${title}`}
       role="img"
       className={cn(
-        'pointer-events-none absolute inset-0 z-[2] overflow-hidden transition-opacity duration-500 ease-out [&_iframe]:absolute [&_iframe]:inset-0 [&_iframe]:h-full [&_iframe]:w-full',
+        // O iframe é ampliado em 22% e recortado pelo container para esconder a marca/título do YouTube.
+        'pointer-events-none absolute inset-0 z-[2] overflow-hidden transition-opacity duration-500 ease-out [&_iframe]:absolute [&_iframe]:inset-0 [&_iframe]:h-full [&_iframe]:w-full [&_iframe]:scale-[1.22]',
         playing ? 'opacity-100' : 'opacity-0',
         className,
       )}
     />
   );
-}
+});
+
+export default YouTubePreview;
