@@ -60,7 +60,7 @@ export default async function Home() {
     .sort((a, b) => b.year - a.year || a.title.localeCompare(b.title));
 
   return (
-    <AppShell active="home" overHero>
+    <AppShell active="home">
       <HeroCarousel slides={heroSlides} />
 
       <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-section px-gutter-md pb-section sm:px-page-margin">

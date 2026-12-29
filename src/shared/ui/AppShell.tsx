@@ -52,14 +52,13 @@ export default function AppShell({
       className="era-surface flex min-h-screen flex-col text-on-surface"
       style={eraSurfaceStyle}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none fixed inset-x-0 top-0 z-50 h-px opacity-70"
-        style={{ background: `linear-gradient(90deg, transparent, ${accent}, transparent)` }}
-      />
-
       <HeaderShell active={active} title={title} overHero={overHero} />
-      {overHero ? null : <div aria-hidden="true" className="h-[64px] shrink-0" />}
+      {overHero ? null : (
+        <div
+          aria-hidden="true"
+          className={cn('shrink-0', active === 'home' ? 'h-[68px]' : 'h-14')}
+        />
+      )}
 
       <main className={cn('flex flex-1 flex-col gap-section', mainClassName)}>{children}</main>
 
