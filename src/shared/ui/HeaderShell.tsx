@@ -31,6 +31,7 @@ export default function HeaderShell({
   overHero?: boolean;
 }) {
   const [scrolled, setScrolled] = useState(false);
+  const [hidden, setHidden] = useState(false);
   const navRef = useRef<HTMLElement>(null);
   const itemRefs = useRef<Array<HTMLAnchorElement | null>>([]);
   const [pill, setPill] = useState<{ left: number; width: number } | null>(null);
@@ -40,9 +41,20 @@ export default function HeaderShell({
   );
 
   useEffect(() => {
+    let lastY = window.scrollY;
     const update = () => {
-      const next = window.scrollY > 24;
+      const y = window.scrollY;
+      const next = y > 24;
       setScrolled((prev) => (prev === next ? prev : next));
+      // Recolhe a cápsula ao descer para nunca cobrir capas/vídeos; reaparece ao subir ou no topo.
+      if (y < 96) {
+        setHidden(false);
+      } else if (y > lastY + 6) {
+        setHidden(true);
+      } else if (y < lastY - 6) {
+        setHidden(false);
+      }
+      lastY = y;
     };
     update();
     window.addEventListener('scroll', update, { passive: true });
@@ -93,7 +105,14 @@ export default function HeaderShell({
   const onMedia = overHero && !scrolled;
 
   return (
-    <header className="fixed inset-x-0 top-3 z-50 px-3 sm:px-page-margin">
+    <header
+      className={cn(
+        'fixed inset-x-0 top-3 z-50 px-3 transition-[transform,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] sm:px-page-margin',
+        hidden
+          ? 'pointer-events-none -translate-y-[calc(100%+1.25rem)] opacity-0'
+          : 'translate-y-0 opacity-100',
+      )}
+    >
       <div
         className={cn(
           'mx-auto flex w-full max-w-[1200px] items-center gap-2 rounded-full border p-1.5 transition-[background-color,border-color,box-shadow] duration-surface-enter ease-surface-enter',

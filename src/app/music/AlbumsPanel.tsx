@@ -165,6 +165,7 @@ export default function AlbumsPanel({ albums }: { albums: Album[] }) {
     return firstClip > 0 ? firstClip : 0;
   });
   const cardRefs = useRef<Array<HTMLButtonElement | null>>([]);
+  const panelRef = useRef<HTMLElement>(null);
 
   const selected = albums.find((album) => album.slug === selectedSlug) ?? albums[0];
   if (!selected) return null;
@@ -182,13 +183,24 @@ export default function AlbumsPanel({ albums }: { albums: Album[] }) {
     ? `Assistir ao clipe de ${activeTrack.title}`
     : `Ouvir ${activeTrack?.title ?? ''} no YouTube`;
 
-  function selectAlbum(index: number, moveFocus = false) {
+  function selectAlbum(index: number, moveFocus = false, ensurePanelVisible = false) {
     const album = albums[index];
     if (!album) return;
     setSelectedSlug(album.slug);
     const firstClip = album.tracks.findIndex((track) => Boolean(track.youtubeSlug));
     setActiveIndex(firstClip >= 0 ? firstClip : 0);
     if (moveFocus) cardRefs.current[index]?.focus();
+    if (ensurePanelVisible) {
+      window.requestAnimationFrame(() => {
+        const panel = panelRef.current;
+        if (!panel) return;
+        const rect = panel.getBoundingClientRect();
+        const needsScroll = rect.top < 72 || rect.top > window.innerHeight - 160;
+        if (!needsScroll) return;
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        panel.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      });
+    }
   }
 
   function stepTrack(direction: 1 | -1) {
@@ -224,7 +236,7 @@ export default function AlbumsPanel({ albums }: { albums: Album[] }) {
         <div
           role="radiogroup"
           aria-label="Escolher lançamento"
-          className="no-scrollbar -mx-1 flex snap-x snap-mandatory gap-4 overflow-x-auto px-1 pt-2 pb-2 sm:mx-0 sm:grid sm:grid-cols-3 sm:gap-x-5 sm:gap-y-5 sm:overflow-x-clip sm:px-0 lg:grid-cols-5"
+          className="no-scrollbar -mx-1 flex snap-x snap-mandatory gap-4 overflow-x-auto px-1 pt-2 pr-10 pb-2 sm:mx-0 sm:grid sm:grid-cols-3 sm:gap-x-5 sm:gap-y-5 sm:overflow-visible sm:px-0 sm:pr-10 lg:grid-cols-5 lg:pr-14"
         >
           {albums.map((album, index) => {
             const isSelected = album.slug === selected.slug;
@@ -240,12 +252,12 @@ export default function AlbumsPanel({ albums }: { albums: Album[] }) {
                   aria-checked={isSelected}
                   aria-label={`${album.title} — ${album.kind} de ${album.year}`}
                   tabIndex={isSelected ? 0 : -1}
-                  onClick={() => selectAlbum(index)}
+                  onClick={() => selectAlbum(index, false, true)}
                   onKeyDown={(event) => handleCardKeyDown(event, index)}
                   className={cn(
                     styles.vinylCard,
                     isSelected && styles.vinylCardSelected,
-                    'group relative flex h-full w-full flex-col gap-2.5 rounded-2xl text-left outline-none focus-visible:ring-2 focus-visible:ring-accent',
+                    'group relative flex h-full w-full cursor-pointer flex-col gap-2.5 rounded-2xl text-left outline-none focus-visible:ring-2 focus-visible:ring-accent',
                   )}
                   style={{ '--album-accent': albumAccent } as CSSProperties}
                 >
@@ -286,7 +298,13 @@ export default function AlbumsPanel({ albums }: { albums: Album[] }) {
                         <span className="absolute top-1/2 left-1/2 size-1.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-media" />
                       </span>
                     </span>
-                    <span className="relative z-10 block aspect-square w-[88%] overflow-hidden rounded-xl border border-outline-variant/20 bg-surface-container-lowest p-1 shadow-[0_18px_42px_-24px_rgba(0,0,0,0.7)] motion-safe:transition-transform motion-safe:duration-500 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:-translate-y-1">
+                    <span
+                      className={cn(
+                        'relative z-10 block aspect-square w-[88%] overflow-hidden rounded-xl border bg-surface-container-lowest p-1 motion-safe:transition-transform motion-safe:duration-500 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:-translate-y-1',
+                        isSelected ? styles.sleeveSelected : 'border-outline-variant/20',
+                      )}
+                      style={isSelected ? { '--album-accent': albumAccent } as CSSProperties : undefined}
+                    >
                       {/* Capa original sempre inteira (object-contain), sem corte. */}
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
@@ -332,9 +350,10 @@ export default function AlbumsPanel({ albums }: { albums: Album[] }) {
 
       <div className={cn(styles.albumStage, 'min-w-0')}>
         <article
+          ref={panelRef}
           key={selected.slug}
           aria-labelledby={`album-title-${selected.slug}`}
-          className={cn(styles.albumEnter, 'min-w-0')}
+          className={cn(styles.albumEnter, 'min-w-0 scroll-mt-24')}
         >
           <div className="grid gap-5 lg:grid-cols-[minmax(0,340px)_minmax(0,1fr)] xl:grid-cols-[minmax(0,380px)_minmax(0,1fr)] xl:gap-7">
             {/* Deck de vinil: capa no centro do disco, braço e controle da faixa ativa. */}
@@ -360,7 +379,7 @@ export default function AlbumsPanel({ albums }: { albums: Album[] }) {
                 <span className="tabular-nums">33⅓ RPM</span>
               </div>
 
-              <div className="relative mx-auto flex aspect-square w-full max-w-[270px] items-center justify-center sm:max-w-[300px]">
+              <div className="relative mx-auto flex aspect-square w-full max-w-[240px] items-center justify-center sm:max-w-[268px]">
                 <div className="relative flex aspect-square w-[84%] items-center justify-center rounded-full border border-white/15 bg-black/55 p-2.5 shadow-[0_28px_60px_-20px_rgba(0,0,0,0.9)]">
                   <div
                     className={cn(

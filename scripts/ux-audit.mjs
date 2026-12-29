@@ -316,6 +316,15 @@ try {
     expect(discAfter !== discBefore, `Vinyl disc should slide out on hover (${discBefore} -> ${discAfter})`);
     await screenshot('desktop-music-vinyl-hover');
     await mouseMove(10, 10);
+    // Clicking an album must clearly select it and update the deck/tracklist panel.
+    await click("document.querySelector('[role=\"radio\"][aria-label^=\"Happier Than Ever\"]')");
+    await waitFor("document.querySelector('main h2')?.innerText.includes('Happier Than Ever')", 5000);
+    const selectedState = await evaluate(
+      "document.querySelector('[role=\"radio\"][aria-label^=\"Happier Than Ever\"]')?.getAttribute('aria-checked')",
+    );
+    expect(selectedState === 'true', 'Clicked album was not marked as selected');
+    await sleep(500);
+    await screenshot('desktop-music-album-selected');
     await click("Array.from(document.querySelectorAll('[role=\"tab\"]')).find(b => b.innerText.includes('Todas as músicas'))");
     await waitFor("document.querySelectorAll('[role=\"tabpanel\"] li').length >= 50");
     const songsText = await evaluate("document.querySelector('[role=\"tabpanel\"]')?.innerText || ''");
