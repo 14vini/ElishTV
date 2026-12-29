@@ -6,6 +6,7 @@ import HeroCarousel from '@/shared/ui/HeroCarousel';
 import MediaCard from '@/shared/ui/MediaCard';
 import Reveal from '@/shared/ui/Reveal';
 import SectionHeader from '@/shared/ui/SectionHeader';
+import TourPreviewCard from '@/shared/ui/TourPreviewCard';
 import VideoTile from '@/shared/ui/VideoTile';
 import {
   eras,
@@ -14,7 +15,7 @@ import {
   getFilm,
   getMusicVideos,
   getTopFilms,
-  getTours,
+  tours as tourList,
   type Film,
 } from '@/lib/catalog';
 import { eraCoverById } from '@/lib/era-covers';
@@ -24,18 +25,6 @@ import { buildSocialFeed } from '@/lib/server/social';
 import { getOfficialVideos } from '@/lib/server/youtube';
 
 export const dynamic = 'force-dynamic';
-
-const tourOrder = [
-  'hit-me-hard-and-soft-the-tour',
-  'live-at-the-o2',
-  'happier-than-ever-a-love-letter-to-los-angeles',
-];
-
-const tourMeta: Record<string, string> = {
-  'hit-me-hard-and-soft-the-tour': '2024 — 2026 · Manchester 3D',
-  'live-at-the-o2': '2023 · The O2 London',
-  'happier-than-ever-a-love-letter-to-los-angeles': '2021 · Hollywood Bowl',
-};
 
 export default async function Home() {
   const [officialVideosData, newsData] = await Promise.all([getOfficialVideos(), getNews('pt')]);
@@ -60,9 +49,6 @@ export default async function Home() {
 
   const continuing = getContinueWatching();
   const top = getTopFilms().slice(0, 10);
-  const tours = getTours().sort(
-    (a, b) => tourOrder.indexOf(a.slug) - tourOrder.indexOf(b.slug),
-  );
   const videos = getMusicVideos();
   const interviews = films.filter((film) => film.type === 'Interview');
 
@@ -83,9 +69,9 @@ export default async function Home() {
           ))}
         </ContentRow>
 
-        <ContentRow title="Turnês e concertos" href="/tours">
-          {tours.map((film) => (
-            <MediaCard key={film.slug} film={film} meta={tourMeta[film.slug]} />
+        <ContentRow title="Turnês em vídeo" href="/tours">
+          {tourList.map((tour) => (
+            <TourPreviewCard key={tour.slug} tour={tour} autoPreviewOnTouch className="w-full" />
           ))}
         </ContentRow>
 

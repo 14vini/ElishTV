@@ -86,21 +86,10 @@ export default async function VideosPage({
                     {data.stale ? ' (cache)' : ''}
                   </p>
                 ) : (
-                  <div className="flex flex-col gap-1 rounded-lg border border-outline-variant/25 bg-surface-container px-gutter-md py-gutter-sm">
-                    <p className="font-label text-label-md text-on-surface">{data.message}</p>
-                    <p className="font-label text-label-sm text-on-surface-variant">
-                      Para puxar automaticamente todos os uploads e Shorts, preencha{' '}
-                      <code className="rounded bg-surface-container-highest px-1">
-                        YOUTUBE_API_KEY
-                      </code>{' '}
-                      no <code className="rounded bg-surface-container-highest px-1">.env</code>.
-                      Veja também{' '}
-                      <Link href="/api/youtube/videos" className="underline">
-                        /api/youtube/videos
-                      </Link>
-                      .
-                    </p>
-                  </div>
+                  <p className="font-label text-label-md text-on-surface-variant">
+                    Catálogo verificado do canal oficial · {data.videos.length} vídeos disponíveis no
+                    arquivo local.
+                  </p>
                 )}
               </div>
               <a

@@ -131,8 +131,7 @@ export default async function ShowPage({ params }: { params: Promise<{ id: strin
             ) : (
               <div className="flex flex-col gap-gutter-sm">
                 <p className="font-body text-body-md text-on-surface-variant">
-                  O setlist deste show ainda não foi carregado. Isso acontece quando o Setlist.fm não está
-                  conectado ou o show não tem setlist cadastrado.
+                  O setlist deste show ainda não está disponível. Você pode procurar no Setlist.fm.
                 </p>
                 <a
                   href={setlistSearchUrl}
@@ -145,13 +144,6 @@ export default async function ShowPage({ params }: { params: Promise<{ id: strin
                 </a>
               </div>
             )}
-
-            {show.source === 'local' ? (
-              <p className="font-label text-label-sm text-on-surface-variant">
-                Show do arquivo local (dados conferidos). Configure SETLISTFM_API_KEY para puxar o setlist
-                real automaticamente.
-              </p>
-            ) : null}
           </aside>
         </div>
       </div>

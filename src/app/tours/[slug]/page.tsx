@@ -7,7 +7,9 @@ import EmptyState from '@/shared/ui/EmptyState';
 import EraDitherGradient from '@/shared/ui/EraDitherGradient';
 import MediaCard from '@/shared/ui/MediaCard';
 import SectionHeader from '@/shared/ui/SectionHeader';
+import YouTubePreview from '@/shared/ui/YouTubePreview';
 import { getEra, getEraAccent, getFilmsByEra, getTour } from '@/lib/catalog';
+import { getTourPreview } from '@/lib/tour-previews';
 
 const MONTHS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
 
@@ -54,11 +56,23 @@ export default async function TourPage({
 
   return (
     <AppShell active="tours" accent={accent}>
-      <section className="atv-reveal relative flex min-h-[460px] w-full flex-col justify-end overflow-hidden">
+      <section className="atv-reveal relative flex min-h-[520px] w-full flex-col justify-end overflow-hidden">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={tour.image} alt={tour.imageAlt} className="absolute inset-0 h-full w-full object-cover" />
-        <EraDitherGradient accent={accent} variant="overlay" className="opacity-70" />
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-background/20" />
+        {(() => {
+          const preview = getTourPreview(tour.slug);
+          return preview ? (
+            <YouTubePreview
+              videoId={preview.youtubeId}
+              title={preview.label}
+              active
+              respectReducedMotion
+              className="z-[1]"
+            />
+          ) : null;
+        })()}
+        <EraDitherGradient accent={accent} variant="overlay" className="z-[2] opacity-50" />
+        <div className="absolute inset-0 z-[3] bg-gradient-to-t from-background via-background/70 to-background/20" />
 
         <div className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-md px-gutter-md pt-gutter-xl pb-gutter-xl sm:px-page-margin">
           <Link

@@ -80,6 +80,10 @@ async function click(expression) {
   await sleep(600);
 }
 
+async function mouseMove(x, y) {
+  await send('Input.dispatchMouseEvent', { type: 'mouseMoved', x, y });
+}
+
 async function screenshot(name) {
   const shot = await send('Page.captureScreenshot', { format: 'png' });
   writeFileSync(join(OUT, `${name}.png`), Buffer.from(shot.data, 'base64'));
@@ -200,6 +204,10 @@ try {
     await goto('/shows', "document.body.innerText.includes('Arquivo cronológico')");
     const showCount = await evaluate("document.querySelectorAll('main a[href^=\"/shows/\"]').length");
     expect(showCount >= 300, `Expected the full shows archive (300+), got ${showCount}`);
+    const envNotice = await evaluate(
+      "document.body.innerText.includes('SETLISTFM_API_KEY') || document.body.innerText.includes('TICKETMASTER_API_KEY') || document.body.innerText.includes('Preencha')",
+    );
+    expect(!envNotice, 'Shows page should not expose API-key setup warnings');
     await screenshot('desktop-shows');
     await click("Array.from(document.querySelectorAll('main a[href^=\"/shows/\"]')).find(a => !a.innerText.includes('Em breve'))");
     await waitFor("location.pathname.startsWith('/shows/')");
@@ -226,6 +234,8 @@ try {
   await scenario('desktop-videos-switch', async () => {
     await goto('/videos?tab=canal', "document.body.innerText.includes('Canal oficial')");
     await waitFor("document.body.innerText.includes('Fila oficial')");
+    const ytEnvNotice = await evaluate("document.body.innerText.includes('YOUTUBE_API_KEY')");
+    expect(!ytEnvNotice, 'Canal oficial tab should not expose YOUTUBE_API_KEY setup text');
     await screenshot('desktop-videos-channel');
     await click("Array.from(document.querySelectorAll('main button')).find(b => b.innerText.trim().startsWith('CHIHIRO'))");
     await waitFor("location.search.includes('v=BY_XwvKogC8')");
@@ -301,8 +311,47 @@ try {
     await screenshot('desktop-eras-happier');
   });
 
+  await scenario('desktop-tour-preview-hover', async () => {
+    await goto('/tours', "document.body.innerText.includes('The Tours')");
+    const rect = await evaluate(
+      "(() => { const card = document.querySelector('main a[href=\"/tours/hit-me-hard-and-soft-tour\"]'); if (!card) return null; card.scrollIntoView({ block: 'center' }); const r = card.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2 }; })()",
+    );
+    expect(rect, 'Tour card not found on /tours');
+    await mouseMove(10, 10);
+    await sleep(300);
+    await mouseMove(rect.x, rect.y);
+    await waitFor(
+      "Boolean(document.querySelector('a[href=\"/tours/hit-me-hard-and-soft-tour\"] iframe[src*=\"youtube\"]'))",
+      10000,
+    );
+    await sleep(800);
+    await screenshot('desktop-tours-hover-preview');
+    await mouseMove(10, 10);
+    await waitFor(
+      "!document.querySelector('a[href=\"/tours/hit-me-hard-and-soft-tour\"] iframe')",
+      6000,
+    );
+    await goto('/', "document.body.innerText.includes('Turnês em vídeo')");
+    const homeHasPreviews = await evaluate(
+      "document.querySelectorAll('main a[href^=\"/tours/\"]').length >= 7",
+    );
+    expect(homeHasPreviews, 'Home should show the tour cards with previews');
+  });
+
   await scenario('desktop-carousel-scroll', async () => {
     await goto('/', "document.body.innerText.includes('Continuar assistindo')");
+    // Hero prev/next arrows only appear while the mouse is over the carousel.
+    const arrowBefore = await evaluate(
+      "getComputedStyle(document.querySelector('button[aria-label=\"Próximo slide\"]')).opacity",
+    );
+    expect(Number(arrowBefore) < 0.1, `Hero arrow should be hidden without hover (opacity ${arrowBefore})`);
+    await mouseMove(720, 380);
+    await sleep(500);
+    const arrowHover = await evaluate(
+      "getComputedStyle(document.querySelector('button[aria-label=\"Próximo slide\"]')).opacity",
+    );
+    expect(Number(arrowHover) > 0.9, `Hero arrow should appear on hover (opacity ${arrowHover})`);
+    await mouseMove(10, 990);
     const rowLabel = 'Conteúdo: Top 10 no Eilish TV+';
     const before = await evaluate(
       `(() => { const row = document.querySelector('[role="region"][aria-label="${rowLabel}"]'); return row ? row.scrollLeft : -1; })()`,

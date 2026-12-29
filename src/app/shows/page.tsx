@@ -32,7 +32,7 @@ export default async function ShowsPage() {
               {years.size} anos cobertos
             </span>
             <span className="rounded-full border border-outline-variant/25 bg-surface-container px-gutter-sm py-1 font-label text-label-sm text-on-surface-variant">
-              {data.source === 'setlistfm' ? 'Setlist.fm conectado' : 'Fonte: arquivo local'}
+              {data.source === 'setlistfm' ? 'Setlist.fm conectado' : 'Arquivo Wikipédia'}
             </span>
             {data.ticketmasterConfigured ? (
               <span className="rounded-full border border-outline-variant/25 bg-surface-container px-gutter-sm py-1 font-label text-label-sm text-on-surface-variant">
@@ -46,26 +46,6 @@ export default async function ShowsPage() {
               </span>
             ) : null}
           </div>
-
-          {data.message ? (
-            <div className="flex flex-col gap-1 rounded-lg border border-outline-variant/25 bg-surface-container px-gutter-md py-gutter-sm">
-              <p className="font-label text-label-md text-on-surface">{data.message}</p>
-              {data.source !== 'setlistfm' ? (
-                <p className="font-label text-label-sm text-on-surface-variant">
-                  Preencha{' '}
-                  <code className="rounded bg-surface-container-highest px-1">SETLISTFM_API_KEY</code> (e
-                  opcionalmente{' '}
-                  <code className="rounded bg-surface-container-highest px-1">TICKETMASTER_API_KEY</code>)
-                  no <code className="rounded bg-surface-container-highest px-1">.env</code> para carregar
-                  todos os shows com setlists reais. A rota{' '}
-                  <Link href="/api/shows" className="underline">
-                    /api/shows
-                  </Link>{' '}
-                  expõe o arquivo em JSON.
-                </p>
-              ) : null}
-            </div>
-          ) : null}
         </section>
 
         <Reveal>

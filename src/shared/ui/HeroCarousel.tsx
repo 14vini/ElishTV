@@ -231,7 +231,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
   }
 
   const heroArrowClass =
-    'liquid-glass-dark absolute top-1/2 z-20 inline-flex size-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-white/25 text-on-media transition-[scale,border-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-105 hover:border-white/50 active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:size-11';
+    'liquid-glass-dark pointer-events-none absolute top-1/2 z-20 inline-flex size-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-white/25 text-on-media opacity-0 transition-[opacity,scale,border-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:pointer-events-auto group-hover:opacity-100 focus-visible:pointer-events-auto focus-visible:opacity-100 hover:scale-105 hover:border-white/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent active:scale-95 sm:size-11';
 
   return (
     <section
@@ -263,7 +263,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
       onPointerLeave={handlePointerLeave}
       onDragStart={(event) => event.preventDefault()}
       onClickCapture={handleClickCapture}
-      className="relative grid min-h-[560px] w-full touch-pan-y select-none overflow-hidden bg-media text-on-media focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-accent md:min-h-[680px]"
+      className="group relative grid min-h-[560px] w-full touch-pan-y select-none overflow-hidden bg-background text-on-surface focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-accent md:min-h-[680px]"
     >
       {slides.map((film, index) => {
         const isActive = index === safeIndex;
@@ -293,7 +293,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
               )}
               style={isActive && isPaused ? { animationPlayState: 'paused' } : undefined}
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-media via-transparent to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
 
             <div className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-lg px-gutter-md pb-gutter-xl pt-gutter-xl sm:px-page-margin md:flex-row md:items-end md:justify-between">
               <div
@@ -304,17 +304,17 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                   <span className="rounded-sm bg-media/75 px-1.5 py-0.5 font-label text-label-sm text-on-media">
                     tv+
                   </span>
-                  <span className="font-label text-label-md text-on-media-variant tabular-nums">
+                  <span className="font-label text-label-md text-on-surface-variant tabular-nums">
                     {film.type}
                     {film.type === 'Concert Film' ? ' · Live' : ''} · {film.year} · {film.duration}
                   </span>
                 </div>
 
-                <h1 className="font-display text-display-lg text-balance text-on-media">
+                <h1 className="font-display text-display-lg text-balance text-on-surface">
                   {film.title}
                 </h1>
 
-                <p className="max-w-prose font-body text-body-lg text-pretty text-on-media-variant">
+                <p className="max-w-prose font-body text-body-lg text-pretty text-on-surface-variant">
                   {film.description}
                 </p>
 
@@ -325,7 +325,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                   </Button>
                   <Link
                     href={`/films/${film.slug}`}
-                    className="inline-flex items-center justify-center rounded-full border border-white/25 bg-white/10 px-gutter-lg py-3 font-label text-label-lg text-on-media transition-colors duration-state-change ease-state-change hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                    className="inline-flex items-center justify-center rounded-full border border-outline-variant/40 bg-surface-container/70 px-gutter-lg py-3 font-label text-label-lg text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                   >
                     More Info
                   </Link>
@@ -335,8 +335,8 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                     aria-pressed={isAdded}
                     onClick={() => toggleUpNext(film.slug)}
                     className={cn(
-                      'inline-flex size-11 items-center justify-center rounded-full border border-white/25 bg-white/10 text-on-media transition-colors duration-state-change ease-state-change hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
-                      isAdded && 'bg-white/20',
+                      'inline-flex size-11 items-center justify-center rounded-full border border-outline-variant/40 bg-surface-container/70 text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
+                      isAdded && 'bg-surface-container-highest',
                     )}
                   >
                     {isAdded ? (
@@ -365,18 +365,18 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                         className={cn(
                           'relative block h-1.5 overflow-hidden rounded-full transition-[width,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]',
                           isDotActive
-                            ? 'w-8 bg-white/30'
-                            : 'w-1.5 bg-white/35 hover:bg-white/60',
+                            ? 'w-8 bg-on-surface/25'
+                            : 'w-1.5 bg-on-surface/30 hover:bg-on-surface/50',
                         )}
                       >
                         {isDotActive && showDotProgress ? (
                           <span
                             key={`${safeIndex}-${resetToken}`}
-                            className="hero-dot-progress absolute inset-0 origin-left rounded-full bg-white"
+                            className="hero-dot-progress absolute inset-0 origin-left rounded-full bg-on-surface"
                             style={{ animationPlayState: isPaused ? 'paused' : 'running' }}
                           />
                         ) : isDotActive ? (
-                          <span className="absolute inset-0 rounded-full bg-white" />
+                          <span className="absolute inset-0 rounded-full bg-on-surface" />
                         ) : null}
                       </span>
                     </button>
