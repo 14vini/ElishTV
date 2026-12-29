@@ -1,6 +1,54 @@
+'use client';
+
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import type { Film } from '@/lib/catalog';
 import { cn } from '@/lib/utils';
+
+const useIsomorphicLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect;
+
+/**
+ * Card artwork with a fade-in once the image finishes loading.
+ * - SSR / no-JS: no `data-loaded` attribute, so the image is visible by default.
+ * - Client: hidden in a layout effect only when the image is not ready yet, then faded in
+ *   on load (covers lazy images below the fold). Images already cached stay visible.
+ */
+export function CardImage({
+  src,
+  alt,
+  className,
+  loading,
+}: {
+  src: string;
+  alt: string;
+  className?: string;
+  loading?: 'eager' | 'lazy';
+}) {
+  const imgRef = useRef<HTMLImageElement>(null);
+  const [loaded, setLoaded] = useState<'true' | 'false' | undefined>(undefined);
+
+  useIsomorphicLayoutEffect(() => {
+    const img = imgRef.current;
+    if (!img) return;
+    if (img.complete && img.naturalWidth > 0) return;
+    setLoaded('false');
+  }, [src]);
+
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      ref={imgRef}
+      src={src}
+      alt={alt}
+      loading={loading}
+      draggable={false}
+      data-loaded={loaded}
+      onLoad={() => setLoaded('true')}
+      onError={() => setLoaded('true')}
+      className={cn('atv-card-media', className)}
+    />
+  );
+}
 
 export default function MediaCard({
   film,
@@ -27,13 +75,8 @@ export default function MediaCard({
       )}
     >
       <div className="atv-card-frame relative aspect-video w-full overflow-hidden rounded-md border border-outline-variant/25 bg-surface-container">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={film.image}
-          alt={film.imageAlt}
-          className="absolute inset-0 h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]"
-        />
-        <div className="atv-sheen pointer-events-none absolute inset-0" />
+        <CardImage src={film.image} alt={film.imageAlt} className="absolute inset-0 h-full w-full object-cover" />
+        <div className="atv-sheen pointer-events-none absolute inset-0" aria-hidden="true" />
         {rank !== undefined ? (
           <span
             aria-hidden="true"

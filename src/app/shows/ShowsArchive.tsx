@@ -3,14 +3,15 @@
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { ArrowUpRight, CalendarDays, MapPin, Music2 } from 'lucide-react';
+import Reveal from '@/shared/ui/Reveal';
 import { formatDatePt } from '@/lib/format';
 import type { Show, ShowSource } from '@/lib/server/shows';
 import { cn } from '@/lib/utils';
 
 const chipClass =
-  'shrink-0 rounded-full px-gutter-md py-gutter-sm font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
+  'shrink-0 rounded-full px-gutter-md py-gutter-sm font-label text-label-lg whitespace-nowrap transition-[color,background-color,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] active:scale-[0.95] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
 const chipActive = 'bg-inverse-surface text-inverse-on-surface';
-const chipIdle = 'text-on-surface-variant hover:text-on-surface';
+const chipIdle = 'text-on-surface-variant hover:bg-on-surface/10 hover:text-on-surface';
 
 const SOURCE_LABEL: Record<ShowSource, string> = {
   setlistfm: 'Setlist.fm',
@@ -19,7 +20,7 @@ const SOURCE_LABEL: Record<ShowSource, string> = {
 };
 
 const selectClass =
-  'min-h-11 rounded-full border border-outline-variant/25 bg-surface-container-low px-gutter-md py-2 font-label text-label-lg text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
+  'min-h-11 rounded-full border border-outline-variant/25 bg-surface-container-low px-gutter-md py-2 font-label text-label-lg text-on-surface transition-[border-color,background-color,box-shadow] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:border-outline/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
 
 export default function ShowsArchive({ shows }: { shows: Show[] }) {
   const [year, setYear] = useState<string>('all');
@@ -117,7 +118,7 @@ export default function ShowsArchive({ shows }: { shows: Show[] }) {
             value={query}
             onChange={(event) => setQuery(event.currentTarget.value)}
             placeholder="Filtrar por cidade, local ou turnê…"
-            className="min-h-11 w-full rounded-full border border-outline-variant/25 bg-surface-container-low px-gutter-md py-2 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:max-w-sm"
+            className="min-h-11 w-full rounded-full border border-outline-variant/25 bg-surface-container-low px-gutter-md py-2 font-body text-body-md text-on-surface transition-[border-color,background-color,box-shadow] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] placeholder:text-on-surface-variant hover:border-outline/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:max-w-sm"
           />
           <p className="font-label text-label-md text-on-surface-variant tabular-nums sm:ml-auto" role="status">
             {filtered.length} de {shows.length} shows
@@ -133,68 +134,71 @@ export default function ShowsArchive({ shows }: { shows: Show[] }) {
         <div className="flex flex-col gap-section">
           {groups.map((group) => (
             <section key={group.year} aria-label={`Shows de ${group.year}`} className="flex flex-col gap-gutter-md">
-              <div className="flex items-baseline justify-between gap-gutter-sm border-b border-outline-variant/25 pb-gutter-xs">
-                <h2 className="font-display text-display-md text-on-surface tabular-nums">{group.year}</h2>
-                <span className="font-label text-label-md text-on-surface-variant tabular-nums">
-                  {group.items.length} {group.items.length === 1 ? 'show' : 'shows'}
-                </span>
-              </div>
+              <Reveal>
+                <div className="flex items-baseline justify-between gap-gutter-sm border-b border-outline-variant/25 pb-gutter-xs">
+                  <h2 className="font-display text-display-md text-on-surface tabular-nums">{group.year}</h2>
+                  <span className="font-label text-label-md text-on-surface-variant tabular-nums">
+                    {group.items.length} {group.items.length === 1 ? 'show' : 'shows'}
+                  </span>
+                </div>
+              </Reveal>
 
               <div className="grid gap-gutter-md sm:grid-cols-2 lg:grid-cols-3">
-                {group.items.map((show) => (
-                  <Link
-                    key={show.id}
-                    href={`/shows/${encodeURIComponent(show.id)}`}
-                    className="group flex flex-col gap-gutter-sm rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-                  >
-                    <div className="flex items-center justify-between gap-gutter-sm">
-                      <span className="inline-flex items-center gap-gutter-xs font-label text-label-md text-on-surface-variant tabular-nums">
-                        <CalendarDays className="size-4" aria-hidden="true" />
-                        {formatDatePt(show.date)}
-                      </span>
-                      <span
-                        className={cn(
-                          'rounded-full px-2 py-0.5 font-label text-label-sm',
-                          show.upcoming
-                            ? 'bg-accent/15 text-accent'
-                            : 'bg-surface-container-highest text-on-surface-variant',
-                        )}
-                      >
-                        {show.upcoming ? 'Em breve' : SOURCE_LABEL[show.source]}
-                      </span>
-                    </div>
+                {group.items.map((show, index) => (
+                  <Reveal key={show.id} delay={Math.min(index, 5) * 50}>
+                    <Link
+                      href={`/shows/${encodeURIComponent(show.id)}`}
+                      className="atv-lift group flex h-full flex-col gap-gutter-sm rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                    >
+                      <div className="flex items-center justify-between gap-gutter-sm">
+                        <span className="inline-flex items-center gap-gutter-xs font-label text-label-md text-on-surface-variant tabular-nums">
+                          <CalendarDays className="size-4" aria-hidden="true" />
+                          {formatDatePt(show.date)}
+                        </span>
+                        <span
+                          className={cn(
+                            'rounded-full px-2 py-0.5 font-label text-label-sm',
+                            show.upcoming
+                              ? 'bg-accent/15 text-accent'
+                              : 'bg-surface-container-highest text-on-surface-variant',
+                          )}
+                        >
+                          {show.upcoming ? 'Em breve' : SOURCE_LABEL[show.source]}
+                        </span>
+                      </div>
 
-                    <div className="flex flex-col gap-gutter-xs">
-                      <h3 className="font-title text-title-lg text-balance text-on-surface">
-                        {show.city}
-                        {show.country ? `, ${show.country}` : ''}
-                      </h3>
-                      {show.venue ? (
-                        <p className="inline-flex items-center gap-gutter-xs font-label text-label-md text-on-surface-variant">
-                          <MapPin className="size-3.5 shrink-0" aria-hidden="true" />
-                          {show.venue}
-                        </p>
+                      <div className="flex flex-col gap-gutter-xs">
+                        <h3 className="font-title text-title-lg text-balance text-on-surface">
+                          {show.city}
+                          {show.country ? `, ${show.country}` : ''}
+                        </h3>
+                        {show.venue ? (
+                          <p className="inline-flex items-center gap-gutter-xs font-label text-label-md text-on-surface-variant">
+                            <MapPin className="size-3.5 shrink-0" aria-hidden="true" />
+                            {show.venue}
+                          </p>
+                        ) : null}
+                        <p className="line-clamp-1 font-label text-label-md text-on-surface-variant">{show.tour}</p>
+                      </div>
+
+                      {show.note ? (
+                        <p className="line-clamp-2 font-body text-body-md text-on-surface-variant">{show.note}</p>
                       ) : null}
-                      <p className="line-clamp-1 font-label text-label-md text-on-surface-variant">{show.tour}</p>
-                    </div>
 
-                    {show.note ? (
-                      <p className="line-clamp-2 font-body text-body-md text-on-surface-variant">{show.note}</p>
-                    ) : null}
-
-                    <div className="mt-auto flex items-center justify-between gap-gutter-sm pt-gutter-xs">
-                      <span className="inline-flex items-center gap-gutter-xs font-label text-label-md text-on-surface-variant tabular-nums">
-                        <Music2 className="size-3.5" aria-hidden="true" />
-                        {show.setlist.length > 0
-                          ? `${show.setlist.length} músicas no setlist`
-                          : 'Setlist não carregado'}
-                      </span>
-                      <ArrowUpRight
-                        className="size-4 text-on-surface-variant transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                        aria-hidden="true"
-                      />
-                    </div>
-                  </Link>
+                      <div className="mt-auto flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                        <span className="inline-flex items-center gap-gutter-xs font-label text-label-md text-on-surface-variant tabular-nums">
+                          <Music2 className="size-3.5" aria-hidden="true" />
+                          {show.setlist.length > 0
+                            ? `${show.setlist.length} músicas no setlist`
+                            : 'Setlist não carregado'}
+                        </span>
+                        <ArrowUpRight
+                          className="size-4 text-on-surface-variant transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                          aria-hidden="true"
+                        />
+                      </div>
+                    </Link>
+                  </Reveal>
                 ))}
               </div>
             </section>

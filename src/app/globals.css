@@ -36,6 +36,24 @@
     0 12px 32px -12px rgba(0, 0, 0, 0.45);
   --ambient-one: rgba(10, 132, 255, 0.08);
   --ambient-two: rgba(170, 199, 255, 0.04);
+
+  /* Motion / elevation tokens (semantic, theme-aware). */
+  --motion-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --motion-ease-state: cubic-bezier(0.2, 0, 0, 1);
+  --card-hover-shadow:
+    0 22px 44px -14px rgba(0, 0, 0, 0.72),
+    0 0 26px -10px rgba(10, 132, 255, 0.22),
+    0 0 0 1px rgba(255, 255, 255, 0.24);
+  --lift-shadow:
+    0 18px 36px -20px rgba(0, 0, 0, 0.7),
+    0 0 0 1px rgba(255, 255, 255, 0.06);
+  --header-scroll-shadow:
+    0 14px 34px -18px rgba(0, 0, 0, 0.65),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.22),
+    inset 0 -1px 0 0 rgba(255, 255, 255, 0.06);
+  --avatar-ring: rgba(255, 255, 255, 0.28);
+  --avatar-glow: rgba(170, 199, 255, 0.28);
+  --sheen-band: rgba(255, 255, 255, 0.22);
 }
 
 [data-theme='light'] {
@@ -70,6 +88,21 @@
     0 12px 32px -16px rgba(24, 28, 35, 0.22);
   --ambient-one: rgba(10, 132, 255, 0.08);
   --ambient-two: rgba(0, 90, 179, 0.05);
+
+  --card-hover-shadow:
+    0 22px 42px -22px rgba(24, 28, 35, 0.4),
+    0 0 22px -12px rgba(10, 132, 255, 0.22),
+    0 0 0 1px rgba(24, 28, 35, 0.12);
+  --lift-shadow:
+    0 18px 34px -22px rgba(24, 28, 35, 0.32),
+    0 0 0 1px rgba(24, 28, 35, 0.06);
+  --header-scroll-shadow:
+    0 14px 30px -20px rgba(24, 28, 35, 0.35),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.85),
+    inset 0 -1px 0 0 rgba(24, 28, 35, 0.04);
+  --avatar-ring: rgba(24, 28, 35, 0.18);
+  --avatar-glow: rgba(0, 90, 179, 0.22);
+  --sheen-band: rgba(255, 255, 255, 0.38);
 }
 
 @theme inline {
@@ -156,19 +189,51 @@
       0 12px 32px -12px rgba(0, 0, 0, 0.45);
   }
 
+  /* Header: sombra extra suave ao rolar, sem backdrop-filter (nada de blur no chrome). */
+  .atv-header-scrolled {
+    box-shadow: var(--header-scroll-shadow);
+  }
+
+  /* Pílula deslizante do item ativo da navegação principal. */
+  .atv-nav-pill {
+    transition:
+      transform 380ms var(--motion-ease-out),
+      width 380ms var(--motion-ease-out);
+    will-change: transform, width;
+  }
+
+  .atv-avatar {
+    box-shadow: 0 0 0 1px var(--avatar-ring);
+    transition:
+      transform 320ms var(--motion-ease-out),
+      box-shadow 320ms var(--motion-ease-out);
+  }
+
+  @media (hover: hover) {
+    .atv-avatar:hover {
+      transform: translateY(-1px) scale(1.04);
+      box-shadow:
+        0 0 0 1px var(--avatar-ring),
+        0 0 0 4px var(--avatar-glow);
+    }
+  }
+
+  /* Cards de mídia: lift + escala + brilho no hover, pressão no active. */
   .atv-card-frame {
     transition:
-      transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
-      box-shadow 280ms cubic-bezier(0.22, 1, 0.36, 1);
+      transform 320ms var(--motion-ease-out),
+      box-shadow 320ms var(--motion-ease-out);
   }
 
   .group:hover .atv-card-frame,
   .group:focus-visible .atv-card-frame {
-    transform: scale(1.035) translateY(-2px);
-    box-shadow:
-      0 20px 42px -12px rgba(0, 0, 0, 0.72),
-      0 0 24px -10px rgba(10, 132, 255, 0.2),
-      0 0 0 1px rgba(255, 255, 255, 0.24);
+    transform: scale(1.035) translateY(-4px);
+    box-shadow: var(--card-hover-shadow);
+  }
+
+  .group:active .atv-card-frame {
+    transform: scale(0.98) translateY(0);
+    transition-duration: 140ms;
   }
 
   /* Era-tinted card frame: keeps the era glow/ring on hover without losing the lift animation. */
@@ -186,20 +251,194 @@
       0 0 0 1px var(--era-ring, rgba(255, 255, 255, 0.24));
   }
 
+  /* Arte do card: zoom suave no hover e fade-in quando a imagem termina de carregar. */
+  .atv-card-media {
+    transition:
+      transform 700ms var(--motion-ease-out),
+      opacity 550ms var(--motion-ease-out);
+  }
+
+  .atv-card-media[data-loaded='false'] {
+    opacity: 0;
+  }
+
+  @media (hover: hover) {
+    .group:hover .atv-card-media {
+      transform: scale(1.05);
+    }
+  }
+
+  .group:focus-visible .atv-card-media,
+  .group:active .atv-card-media {
+    transform: scale(1.05);
+  }
+
+  /* Sheen: leve gradiente estático + faixa de luz que varre o card no hover/focus. */
   .atv-sheen {
+    overflow: hidden;
     background: linear-gradient(
       125deg,
-      rgba(255, 255, 255, 0.18) 0%,
+      rgba(255, 255, 255, 0.16) 0%,
       rgba(170, 199, 255, 0.05) 28%,
       rgba(255, 255, 255, 0) 50%
     );
     opacity: 0;
-    transition: opacity 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition: opacity 280ms var(--motion-ease-out);
+  }
+
+  .atv-sheen::after {
+    content: '';
+    position: absolute;
+    inset: -30%;
+    background: linear-gradient(105deg, transparent 42%, var(--sheen-band) 50%, transparent 58%);
+    transform: translateX(-55%);
+    transition: transform 950ms var(--motion-ease-out);
   }
 
   .group:hover .atv-sheen,
   .group:focus-visible .atv-sheen {
     opacity: 1;
+  }
+
+  .group:hover .atv-sheen::after,
+  .group:focus-visible .atv-sheen::after {
+    transform: translateX(55%);
+  }
+
+  /* Superfícies clicáveis (cards de notícia, show, linhas do feed): lift discreto + pressão. */
+  .atv-lift {
+    transition:
+      transform 320ms var(--motion-ease-out),
+      box-shadow 320ms var(--motion-ease-out),
+      background-color 220ms var(--motion-ease-state),
+      border-color 220ms var(--motion-ease-state);
+  }
+
+  @media (hover: hover) {
+    .atv-lift:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--lift-shadow);
+    }
+  }
+
+  .atv-lift:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: var(--lift-shadow);
+  }
+
+  .atv-lift:active {
+    transform: translateY(0) scale(0.985);
+    transition-duration: 120ms;
+  }
+
+  /* Scroll reveal (Reveal.tsx). O conteúdo nasce visível; o estado "hidden" só é
+     aplicado no cliente, antes do paint, para elementos abaixo da dobra. */
+  .atv-reveal-item {
+    transition:
+      opacity 640ms var(--motion-ease-out) var(--reveal-delay, 0ms),
+      transform 640ms var(--motion-ease-out) var(--reveal-delay, 0ms);
+  }
+
+  .atv-reveal-item[data-reveal='hidden'] {
+    opacity: 0;
+    transform: translateY(var(--reveal-y, 18px));
+  }
+
+  /* Transição de página (app/template.tsx). O fade fica no wrapper; a subida leve
+     fica no <main> com fill-mode "backwards" para não deixar transform residual. */
+  .page-enter {
+    animation: atvPageFade 360ms var(--motion-ease-out) both;
+  }
+
+  .page-enter main {
+    animation: atvPageRise 520ms var(--motion-ease-out) backwards;
+  }
+
+  /* Hero carousel: Ken Burns lento na arte do slide ativo. */
+  .atv-kenburns {
+    transform: scale(1.06);
+    transform-origin: 50% 45%;
+  }
+
+  .atv-kenburns-active {
+    animation: atvKenBurns 8000ms cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+  }
+
+  /* Entrada em fade-up escalonado do copy do hero / cabeçalho de era. */
+  .atv-copy-enter > * {
+    animation: atvCopyUp 640ms var(--motion-ease-out) both;
+  }
+
+  .atv-copy-enter > *:nth-child(1) {
+    animation-delay: 40ms;
+  }
+
+  .atv-copy-enter > *:nth-child(2) {
+    animation-delay: 110ms;
+  }
+
+  .atv-copy-enter > *:nth-child(3) {
+    animation-delay: 180ms;
+  }
+
+  .atv-copy-enter > *:nth-child(4) {
+    animation-delay: 250ms;
+  }
+
+  /* Barra de progresso do dot ativo do hero (sincronizada com o auto-advance de 6s). */
+  .hero-dot-progress {
+    transform-origin: left center;
+    animation: atvDotProgress 6000ms linear both;
+  }
+
+  /* Entrada suave para grades que trocam por filtro/idioma. */
+  .atv-soft-enter {
+    animation: atvSoftEnter 460ms var(--motion-ease-out) both;
+  }
+
+  /* Hero da página de eras: fade + leve zoom ao trocar de era. */
+  .atv-hero-media {
+    animation: atvHeroMediaIn 1100ms var(--motion-ease-out) backwards;
+  }
+
+  /* Mobile tab bar: pílula ativa com scale/fade e "pop" do ícone. */
+  .atv-tab {
+    position: relative;
+    isolation: isolate;
+    transition:
+      color 200ms var(--motion-ease-state),
+      transform 180ms var(--motion-ease-out);
+  }
+
+  .atv-tab::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: 9999px;
+    background-color: var(--surface-container-highest);
+    opacity: 0;
+    transform: scale(0.8);
+    transition:
+      opacity 220ms var(--motion-ease-state),
+      transform 340ms var(--motion-ease-out);
+  }
+
+  .atv-tab[aria-current='page']::before {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  .atv-tab:active {
+    transform: scale(0.94);
+  }
+
+  .atv-tab svg {
+    transition: transform 340ms var(--motion-ease-out);
+  }
+
+  .atv-tab[aria-current='page'] svg {
+    animation: atvTabPop 420ms var(--motion-ease-out) both;
   }
 }
 
@@ -312,6 +551,87 @@
   }
 }
 
+@keyframes atvPageFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes atvPageRise {
+  from {
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes atvKenBurns {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.06);
+  }
+}
+
+@keyframes atvCopyUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes atvDotProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes atvSoftEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes atvHeroMediaIn {
+  from {
+    opacity: 0.35;
+    transform: scale(1.05);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes atvTabPop {
+  0% {
+    transform: scale(0.86);
+  }
+  55% {
+    transform: scale(1.14);
+  }
+  100% {
+    transform: scale(1.06);
+  }
+}
+
 @media (min-width: 640px) {
   .text-display-lg {
     font-size: 56px;
@@ -322,6 +642,13 @@
     font-size: 40px;
     line-height: 44px;
     letter-spacing: -0.25px;
+  }
+}
+
+@media print {
+  .atv-reveal-item[data-reveal='hidden'] {
+    opacity: 1 !important;
+    transform: none !important;
   }
 }
 
@@ -338,7 +665,50 @@
     animation: none;
   }
   .atv-card-frame,
-  .atv-sheen {
+  .atv-sheen,
+  .atv-sheen::after,
+  .atv-card-media,
+  .atv-lift,
+  .atv-avatar,
+  .atv-nav-pill,
+  .atv-reveal-item,
+  .atv-tab,
+  .atv-tab::before,
+  .atv-tab svg {
     transition: none;
+  }
+  .atv-reveal-item[data-reveal='hidden'] {
+    opacity: 1;
+    transform: none;
+  }
+  .page-enter,
+  .page-enter main,
+  .atv-kenburns-active,
+  .atv-copy-enter > *,
+  .hero-dot-progress,
+  .atv-soft-enter,
+  .atv-hero-media,
+  .atv-tab[aria-current='page'] svg {
+    animation: none;
+  }
+  .atv-kenburns {
+    transform: none;
+  }
+  .atv-card-media[data-loaded='false'] {
+    opacity: 1;
+  }
+  .group:hover .atv-card-frame,
+  .group:focus-visible .atv-card-frame,
+  .group:active .atv-card-frame,
+  .group:hover .atv-card-media,
+  .group:focus-visible .atv-card-media,
+  .group:active .atv-card-media {
+    transform: none;
+  }
+  .atv-sheen::after,
+  .group:hover .atv-sheen::after,
+  .group:focus-visible .atv-sheen::after {
+    transform: none;
+    opacity: 0;
   }
 }

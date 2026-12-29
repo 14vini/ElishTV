@@ -17,6 +17,12 @@ npm run build
 npm run start
 ```
 
+Auditoria de fluxo humano (Chrome headless via CDP, sem dependências extras — espera um servidor rodando):
+
+```bash
+UX_BASE_URL=http://127.0.0.1:3000 npm run audit:ux   # prints em screens/ux/ e relatório JSON
+```
+
 O app funciona **sem nenhuma chave configurada**: YouTube usa os vídeos com ID verificado do catálogo local, notícias usam o arquivo local (ou Google News RSS, que não precisa de chave), e shows usam o arquivo local. Ao preencher as chaves, as fontes ao vivo entram automaticamente.
 
 ## Variáveis de ambiente (`.env.local`)

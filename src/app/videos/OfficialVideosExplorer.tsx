@@ -1,7 +1,7 @@
 'use client';
 
 import { useMemo, useRef, useState } from 'react';
-import { Play } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ExternalLink, Play } from 'lucide-react';
 import YouTubePlayer from '@/shared/ui/YouTubePlayer';
 import { formatDatePt } from '@/lib/format';
 import type { HubVideo } from '@/lib/server/youtube';
@@ -13,6 +13,10 @@ const chipClass =
   'rounded-full px-gutter-md py-gutter-sm font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
 const chipActive = 'bg-inverse-surface text-inverse-on-surface';
 const chipIdle = 'text-on-surface-variant hover:text-on-surface';
+const secondaryButton =
+  'inline-flex min-h-10 items-center gap-2 rounded-full border border-outline-variant/25 px-gutter-md font-label text-label-md text-on-surface transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
+const navButton =
+  'inline-flex size-10 items-center justify-center rounded-full border border-outline-variant/25 text-on-surface transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
 
 function metaFor(video: HubVideo): string {
   return [
@@ -43,33 +47,88 @@ export default function OfficialVideosExplorer({
     return videos;
   }, [filter, videos]);
 
-  function selectVideo(id: string) {
+  const navList = filtered.some((video) => video.id === selected?.id) ? filtered : videos;
+  const navIndex = selected ? navList.findIndex((video) => video.id === selected.id) : -1;
+  const prevVideo =
+    navIndex >= 0 && navList.length > 1 ? navList[(navIndex - 1 + navList.length) % navList.length] : undefined;
+  const nextVideo = navIndex >= 0 && navList.length > 1 ? navList[(navIndex + 1) % navList.length] : undefined;
+
+  function selectVideo(id: string, scrollToPlayer = true) {
     setSelectedId(id);
     if (typeof window !== 'undefined') {
-      window.history.replaceState(null, '', `/videos?v=${encodeURIComponent(id)}`);
+      const url = new URL(window.location.href);
+      url.searchParams.set('v', id);
+      window.history.replaceState(null, '', url.toString());
     }
-    playerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (scrollToPlayer) {
+      playerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
   }
 
   return (
     <div className="flex flex-col gap-section">
-      <div ref={playerRef} className="grid gap-gutter-lg lg:grid-cols-[minmax(0,1fr)_320px]">
+      <div ref={playerRef} className="grid scroll-mt-24 gap-gutter-lg lg:grid-cols-[minmax(0,1fr)_320px]">
         <div className="flex flex-col gap-gutter-md">
           {selected ? (
             <>
               <YouTubePlayer videoId={selected.id} title={selected.title} />
-              <div className="flex flex-col gap-gutter-xs">
-                <h2 className="font-headline text-headline-md text-balance text-on-surface">
-                  {selected.title}
-                </h2>
-                <p className="font-label text-label-md text-on-surface-variant tabular-nums">
-                  {metaFor(selected)}
-                </p>
+              <div className="flex flex-col gap-gutter-sm">
+                <div className="flex flex-wrap items-start justify-between gap-gutter-md">
+                  <div className="flex min-w-0 flex-col gap-gutter-xs">
+                    <h2 className="font-headline text-headline-md text-balance text-on-surface">
+                      {selected.title}
+                    </h2>
+                    <p className="font-label text-label-md text-on-surface-variant tabular-nums">
+                      {metaFor(selected)}
+                    </p>
+                  </div>
+                  {prevVideo && nextVideo ? (
+                    <nav aria-label="Navegar entre vídeos" className="flex shrink-0 items-center gap-1">
+                      <button
+                        type="button"
+                        onClick={() => selectVideo(prevVideo.id, false)}
+                        aria-label={`Vídeo anterior: ${prevVideo.title}`}
+                        title="Vídeo anterior"
+                        className={navButton}
+                      >
+                        <ChevronLeft className="size-4" aria-hidden="true" />
+                      </button>
+                      <span className="min-w-12 text-center font-label text-label-sm text-on-surface-variant tabular-nums">
+                        {navIndex + 1} / {navList.length}
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => selectVideo(nextVideo.id, false)}
+                        aria-label={`Próximo vídeo: ${nextVideo.title}`}
+                        title="Próximo vídeo"
+                        className={navButton}
+                      >
+                        <ChevronRight className="size-4" aria-hidden="true" />
+                      </button>
+                    </nav>
+                  ) : null}
+                </div>
                 {selected.description ? (
                   <p className="line-clamp-3 max-w-prose font-body text-body-md text-on-surface-variant">
                     {selected.description}
                   </p>
                 ) : null}
+                <div className="flex flex-wrap items-center gap-gutter-sm">
+                  <a
+                    href={selected.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={secondaryButton}
+                  >
+                    Abrir no YouTube
+                    <ExternalLink className="size-4" aria-hidden="true" />
+                  </a>
+                  {selected.isShort ? (
+                    <span className="rounded-full bg-surface-container-high px-gutter-sm py-1 font-label text-label-sm text-on-surface-variant">
+                      Short
+                    </span>
+                  ) : null}
+                </div>
               </div>
             </>
           ) : (
@@ -79,7 +138,10 @@ export default function OfficialVideosExplorer({
           )}
         </div>
 
-        <aside className="flex flex-col gap-gutter-sm rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md">
+        <aside
+          aria-label="Fila oficial"
+          className="flex flex-col gap-gutter-sm rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md"
+        >
           <h2 className="font-title text-title-md text-on-surface">Fila oficial</h2>
           <p className="font-label text-label-md text-on-surface-variant">
             {videos.length} vídeos · {shortsCount} Shorts
@@ -113,9 +175,15 @@ export default function OfficialVideosExplorer({
                       ) : null}
                     </span>
                     <span className="flex min-w-0 flex-col">
-                      <span className="line-clamp-2 font-label text-label-lg text-on-surface">{video.title}</span>
+                      <span className="line-clamp-2 font-label text-label-lg text-on-surface">
+                        {video.title}
+                      </span>
                       <span className="line-clamp-1 font-label text-label-sm text-on-surface-variant tabular-nums">
-                        {[formatDatePt(video.publishedAt?.slice(0, 10)) || (video.year ? String(video.year) : ''), video.duration]
+                        {[
+                          formatDatePt(video.publishedAt?.slice(0, 10)) ||
+                            (video.year ? String(video.year) : ''),
+                          video.duration,
+                        ]
                           .filter(Boolean)
                           .join(' · ')}
                       </span>
@@ -192,13 +260,22 @@ export default function OfficialVideosExplorer({
                       </span>
                     ) : null}
                     {isActive ? (
-                      <span className="absolute inset-0 rounded-md ring-2 ring-accent ring-inset" aria-hidden="true" />
+                      <span
+                        className="absolute inset-0 rounded-md ring-2 ring-accent ring-inset"
+                        aria-hidden="true"
+                      />
                     ) : null}
                   </span>
                   <span className="flex flex-col gap-gutter-xs px-gutter-xs">
-                    <span className="line-clamp-2 font-title text-title-md text-on-surface">{video.title}</span>
+                    <span className="line-clamp-2 font-title text-title-md text-on-surface">
+                      {video.title}
+                    </span>
                     <span className="line-clamp-1 font-label text-label-md text-on-surface-variant tabular-nums">
-                      {[video.channelTitle || 'Billie Eilish', formatDatePt(video.publishedAt?.slice(0, 10)) || (video.year ? String(video.year) : '')]
+                      {[
+                        video.channelTitle || 'Billie Eilish',
+                        formatDatePt(video.publishedAt?.slice(0, 10)) ||
+                          (video.year ? String(video.year) : ''),
+                      ]
                         .filter(Boolean)
                         .join(' · ')}
                     </span>

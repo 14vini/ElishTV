@@ -24,10 +24,8 @@ export default function MobileTabBar({ active }: { active: string }) {
             href={href}
             aria-current={isActive ? 'page' : undefined}
             className={cn(
-              'flex min-h-11 min-w-11 flex-col items-center justify-center gap-0.5 rounded-full px-2 py-1.5 font-label text-[10px] leading-none transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
-              isActive
-                ? 'bg-surface-container-highest text-primary'
-                : 'text-on-surface-variant hover:text-on-surface',
+              'atv-tab flex min-h-11 min-w-11 flex-col items-center justify-center gap-0.5 rounded-full px-2 py-1.5 font-label text-[10px] leading-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
+              isActive ? 'text-primary' : 'text-on-surface-variant hover:text-on-surface',
             )}
           >
             <Icon className="size-5 shrink-0" strokeWidth={isActive ? 2.25 : 1.75} aria-hidden="true" />

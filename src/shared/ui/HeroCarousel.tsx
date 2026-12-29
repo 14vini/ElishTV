@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Check, Play, Plus } from 'lucide-react';
 import type { Film } from '@/lib/catalog';
 import { cn } from '@/lib/utils';
@@ -16,6 +16,9 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
   const [isFocusWithin, setIsFocusWithin] = useState(false);
   const [resetToken, setResetToken] = useState(0);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
+  const wasPausedRef = useRef(false);
+
+  const isPaused = isHovered || isFocusWithin;
 
   useEffect(() => {
     const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -25,8 +28,17 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
     return () => mediaQuery.removeEventListener('change', updatePreference);
   }, []);
 
+  // When hover/focus pauses the carousel, the auto-advance timer restarts from zero on resume;
+  // bump resetToken so the active dot's progress bar restarts in sync with it.
   useEffect(() => {
-    if (slides.length <= 1 || isHovered || isFocusWithin || prefersReducedMotion) {
+    if (wasPausedRef.current && !isPaused) {
+      setResetToken((token) => token + 1);
+    }
+    wasPausedRef.current = isPaused;
+  }, [isPaused]);
+
+  useEffect(() => {
+    if (slides.length <= 1 || isPaused || prefersReducedMotion) {
       return;
     }
 
@@ -35,13 +47,14 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
     }, AUTO_ADVANCE_MS);
 
     return () => window.clearInterval(intervalId);
-  }, [slides.length, isHovered, isFocusWithin, prefersReducedMotion, resetToken]);
+  }, [slides.length, isPaused, prefersReducedMotion, resetToken]);
 
   if (slides.length === 0) {
     return null;
   }
 
   const safeIndex = Math.min(activeIndex, slides.length - 1);
+  const showDotProgress = slides.length > 1 && !prefersReducedMotion;
 
   const toggleUpNext = (slug: string) => {
     setUpNext((current) =>
@@ -90,12 +103,19 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
             <img
               src={film.image}
               alt={film.imageAlt}
-              className="absolute inset-0 h-full w-full object-cover"
+              className={cn(
+                'atv-kenburns absolute inset-0 h-full w-full object-cover',
+                isActive && 'atv-kenburns-active',
+              )}
+              style={isActive && isPaused ? { animationPlayState: 'paused' } : undefined}
             />
             <div className="absolute inset-0 bg-gradient-to-t from-media via-transparent to-transparent" />
 
             <div className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-lg px-gutter-md pb-gutter-xl pt-gutter-xl sm:px-page-margin md:flex-row md:items-end md:justify-between">
-              <div className="flex max-w-2xl flex-col gap-gutter-md">
+              <div
+                key={isActive ? `copy-${safeIndex}` : 'copy-idle'}
+                className={cn('flex max-w-2xl flex-col gap-gutter-md', isActive && 'atv-copy-enter')}
+              >
                 <div className="flex flex-wrap items-center gap-gutter-sm">
                   <span className="rounded-sm bg-media/75 px-1.5 py-0.5 font-label text-label-sm text-on-media">
                     tv+
@@ -159,12 +179,22 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                       <span
                         aria-hidden="true"
                         className={cn(
-                          'block h-1.5 rounded-full transition-all duration-state-change ease-state-change',
+                          'relative block h-1.5 overflow-hidden rounded-full transition-[width,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]',
                           isDotActive
-                            ? 'w-5 bg-white'
+                            ? 'w-8 bg-white/30'
                             : 'w-1.5 bg-white/35 hover:bg-white/60',
                         )}
-                      />
+                      >
+                        {isDotActive && showDotProgress ? (
+                          <span
+                            key={`${safeIndex}-${resetToken}`}
+                            className="hero-dot-progress absolute inset-0 origin-left rounded-full bg-white"
+                            style={{ animationPlayState: isPaused ? 'paused' : 'running' }}
+                          />
+                        ) : isDotActive ? (
+                          <span className="absolute inset-0 rounded-full bg-white" />
+                        ) : null}
+                      </span>
                     </button>
                   );
                 })}

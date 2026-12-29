@@ -7,7 +7,7 @@ import DetailTopControls from '@/shared/ui/DetailTopControls';
 import FilmActions from '@/shared/ui/FilmActions';
 import MediaCard from '@/shared/ui/MediaCard';
 import SectionHeader from '@/shared/ui/SectionHeader';
-import { films, getEra, getEraAccent, getFilm } from '@/lib/catalog';
+import { films, getEra, getEraAccent, getFilm, getWatchTarget } from '@/lib/catalog';
 
 export async function generateMetadata({
   params,
@@ -38,11 +38,12 @@ export default async function FilmDetailPage({
 
   const era = getEra(film.eraId);
   const related = films.filter((item) => item.slug !== film.slug && item.eraId === film.eraId).slice(0, 3);
+  const target = getWatchTarget(film);
 
   return (
     <AppShell active="home" accent={getEraAccent(film.eraId)}>
       <section
-        aria-label="Film Overview"
+        aria-label="Visão geral do filme"
         className="atv-reveal relative flex min-h-[500px] w-full flex-col justify-between overflow-hidden"
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -87,18 +88,18 @@ export default async function FilmDetailPage({
               {film.description}
             </p>
 
-            <FilmActions title={film.title} slug={film.slug} />
+            <FilmActions slug={film.slug} trailerYoutubeId={target.trailerYoutubeId} />
           </div>
 
           <div className="flex flex-col justify-end gap-gutter-xs lg:col-span-4 lg:items-end lg:text-right">
             {film.directors ? (
               <span className="font-label text-label-md text-on-media-variant">
-                Directors: {film.directors}
+                Direção: {film.directors}
               </span>
             ) : null}
             {film.venue ? (
               <span className="font-label text-label-md text-on-media-variant">
-                Venue: {film.venue}
+                Local: {film.venue}
               </span>
             ) : null}
           </div>
@@ -113,7 +114,7 @@ export default async function FilmDetailPage({
           >
             <div className="inline-flex items-center gap-1 text-on-surface">
               <h2 id="heading-chapters" className="font-headline text-headline-md">
-                Chapters
+                Capítulos
               </h2>
               <UnfoldVertical className="size-5 text-on-surface-variant" aria-hidden="true" />
             </div>
@@ -163,7 +164,7 @@ export default async function FilmDetailPage({
           >
             <div className="inline-flex items-center gap-1 text-on-surface">
               <h2 id="heading-credits" className="font-headline text-headline-md">
-                Cast &amp; Crew
+                Elenco e equipe
               </h2>
               <ChevronRight className="size-5 text-on-surface-variant" aria-hidden="true" />
             </div>
@@ -193,11 +194,11 @@ export default async function FilmDetailPage({
         ) : null}
 
         <section
-          aria-label="Playback and Accessibility"
+          aria-label="Reprodução e acessibilidade"
           className="atv-reveal atv-delay-3 grid grid-cols-1 gap-gutter-lg md:grid-cols-2"
         >
           <div className="flex flex-col gap-gutter-sm">
-            <h2 className="font-headline text-headline-md text-on-surface">How to Watch</h2>
+            <h2 className="font-headline text-headline-md text-on-surface">Como assistir</h2>
             <Link
               href={`/watch/${film.slug}`}
               className="flex items-center gap-gutter-md rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
@@ -206,9 +207,9 @@ export default async function FilmDetailPage({
                 <span className="font-label text-label-md text-on-media">tv+</span>
               </div>
               <div className="flex flex-col">
-                <span className="font-title text-title-md text-on-surface">Play on Eilish TV+</span>
+                <span className="font-title text-title-md text-on-surface">Assistir no Eilish TV+</span>
                 <span className="font-label text-label-md text-on-surface-variant">
-                  Included · 4K Dolby Vision · Spatial Audio
+                  Incluído · 4K Dolby Vision · Spatial Audio
                 </span>
               </div>
             </Link>
@@ -216,17 +217,17 @@ export default async function FilmDetailPage({
 
           <div className="flex flex-col gap-gutter-sm">
             <h2 className="font-headline text-headline-md text-on-surface">
-              Languages &amp; Accessibility
+              Idiomas &amp; acessibilidade
             </h2>
             <div className="flex flex-col gap-gutter-sm rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md">
               <div className="flex flex-col">
-                <span className="font-title text-label-lg text-on-surface">Audio</span>
+                <span className="font-title text-label-lg text-on-surface">Áudio</span>
                 <span className="font-body text-body-md text-on-surface-variant">
-                  English (Dolby Atmos, Spatial Audio, Dolby 5.1)
+                  Inglês (Dolby Atmos, Spatial Audio, Dolby 5.1)
                 </span>
               </div>
               <div className="flex flex-col">
-                <span className="font-title text-label-lg text-on-surface">Subtitles</span>
+                <span className="font-title text-label-lg text-on-surface">Legendas</span>
                 <span className="font-body text-body-md text-on-surface-variant">
                   English (CC, SDH), Portuguese (Brazil), Spanish
                 </span>
@@ -237,10 +238,10 @@ export default async function FilmDetailPage({
 
         {related.length > 0 ? (
           <section
-            aria-label={era ? `More from ${era.title}` : 'More from This Era'}
+            aria-label={era ? `Mais de ${era.title}` : 'Mais desta era'}
             className="atv-reveal atv-delay-4 flex flex-col gap-gutter-md"
           >
-            <SectionHeader title="More from This Era" />
+            <SectionHeader title="Mais desta era" />
             <div className="grid grid-cols-2 gap-gutter-md sm:grid-cols-3 lg:grid-cols-4">
               {related.map((item) => (
                 <MediaCard key={item.slug} film={item} />

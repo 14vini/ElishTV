@@ -101,7 +101,7 @@ export default async function ShowPage({ params }: { params: Promise<{ id: strin
         </section>
 
         <div className="grid gap-gutter-xl lg:grid-cols-[minmax(0,1fr)_340px]">
-          <ShowMedia city={show.city} year={show.year} setlist={show.setlist} />
+          <ShowMedia city={show.city} year={show.year} setlist={show.setlist} upcoming={show.upcoming} />
 
           <aside
             aria-label="Setlist do show"

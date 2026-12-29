@@ -39,8 +39,8 @@ export default function SearchField({
       <Input
         type="search"
         value={value}
-        placeholder="Films, Music Videos, Tours, and Eras"
-        aria-label="Search Billie Eilish archive"
+        placeholder="Filmes, clipes, turnês e eras"
+        aria-label="Buscar no acervo de Billie Eilish"
         onChange={(event) => {
           setValue(event.target.value);
           navigate(event.target.value);
@@ -48,7 +48,7 @@ export default function SearchField({
       />
       <button
         type="submit"
-        aria-label="Submit search"
+        aria-label="Buscar"
         className="absolute right-3 inline-flex size-9 items-center justify-center rounded-full text-on-surface-variant transition-colors duration-state-change hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
       >
         <Search className="size-5" aria-hidden="true" />

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowUpRight, ExternalLink } from 'lucide-react';
 import AppShell from '@/shared/ui/AppShell';
+import Reveal from '@/shared/ui/Reveal';
 import SectionHeader from '@/shared/ui/SectionHeader';
 import { formatDatePt, formatIsoDateTime } from '@/lib/format';
 import { getNews, newsLanguages, type NewsLanguage } from '@/lib/server/news';
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
 };
 
 const chipClass =
-  'rounded-full px-gutter-md py-gutter-sm font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
+  'rounded-full px-gutter-md py-gutter-sm font-label text-label-lg whitespace-nowrap transition-[color,background-color,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] active:scale-[0.95] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
 
 function normalizeLang(value: string | undefined): NewsLanguage {
   return value === 'en' || value === 'es' ? value : 'pt';
@@ -63,7 +64,7 @@ export default async function NewsPage({
                       chipClass,
                       active
                         ? 'bg-inverse-surface text-inverse-on-surface'
-                        : 'text-on-surface-variant hover:text-on-surface',
+                        : 'text-on-surface-variant hover:bg-on-surface/10 hover:text-on-surface',
                     )}
                   >
                     {item.label}
@@ -87,29 +88,32 @@ export default async function NewsPage({
         </section>
 
         <section aria-label="Notícias" className="flex flex-col gap-gutter-md">
-          <SectionHeader title="Últimas notícias" aside={`${data.articles.length} matérias`} />
+          <Reveal>
+            <SectionHeader title="Últimas notícias" aside={`${data.articles.length} matérias`} />
+          </Reveal>
           {data.articles.length > 0 ? (
-            <div className="grid gap-gutter-md sm:grid-cols-2 lg:grid-cols-3">
-              {data.articles.map((item) => (
-                <a
-                  key={item.id}
-                  href={item.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group flex flex-col gap-gutter-sm rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-                >
-                  <div className="flex items-center justify-between gap-gutter-sm">
-                    <span className="font-label text-label-sm text-on-surface-variant tabular-nums">
-                      {formatDatePt(item.date)}
-                    </span>
-                    <ArrowUpRight
-                      className="size-4 text-on-surface-variant transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                      aria-hidden="true"
-                    />
-                  </div>
-                  <h2 className="font-title text-title-md text-balance text-on-surface">{item.title}</h2>
-                  <p className="mt-auto font-label text-label-md text-on-surface-variant">{item.outlet}</p>
-                </a>
+            <div key={language} className="atv-soft-enter grid gap-gutter-md sm:grid-cols-2 lg:grid-cols-3">
+              {data.articles.map((item, index) => (
+                <Reveal key={item.id} delay={(index % 3) * 60}>
+                  <a
+                    href={item.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="atv-lift group flex h-full flex-col gap-gutter-sm rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                  >
+                    <div className="flex items-center justify-between gap-gutter-sm">
+                      <span className="font-label text-label-sm text-on-surface-variant tabular-nums">
+                        {formatDatePt(item.date)}
+                      </span>
+                      <ArrowUpRight
+                        className="size-4 text-on-surface-variant transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                        aria-hidden="true"
+                      />
+                    </div>
+                    <h2 className="font-title text-title-md text-balance text-on-surface">{item.title}</h2>
+                    <p className="mt-auto font-label text-label-md text-on-surface-variant">{item.outlet}</p>
+                  </a>
+                </Reveal>
               ))}
             </div>
           ) : (
@@ -120,27 +124,30 @@ export default async function NewsPage({
         </section>
 
         <section id="redes" aria-label="Redes e postagens oficiais" className="flex flex-col gap-gutter-md scroll-mt-24">
-          <SectionHeader title="Redes e postagens oficiais" aside={`${socialAccounts.length} perfis`} />
+          <Reveal>
+            <SectionHeader title="Redes e postagens oficiais" aside={`${socialAccounts.length} perfis`} />
+          </Reveal>
           <p className="max-w-prose font-body text-body-md text-on-surface-variant">{socialNote}</p>
           <div className="grid gap-gutter-md sm:grid-cols-2 lg:grid-cols-3">
-            {socialAccounts.map((account) => (
-              <a
-                key={account.network}
-                href={account.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex items-start justify-between gap-gutter-sm rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-              >
-                <span className="flex flex-col gap-gutter-xs">
-                  <span className="font-title text-title-md text-on-surface">{account.network}</span>
-                  <span className="font-label text-label-md text-on-surface-variant">{account.handle}</span>
-                  <span className="font-body text-body-md text-on-surface-variant">{account.description}</span>
-                </span>
-                <ExternalLink
-                  className="size-4 shrink-0 text-on-surface-variant transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                  aria-hidden="true"
-                />
-              </a>
+            {socialAccounts.map((account, index) => (
+              <Reveal key={account.network} delay={(index % 3) * 60}>
+                <a
+                  href={account.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="atv-lift group flex h-full items-start justify-between gap-gutter-sm rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                >
+                  <span className="flex flex-col gap-gutter-xs">
+                    <span className="font-title text-title-md text-on-surface">{account.network}</span>
+                    <span className="font-label text-label-md text-on-surface-variant">{account.handle}</span>
+                    <span className="font-body text-body-md text-on-surface-variant">{account.description}</span>
+                  </span>
+                  <ExternalLink
+                    className="size-4 shrink-0 text-on-surface-variant transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                    aria-hidden="true"
+                  />
+                </a>
+              </Reveal>
             ))}
           </div>
         </section>

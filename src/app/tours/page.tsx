@@ -39,7 +39,10 @@ function TourCard({ tour }: { tour: Tour }) {
       </div>
       <header className="flex flex-col gap-gutter-xs px-gutter-xs">
         <h3 className="font-title text-title-md text-on-surface">{tour.title}</h3>
-        <p className="font-label text-label-md text-on-surface-variant tabular-nums">{tour.years}</p>
+        <p className="font-label text-label-md text-on-surface-variant tabular-nums">
+          {tour.years}
+          {tour.shows ? ` · ${tour.shows} shows` : ''}
+        </p>
       </header>
     </Link>
   );

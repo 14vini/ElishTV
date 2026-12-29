@@ -3,7 +3,8 @@ import { ArrowUpRight } from 'lucide-react';
 import AppShell from '@/shared/ui/AppShell';
 import ContentRow from '@/shared/ui/ContentRow';
 import HeroCarousel from '@/shared/ui/HeroCarousel';
-import MediaCard from '@/shared/ui/MediaCard';
+import MediaCard, { CardImage } from '@/shared/ui/MediaCard';
+import Reveal from '@/shared/ui/Reveal';
 import SectionHeader from '@/shared/ui/SectionHeader';
 import VideoTile from '@/shared/ui/VideoTile';
 import {
@@ -113,13 +114,12 @@ export default async function Home() {
               className="group flex flex-col gap-gutter-sm rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
               <div className="atv-card-frame relative aspect-video w-full overflow-hidden rounded-md border border-outline-variant/25 bg-surface-container">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
+                <CardImage
                   src={era.image}
                   alt={era.imageAlt}
-                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]"
+                  className="absolute inset-0 h-full w-full object-cover"
                 />
-                <div className="atv-sheen pointer-events-none absolute inset-0" />
+                <div className="atv-sheen pointer-events-none absolute inset-0" aria-hidden="true" />
               </div>
               <div className="flex flex-col gap-gutter-xs px-gutter-xs">
                 <h3 className="line-clamp-1 font-title text-title-md text-on-surface">{era.title}</h3>
@@ -132,17 +132,19 @@ export default async function Home() {
         </ContentRow>
 
         <section aria-label="Feed de notícias e postagens" className="flex flex-col gap-gutter-md">
-          <SectionHeader
-            title="Do feed"
-            href="/news"
-            aside={
-              newsData.source === 'fallback'
-                ? 'Arquivo local'
-                : newsData.source === 'newsapi'
-                  ? 'NewsAPI'
-                  : 'Google News RSS'
-            }
-          />
+          <Reveal>
+            <SectionHeader
+              title="Do feed"
+              href="/news"
+              aside={
+                newsData.source === 'fallback'
+                  ? 'Arquivo local'
+                  : newsData.source === 'newsapi'
+                    ? 'NewsAPI'
+                    : 'Google News RSS'
+              }
+            />
+          </Reveal>
 
           <div className="grid gap-gutter-lg lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
             <div className="flex flex-col gap-gutter-sm">
@@ -150,46 +152,55 @@ export default async function Home() {
                 <h3 className="font-title text-title-lg text-on-surface">Últimas notícias</h3>
                 <Link
                   href="/news"
-                  className="font-label text-label-md text-on-surface-variant transition-colors hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                  className="group/link inline-flex items-center gap-0.5 rounded-sm font-label text-label-md text-on-surface-variant transition-colors hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                 >
                   Ver todas
+                  <ArrowUpRight
+                    className="size-3.5 transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/link:-translate-y-0.5 group-hover/link:translate-x-0.5"
+                    aria-hidden="true"
+                  />
                 </Link>
               </div>
               <div className="grid gap-gutter-sm sm:grid-cols-2">
-                {newsArticles.map((article) => (
-                  <Link
-                    key={article.id}
-                    href={article.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group flex flex-col gap-gutter-xs rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-                  >
-                    <span className="flex items-center justify-between gap-gutter-sm font-label text-label-sm text-on-surface-variant tabular-nums">
-                      {formatDatePt(article.date)}
-                      <ArrowUpRight
-                        className="size-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                        aria-hidden="true"
-                      />
-                    </span>
-                    <span className="line-clamp-3 font-title text-title-md text-balance text-on-surface">
-                      {article.title}
-                    </span>
-                    <span className="mt-auto font-label text-label-sm text-on-surface-variant">
-                      {article.outlet}
-                    </span>
-                  </Link>
+                {newsArticles.map((article, index) => (
+                  <Reveal key={article.id} delay={(index % 2) * 70}>
+                    <Link
+                      href={article.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="atv-lift group flex h-full flex-col gap-gutter-xs rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                    >
+                      <span className="flex items-center justify-between gap-gutter-sm font-label text-label-sm text-on-surface-variant tabular-nums">
+                        {formatDatePt(article.date)}
+                        <ArrowUpRight
+                          className="size-3.5 transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                          aria-hidden="true"
+                        />
+                      </span>
+                      <span className="line-clamp-3 font-title text-title-md text-balance text-on-surface">
+                        {article.title}
+                      </span>
+                      <span className="mt-auto font-label text-label-sm text-on-surface-variant">
+                        {article.outlet}
+                      </span>
+                    </Link>
+                  </Reveal>
                 ))}
               </div>
             </div>
 
-            <div className="flex flex-col gap-gutter-sm">
+            <Reveal delay={120} className="flex flex-col gap-gutter-sm">
               <div className="flex items-baseline justify-between gap-gutter-sm">
                 <h3 className="font-title text-title-lg text-on-surface">Postagens e atualizações</h3>
                 <Link
                   href="/news#redes"
-                  className="font-label text-label-md text-on-surface-variant transition-colors hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                  className="group/link inline-flex items-center gap-0.5 rounded-sm font-label text-label-md text-on-surface-variant transition-colors hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                 >
                   Redes oficiais
+                  <ArrowUpRight
+                    className="size-3.5 transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/link:-translate-y-0.5 group-hover/link:translate-x-0.5"
+                    aria-hidden="true"
+                  />
                 </Link>
               </div>
               <ul className="flex flex-col gap-1">
@@ -199,7 +210,7 @@ export default async function Home() {
                       href={post.url}
                       target={post.kind === 'article' ? '_blank' : undefined}
                       rel={post.kind === 'article' ? 'noopener noreferrer' : undefined}
-                      className="flex items-start gap-gutter-sm rounded-md p-2 transition-colors hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                      className="flex items-start gap-gutter-sm rounded-md p-2 transition-[background-color,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:bg-surface-container-high active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                     >
                       <span
                         className="mt-0.5 shrink-0 rounded-sm bg-surface-container-highest px-1.5 py-0.5 font-label text-[10px] uppercase tracking-wide text-on-surface-variant"
@@ -218,7 +229,7 @@ export default async function Home() {
                 ))}
               </ul>
               <p className="font-label text-label-sm text-on-surface-variant">{social.note}</p>
-            </div>
+            </Reveal>
           </div>
         </section>
       </div>

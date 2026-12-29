@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Play } from 'lucide-react';
 import type { HubVideo } from '@/lib/server/youtube';
 import { cn } from '@/lib/utils';
+import { CardImage } from './MediaCard';
 
 export default function VideoTile({
   video,
@@ -26,16 +27,18 @@ export default function VideoTile({
       )}
     >
       <div className="atv-card-frame relative aspect-video w-full overflow-hidden rounded-md border border-outline-variant/25 bg-surface-container">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
+        <CardImage
           src={video.thumbnail}
           alt={video.title}
           loading="lazy"
-          className="absolute inset-0 h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]"
+          className="absolute inset-0 h-full w-full object-cover"
         />
-        <div className="atv-sheen pointer-events-none absolute inset-0" />
-        <span className="absolute inset-0 flex items-center justify-center opacity-0 transition-opacity duration-state-change group-hover:opacity-100">
-          <span className="inline-flex size-12 items-center justify-center rounded-full bg-media/80 text-on-media">
+        <div className="atv-sheen pointer-events-none absolute inset-0" aria-hidden="true" />
+        <span
+          aria-hidden="true"
+          className="absolute inset-0 flex items-center justify-center opacity-0 transition-opacity duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:opacity-100 group-focus-visible:opacity-100"
+        >
+          <span className="inline-flex size-12 scale-75 items-center justify-center rounded-full bg-media/80 text-on-media shadow-[0_8px_24px_-8px_rgba(0,0,0,0.6)] transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-100 group-focus-visible:scale-100">
             <Play className="size-5 translate-x-0.5" fill="currentColor" aria-hidden="true" />
           </span>
         </span>
