@@ -106,10 +106,13 @@ src/
 
 ## Como funcionam as abas
 
-1. **Início / Feed** (`/`): hero, linhas (Continuar assistindo, Top 10, Turnês e concertos, Videoclipes, Entrevistas), "Últimos vídeos oficiais", "Explorar por era" e "Do feed" (notícias + postagens e atualizações).
-2. **Vídeos Oficiais** (`/videos`): puxa os uploads do canal oficial via YouTube Data API v3, com player embutido (player próprio com controles), fila lateral e filtros Todos / Vídeos / Shorts. `?v=<id>` seleciona um vídeo direto.
-3. **Turnês & Shows** (`/shows`): guias das turnês + arquivo cronológico agrupado por ano, filtrável por ano, país e cidade/venue/turnê. Cada cidade abre `/shows/[id]` com o setlist ao lado e vídeos de fãs buscados automaticamente no YouTube (`Billie Eilish [Cidade] [Ano] full show`) e embutidos via player; também é possível buscar por uma música do setlist.
-4. **Notícias** (`/news`): Google News RSS em tempo real com filtro Português / English / Español + seção preparada de redes e postagens oficiais.
+1. **Início / Feed** (`/`): hero com swipe/setas e indicador animado, linhas horizontais com arrastar/scroll/setas (Continuar assistindo, Top 10, Turnês e concertos, Videoclipes, Entrevistas, Últimos vídeos oficiais), "Explorar por era" com as capas originais e "Do feed" (notícias + postagens e atualizações).
+2. **Shows / Turnês & Shows** (`/shows`): guias das turnês + arquivo cronológico com **357 shows** extraídos das tabelas de turnês da Wikipédia (2017–2025 + festivais e 2027 anunciados), agrupado por ano, filtrável por ano, país e cidade/venue/turnê. Cada cidade abre `/shows/[id]` com o setlist ao lado e vídeos de fãs buscados no YouTube (`Billie Eilish [Cidade] [Ano] full show`) e embutidos no player. A busca funciona com `YOUTUBE_API_KEY` (com trava de cota) ou, sem chave, pelo fallback de busca pública do YouTube com cache de 7 dias.
+3. **Vídeos** (`/videos`): aba **Videoclipes** com todos os 25 clipes oficiais organizados em "Todos" (ordem de lançamento), "Por era" e "Por álbum" (capas/thumbnails do YouTube, player em `/watch/[slug]`); aba **Canal oficial** com os uploads do canal @BillieEilish via YouTube Data API v3 e filtros Todos/Vídeos/Shorts.
+4. **Música / Discografia** (`/music`): 5 lançamentos (álbuns/EPs) com capas originais exibidas por inteiro, 51 faixas, 22 singles/participações/trilhas e **65 músicas únicas em ordem de lançamento** com botões "Assistir" (quando há clipe verificado), YouTube, Spotify e Apple Music.
+5. **Notícias** (`/news`): Google News RSS em tempo real com filtro Português / English / Español + seção de redes e postagens oficiais.
+6. **Eras** (`/eras`): nasceu do redesign — o fundo da página inteira muda para a cor da era selecionada (dark/light com contraste verificado), hero usa a capa original inteira (sem corte) e os cards da home também.
+7. **Player**: tela cheia teatral no `/watch/[slug]` (para vídeos do YouTube), controles flutuantes sobre o vídeo (sem barra de botões embaixo e sem textos sobre os atalhos), pôster limpo com clique-para-tocar, atalhos de teclado, volume, seek, tela cheia, erro amigável com "Abrir no YouTube"/"Tentar novamente".
 
 ## Notas e limites conhecidos
 

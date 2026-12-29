@@ -13,6 +13,7 @@ const nav = [
   { key: 'home', label: 'Home', href: '/' },
   { key: 'shows', label: 'Shows', href: '/shows' },
   { key: 'videos', label: 'Vídeos', href: '/videos' },
+  { key: 'music', label: 'Música', href: '/music' },
   { key: 'news', label: 'Notícias', href: '/news' },
   { key: 'eras', label: 'Eras', href: '/eras' },
   { key: 'fans', label: 'Fãs', href: '/fans' },

@@ -1,0 +1,3106 @@
+{{Short description|none}}
+{{lead too short|date=November 2024}}
+{{Use mdy dates|date=November 2024}}
+{{Infobox artist list
+| title     = [[Billie Eilish]] live performances
+| image     = BillieEilishO2140725-66 - 54666402736 (cropped).jpg
+| alt       = Billie Eilish on stage 
+| caption   = Billie Eilish performing on [[Hit Me Hard And Soft: The Tour]] in 2025
+| label1    = Concert tours
+| data1     = 7
+|label2=One-off concerts|label3=Festivals|label4=Award shows|label5=TV shows and specials|label6=Radio shows and specials|label7=Other performances|data2=29|data3=79|data4=14|data5=22|data6=17|data7=64}}
+
+American singer-songwriter [[Billie Eilish]] has headlined seven concert tours since her debut single, "[[Ocean Eyes (song)|Ocean Eyes]]". Over the years, Eilish has also performed at numerous festivals, television events, and award shows.
+
+Eilish's first arena tour was supposed to be the [[Where Do We Go? World Tour]], but after playing only three shows, the tour had to be canceled due to the [[COVID-19 pandemic]] in 2020.<ref>{{Cite web |last=Aswad |first=Jem |date=September 27, 2019 |title=Billie Eilish Announces Massive 2020 Arena Tour |url=https://variety.com/2019/music/news/billie-eilish-announces-massive-2020-arena-tour-1203351626/ |access-date=November 13, 2024 |website=[[Variety (magazine)|Variety]]}}</ref><ref>{{Cite web |last=Aswad |first=Jem |date=December 4, 2020 |title=Billie Eilish Officially Cancels 'Where Do We Go?' Tour |url=https://variety.com/2020/music/news/billie-eilish-cancels-tour-refunds-1234846764/ |access-date=November 13, 2024 |website=[[Variety (magazine)|Variety]]}}</ref> Two years later, she returned with [[Happier Than Ever, The World Tour]] to promote her second studio album. The tour was a success, grossing over $131 million from 79 shows across five continents. During this tour, Eilish became the youngest person to headline the [[Coachella Festival]] and [[Glastonbury Festival]], both at age 20.<ref>{{Cite web |last=Larsen |first=Peter |date=April 17, 2022 |title=Coachella 2022: Billie Eilish delights fans and makes history as festival's youngest-ever headliner |url=https://www.dailynews.com/2022/04/17/coachella-2022-billie-eilish-delights-fans-and-makes-history-as-festivals-youngest-ever-headliner/ |access-date=November 13, 2024 |website=[[Los Angeles Daily News]]}}</ref><ref>{{Cite web |last=Savage |first=Mark |date=June 23, 2022 |title=Glastonbury 2022: Billie Eilish to make history as youngest-ever headliner |url=https://www.bbc.com/news/entertainment-arts-61910835 |access-date=November 13, 2024 |website=[[BBC]]}}</ref> In 2024, Eilish embarked on her seventh headlining tour, [[Hit Me Hard and Soft: The Tour]], to promote her third studio album, ''[[Hit Me Hard and Soft]]''.   
+{{clear}}
+
+== Concert tours ==
+
+=== Headlining ===
+{| class="wikitable plainrowheaders" style="text-align:center;"
+! scope="col" style="width:10em;" | Title
+! scope="col" style="width:20em;" | Dates
+! scope="col" style="width:10em;" | Associated album
+! scope="col" style="width:15em;" | Continent(s)
+! scope="col" style="width:10em;" | Shows
+|-
+! scope="row" | [[Don't Smile at Me Tour]]
+|October 4, 2017 – November 2, 2017
+| rowspan="3" |''[[Don't Smile at Me]]''
+| rowspan="3" |{{hs|2 continents}} {{plainlist|
+* Europe
+* North America
+}}
+|17
+|-
+! scope="row" | [[Where's My Mind Tour]]
+|February 14, 2018 – April 7, 2018
+|28
+|-
+! scope="row" | [[1 by 1 Tour]]
+|October 20, 2018 – March 9, 2019
+|44
+|-
+! scope="row" | [[When We All Fall Asleep Tour]]
+|April 13, 2019 – November 17, 2019
+| rowspan="2" |''[[When We All Fall Asleep, Where Do We Go?]]''
+|{{hs|3 continents}} {{plainlist|
+* Europe
+* North America
+* Oceania
+}}
+|66
+|-
+! scope="row" | [[Where Do We Go? World Tour]]
+|March 9, 2020 – March 12, 2020
+|{{hs|1 continent}} North America
+|3
+|-
+! scope="row" | [[Happier Than Ever, The World Tour]]
+|February 3, 2022 – April 2, 2023
+|''[[Happier Than Ever]]''
+|{{hs|5 continents}} {{plainlist|
+* Asia
+* Europe
+* North America
+* Oceania
+* South America
+}}
+|88
+|-
+! scope="row" | [[Hit Me Hard and Soft: The Tour]]
+|September 29, 2024 – November 23, 2025
+|''[[Hit Me Hard and Soft]]''
+|{{hs|3 continents}} {{plainlist|
+* Asia
+* Europe
+* North America
+* Oceania
+}}
+|106
+|}
+
+=== As opening act ===
+{|class="wikitable sortable plainrowheaders" style="text-align:center;" width=100%
+! scope="col" | Title
+! scope="col" | Dates
+! scope="col" | Headlining artist(s)
+! scope="col" | Country
+! scope="col" width="2%" class="unsortable" | {{Abbr|Ref(s)|Reference(s)}}
+|-
+! scope="row"| [[High as Hope Tour]]
+| {{dts|October 2, 2018|format=hide}} October 2&nbsp;– October 3, 2018
+| [[Florence and the Machine]]
+| United States
+| <ref>{{Cite web |last=Colburn |first=Randall |date=July 23, 2018 |title=Billie Eilish announces 2018 North American headlining tour |url=https://consequence.net/2018/07/billie-eilish-tour-dates/ |access-date=November 22, 2024 |website=[[Consequence (publication)]]}}</ref><ref>{{Cite web |title=Florence + the Machine: High as Hope Tour |url=https://www.bridgestonearena.com/events/detail/florence-the-machine |access-date=November 22, 2024 |website=[[Bridgestone Arena]]}}</ref><ref>{{Cite web |date=October 9, 2018 |title=Queen of Peace Comes to the Queen City – Florence and the Machine Stuns in Charlotte Concert |url=https://www.uwire.com/2018/10/09/queen-of-peace-comes-to-the-queen-city-florence-and-the-machine-stuns-in-charlotte-concert/ |access-date=November 22, 2024 |website=U Wire}}</ref>
+|}
+
+{{clear}}
+
+== One-off concerts ==
+{| class="wikitable sortable plainrowheaders" 
+|-
+! scope="col" style="width:10em;" | Date
+! scope="col" style="width:14em;" | Event
+! scope="col" style="width:7em;"  | City
+! scope="col" style="width:7em;"  | Country
+! scope="col" style="width:8em;"  | Venue
+! scope="col" style="width:30em;" | Performed song(s)
+! scope="col" class="unsortable"  | {{Abbr|Ref.|Reference(s)}}
+|-
+|March 11, 2016
+| rowspan="4" {{N/a}}
+| rowspan="5" |[[Los Angeles]]
+| rowspan="5" |United States
+|The Hi Hat
+| rowspan="3" {{N/a}}
+|<ref>{{Cite web |last=Billie Eilish |date=March 16, 2016 |title=played my first show ever tonight. thanks for having me at The Hi Hat. more soon |url=https://www.facebook.com/billieeilish/photos/a.404613593071795/432854700247684/?type=3&theater |access-date=December 4, 2024 |website=[[Facebook]]}}</ref>
+|-
+|April 14, 2016
+|[[Hotel Café]]
+|<ref>{{Cite web |last=Billie Eilish |date=April 14, 2016 |title=Set Times |url=https://www.facebook.com/billieeilish/photos/a.404613593071795/446637618869392/?type=3&theater |access-date=December 4, 2024 |website=[[Facebook]]}}</ref>
+|-
+|August 25, 2016
+|The Hi Hat
+|<ref>{{Cite web |last=The Hi Hat |date=August 25, 2016 |title=#SETTIMES |url=https://x.com/theHiHatLA/status/768886203705856000 |access-date=December 4, 2024 |website=[[Twitter]]}}</ref><ref>{{Cite web |last=The Hi Hat |date=August 26, 2024 |title=@Billie_eilish is BACK and killing it! |url=https://x.com/theHiHatLA/status/769022015974113280 |access-date=December 4, 2024 |website=[[Twitter]]}}</ref>
+|-
+|September 13, 2016
+|Tenants of the Trees
+|{{Flat list|* "[[Bellyache (Billie Eilish song)|Bellyache]]"
+* "Another Stupid Song" <small>(unreleased song)</small>
+* "[[Ocean Eyes (song)|Ocean Eyes]]"
+* "Hostage"
+* "[[My Boy (Billie Eilish song)|My Boy]]"
+* "[[Party Favor (song)|Party Favor]]"
+* "[[Six Feet Under (Billie Eilish song)|Six Feet Under]]"{{efn|Set list may not be complete.}}}}
+|<ref>{{Cite web |last=WE FOUND NEW MUSIC (Grant Owens) |date=September 15, 2016 |title=Finally catching the lovely @Billie_eilish with @FinneasOConnell live! |url=https://x.com/wfnm/status/776324215679049728 |access-date=December 4, 2024 |website=[[Twitter]]}}</ref><ref>{{Cite web |last=throwbackbillie |date=January 10, 2021 |title=Billie Eilish - Tenants of the Trees (september 13, 2016) |url=https://www.youtube.com/watch?v=l9kuyVCydCQ |access-date=August 13, 2025 |via=[[YouTube]]}}</ref>
+|-
+|October 10, 2016
+|[https://itsaschoolnight.com/about School Night]
+|Bardot
+|{{Flat list|* "Six Feet Under"
+* "My Boy"
+* "True Blue" <small>(unreleased song)</small>
+* "Party Favor"
+* "Bellyache"
+* "Hostage"
+* "Ocean Eyes"}}
+|<ref>{{Cite web |last=Bardot-Hollywood |date=July 12, 2019 |title=#fbf October 2016 Billie Eilish sound checking for School Night |url=https://www.facebook.com/BardotHllywd/videos/344407609815683/ |access-date=December 4, 2024 |website=[[Facebook]]}}</ref><ref>{{Cite web |last=howardshum |date=October 20, 2016 |title=Billie Eilish "Ocean Eyes" Live Performance Los Angeles, CA October 10, 2016 |url=https://www.youtube.com/watch?v=ESD6Dx4yw0A&list=PLwwVHB0U6wnri9JDLPyhD189-A6hvkFkb&index=1 |access-date=December 4, 2024 |via=[[YouTube]]}}</ref>
+|-
+|July 10, 2017
+|{{N/a}}{{efn|Eilish's first headlining show.}}
+|[[London]]
+|England
+|[[Courtyard Theatre|The Courtyard Theatre]]
+|{{Flat list|* "Bellyache"
+* "Six Feet Under"
+* "[[Copycat (Billie Eilish song)|Copycat]]"
+* "[[Idontwannabeyouanymore]]"
+* "[[Watch (Billie Eilish song)|Watch]]"
+* "Party Favor"
+* "[[Bored (Billie Eilish song)|Bored]]"
+* "My Boy"
+* "Hostage"
+* "Ocean Eyes"}}
+|<ref>{{Cite web |last=Williamson |first=Jason |date=July 14, 2017 |title=Polaroids with Billie Eilish |url=https://www.thelineofbestfit.com/features/articles/polaroids-with-billie-eilish |access-date=December 4, 2024 |website=[[The Line of Best Fit]]}}</ref><ref>{{Cite web |last=Billie Eilish |date=June 1, 2017 |title=just announced my first show in London, UK on July 10. hope to see you! |url=https://www.facebook.com/billieeilish/photos/just-announced-my-first-show-in-london-uk-on-july-10-hope-to-see-you/625413777658441/?_rdr |access-date=December 4, 2024 |website=[[Facebook]]}}</ref>
+|-
+|August 10, 2017
+|''[[Don't Smile at Me]]'' Release Party
+|Los Angeles
+| rowspan="2" |United States
+|The Hi Hat
+|{{Flat list|* "Bellyache"
+* "Copycat"
+* "True Blue" <small>(unreleased song)</small>
+* "Idontwannabeyouanymore"
+* "Watch"
+* "Party Favor"
+* "Bored"
+* "Ocean Eyes"
+* "My Boy"}}
+|<ref>{{Cite web |last=Bronson |first=Kevin |date=August 11, 2017 |title=Billie Eilish proves to be more than just kid stuff at the Hi Hat |url=https://buzzbands.la/2017/08/11/billie-eilish-proves-just-kid-stuff-hi-hat/ |access-date=December 4, 2024 |website=buzzbands.la}}</ref>
+|-
+|August 16, 2017
+| rowspan="4" {{N/a}}
+|[[New York City]]
+|[[Mercury Lounge]]
+|{{Flat list|* "Idontwannabeyouanymore"
+* "Ocean Eyes"
+* "8" <small>(unreleased at the time)</small>
+* "Bored"{{efn|Set lits incomplete.}}}}
+|<ref>{{Cite web |title=Early Early Show: Billie Eilish |url=https://donyc.com/events/2017/8/16/billie-eilish |access-date=December 4, 2024 |website=Do NYC}}</ref><ref>{{Cite web |date=September 7, 2017 |title=LIVE REVIEW: BILLIE EILISH @ MERCURY LOUNGE |url=https://www.ladygunn.com/music/live-review-billie-eilish-mercury-lounge/ |access-date=December 4, 2024 |website=Ladygunn}}</ref>
+|-
+|September 11, 2017
+|[[Auckland]]
+|New Zealand
+|The Tuning Fork
+|{{Flat list|* "Bellyache"
+* "Six Feet Under"
+* "Copycat"
+* "Idontwannabeyouanymore"
+* "Watch"
+* "[[Hotline Bling]]" <small>([[Drake (musician)|Drake]] cover)</small>
+* "Party Favor"
+* "Bored"
+* "Limbo" <small>(unreleased song)</small>
+* "My Boy"
+* "Hostage"
+* "Ocean Eyes"}}
+|<ref>{{Cite web |last=Yates |first=Siena |date=September 11, 2017 |title=Gig review: Billie Eilish at The Tuning Fork, Auckland |url=https://www.nzherald.co.nz/entertainment/gig-review-billie-eilish-at-the-tuning-fork-auckland/VY3MTW5RLXQYUJKM7XZZTFUXGI/?c_id=1501119&objectid=11921357 |archive-url=https://web.archive.org/web/20211203081824/https://www.nzherald.co.nz/entertainment/gig-review-billie-eilish-at-the-tuning-fork-auckland/VY3MTW5RLXQYUJKM7XZZTFUXGI/?c_id=1501119&objectid=11921357 |url-status=live |archive-date=December 3, 2021 |access-date=December 4, 2024 |url-access=subscription |website=[[The New Zealand Herald]]}}</ref><ref>{{Cite web |last=Kidd |first=Sarah |date=September 11, 2017 |title=Billie Eilish, Auckland NZ, 2017 |url=https://www.ambientlightblog.com/billie-eilish-auckland-nz-2017/ |access-date=December 4, 2024 |website=Ambient Light}}</ref>
+|-
+|September 14, 2017
+|[[Sydney]]
+| rowspan="2" |Australia
+|Lansdowne Hotel
+| rowspan="2" |{{Flat list|* "Copycat"
+* "Idontwannabeyouanymore"
+* "Watch"
+* "Six Feet Under"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "Bored"
+* "Listen Before I Go"<small>(unreleased at the time)</small>
+* "My Boy"
+* "Hostage"
+* "Ocean Eyes"
+* "Bellyache"}}
+|<ref>{{Cite web |last=w |first=paigge |date=September 15, 2017 |title=Laneway 2018's Youngest Act Billie Eilish Nailed Her Sold-Out Sydney Show |url=https://www.pedestrian.tv/music/laneway-2018s-youngest-act-billie-eilish-nailed-sold-sydney-show/ |access-date=December 4, 2024 |website=Pedestrian}}</ref>
+|-
+|September 15, 2017
+|[[Melbourne]]
+|The Toff in Town
+|<ref>{{Cite web |last=Baker |first=Lionel |date=September 21, 2017 |title=Billie Eilish Tears up The Toff in Melbourne |url=https://www.dscribe.net.au/2017/09/21/billie-eilish-tears-up-the-toff-in-melbourne/ |access-date=December 4, 2024 |website=DScribe}}</ref><ref>{{Cite web |last=Prebeg |first=Michael |date=September 18, 2017 |title=Live Review: Billie Eilish, Alice Ivy |url=https://themusic.com.au/reviews/billie-eilish-the-toff-in-town-michael-prebeg/Bt8ZGBsaHRw/18-09-17 |access-date=December 4, 2024 |website=The Music}}</ref>
+|-
+|November 15, 2017
+|Billie Eilish Performance and Meet + Greet{{Efn|Special event to celebrate the release of ''[[Don't Smile at Me]]''.}}
+|Los Angeles
+|United States
+|Space 15 Twenty
+|{{n/a}}
+|<ref>{{Cite web |title=Billie Eilish Performance And Meet + Greet |url=https://dolosangeles.com/events/2017/11/15/billie-eilish-performance-and-meet-greet |access-date=December 1, 2024 |website=DoLA}}</ref>
+|-
+|January 30, 2018
+| rowspan="3" |2018 [[Laneway Festival]] sideshows
+|Auckland
+|New Zealand
+|The Tuning Fork
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "Watch"
+* "&Burn"
+* "Bored"
+* "Six Feet Under"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "[[When the Party's Over (song)|When the Party's Over]]"<small>(unreleased at the time)</small>
+* "Copycat"
+* "Ocean Eyes"
+* "Hostage"
+* "My Boy"}}
+| rowspan="3" |<ref>{{Cite web |last=Graves |first=Shahlin |date=January 11, 2018 |title=Coup De Main presents: Billie Eilish's Laneway 2018 sideshow. |url=https://www.coupdemainmagazine.com/billie-eilish/13757 |access-date=December 5, 2024 |website=Coup de Main Magazine}}</ref><ref>{{Cite web |title=BILLIE EILISH (2018) |url=https://lanewaypresents.com/tours/billie-eilish-2018/ |access-date=December 5, 2024 |website=Laneway Presents}}</ref>
+|-
+|February 6, 2018
+|Sydney
+| rowspan="2" |Australia
+|Oxford Art Factory
+| rowspan="2" |{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "Watch"
+* "&Burn"
+* "Bored"
+* "Six Feet Under"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "When the Party's Over"<small>(unreleased at the time)</small>
+* "Ocean Eyes"
+* "My Boy"
+* "Hostage"
+* "Copycat"}}
+|-
+|February 8, 2018
+|Melbourne
+|Howler
+|-
+|February 15, 2018
+|[[Annie Mac]]'s AMP Sounds 2018 
+|London
+|England
+|[[The Jazz Cafe]]
+|{{Flat list|* "Six Feet Under"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"{{efn|Set list incomplete.}}}}
+|<ref>{{Cite web |date=November 28, 2017 |title=Annie Mac Presents AMP Sounds 2018 |url=https://www.gigsandtours.com/news/annie-mac-presents-amp-sounds-2018/3162 |access-date=December 5, 2024 |website=Gigs and Tours}}</ref><ref>{{Cite web |last=Smyth |first=David |date=February 16, 2018 |title=AMP collected review: Triumphant young star brings the LA swagger |url=https://www.standard.co.uk/culture/music/amp-collected-review-triumphant-young-star-brings-the-la-swagger-a3768196.html |access-date=December 5, 2024 |website=[[Evening Standard|The Standard]]}}</ref>
+|-
+|April 2, 2018
+|Scope Productions Presents: Billie Eilish
+|[[Iowa City]]
+| rowspan="4" |United States
+|[[Iowa Memorial Union]] Ballroom
+|{{Flat list|* "Hotline Bling" <small>(Drake cover)</small>
+* "Copycat"{{efn|Set list incomplete.}}}}
+|<ref>{{Cite web |title=Billie Eilish w/ Reo Cragun |url=https://scope.uiowa.edu/our-shows/billie-eilish-w-reo-cragun |access-date=December 5, 2024 |website=IOWA}}</ref>
+|-
+|June 6, 2018
+| rowspan="2" {{N/a}}
+|[[Cleveland]]
+|[[House of Blues]]
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "Watch"
+* "&Burn"
+* "Bored"
+* "Six Feet Under"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "When the Party's Over"<small>(unreleased at the time)</small>
+* "Ocean Eyes"
+* "My Boy"
+* "Hostage"
+* "Copycat"}}
+|<ref>{{Cite web |title=SOLD OUT // Billie Eilish |url=https://www.houseofblues.com/cleveland/EventDetail?tmeventid=05005433FFB98F9F&offerid=75482#:~:text=Make%20it%20a%20Complete%20Night,information%20&%20to%20RSVP%20your%20spot! |access-date=December 5, 2024 |website=[[House of Blues]]}}</ref>
+|-
+|June 7, 2018
+|[[Indianapolis]]
+|Egyptian Room at [[Old National Centre]]
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "Watch"
+* "&Burn"
+* "Bored"
+* "Six Feet Under"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "When the Party's Over"<small>(unreleased at the time)</small>
+* "Ocean Eyes"
+* "[[Lovely (Billie Eilish and Khalid song)|Lovely]]"
+* "My Boy"
+* "Hostage"
+* "Copycat"}}
+|<ref>{{Cite web |title=Billie Eilish at Murat Egyptian Room |url=https://www.murategyptianroom.com/events/billie-eilish/ |access-date=December 5, 2024 |website=Murat Egyptian Room|date=June 7, 2018 }}</ref>
+|-
+|August 1, 2018
+|[[101 WKQX]] Official Lollapalooza Aftershow
+|[[Chicago]]
+|House of Blues
+|{{Flat list|* "Bellyache"
+* "Six Feet Under"{{efn|Set list incomplete.}}}}
+|<ref>{{Cite web |last=Yamabe |first=Charles |date=August 7, 2018 |title=Billie Eilish // Live @ House of Blues // 8.1.18 |url=https://monkeygoosemag.com/2018/08/billie-eilish-live-house-of-blues-8-1-18/ |access-date=December 5, 2024 |website=MonkeyGoose Magazine}}</ref><ref>{{Cite web |title=101WKQX Presents Official Lollapalooza Aftershow Billie Eilish - LOW TICKET WARNING |url=https://www.houseofblues.com/chicago/EventDetail?tmeventid=040054AFC4646CAF&offerid=83983 |access-date=December 6, 2024 |website=[[House of Blues]]}}</ref>
+|-
+|August 15, 2018
+| rowspan="3" {{N/a}}
+|[[Seoul]]
+|South Korea
+|Yes24 Live Hall
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "Watch"
+* "&Burn"
+* "Bored"
+* "Six Feet Under"
+* "[[Bitches Broken Hearts]]"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "When the Party's Over"<small>(unreleased at the time)</small>
+* "[[You Should See Me in a Crown]]"
+* "Lovely"
+* "Ocean Eyes"
+* "My Boy"
+* "Hostage"
+* "Copycat"}}
+|<ref>{{Cite web |title=BILLIE EILISH IN SEOUL - General |url=https://m.ticketlink.co.kr/global/en/product/23967 |access-date=December 5, 2024 |website=Ticket Link}}</ref>
+|-
+|August 22, 2018{{Efn|Originally scheduled to be held on August 23rd.}}
+|[[Honolulu]]
+| rowspan="3" |United States
+|The Republik
+|{{N/a}}
+|<ref>{{Cite web |last=Hartzell |first=Marisa |date=August 7, 2018 |title=7 Can't-Miss Honolulu Concerts to Check Out in August 2018 |url=https://www.honolulumagazine.com/7-cant-miss-honolulu-concerts-to-check-out-in-august-2018/ |access-date=December 5, 2024 |website=[[Honolulu Magazine]]}}</ref><ref>{{Cite web |last=The Republik |date=August 22, 2018 |title=IMPORTANT INFORMATION ON BILLIE EILISH! |url=https://www.facebook.com/JoinTheRepublik/posts/important-information-on-billie-eilish-we-hate-to-do-this-last-minute-but-hurric/1959319364153058/ |access-date=December 5, 2024 |website=[[Facebook]]}}</ref>
+|-
+|October 4, 2018
+|[[Norfolk, Virginia|Norfolk]]
+|[[The NorVa]]
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "Watch"
+* "&Burn"
+* "Bored"
+* "Six Feet Under"
+* "Bitches Broken Hearts"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "When the Party's Over"<small>(unreleased at the time)</small>
+* "You Should See Me in a Crown"
+* "Lovely"
+* "Ocean Eyes"
+* "My Boy"
+* "Hostage"
+* "Copycat"}}
+|<ref>{{Cite web |last=Smith |first=Masen |date=October 8, 2018 |title=Photo Gallery: Billie Eilish + Finneas @ The NorVa – October 4th 2018 |url=https://www.concertaddicts.com/media/photos/billie-eilish-finneas-the-norva-october-4th-2018?doing_wp_cron=1562356847.3261220455169677734375 |access-date=December 5, 2024 |website=Concert Addicts}}</ref>
+|-
+|November 6, 2019
+|Billie's exclusive concert at [[Third Man Records]]
+|Nashville
+|The Blue Room at Third Man Records
+|{{Flat list|* "[[Wish You Were Gay]]"
+* "[[All the Good Girls Go to Hell]]"
+* "Ocean Eyes"
+* "[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+* "Idontwannabeyouanymore"
+* "[[Bury a Friend]]"
+* "[[Come Out and Play (Billie Eilish song)|Come Out and Play]]"
+* "Copycat"
+* "[[I Love You (Billie Eilish song)|I Love You]]"
+* "Bellyache"
+* "When the Party's Over"}}
+|<ref>{{Cite magazine |last=Zaillian |first=Charlie |date=November 7, 2019 |title=Billie Eilish Unplugs for Secret Third Man Show, Records Live Album |url=https://www.rollingstone.com/music/music-live-reviews/billie-eilish-third-man-live-album-909301/ |access-date=December 6, 2024 |magazine=[[Rolling Stone]]}}</ref>
+|-
+|October 24, 2020
+|Where Do We Go? The Livestream
+| colspan="3" {{n/a}}{{efn|This concert was held online.}}
+|{{Flat list|* "Bury a Friend"
+* "You Should See Me in a Crown"
+* "My Strange Addiction"
+* "Ocean Eyes"
+* "[[Xanny (Billie Eilish song)|Xanny]]"
+* "I Love You"
+* "[[Ilomilo (song)|Ilomilo]]"
+* "[[No Time to Die (song)|No Time to Die]]"
+* "When the Party's Over"
+* "All the Good Girls Go to Hell"
+* "[[Everything I Wanted]]"
+* "[[My Future]]"
+* "Bad Guy"}}
+|<ref>{{Cite web |last=Fuamoli |first=Sose |date=October 25, 2020 |title=Has Billie Eilish set the new standard for livestreamed gigs? |url=https://www.abc.net.au/triplej/news/billie-eilish-where-do-we-go-livestream-review/12813568 |access-date=December 1, 2024 |website=[[Triple J]]}}</ref>
+|-
+|June 1, 2022
+|Exclusive Acoustic Performance for Telekom Electronic Beats 
+|[[Bonn]]
+|Germany
+|Telekom Forum
+|{{Flat list|* "Everything I Wanted"
+* "Billie Bossa Nova"
+* "Hostage"
+* "Idontwannabeyouanymore"
+* "When the Party's Over"
+* "[[Getting Older]]"
+* "I Love You"
+* "[[Your Power]]"
+* "[[Male Fantasy]]"
+* "Ocean Eyes"
+* "Bad Guy"
+* "[[Happier Than Ever (song)|Happier Than Ever]]"}}
+|<ref>{{Cite web |last=Bresgen |first=René |date=May 4, 2022 |title=Telekom Electronic Beats presents Billie Eilish live for one night in Germany |url=https://www.telekom.com/en/media/media-information/archive/telekom-electronic-beats-presents-billie-eilish-live-in-germany-1005512 |access-date=December 7, 2024 |website=Telekom}}</ref><ref>{{Cite web |last=Saunders |first=Chris |date=June 3, 2022 |title=Billie Eilish delivers a rare acoustic performance at Telekom Forum, Germany |url=https://hungermag.com/editorial/billie-eilish-delivers-a-rare-acoustic-performance-at-telekom-forum-germany |access-date=December 7, 2024 |website=[[Hunger (magazine)|Hunger]]}}</ref>
+|-
+|July 29, 2022
+|1 year anniversary of ''[[Happier Than Ever]]''
+|Los Angeles
+|United States
+|[[Amoeba Music|Amoeba Hollywood]]
+|{{Flat list|* "Billie Bossa Nova"
+* "[[TV (Billie Eilish song)|TV]]"
+* "Getting Older"
+* "Happier Than Ever"}}
+|<ref>{{Cite web |last=Panaligan |first=EJ |date=July 29, 2022 |title=Billie Eilish Surprises Fans With 'Happier Than Ever' Anniversary Performance at Amoeba Hollywood |url=https://variety.com/2022/music/news/billie-eilish-happier-than-ever-anniversary-amoeba-performance-1235329101/ |access-date=December 1, 2024 |website=[[Variety (magazine)|Variety]]}}</ref>
+|-
+|March 29, 2023
+|{{N/a}}{{efn|This show was originally part of the [[Happier Than Ever, The World Tour]], but had to be canceled due to bad weather condition, so Eilish made a special acoustic performance for the audience in attendance. The show was rescheduled to March 30.}}
+|[[Mexico City]]
+|Mexico
+|[[Estadio GNP Seguros|Foro Sol]]
+|{{Flat list|* "Ocean Eyes"
+* "When the Party's Over"
+* "Everything I Wanted"
+* "TV"
+* "Lovely"
+* "Happier Than Ever"}}
+|<ref>{{Cite web |last=Richards |first=Will |date=March 30, 2023 |title=Watch Billie Eilish play acoustic set for fans after show cancelled due to bad weather |url=https://www.nme.com/news/music/watch-billie-eilish-play-acoustic-set-for-fans-after-show-cancelled-due-to-bad-weather-3423326 |access-date=December 7, 2024 |website=[[NME]]}}</ref>
+|-
+|August 29, 2023
+|One Night Only in London
+|[[London]]
+|England
+|[[Electric Ballroom]]
+|{{Flat list|*"Bury a Friend"
+*"I Didn't Change My Number"
+*"[[Therefore I Am (Billie Eilish song)|Therefore I Am]]"
+*"My Strange Addiction"
+*"Idontwannabeyouanymore"
+*"Lovely"
+*"Xanny"
+*"You Should See Me in a Crown"
+*"Bitches Broken Hearts"
+*"[[What Was I Made For?]]"
+*"[[Oxytocin (song)|Oxytocin]]" / "Copycat"
+*"[[Ilomilo]]"
+*"I Love You"
+*"Your Power"
+*"My Boy"
+*"Bellyache"
+*"Ocean Eyes"
+*"[[Never Felt So Alone]]" <small>(with [[Labrinth]])</small>
+*"Wish You Were Gay"
+*"When The Party's Over" <small>(with [[Boygenius]])</small>
+*"Everything I Wanted"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+|<ref>{{Cite web |last=Campbell |first=Erica |date=August 26, 2023 |title=Billie Eilish announces last minute intimate London show |url=https://www.nme.com/news/music/billie-eilish-announces-last-minute-intimate-london-show-3489037 |access-date=December 1, 2024 |website=[[NME]]}}</ref><ref>{{Cite magazine |last=Kaufman |first=Gil |date=August 30, 2023 |title=Billie Eilish Supercharges Electric Ballroom Show in London With Surprise Guests Boygenius, Labrinth |url=https://www.billboard.com/music/pop/billie-eilish-boygenius-labrinth-guests-electric-ballroom-london-1235403264/ |access-date=December 1, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|}
+
+{{clear}}
+
+== Music Festivals ==
+{| class="wikitable sortable plainrowheaders" 
+|-
+! scope="col" style="width:10em;" | Date
+! scope="col" style="width:14em;" | Festival
+! scope="col" style="width:7em;"  | City
+! scope="col" style="width:7em;"  | Country
+! scope="col" style="width:30em;" | Performed song(s)
+! scope="col" class="unsortable"  | {{Abbr|Ref.|Reference(s)}}
+|-
+|March 4, 2017
+|[[CRSSD Festival]]
+|[[San Diego]]
+| rowspan="2" |United States
+|{{N/a}}
+|<ref>{{Cite web |title=CRSSD Festival Spring 2017 |url=https://www.musicfestivalwizard.com/festivals/crssd-festival-spring-2017/ |access-date=November 19, 2024 |website=Music Festival Wizard}}</ref><ref>{{Cite web |last=Blazenhoff |first=Rusty |date=April 20, 2023 |title=Early Billie Eilish festival footage surfaces, shows mostly empty field with just a handful of people watching |url=https://boingboing.net/2023/04/20/early-billie-eilish-festival-footage-surfaces-shows-mostly-empty-field-with-just-a-handful-of-people-watching.html |access-date=November 20, 2024 |website=Boing Boing}}</ref>
+|-
+|March 16, 2017
+|[[South by Southwest]]
+|[[Austin, Texas|Austin]]
+|{{Flat list|* "[[Bellyache (Billie Eilish song)|Bellyache]]"
+* "[[Six Feet Under (Billie Eilish song)|Six Feet Under]]"
+* "[[Party Favor (song)|Party Favor]]"
+* "[[Copycat (Billie Eilish song)|Copycat]]"
+* "[[Bored (Billie Eilish song)|Bored]]"
+* "[[Ocean Eyes (song)|Ocean Eyes]]"
+* "[[Idontwannabeyouanymore]]"{{efn|Set list incomplete.}}}}
+|<ref>{{Cite web |title=South By Southwest (SXSW) 2017 |url=https://www.musicfestivalwizard.com/festivals/south-by-southwest-sxsw-2017/ |access-date=November 19, 2024 |website=Music Festival Wizard}}</ref><ref>{{Cite web |last=Stauffer |first=Kirk |date=March 19, 2017 |title=Billie Eilish @ SXSW 2017 |url=https://www.flickr.com/photos/kirkstauffer/albums/72157707934023275/ |access-date=November 19, 2024 |website=[[Flickr]]}}</ref>
+|-
+|January 27, 2018
+| rowspan="7" |[[Laneway Festival]]
+|[[Central Area, Singapore|Central Area]]
+|Singapore
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "[[Watch (Billie Eilish song)|Watch]]"
+* "Six Feet Under"
+* "[[Hotline Bling]]" <small>([[Drake (musician)|Drake]] cover)</small>
+* "Party Favor"
+* "Bored"
+* "Copycat"
+* "[[Hostage (Billie Eilish song)|Hostage]]"
+* "Ocean Eyes"
+* "[[My Boy (Billie Eilish song)|My Boy]]"}}
+|<ref>{{Cite web |date=January 24, 2018 |title=St Jerome's Laneway Festival Singapore 2018: Set times |url=https://www.timeout.com/singapore/music/st-jeromes-laneway-festival-singapore-set-times |access-date=November 19, 2024 |website=[[Time Out (magazine)|Time Out]]}}</ref><ref>{{Cite web |last=Peters |first=Daniel |date=October 3, 2017 |title=Laneway Festival Singapore 2018: line up includes Mac DeMarco, Slowdive, Father John Misty, Anderson .Paak, more |url=https://www.bandwagon.asia/articles/laneway-festival-singapore-2018-line-up-mac-demarco-father-john-misty-slowdive |access-date=November 19, 2024 |website=Bandwagon}}</ref>
+|-
+|January 29, 2018
+|[[Auckland]]
+|New Zealand
+|{{N/a}}
+| rowspan="6" |<ref>{{Cite web |last=Williams |first=Tom |date=January 22, 2018 |title=Laneway Festival 2018 Set Times Announced |url=https://musicfeeds.com.au/news/laneway-festival-2018-set-times-announced/ |access-date=November 19, 2024 |website=Music Feeds}}</ref><ref>{{Cite web |last=Newstead |first=Al |date=February 2, 2018 |title=Laneway Festival: Billie Eilish is worth the hype despite the hiccups |url=https://www.abc.net.au/triplej/news/billie-eilish-is-worth-the-hype-despite-the-hiccups/9391196 |access-date=November 19, 2024 |website=[[Triple J]]}}</ref><ref>{{Cite web |last=Shrimpton |first=Wilhelmina |date=December 9, 2017 |title=Billie Eilish performs in Auckland as Laneway tease |url=https://www.stuff.co.nz/culture/350615021/billie-eilish-performs-in-auckland-as-laneway-tease |archive-url=https://web.archive.org/web/20170911235412/http://www.newshub.co.nz/home/entertainment/2017/09/billie-eilish-performs-in-auckland-as-laneway-tease.html |url-status=live |archive-date=September 11, 2017 |access-date=November 19, 2024 |website=[[Newshub]]}}</ref>
+|-
+|February 2, 2018
+|[[Adelaide]]
+| rowspan="5" |Australia
+| rowspan="3" |{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "Watch"
+* "Bored"
+* "Six Feet Under"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "My Boy"
+* "Ocean Eyes"
+* "Copycat"}}
+|-
+|February 3, 2018
+|[[Melbourne]]
+|-
+|February 4, 2018
+|[[Sydney]]
+|-
+|February 10, 2018
+|[[Brisbane]]
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "Watch"
+* "Six Feet Under"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "Bored"
+* "Copycat"
+* "Hostage"
+* "Ocean Eyes"
+* "My Boy"}}
+|-
+|February 11, 2018
+|[[Fremantle]]
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "Watch"
+* "Bored"
+* "Six Feet Under"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "My Boy"
+* "Ocean Eyes"
+* "Copycat"}}
+|-
+|March 3, 2018
+|[[Okeechobee Music & Arts Festival]]
+|[[Okeechobee, Florida|Okeechobee]]
+| rowspan="13" |United States
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "Watch"
+* "Bored"
+* "Six Feet Under"
+* "New Girl" <small>(performed by [[Finneas]])</small>
+* "Party Favor"
+* "[[When the Party's Over (song)|When the Party's Over]]" <small>(unreleased at the time)</small>
+* "Ocean Eyes"
+* "My Boy"
+* "Hostage"
+* "Copycat"}}
+|<ref>{{Cite magazine |last=Malone |first=Chris |date=November 28, 2017 |title=Okeechobee Festival Announces 2018 Lineup: Arcade Fire, Travis Scott, Halsey & More |url=https://www.billboard.com/culture/events/okeechobee-festival-2018-lineup-8053785/ |access-date=November 19, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|March 13, 2018
+| rowspan="6" |South by Southwest (SXSW)
+| rowspan="6" |Austin
+|{{Flat list|* "Bellyache"
+* "Six Feet Under"
+* "Copycat"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "Ocean Eyes"{{efn|Set list incomplete.}}}}
+| rowspan="6" |<ref>{{Cite web |last=Prickett |first=Macon |date=March 12, 2018 |title=Billie Eilish Announces Additional SXSW Dates |url=https://www.broadwayworld.com/bwwmusic/article/Billie-Eilish-Announces-Additional-SXSW-Dates-20180312 |access-date=November 19, 2024 |website=Broadway World}}</ref><ref>{{Cite web |last=Pareles |first=Jon |date=March 18, 2018 |title=South by Southwest Music Festival: 17 Acts That Stood Out |url=https://www.nytimes.com/2018/03/18/arts/music/sxsw-south-by-southwest-festival-best-music.html |access-date=November 19, 2014 |website=[[The New York Times]]}}</ref><ref>{{Cite web |last=Parker |first=Bryan C. |date=March 20, 2018 |title=SXSW 2018: Our Favorite Musical Performances |url=https://www.austinmonthly.com/sxsw-2018-our-favorite-musical-performances/ |access-date=November 19, 2024 |website=Austin Monthly}}</ref><ref>{{Cite web |date=March 14, 2018 |title=SXSW 2018: Billie Eilish is about to be very famous |url=https://www.statesman.com/story/news/2018/03/14/sxsw-2018-billie-eilish-is-about-to-be-very-famous/10132178007/ |access-date=November 19, 2024 |website=[[Austin-American Statesman]]}}</ref><ref>{{Cite web |last=Lee |first=Derrick |title=Billie Eilish Goes Acoustic In A Church At SXSW And Delivers Unforgettable Performance |url=https://blurredculture.com/billie-eilish-goes-acoustic-in-a-church-at-sxsw-and-delivers-unforgettable-performance/ |access-date=November 19, 2024 |website=Blurred Culture|date=March 29, 2018 }}</ref>
+|-
+|March 14, 2018 <small>(5:15 pm)</small>
+|{{N/a}}
+|-
+|March 14, 2018 <small>(11 pm)</small>
+|{{Flat list|* "Copycat"
+* "Idontwannabeyouanymore"
+* "Watch"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "When the Party's Over" <small>(unreleased at the time)</small>
+* "Ocean Eyes"
+* "My Boy"
+* "Bellyache"}}
+|-
+|March 15, 2018 <small>(9 pm)</small>
+|{{N/a}}
+|-
+|March 15, 2018 <small>(12 am)</small>
+|{{Flat list|* "Bellyache"
+* "Six Feet Under"
+* "Party Favor"
+* "Copycat"
+* "Bored"
+* "Ocean Eyes"}}
+|-
+|March 16, 2018
+|{{Flat list|* "Bellyache"
+* "Copycat"
+* "Ocean Eyes"
+* "My Boy"}}
+|-
+|April 21, 2018
+|WSU Springfest 2018
+|[[Pullman, Washington|Pullman]]
+|{{N/a}}
+|<ref>{{Cite web |title=Springfest 2018 |url=https://events.wsu.edu/event/springfest-2018/ |access-date=November 19, 2024 |website=[[Washington State University]]|date=April 20, 2018 }}</ref><ref>{{Cite web |title=Springfest 2018 with Billie Eilish |url=https://sensoryaccess.org/springfest-2018-with-billie-eilish/ |access-date=November 19, 2024 |website=Sensory Access|date=April 23, 2018 }}</ref>
+|-
+|June 3, 2018
+|[[Governors Ball Music Festival|Governors Ball]]
+|[[New York City]]
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "Watch" / "[[&Burn]]"
+* "[[Bitches Broken Hearts]]"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "Ocean Eyes"
+* "[[Lovely (Billie Eilish and Khalid song)|Lovely]]" <small>(with [[Khalid (American singer)|Khalid]])</small>
+* "My Boy"
+* "Copycat"}}
+|<ref>{{Cite web |last=Guse |first=Clayton |date=January 22, 2018 |title=The Governors Ball 2018 daily lineup is here, and it'll have to do |url=https://www.timeout.com/newyork/news/the-governors-ball-2018-daily-lineup-is-here-and-itll-have-to-do-012218 |access-date=November 19, 2024 |website=[[Time Out (magazine)|Time Out]]}}</ref><ref>{{Cite web |last=GovBallNYC |date=October 8, 2020 |title=Watch Billie Eilish - Live at GOV BALL 2018 (Set) |url=https://www.youtube.com/watch?v=3G0Rpm7K-dU |access-date=November 19, 2024 |website=[[Governors Ball]]}}</ref>
+|-
+|June 9, 2018
+|[[Bonnaroo]]
+|[[Manchester, Tennessee|Manchester]]
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "Watch" / "&Burn"
+* "Bored"
+* "Six Feet Under"
+* "Bitches Broken Hearts"
+* "New Girl" <small>(performed by Finneas)</small>
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "Ocean Eyes"
+* "Lovely"
+* "My Boy"
+* "Hostage"
+* "Copycat"}}
+|<ref>{{Cite magazine |last=Reed |first=Ryan |date=June 27, 2018 |title=Backstage With Billie Eilish at Bonnaroo: 'Sh-t Is Insane' |url=https://www.rollingstone.com/music/music-news/backstage-with-billie-eilish-at-bonnaroo-sh-t-is-insane-667040/ |access-date=November 19, 2024 |magazine=[[Rolling Stone]]}}</ref><ref>{{Cite web |date=June 18, 2018 |title=[REVIEW + PHOTOS] Bonnaroo 2018 {{!}} Saturday & Sunday |url=https://nocountryfornewnashville.com/2018/06/18/review-photos-bonnaroo-2018-saturday-sunday/ |access-date=November 19, 2024 |website=No Country (blog)}}</ref>
+|-
+|June 30, 2018
+|Agenda Festival
+|[[Long Beach]]
+|{{N/a}}
+|<ref>{{Cite web |last=Ortega |first=Mark |date=April 24, 2018 |title=Agenda Festival 2018 lineup: BROCKHAMPTON headlines |url=https://passtheaux.co/agenda-festival-2018-lineup/ |access-date=November 19, 2024 |website=Pass the Aux}}</ref><ref>{{Cite web |last=Moore |first=Tyler |date=May 7, 2018 |title=Finally You Too Can Be Cool Enough to See Billie Eilish Live at the Agenda Music Festival |url=https://music.mxdwn.com/2018/05/07/los-angeles/finally-you-too-can-be-cool-enough-to-see-billie-eilish-live-at-the-agenda-music-festival/#google_vignette |access-date=November 19, 2024 |website=mxdwn.com}}</ref>
+|-
+|July 28, 2018
+|[[Mo Pop Festival]] 
+|[[Detroit]]
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "&Burn"
+* "Bored"
+* "Bitches Broken Hearts"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "[[You Should See Me in a Crown]]" <small>(Live debut)</small>
+* "Ocean Eyes"
+* "Lovely"
+* "My Boy"
+* "Copycat"}}
+|<ref>{{Cite web |last=Greilick |first=John T. |date=July 31, 2018 |title=Mo Pop 2018 - Day One |url=https://www.detroitnews.com/picture-gallery/entertainment/music/2018/07/28/mo-pop-2018--day-one/37177475/ |access-date=November 19, 2024 |website=[[The Detroit News]]}}</ref>
+|-
+|August 2, 2018
+|[[Lollapalooza]]
+|[[Chicago]]
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "&Burn"
+* "Bitches Broken Hearts"
+* "You Should See Me in a Crown" 
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "Lovely"
+* "Ocean Eyes"
+* "My Boy"
+* "Copycat"}}
+|<ref>{{Cite magazine |last=Legaspi |first=Althea |date=August 6, 2018 |title=Lollapalooza 2018: The 13 Best Things We Saw |url=https://www.rollingstone.com/music/music-news/lollapalooza-2018-the-13-best-things-we-saw-706926/ |access-date=November 19, 2024 |magazine=[[Rolling Stone]]}}</ref>
+|-
+|August 4, 2018
+|[[Osheaga Festival]]
+|[[Montreal]]
+|Canada
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "&Burn"
+* "Bored"
+* "Six Feet Under"
+* "Bitches Broken Hearts"
+* "New Girl" <small>(performed by Finneas)</small>
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "You Should See Me in a Crown" 
+* "Lovely"
+* "Ocean Eyes"
+* "My Boy"
+* "Hostage"
+* "Copycat"}}
+|<ref>{{Cite web |last=Young |first=Alex |date=March 13, 2018 |title=Osheaga reveals 2018 lineup: Arctic Monkeys, Florence + The Machine, Yeah Yeah Yeahs to headline |url=https://consequence.net/2018/03/osheaga-reveals-2018-lineup/ |access-date=November 19, 2024 |website=[[Consequence (publication)]]}}</ref>
+|-
+|August 10, 2018
+|[[Outside Lands (festival)|Outside Lands]]
+|[[San Francisco]]
+|United States
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "&Burn"
+* "Bored"
+* "Bitches Broken Hearts"
+* "New Girl" <small>(performed by Finneas)</small>
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "You Should See Me in a Crown" 
+* "Lovely"
+* "Ocean Eyes"
+* "My Boy"
+* "Hostage"
+* "Copycat"}}
+|<ref>{{Cite web |last=Lee |first=Derrick |title=Billie Eilish Kicks Outside Lands' Ass … With One Foot |url=https://blurredculture.com/billie-eilish-kicks-outside-lands-ass-with-one-foot/ |access-date=November 19, 2024 |website=Blurred Culture|date=August 10, 2018 }}</ref>
+|-
+|August 18, 2018
+| rowspan="2" |[[Summer Sonic Festival]]
+|[[Tokyo]]
+| rowspan="2" |Japan
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "&Burn"
+* "Bored"
+* "Bitches Broken Hearts"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "You Should See Me in a Crown" 
+* "Lovely"
+* "Ocean Eyes"
+* "My Boy"
+* "Copycat"}}
+| rowspan="2" |<ref>{{Cite web |title=History of SUMMER SONIC: 2018 |url=https://www.summersonic.com/history/2018.html |access-date=November 19, 2024 |website=[[Summer Sonic Festival]]}}</ref><ref>{{Cite web |title=Summer Sonic 2018 |url=https://consequence.net/festival/summer-sonic-2018/ |access-date=November 19, 2024 |website=[[Consequence (publication)]]|date=February 2, 2018 }}</ref>
+|-
+|August 19, 2018
+|[[Osaka]]
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "Watch" / "&Burn"
+* "Bored"
+* "Six Feet Under"
+* "Bitches Broken Hearts"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "When the Party's Over" <small>(unreleased at the time)</small>
+* "You Should See Me in a Crown" 
+* "Lovely"
+* "Ocean Eyes"
+* "My Boy"
+* "Hostage"
+* "Copycat"}}
+|-
+|September 16, 2018
+|[[Music Midtown]] 
+|[[Atlanta]]
+| rowspan="5" |United States
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "&Burn"
+* "Bored"
+* "Bitches Broken Hearts"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "You Should See Me in a Crown" 
+* "Lovely"
+* "Ocean Eyes"
+* "My Boy"
+* "Hostage"
+* "Copycat"}}
+|<ref>{{Cite magazine |last=Jones |first=Abby |date=June 11, 2018 |title=Music Midtown 2018: Kendrick Lamar, Imagine Dragons, Post Malone & Fall Out Boy To Headline |url=https://www.billboard.com/culture/events/music-midtown-2018-lineup-kendrick-lamar-post-malone-imagine-dragons-8460244/ |access-date=November 19, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|October 6, 2018
+|[[All Things Go Music Festival]]
+|[[Washington, D.C.]]
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "Watch" / "&Burn"
+* "Bored"
+* "Six Feet Under"
+* "Bitches Broken Hearts"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "When the Party's Over" <small>(unreleased at the time)</small>
+* "You Should See Me in a Crown" 
+* "Lovely"
+* "Ocean Eyes"
+* "My Boy"
+* "Hostage"
+* "Copycat"}}
+|<ref>{{Cite web |last=Bailey |first=Jeremy |date=October 12, 2018 |title=Festival Review: Music @ All Things Go Fall Classic 2018 |url=https://adcjourney.com/2018/10/12/festival-review-music-all-things-go-fall-classic-2018/ |access-date=November 19, 2024 |website=A DC Journey (blog)}}</ref>
+|-
+|November 11, 2018
+|[[Camp Flog Gnaw Carnival]]
+|[[Los Angeles]]
+|{{Flat list|* "My Boy"
+* "Idontwannabeyouanymore"
+* "Lovely"
+* "Bitches Broken Hearts"
+* "Six Feet Under"
+* "Bored"
+* "Watch" / "&Burn"
+* "When the Party's Over" 
+* "You Should See Me in a Crown" 
+* "Bellyache"
+* "Ocean Eyes"
+* "Copycat"}}
+|<ref>{{Cite web |date=November 13, 2018 |title=Camp Flog Gnaw 2018 By the Minute Review |url=https://www.ocweekly.com/camp-flog-gnaw-2018-by-the-minute-review/ |access-date=November 19, 2024 |website=[[OC Weekly]]}}</ref>
+|-
+|April 13, 2019
+| rowspan="2" |[[Coachella]]
+| rowspan="2" |[[Indio, California|Indio]]
+|{{Flat list|* "[[Bad Guy (Billie Eilish song)|Bad Guy]] <small>(Live debut)</small>
+* "[[My Strange Addiction (song)|My Strange Addiction]]" <small>(Live debut)</small>
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "Watch" 
+* "&Burn" <small>(with [[Vince Staples]])</small>
+* "[[Wish You Were Gay]]"
+* "[[All the Good Girls Go to Hell]]" <small>(Live debut)</small>
+* "[[Ilomilo (song)|Ilomilo]]" <small>(Live debut)</small>
+* "[[Bury a Friend]]"
+* "Bellyache"
+* "When the Party's Over" 
+* "Ocean Eyes"
+* "Copycat"}}
+| rowspan="2" |<ref>{{Cite magazine |last=Ginsberg |first=Gab |date=April 14, 2019 |title=Billie Eilish Proves She's Deserving of a Headliner Slot Following Epic Coachella Performance Debut |url=https://www.billboard.com/culture/events/billie-eilish-coachella-2019-performance-recap-8507032/ |access-date=November 20, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref><ref>{{Cite web |last=Young |first=Alex |date=April 14, 2019 |title=Billie Eilish makes Coachella debut: Video + Setlist |url=https://consequence.net/2019/04/billie-eilish-coachella/ |access-date=November 20, 2024 |website=[[Consequence (publication)]]}}</ref><ref>{{Cite web |last=Hayden |first=Nicole |date=April 20, 2019 |title=Billie Eilish at Coachella: 5 highlights from her Weekend 2 set |url=https://www.desertsun.com/story/news/2019/04/20/billie-eilish-5-highlights-coachella-weekend-2-set/3531185002/ |access-date=November 20, 2024 |website=[[The Desert Sun]]}}</ref>
+|-
+|April 20, 2019
+|{{Flat list|* "[[Bad Guy (Billie Eilish song)|Bad Guy]] <small>(Live debut)</small>
+* "[[My Strange Addiction (song)|My Strange Addiction]]" <small>(Live debut)</small>
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "&Burn" <small>(with Vince Staples)</small>
+* "Copycat"
+* "[[When I Was Older]]"
+* "Wish You Were Gay"
+* "[[Xanny (Billie Eilish song)|Xanny]]"
+* "All the Good Girls Go to Hell"
+* "Ilomilo"
+* "Bellyache"
+* "When the Party's Over" 
+* "Ocean Eyes"
+* "Bury a Friend"}}
+|-
+|April 26, 2019
+| rowspan="6" |[[Groovin' the Moo]]
+|Adelaide
+| rowspan="6" |Australia
+| rowspan="6" |{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "Copycat"
+* "Wish You Were Gay"
+* "All the Good Girls Go to Hell"
+* "Ilomilo"
+* "Bellyache"
+* "Ocean Eyes"
+* "When the Party's Over" 
+* "Bury a Friend"}}
+| rowspan="6" |<ref>{{Cite web |last=Newstead |first=Al |date=April 9, 2019 |title=The Groovin The Moo 2019 set times have arrived! |url=https://www.abc.net.au/triplej/news/groovin-the-moo-2019-set-times-have-arrived/10988436 |access-date=November 20, 2024 |website=[[Triple J]]}}</ref>
+|-
+|April 27, 2019
+|[[Maitland, New South Wales|Maitland]]
+|-
+|April 28, 2019
+|[[Canberra]]
+|-
+|May 4, 2019
+|[[Bendigo]]
+|-
+|May 5, 2019
+|[[Townsville]]
+|-
+|May 11, 2019
+|[[Bunbury, Western Australia|Bunbury]]
+|-
+|May 25, 2019
+|[[BBC Radio 1's Big Weekend]]
+|[[Middlesbrough]]
+|England
+|{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "All the Good Girls Go to Hell"
+* "Ilomilo"
+* "Bellyache"
+* "Ocean Eyes"
+* "When the Party's Over" 
+* "Bury a Friend"}}
+|<ref>{{Cite web |last=Fletcher |first=Harry |date=March 14, 2019 |title=BBC Radio 1's Big Weekend tickets 2019 and line up update: Billie Eilish, Vampire Weekend and Stormzy to perform |url=https://www.standard.co.uk/culture/music/bbc-radio-1-big-weekend-2019-tickets-line-up-update-billie-eilish-vampire-weekend-stormzy-a4088226.html |access-date=November 20, 2024 |website=[[Evening Standard]]}}</ref><ref>{{Cite web |title=Billie Eilish at Radio 1's Big Weekend 2019 |url=https://www.bbc.co.uk/events/e4q9hn/acts/afwb3d |access-date=November 20, 2024 |website=[[BBC Radio 1]]}}</ref>
+|-
+|June 27, 2019
+|Tinderbox
+|[[Odense]]
+|Denmark
+|{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "Watch" / "&Burn"
+* "Copycat"
+* "When I Was Older"
+* "Wish You Were Gay"
+* "Xanny"
+* "All the Good Girls Go to Hell"
+* "Ilomilo"
+* "Bellyache"
+* "Bitches Broken Hearts"
+* "Listen Before I Go"
+* "[[I Love You (Billie Eilish song)|I Love You]]"
+* "Ocean Eyes"
+* "When the Party's Over" 
+* "Bury a Friend"}}
+|<ref>{{Cite web |last=Cole |first=Alexandra |date=July 1, 2019 |title=An Adventure Into The Thousand Year Forest: Tinderbox Festival 2019 |url=https://glassefactory.com/2019-6-30-tinderbox-2019/#google_vignette |access-date=November 20, 2024 |website=Glasse Factory}}</ref>
+|-
+|June 28, 2019
+|Lollapalooza Stockholm
+|[[Stockholm]]
+|Sweden
+| rowspan="2" |{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "Copycat"
+* "When I Was Older"
+* "Wish You Were Gay"
+* "Xanny"
+* "All the Good Girls Go to Hell"
+* "Ilomilo"
+* "Bellyache"
+* "Ocean Eyes"
+* "When the Party's Over" 
+* "Bury a Friend"}}
+|<ref>{{Cite web |last=Uddin |first=Nina |date=July 3, 2019 |title=Festival Days in the Sun at Lollapalooza Stockholm 2019 |url=https://www.yourlivingcity.com/featured/festival-days-in-the-sun-at-lollapalooza-stockholm-2019/ |access-date=November 20, 2024 |website=Your Living City}}</ref>
+|-
+|June 30, 2019
+|[[Glastonbury Festival]]
+|[[Pilton, Somerset|Pilton]]
+|England
+|<ref>{{Cite web |last=Saval |first=Malina |date=July 1, 2019 |title=Billie Eilish Mesmerizes Glastonbury Crowd With Life-Affirming Performance |url=https://variety.com/2019/music/news/billie-eilish-glastonbury-performance-1203256737/ |access-date=November 20, 2024 |website=[[Variety (magazine)|Variety]]}}</ref><ref>{{Cite web |last=Smith |first=Thomas |date=July 2, 2019 |title=If you missed Billie Eilish's once-in-a-generation Glasto show, you fucked up big time |url=https://www.nme.com/reviews/billie-eilish-review-glastonbury-2520010 |access-date=November 20, 2024 |website=[[NME]]}}</ref>
+|-
+|July 6, 2019
+|[[Summerfest]]
+|[[Milwaukee]]
+|United States
+|{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "Watch" / "&Burn"
+* "Copycat"
+* "When I Was Older"
+* "Wish You Were Gay"
+* "Xanny"
+* "All the Good Girls Go to Hell"
+* "Ilomilo"
+* "Bellyache"
+* "Bitches Broken Hearts"
+* "Listen Before I Go"
+* "I Love You"
+* "Ocean Eyes"
+* "When the Party's Over" 
+* "Bury a Friend"}}
+|<ref>{{Cite web |last=Levy |first=Piet |date=July 6, 2019 |title=Billie Eilish nothing short of mind-blowing at Milwaukee's Summerfest, the biggest show of her career |url=https://www.jsonline.com/story/entertainment/festivals/summerfest/2019/07/06/billie-eilish-nothing-short-mind-blowing-milwaukees-summerfest/1661918001/ |access-date=November 20, 2024 |website=[[Milwaukee Journal Sentinel]]}}</ref>
+|-
+|August 15, 2019
+|[[FM4 Frequency Festival]]
+|[[Sankt Pölten]]
+|Austria
+|{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "Copycat"
+* "When I Was Older"
+* "Wish You Were Gay"
+* "Xanny"
+* "All the Good Girls Go to Hell"
+* "Ilomilo"
+* "Bellyache"
+* "Ocean Eyes"
+* "When the Party's Over" 
+* "Bury a Friend"}}
+|<ref>{{Cite web |last=Schneider |first=Lisa |date=August 16, 2019 |title=Billie Eilish ist die eigentliche Headlinerin am Eröffnungsabend des FM4 Frequency Festival 2019 |url=https://fm4.orf.at/stories/2990000/ |access-date=November 20, 2024 |website=[[FM4]]}}</ref>
+|-
+|August 16, 2019
+|MS Dockville
+|[[Hamburg]]
+|Germany
+|{{Flat list|* "Bad Guy"
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "&Burn"
+* "Copycat"
+* "When I Was Older"
+* "Wish You Were Gay"
+* "Xanny"
+* "All the Good Girls Go to Hell"
+* "Ilomilo"
+* "Bellyache"
+* "Bitches Broken Hearts"
+* "When the Party's Over" 
+* "My Strange Addiction"
+* "Bury a Friend"}}
+|<ref>{{Cite web |last=Soldatke |first=Christian |date=August 17, 2019 |title=MS Dockville 2019 am Freitag: Billie-Eilish-Ville |url=https://stagr.de/festivals/ms-dockville-2019-am-freitag-billie-eilish-ville/ |access-date=November 20, 2024 |website=Stagr}}</ref>
+|-
+|August 17, 2019
+|[[Lowlands (festival)|Lowlands]]
+|[[Biddinghuizen]]
+|Netherlands
+|{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "Copycat"
+* "When I Was Older"
+* "Wish You Were Gay"
+* "Xanny"
+* "All the Good Girls Go to Hell"
+* "Ilomilo"
+* "Bellyache"
+* "Ocean Eyes"
+* "When the Party's Over" 
+* "Bury a Friend"}}
+|<ref>{{Cite web |last=Krol |first=Charlotte |date=August 23, 2019 |title=Lowlands is an endlessly enjoyable, efficient and eclectic fest that others should take note from |url=https://www.thelineofbestfit.com/features/festivals/lowlands-festival-2019-review |access-date=November 20, 2024 |website=[[The Line of Best Fit]]}}</ref>
+|-
+|August 18, 2019
+|[[Pukkelpop]]
+|[[Hasselt]]
+|Belgium
+|{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "Idontwannabeyouanymore"
+* "All the Good Girls Go to Hell"
+* "When I Was Older"
+* "Wish You Were Gay"
+* "Copycat"
+* "Ilomilo"
+* "Bellyache"
+* "Ocean Eyes"
+* "You Should See Me in a Crown" 
+* "When the Party's Over" 
+* "Bury a Friend"}}
+|<ref>{{Cite web |date=August 19, 2019 |title=Dit waren de 10 beste concerten van Pukkelpop 2019 |url=https://www.demorgen.be/tv-cultuur/dit-waren-de-10-beste-concerten-van-pukkelpop-2019~bcbe58ab/ |access-date=November 20, 2024 |website=[[De Morgen]]}}</ref>
+|-
+|August 22, 2019
+|Zürich OpenAir
+|[[Zürich]]
+|Switzerland
+|{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "Copycat"
+* "When I Was Older"
+* "Wish You Were Gay"
+* "Xanny"
+* "All the Good Girls Go to Hell"
+* "Ilomilo"
+* "Bellyache"
+* "Bitches Broken Hearts"
+* "Ocean Eyes"
+* "When the Party's Over" 
+* "Bury a Friend"}}
+|<ref>{{Cite web |title=Zürich Openair: Ausgabe 2019 |url=https://www.openairguide.net/festivals/schweiz/zuerich-openair/_history/2019#2208 |access-date=November 20, 2024 |website=OpenAir Guide}}</ref>
+|-
+|August 24, 2019
+| rowspan="2" |[[Reading and Leeds Festivals]]
+|[[Reading, Berkshire|Reading]]
+| rowspan="2" |England
+|{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "Copycat"
+* "Wish You Were Gay"
+* "Xanny"
+* "All the Good Girls Go to Hell"
+* "Ilomilo"
+* "Bellyache"
+* "Ocean Eyes"
+* "When the Party's Over" 
+* "Bury a Friend"}}
+| rowspan="2" |<ref>{{Cite web |title=Reading 2019 |url=https://www.readingfestival.com/history/reading-2019/ |access-date=November 20, 2024 |website=Reading Festival}}</ref><ref>{{Cite web |last=Moore |first=Sam |date=July 25, 2019 |title=Billie Eilish's Reading & Leeds 2019 sets have just been upgraded |url=https://www.nme.com/news/music/billie-eilish-reading-and-leeds-festivals-slots-upgraded-to-main-stage-2532268 |access-date=November 20, 2024 |website=[[NME]]}}</ref><ref>{{Cite web |last=Hardman |first=Charlotte |title=Billie Eilish proves superstardom is intrinsic as she owns the Main Stage |url=https://www.leedsfestival.com/live-blog/billie-eilish/ |access-date=November 20, 2024 |website=Leeds Festival}}</ref>
+|-
+|August 25, 2019
+|[[Leeds]]
+|{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "Copycat"
+* "All the Good Girls Go to Hell"
+* "Bellyache"
+* "Ocean Eyes"
+* "When the Party's Over" 
+* "Bury a Friend"}}
+|-
+|August 30, 2019
+|[[Electric Picnic]]
+|[[Stradbally]]
+|Ireland
+|{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "Copycat"
+* "When I Was Older"
+* "Wish You Were Gay"
+* "Xanny"
+* "All the Good Girls Go to Hell"
+* "Ilomilo"
+* "Bellyache"
+* "Ocean Eyes"
+* "When the Party's Over" 
+* "Bury a Friend"}}
+|<ref>{{Cite news |last=Power |first=Ed |date=August 30, 2019 |title=Billie Eilish at Electric Picnic: 'I'm part Irish, dude… This is my home' |url=https://www.irishtimes.com/culture/music/billie-eilish-at-electric-picnic-i-m-part-irish-dude-this-is-my-home-1.4002892 |access-date=November 20, 2024 |newspaper=[[The Irish Times]]}}</ref>
+|-
+|August 31, 2019
+|Milano Rocks
+|[[Milan]]
+|Italy
+| rowspan="2" |{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "Copycat"
+* "Wish You Were Gay"
+* "Xanny"
+* "All the Good Girls Go to Hell"
+* "Ilomilo"
+* "Bellyache"
+* "Ocean Eyes"
+* "When the Party's Over" 
+* "Bury a Friend"}}
+|<ref>{{Cite magazine |last=Ferrari |first=Giovanni |date=September 1, 2019 |title=Billie Eilish al Milano Rocks: "Il mio peggior show di sempre" |url=https://billboard.it/eventi/billie-eilish-milano-rocks-2019/2019/09/0122526/ |access-date=November 20, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|September 7, 2019
+|Lollapalooza Berlin
+|[[Berlin]]
+|Germany
+|<ref>{{Cite web |last=Yglesias |first=Ana Monroy |date=February 14, 2019 |title=Billie Eilish, Swedish House Mafia, Kings Of Leon & More To Play Lollapalooza Berlin 2019 |url=https://www.grammy.com/news/billie-eilish-swedish-house-mafia-kings-leon-more-play-lollapalooza-berlin-2019 |access-date=November 20, 2024 |website=[[Grammy Awards]]}}</ref>
+|-
+|September 15, 2019
+|Music Midtown
+|Atlanta
+| rowspan="5" |United States
+|{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "Copycat"
+* "When I Was Older"
+* "Wish You Were Gay"
+* "Xanny"
+* "All the Good Girls Go to Hell"
+* "Ilomilo"
+* "Bellyache"
+* "Ocean Eyes"
+* "When the Party's Over" 
+* "Bury a Friend"
+* "Bad Guy" <small>(Encore)</small>}}
+|<ref>{{Cite magazine |last=Kaufman |first=Gil |date=May 14, 2019 |title=Travis Scott, Panic! At The Disco, Billie Eilish & Vampire Weekend Set For 2019 Music Midtown Festival |url=https://www.billboard.com/culture/events/2019-music-midtown-festival-lineup-8511405/ |access-date=November 20, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref><ref>{{Cite web |last=Music Midtown |date=August 13, 2019 |title=The Official 2019 Schedule is HERE! |url=https://www.facebook.com/musicmidtown/posts/the-official-2019-schedule-is-here-swipe-to-check-it-out-and-start-planning-your/2389944437752688/ |access-date=December 6, 2024 |website=[[Facebook]]}}</ref>
+|-
+|September 20, 2019
+|[[Life Is Beautiful Music & Art Festival]]
+|[[Las Vegas]]
+|{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "Watch" / "&Burn"
+* "Copycat"
+* "When I Was Older"
+* "Wish You Were Gay"
+* "Xanny"
+* "All the Good Girls Go to Hell"
+* "Ilomilo"
+* "Bellyache"
+* "Bitches Broken Hearts"
+* "Listen Before I Go"
+* "I Love You"
+* "Ocean Eyes"
+* "When the Party's Over" 
+* "Bury a Friend"}}
+|<ref>{{Cite magazine |last=Sheckells |first=Melinda |date=September 21, 2019 |title=Life Is Beautiful 2019: Billie Eilish Duets, Chance the Rapper Leads Beautiful Sing-Along & More Day 1 Highlights |url=https://www.billboard.com/culture/events/life-is-beautiful-festival-las-vegas-2019-billie-eilish-chance-the-rapper-jonathan-van-ness-8530680/ |access-date=November 20, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|September 21, 2019
+|[[iHeartRadio Music Festival]] 
+|[[Winchester, Nevada|Winchester]]
+|{{Flat list|* "Bad Guy"
+* "You Should See Me in a Crown" 
+* "All the Good Girls Go to Hell"
+* "Copycat"
+* "Ocean Eyes"
+* "When the Party's Over" 
+* "Bury a Friend"}}
+|<ref>{{Cite web |last=Fields |first=Taylor |date=September 22, 2019 |title=2019 iHeartRadio Daytime Stage: Billie Eilish, H.E.R., Maren Morris & More |url=https://www.iheart.com/content/2019-09-21-2019-iheartradio-daytime-stage-billie-eilish-her-maren-morris-more/ |access-date=November 20, 2024 |website=[[iHeart Radio]]}}</ref>
+|-
+|October 5, 2019
+| rowspan="2" |[[Austin City Limits Music Festival]]
+| rowspan="2" |Austin
+| rowspan="2" |{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "Copycat"
+* "When I Was Older"
+* "Wish You Were Gay"
+* "Xanny"
+* "All the Good Girls Go to Hell"
+* "Ilomilo"
+* "Bellyache"
+* "Ocean Eyes"
+* "When the Party's Over" 
+* "Bury a Friend"}}
+| rowspan="2" |<ref>{{Cite magazine |last=Hughes |first=Hilary |date=October 6, 2019 |title=What's It Like to Watch Billie Eilish at ACL Music Fest With Your 10-Year-Old Superfan? These Parents Found Out |url=https://www.billboard.com/music/pop/billie-eilish-acl-fest-2019-young-fans-and-parents-interview-8532270/ |access-date=November 20, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref><ref>{{Cite magazine |last=Hall |first=David Brendan |date=October 6, 2019 |title=ACL Music Festival 2019: Childish Gambino, Billie Eilish & More Highlight Day Two |url=https://www.billboard.com/culture/events/acl-music-festival-2019-austin-city-limits-childish-gambino-billie-eilish-the-cure-highlight-day-two-8532273/ |access-date=November 20, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref> 
+|-
+|October 12, 2019
+|-
+|November 17, 2019
+|[[Corona Capital]]
+|[[Mexico City]]
+|Mexico
+|{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "Copycat"
+* "When I Was Older"
+* "Xanny"
+* "All the Good Girls Go to Hell"
+* "Ilomilo"
+* "Bellyache"
+* "[[Everything I Wanted]] <small>(Live debut)</small>
+* "Ocean Eyes"
+* "When the Party's Over" 
+* "Bury a Friend"}}
+|<ref>{{Cite web |last=Young |first=Alex |date=June 3, 2019 |title=Corona Capital 2019: The Strokes, Billie Eilish, The Raconteurs, Interpol among highlights |url=https://consequence.net/2019/06/corona-capital-2019-festival/ |access-date=November 20, 2024 |website=[[Consequence (publication)]]}}</ref>
+|-
+|December 6, 2019
+|[[KIIS-FM Jingle Ball|Jingle Ball Tour 2019]]
+| rowspan="4" |Los Angeles
+| rowspan="13" |United States
+|{{Flat list|* "Bad Guy"
+* "You Should See Me in a Crown" 
+* "All the Good Girls Go to Hell"
+* "When the Party's Over" 
+* "Bury a Friend"}}
+|<ref>{{Cite magazine |last=Aniftos |first=Rania |date=September 27, 2019 |title=Taylor Swift, Katy Perry, BTS & More Among iHeartRadio's Jingle Ball Tour Lineup |url=https://www.billboard.com/music/music-news/taylor-swift-katy-perry-bts-iheartradio-jingle-ball-lineup-8531610/ |access-date=November 30, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref><ref>{{Cite web |date=December 7, 2019 |title=Billie Eilish Asks Crowd To Be Happy They're Alive at Jingle Ball 2019 |url=https://z100.iheart.com/featured/z100-jingle-ball/content/2019-12-06-billie-eilish-asks-crowd-to-be-happy-their-alive-at-jingle-ball-2019/ |access-date=November 30, 2024 |website=[[WHTZ]]}}</ref>
+|-
+|January 18, 2020
+|iHeartRadio ALTer EGO
+|{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "Xanny"
+* "All the Good Girls Go to Hell"
+* "Everything I Wanted"
+* "Bellyache"
+* "Ocean Eyes"
+* "When the Party's Over" 
+* "Bury a Friend"}}
+|<ref>{{Cite web |last=Marquina |first=Sierra |date=January 19, 2020 |title=Billie Eilish Kicks Off ALTer EGO 2020 With an Epic 40-Minute Long Set |url=https://www.iheart.com/content/2020-01-18-billie-eilish-kicks-off-alter-ego-2020-with-an-epic-40-minute-long-set/ |access-date=November 21, 2024 |website=[[iHeart Radio]]}}</ref>
+|-
+|December 10, 2020
+|[[KIIS-FM Jingle Ball|Jingle Ball 2020]] <small>(virtual show)</small>
+|{{Flat list|* "[[My Future]]"
+* "[[Therefore I Am (song)|Therefore I Am]]"
+* "[[Silver Bells]]" <small>([[Dean Martin]] cover)</small>}}
+|<ref>{{Cite web |last=Smith |first=Lindsey |date=December 11, 2020 |title=Billie Eilish Performs Acoustic Version Of 'Therefore I Am' At Jingle Ball |url=https://www.iheart.com/content/2020-12-10-billie-eilish-performs-acoustic-version-of-therefore-i-am-at-jingle-ball/ |access-date=November 30, 2024 |website=[[iHeart Radio]]}}</ref>
+|-
+|January 28, 2021
+|iHeartRadio ALTer EGO <small>(Virtual Show)</small>
+|{{Flat list|* "Therefore I Am"
+* "Everything I Wanted"
+* "My Future"}}
+|<ref>{{Cite web |last=Fields |first=Taylor |date=January 29, 2021 |title=Billie Eilish Closes iHeartRadio ALTer EGO 2021 With Dreamy Performance |url=https://www.iheart.com/content/2021-01-28-billie-eilish-closes-iheartradio-alter-ego-2021-with-dreamy-performance/ |access-date=November 22, 2024 |website=[[iHeart Radio]]}}</ref><ref>{{Cite web |last=Richards |first=Will |date=January 30, 2021 |title=Watch Billie Eilish and Foo Fighters perform for virtual ALTer EGO festival |url=https://www.nme.com/news/music/watch-billie-eilish-and-foo-fighters-perform-for-virtual-alter-ego-festival-2868429 |access-date=November 22, 2024 |website=[[NME]]}}</ref>
+|-
+|September 18, 2021
+|iHeartRadio Music Festival
+|Las Vegas
+|{{flat list|*"Bury a Friend"
+*"Bad Guy"
+*"[[Oxytocin (song)|Oxytocin]]"
+*"Everything I Wanted"
+*"[[Happier Than Ever (song)|Happier Than Ever]]"}}
+|<ref>{{Cite web |last=Lee |first=Emily |date=September 19, 2021 |title=Billie Eilish Is 'Happier Than Ever' During iHeartRadio Music Festival Set |url=https://www.iheart.com/content/2021-09-18-billie-eilish-is-happier-than-ever-during-iheartradio-music-festival-set/ |access-date=November 13, 2024 |website=[[iHeartRadio]]}}</ref>
+|-
+|September 19, 2021
+|Life Is Beautiful Music & Art Festival
+|Las Vegas
+|{{flat list|*"Bury a Friend"
+*"You Should See Me in a Crown"
+*"I Didn't Change My Number"
+*"[[NDA (song)|NDA]]"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Halley's Comet"
+*"Billie Bossa Nova"
+*"Oxytocin"
+*"Ilomilo"
+*"When the Party's Over"
+*"[[No Time to Die (song)|No Time to Die]]"
+*"[[Lost Cause (Billie Eilish song)|Lost Cause]]"
+*"Everything I Wanted"
+*"OverHeated"
+*"Bellyache"
+*"Ocean Eyes"
+*"All the Good Girls Go to Hell"
+*"My Future"
+*"[[Your Power]]"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+|<ref>{{Cite magazine |last=Blistein |first=Jon |date=September 20, 2021 |title=Billie Eilish Debuts 'Happier Than Ever' Tracks Live During Raucous Life Is Beautiful Set |url=https://www.rollingstone.com/music/music-news/billie-eilish-life-is-beautiful-1229136/ |access-date=November 13, 2024 |magazine=[[Rolling Stone]]}}</ref>
+|-
+|September 23, 2021
+|[[Firefly Music Festival]]
+|[[Dover, Delaware|Dover]]
+| rowspan="2" |{{flat list|*"Bury a Friend"
+*"You Should See Me in a Crown"
+*"I Didn't Change My Number"
+*"NDA"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Halley's Comet"
+*"Billie Bossa Nova"
+*"Oxytocin"
+*"Ilomilo"
+*"When the Party's Over"
+*"Lost Cause"
+*"Everything I Wanted"
+*"OverHeated"
+*"Bellyache"
+*"Ocean Eyes"
+*"Bored"
+*"All the Good Girls Go to Hell"
+*"My Future"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+|<ref>{{Cite web |last=DeLuca |first=Dan |date=September 24, 2021 |title=Billie Eilish lights up Firefly festival in Delaware. The Killers, Tame Impala, and Lizzo hit the stage this weekend. |url=https://www.inquirer.com/news/firefly-music-festival-billie-eilish-schedule-killers-tame-impala-lizzo-20210924.html |access-date=November 13, 2024 |website=[[The Philadelphia Inquirer]]}}</ref>
+|-
+|September 24, 2021
+|Governors Ball 
+|New York City
+|<ref>{{Cite web |last=Ragusa |first=Paolo |date=September 25, 2021 |title=Billie Eilish Assumes Her Role as Pop Icon at Governors Ball 2021 |url=https://consequence.net/2021/09/billie-eilish-governors-ball-2021-recap/2/ |access-date=November 16, 2024 |website=[[Consequence (publication)]]}}</ref>
+|-
+|September 25, 2021
+|[[Global Citizen Live]]
+|New York City
+|{{Flat list|* "Bad Guy"
+* "My Future"
+* "Oxytocin"
+* "Your Power"
+* "All the Good Girls Go to Hell"
+* "Happier Than Ever"}}
+|<ref>{{Cite web |last=Bloom |first=Steve |date=September 25, 2021 |title=Paul Simon Surprise Caps Off Inspiring New York Edition of Global Citizen Festival |url=https://variety.com/2021/music/news/global-citizen-festival-new-york-paul-simon-lizzo-billie-eilish-recap-1235074484/ |access-date=December 2, 2024 |website=[[Variety (magazine)|Variety]]}}</ref>
+|-
+|October 2, 2021 
+| rowspan="2" |Austin City Limits Festival
+| rowspan="2" |Austin
+| rowspan="2" |{{flat list|*"Bury a Friend"
+*"You Should See Me in a Crown"
+*"I Didn't Change My Number"
+*"NDA"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Halley's Comet"
+*"Billie Bossa Nova"
+*"Oxytocin"
+*"Ilomilo"
+*"When the Party's Over"
+*"Your Power"
+*"Lost Cause"
+*"OverHeated"
+*"Bellyache"
+*"Ocean Eyes"
+*"Bored"
+*"Everything I Wanted"
+*"All the Good Girls Go to Hell"
+*"My Future"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+|<ref>{{Cite web |last=Webb |first=Eric |date=October 3, 2021 |title=Billie Eilish whispered. ACL Fest roared. Austin saw pop history. |url=https://www.statesman.com/story/entertainment/music/acl-fest/2021/10/03/billie-eilish-acl-fest-lineup-2021-weekend-1-review-austin-city-limits/5920088001/ |access-date=November 16, 2024 |website=[[Austin American-Statesman]]}}</ref>
+|-
+|October 9, 2021
+|<ref>{{Cite web |last=Stith |first=Deborah Sengupta |date=October 10, 2021 |title=Billie Eilish at ACL Fest: middle fingers to 'dirty old men' and connection to a cricket |url=https://www.statesman.com/story/entertainment/music/acl-fest/2021/10/10/acl-2021-billie-eilish-climate-change-abortion-texas/6028989001/ |access-date=November 16, 2024 |website=[[Austin American-Statesman]]}}</ref>
+|-
+|April 16, 2022
+| rowspan="2" |Coachella
+| rowspan="2" |Indio
+|{{Flat list|*"Bury a Friend"
+*"I Didn't Change My Number"
+*"NDA"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Idontwannabeyouanymore"
+*"Lovely" <small>(with Khalid)</small>
+*"You Should See Me in a Crown"
+*"Billie Bossa Nova"
+*"Goldwing"
+*"Halley's Comet"
+*"Oxytocin" / "Copycat"
+*"Ilomilo"
+*"I Love You"
+*"Your Power"
+*"[[Not My Responsibility]]"
+*"OverHeated"
+*"Bellyache"
+*"Ocean Eyes"
+*"[[Getting Older]]" <small>(with [[Damon Albarn]])</small>
+*"[[Feel Good Inc]]" <small>(with [[Gorillaz]])</small>
+*"When the Party's Over"
+*"All the Good Girls Go to Hell"
+*"Everything I Wanted"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+| rowspan="2" |<ref>{{Cite magazine |last=Havens |first=Lyndsey |date=April 17, 2022 |title=Billie Eilish Duets With Damon Albarn, Shouts Out Beyonce & More During Historic Coachella 2022 Headlining Set |url=https://www.billboard.com/music/concerts/billie-eilish-headliner-coachella-2022-recap-1235060052/ |access-date=November 20, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref><ref>{{Cite magazine |last=Lasimone |first=Ashley |date=April 24, 2022 |title=Hayley Williams Joins Billie Eilish for 'Misery Business,' 'Happier Than Ever' at Coachella |url=https://www.billboard.com/music/music-news/hayley-williams-billie-eilish-coachella-2022-1235062899/ |access-date=November 20, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|April 23, 2022
+|{{Flat list|*"Bury a Friend"
+*"I Didn't Change My Number"
+*"NDA"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Idontwannabeyouanymore"
+*"Lovely"
+*"You Should See Me in a Crown"
+*"Billie Bossa Nova"
+*"Goldwing"
+*"Oxytocin" / "Copycat"
+*"Ilomilo"
+*"I Love You"
+*"Your Power"
+*"[[Misery Business]]" <small>(with [[Hayley Williams]])</small>
+*"Not My Responsibility"
+*"OverHeated"
+*"Bellyache"
+*"Ocean Eyes"
+*"Getting Older"
+*"Lost Cause"
+*"When the Party's Over"
+*"All the Good Girls Go to Hell"
+*"Everything I Wanted"
+*"Bad Guy"
+*"Happier Than Ever" <small>(with Hayley Williams)</small>
+*"Goodbye"}}
+|-
+|June 24, 2022
+|Glastonbury Festival
+|Pilton
+|England
+|{{Flat list|*"Bury a Friend"
+*"I Didn't Change My Number"
+*"NDA"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Idontwannabeyouanymore"
+*"Lovely"
+*"You Should See Me in a Crown"
+*"Billie Bossa Nova"
+*"Goldwing"
+*"Oxytocin" / "Copycat"
+*"Ilomilo"
+*"Your Power"
+*"Bellyache"
+*"Ocean Eyes"
+*"Getting Older"
+*"Lost Cause"
+*"When the Party's Over"
+*"All the Good Girls Go to Hell"
+*"Everything I Wanted"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+|<ref>{{Cite web |last=Smith |first=Thomas |date=June 25, 2022 |title=Billie Eilish live at Glastonbury 2022: headline set ushers in a new era for the festival |url=https://www.nme.com/reviews/live/billie-eilish-live-at-glastonbury-2022-setlist-photos-3255515 |access-date=November 20, 2024 |website=[[NME]]}}</ref>
+|-
+|March 17, 2023
+|[[Lollapalooza Chile]]
+|[[Santiago]]
+|Chile
+|{{Flat list|*"Bury a Friend"
+*"I Didn't Change My Number"
+*"NDA"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Idontwannabeyouanymore"
+*"Lovely"
+*"You Should See Me in a Crown"
+*"Billie Bossa Nova"
+*"Goldwing"
+*"Xanny"
+*"Oxytocin" / "Copycat"
+*"Ilomilo"
+*"I Love You"
+*"Your Power"
+*"TV"
+*"Bellyache"
+*"Ocean Eyes"
+*"Bored"
+*"Getting Older"
+*"Lost Cause"
+*"When the Party's Over"
+*"All the Good Girls Go to Hell"
+*"Everything I Wanted"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+|<ref>{{Cite web |last=Muñoz |first=Hector |date=March 18, 2023 |title=Lollapalooza Chile 2023: el inesperado regalo de Billie Eilish al cierre de su set |url=https://www.futuro.cl/2023/03/lollapalooza-chile-2023-el-inesperado-regalo-de-billie-eilish-al-cierre-de-su-set/ |access-date=November 21, 2024 |website=Futuro}}</ref>
+|-
+|March 19, 2023
+|[[Lollapalooza Argentina]]
+|[[San Isidro, Buenos Aires|San Isidro]]
+|Argentina
+| rowspan="2" |{{Flat list|*"Bury a Friend"
+*"I Didn't Change My Number"
+*"NDA"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Idontwannabeyouanymore"
+*"Lovely"
+*"My Future"
+*"You Should See Me in a Crown"
+*"Billie Bossa Nova"
+*"Goldwing"
+*"Xanny"
+*"Oxytocin" / "Copycat"
+*"Ilomilo"
+*"I Love You"
+*"Your Power"
+*"TV"
+*"Bellyache"
+*"Ocean Eyes"
+*"Bored"
+*"Getting Older"
+*"Lost Cause"
+*"When the Party's Over"
+*"All the Good Girls Go to Hell"
+*"Everything I Wanted"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+|<ref>{{Cite web |last=Amondaray |first=Milagros |date=March 20, 2023 |title=Billie Eilish en Lollapalooza: la artista más importante de su generación y una clase de cómo conducir a una marea humana |url=https://www.lanacion.com.ar/espectaculos/musica/billie-eilish-en-lollapalooza-la-artista-mas-importante-de-su-generacion-y-una-clase-de-como-nid20032023/ |access-date=November 21, 2024 |website=[[La Nacion]]}}</ref>
+|-
+|March 22, 2023
+|[[Asunciónico]]
+|[[Luque]]
+|Paraguay
+|<ref>{{Cite web |date=March 23, 2022 |title=Asunciónico: de la "ura" de Billie Eilish a la bandera cerrista de Rosalía |url=https://www.abc.com.py/nacionales/2023/03/23/asuncionico-de-la-ura-de-billie-eilish-a-la-bandera-cerrista-de-rosalia/ |access-date=November 21, 2024 |website=[[ABC Color]]}}</ref>
+|-
+|March 24, 2023
+|Lollapalooza Brazil
+|[[São Paulo]]
+|Brazil
+|{{Flat list|*"Bury a Friend"
+*"I Didn't Change My Number"
+*"NDA"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Idontwannabeyouanymore"
+*"Lovely"
+*"My Future"
+*"You Should See Me in a Crown"
+*"Billie Bossa Nova"
+*"Goldwing"
+*"Xanny"
+*"Oxytocin" / "Copycat"
+*"Ilomilo"
+*"Wish You Were Gay"
+*"I Love You"
+*"Your Power"
+*"TV"
+*"Bellyache"
+*"Ocean Eyes"
+*"Bored"
+*"Getting Older"
+*"Lost Cause"
+*"When the Party's Over"
+*"All the Good Girls Go to Hell"
+*"Everything I Wanted"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+|<ref>{{Cite web |last=Ortega |first=Rodrigo |date=March 24, 2023 |title=Billie Eilish transforma músicas intimistas em hinos para multidão e faz show arrebatador no Lolla |url=https://g1.globo.com/pop-arte/musica/lollapalooza/2023/noticia/2023/03/24/billie-eilish-transforma-musicas-intimistas-em-hinos-para-multidao-e-faz-show-arrebatador-no-lolla.ghtml |access-date=November 20, 2024 |website=[[G1 (website)|G1]]}}</ref>
+|-
+|March 26, 2023
+|[[Festival Estéreo Picnic]]
+|[[Bogotá]]
+|Colombia
+|{{Flat list|*"Bury a Friend"
+*"I Didn't Change My Number"
+*"NDA"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Idontwannabeyouanymore"
+*"Lovely"
+*"My Future"
+*"You Should See Me in a Crown"
+*"Billie Bossa Nova"
+*"Goldwing"
+*"Xanny"
+*"Oxytocin" / "Copycat"
+*"Ilomilo"
+*"I Love You"
+*"Your Power"
+*"TV"
+*"Bellyache"
+*"Ocean Eyes"
+*"Bored"
+*"Getting Older"
+*"Lost Cause"
+*"When the Party's Over"
+*"All the Good Girls Go to Hell"
+*"Everything I Wanted"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+|<ref>{{Cite magazine |last=Passage |first=Carlos |date=March 3, 2023 |title=Twenty One Pilots, Drake y Billie Eilish al Festival Estéreo Picnic 2023 en Colombia (Actualización) |url=https://www.billboard.com/espanol/musica/festival-estereo-picnic-2023-twenty-one-pilots-drake-billie-eilish-1235154970/ |access-date=November 21, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|March 31, 2023
+|[[Pal Norte]]
+|[[Monterrey]]
+|Mexico
+|{{Flat list|*"Bury a Friend"
+*"I Didn't Change My Number"
+*"NDA"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Idontwannabeyouanymore"
+*"Lovely"
+*"My Future"
+*"You Should See Me in a Crown"
+*"Goldwing"
+*"Xanny"
+*"Oxytocin" / "Copycat"
+*"Ilomilo"
+*"I Love You"
+*"Your Power"
+*"TV"
+*"Bellyache"
+*"Ocean Eyes"
+*"Bored"
+*"Getting Older"
+*"Lost Cause"
+*"When the Party's Over"
+*"All the Good Girls Go to Hell"
+*"Everything I Wanted"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+|<ref>{{Cite web |date=November 3, 2022 |title=Confirmado, Blink-182, The 1975 y Billie Eilish tocarán en el Tecate Pa'l Norte 2023 |url=https://forbes.com.mx/forbes-life/musica-tecate-pal-norte-2023-line-up/ |access-date=November 20, 2024 |website=[[Forbes]]}}</ref>
+|-
+|August 3, 2023
+|Lollapallooza
+|Chicago
+|United States
+|{{Flat list|*"Bury a Friend"
+*"I Didn't Change My Number"
+*"NDA"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Idontwannabeyouanymore"
+*"Lovely"
+*"You Should See Me in a Crown"
+*"Goldwing"
+*"[[What Was I Made For?]]" <small>(Live debut)</small>
+*"Oxytocin" / "Copycat"
+*"Ilomilo"
+*"I Love You"
+*"Your Power"
+*"TV"
+*"Bellyache"
+*"Ocean Eyes"
+*"Lost Cause"
+*"[[Never Felt So Alone]]"
+*"When the Party's Over"
+*"All the Good Girls Go to Hell"
+*"Everything I Wanted"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+|<ref>{{Cite magazine |last=Kaufman |first=Gil |date=August 4, 2023 |title=Billie Eilish Debuts 'Barbie' Song, Honors Angus Cloud On First Night of 2023 Lollapalooza: 8 Best Moments |url=https://www.billboard.com/lists/billie-eilish-2023-lollapalooza-chicago-8-best-moments/tribute-to-angus-cloud/ |access-date=November 18, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|August 5, 2023
+|Osheaga Festival 
+|Montreal
+|Canada
+|{{Flat list|*"Bury a Friend"
+*"I Didn't Change My Number"
+*"NDA"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Idontwannabeyouanymore"
+*"Lovely"
+*"My Future"
+*"You Should See Me in a Crown"
+*"Billie Bossa Nova"
+*"Goldwing"
+*"What Was I Made For?"
+*"Oxytocin" / "Copycat"
+*"Ilomilo"
+*"I Love You"
+*"Your Power"
+*"TV"
+*"Bellyache"
+*"Ocean Eyes"
+*"[[Billie Eilish (song)|Billie Eilish]]" <small>(with [[Armani White]])</small>
+*"Lost Cause"
+*"Never Felt So Alone"
+*"When the Party's Over"
+*"All the Good Girls Go to Hell"
+*"Everything I Wanted"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+|<ref>{{Cite magazine |last=Kreps |first=Daniel |date=August 6, 2023 |title=See Billie Eilish Perform 'Billie Eilish' With Armani White at Osheaga Fest |url=https://www.rollingstone.com/music/music-news/billie-eilish-perform-billie-eilish-armani-white-osheaga-fest-1234801673/ |access-date=November 18, 2024 |magazine=[[Rolling Stone]]}}</ref>
+|-
+|August 15, 2023
+|[[Sziget Festival]] 
+|[[Budapest]]
+|Hungary
+|{{Flat list|*"Bury a Friend"
+*"I Didn't Change My Number"
+*"NDA"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Idontwannabeyouanymore"
+*"Lovely"
+*"My Future"
+*"You Should See Me in a Crown"
+*"Billie Bossa Nova"
+*"Goldwing"
+*"What Was I Made For?"
+*"Oxytocin" / "Copycat"
+*"Ilomilo"
+*"I Love You"
+*"Your Power"
+*"TV"
+*"Bellyache"
+*"Ocean Eyes"
+*"Getting Older"
+*"Lost Cause"
+*"Never Felt So Alone"
+*"When the Party's Over"
+*"All the Good Girls Go to Hell"
+*"Everything I Wanted"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+|<ref>{{Cite web |last=Shutler |first=Ali |date=August 16, 2023 |title=Billie Eilish at Sziget Festival review {{!}} Pared-back acoustics to pure rock n' roll – and everything in-between |url=https://whynow.co.uk/read/billie-eilish-at-sziget-festival-review |access-date=November 18, 2024 |website=whynow}}</ref>
+|-
+|August 18, 2023
+|Pukkelpop
+|Hasselt
+|Belgium
+|{{Flat list|*"Bury a Friend"
+*"I Didn't Change My Number"
+*"NDA"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Idontwannabeyouanymore"
+*"Lovely"
+*"My Future"
+*"You Should See Me in a Crown"
+*"Billie Bossa Nova"
+*"Goldwing"
+*"What Was I Made For?"
+*"Oxytocin" / "Copycat"
+*"Ilomilo"
+*"I Love You"
+*"Your Power"
+*"TV"
+*"Bellyache"
+*"Ocean Eyes"
+*"Getting Older"
+*"Lost Cause"
+*"When the Party's Over"
+*"All the Good Girls Go to Hell"
+*"Everything I Wanted"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+|<ref>{{Cite web |last=Hove |first=Stijn Van |date=August 19, 2023 |title=RECENSIE. Billie Eilish op Pukkelpop: vriendin én godin voor een hele generatie |url=https://www.hln.be/showbizz/recensie-billie-eilish-op-pukkelpop-vriendin-en-godin-voor-een-hele-generatie~ae905197/?referrer=https%3A%2F%2Fground.news%2F |access-date=November 18, 2024}}</ref>
+|-
+|August 20, 2023
+|Lowlands
+|Biddinghuizen
+|Netherlands
+| rowspan="3" |{{Flat list|*"Bury a Friend"
+*"I Didn't Change My Number"
+*"NDA"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Idontwannabeyouanymore"
+*"Lovely"
+*"My Future"
+*"You Should See Me in a Crown"
+*"Goldwing"
+*"What Was I Made For?"
+*"Oxytocin" / "Copycat"
+*"Ilomilo"
+*"I Love You"
+*"Your Power"
+*"TV"
+*"Bellyache"
+*"Ocean Eyes"
+*"Lost Cause"
+*"When the Party's Over"
+*"All the Good Girls Go to Hell"
+*"Everything I Wanted"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+|<ref>{{Cite web |last=Reij |first=Luc |date=August 20, 2023 |title=Review: Billie Eilish toont zich na valse start groots en persoonlijk op Lowlands 2023 |url=https://festileaks.com/2023/08/review-billie-eilish-lowlands-2023/ |access-date=November 18, 2024}}</ref>
+|-
+|August 23, 2023
+|[[Rock en Seine]]
+|[[Paris]]
+|France
+|<ref>{{Cite web |last=Skinner |first=Tom |date=January 24, 2023 |title=The Strokes, Billie Eilish and Florence + The Machine lead Rock En Seine 2023 line-up |url=https://www.nme.com/news/music/the-strokes-billie-eilish-florence-the-machine-lead-rock-en-seine-2023-line-up-3385835 |access-date=November 19, 2024 |website=[[NME]]}}</ref>
+|-
+|August 25, 2023
+| rowspan="2" |Reading and Leeds Festivals
+|Leeds
+| rowspan="2" |England
+|<ref>{{Cite web |last=Singh |first=Surej |date=August 26, 2023 |title=Here's what Billie Eilish performed for her Leeds 2023 headlining set |url=https://www.nme.com/news/music/billie-eilish-leeds-festival-2023-setlist-footage-3488871 |access-date=November 18, 2024 |website=[[NME]]}}</ref>
+|-
+|August 27, 2023
+|Reading
+|{{Flat list|*"Bury a Friend"
+*"I Didn't Change My Number"
+*"NDA"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Idontwannabeyouanymore"
+*"Lovely"
+*"You Should See Me in a Crown"
+*"Goldwing"
+*"What Was I Made For?"
+*"Oxytocin" / "Copycat"
+*"Ilomilo"
+*"I Love You"
+*"Your Power"
+*"TV"
+*"Bellyache"
+*"Ocean Eyes"
+*"Lost Cause"
+*"When the Party's Over"
+*"All the Good Girls Go to Hell"
+*"Everything I Wanted"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+|<ref>{{Cite web |last=Shutler |first=Ali |date=August 28, 2023 |title=Billie Eilish, Reading Festival, review: Dreamy Gen Z angst – the future of pop is in good hands |url=https://inews.co.uk/culture/billie-eilish-reading-festival-2023-review-gen-z-angst-future-pop-good-hands-2577496?srsltid=AfmBOoo3q45SzM2RwHdxCyal6TlL7qUMFRCyp3NdTmttKj4Rg_POlUAo |access-date=November 18, 2024 |website=[[i (newspaper)|i]]}}</ref>
+|-
+|September 1, 2023
+|Electric Picnic
+|Stradbally
+|Ireland
+|{{Flat list|*"Bury a Friend"
+*"I Didn't Change My Number"
+*"NDA"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Idontwannabeyouanymore"
+*"Lovely"
+*"My Future"
+*"You Should See Me in a Crown"
+*"Goldwing"
+*"What Was I Made For?"
+*"Oxytocin" / "Copycat"
+*"Ilomilo"
+*"I Love You"
+*"Your Power"
+*"TV"
+*"Bellyache"
+*"Ocean Eyes"
+*"When the Party's Over"
+*"All the Good Girls Go to Hell"
+*"Everything I Wanted"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+|<ref>{{Cite web |last=Egan |first=Barry |date=September 2, 2023 |title=Barry Egan: I've been to every Electric Picnic since 2004 and haven't seen a headliner as powerful as Billie Eilish |url=https://www.independent.ie/irish-news/barry-egan-ive-been-to-every-electric-picnic-since-2004-and-havent-seen-a-headliner-as-powerful-as-billie-eilish/a179496923.html |access-date=November 19, 2024 |website=[[Irish Independent]]}}</ref>
+|-
+|September 16, 2023
+|Music Midtown
+|Atlanta
+|United States
+|{{Flat list|*"Bury a Friend"
+*"I Didn't Change My Number"
+*"NDA"
+*"Therefore I Am"
+*"My Strange Addiction"
+*"Idontwannabeyouanymore"
+*"Lovely"
+*"My Future"
+*"You Should See Me in a Crown"
+*"Billie Bossa Nova"
+*"Goldwing"
+*"What Was I Made For?"
+*"Oxytocin" / "Copycat"
+*"Ilomilo"
+*"I Love You"
+*"Your Power"
+*"TV"
+*"Bellyache"
+*"Ocean Eyes"
+*"Getting Older"
+*"Lost Cause"
+*"When the Party's Over"
+*"All the Good Girls Go to Hell"
+*"Everything I Wanted"
+*"Bad Guy"
+*"Happier Than Ever"
+*"Goodbye"}}
+|<ref>{{Cite magazine |last=Paul |first=Larisha |date=May 16, 2023 |title=Billie Eilish, Flume, the 1975 to Headline Music Midtown 2023 |url=https://www.rollingstone.com/music/music-news/2023-music-midtown-returning-to-atlanta-billie-eilish-flume-the-1975-1234736337/ |access-date=November 19, 2024 |magazine=[[Rolling Stone]]}}</ref>
+|-
+|June, 2027
+|Glastonbury Festival
+|Pilton
+|England
+|
+|<ref>{{Cite web |last=Snapes |first=Laura |date=November 18, 2026 |title=Sam Fender, Harry Styles and Billie Eilish to be youngest Glastonbury headliners of 21st century |url=https://www.theguardian.com/music/2026/nov/18/sam-fender-harry-styles-and-billie-eilish-to-be-youngest-glastonbury-headliners-of-21st-century |access-date=November 19, 2026 |website=[[The Guardian]]}}</ref>
+|-
+|June 30, 2027
+|[[Roskilde Festival]]
+|[[Roskilde]]
+|Denmark
+|
+|<ref>{{Cite web |last=Baker |first=Lizzie |date=November 19, 2026 |title=Billie Eilish lands Roskilde Festival headline slot after Glastonbury announcement |url=https://www.contactmusic.com/story/469/3647331/billie-eilish-lands-roskilde-festival-headline-slot-after-glastonbury-announcement |access-date=November 19, 2026 |website=[[Contactmusic.com]]}}</ref>
+|-
+|July 3, 2027
+|[[British Summer Time (concerts)|BST Hyde Park]]
+|London
+|England
+|
+|<ref>{{Cite web |last=Wells |first=Callum |date=November 20, 2026 |title=Billie Eilish announced as BST Hyde Park 2027 headliner |url=https://www.attitude.co.uk/culture/billie-eilish-announced-as-bst-hyde-park-2027-headliner-540280/ |access-date=November 20, 2026 |magazine=[[Attitude (magazine)|Attitude]]}}</ref>
+|}
+{{clear}}
+
+== Award shows ==
+{| class="wikitable plainrowheaders"
+|-
+! scope="col" style="width:10em;" | Date
+! scope="col" style="width:14em;" | Program
+! scope="col" style="width:7em;"  | City
+! scope="col" style="width:7em;"  | Country
+! scope="col" style="width:30em;" | Performed song(s)
+! scope="col" class="unsortable"  | {{Abbr|Ref.|Reference(s)}}
+|-
+|February 16, 2019
+|[[Swiss Music Awards]] 2019
+|[[Lucerne]]
+|Switzerland
+| rowspan="2" |"[[When the Party's Over (song)|When the Party's Over]]"
+|<ref>{{Cite web |date=January 23, 2019 |title=Swiss Music Awards 2019 – The Showacts und Nominees |url=https://www.loadsofmusic.com/2019/01/swiss-music-awards-2019-the-showacts-und-nominees/ |access-date=December 5, 2024 |website=Loads of Music}}</ref>
+|-
+|May 16, 2019
+|[[ASCAP Pop Music Awards]] 2019
+| rowspan="4" |[[Los Angeles]]
+| rowspan="4" |United States
+|<ref>{{Cite web |last=Willman |first=Chris |date=May 16, 2019 |title=Julia Roberts Salutes Billie Eilish at ASCAP Pop Awards |url=https://variety.com/2019/music/news/julia-roberts-salutes-billie-eilish-ascap-pop-awards-1203218328/ |access-date=December 6, 2024 |website=[[Variety (magazine)|Variety]]}}</ref>
+|-
+|November 24, 2019
+|[[American Music Awards of 2019]]
+|"[[All the Good Girls Go to Hell]]"
+|<ref>{{Cite magazine |last1=Kreps |first1=Daniel |last2=Reed |first2=Ryan |date=November 24, 2019 |title=2019 AMAs: See Billie Eilish Perform 'All the Good Girls Go to Hell' Surrounded by Flames |url=https://www.rollingstone.com/music/music-news/billie-eilish-2019-amas-american-music-awards-917726/ |access-date=November 13, 2024 |magazine=[[Rolling Stone]]}}</ref>
+|-
+|January 26, 2020
+|[[62nd Annual Grammy Awards]]
+|"When the Party's Over"
+|<ref>{{Cite magazine |last1=Spanos |first1=Brittany |last2=Martoccio |first2=Angie |date=January 26, 2020 |title=Billie Eilish Makes Grammys Debut With 'When the Party's Over' |url=https://www.rollingstone.com/music/music-news/grammys-2020-billie-eilish-finneas-when-the-partys-over-942126/ |access-date=November 13, 2024 |magazine=[[Rolling Stone]]}}</ref>
+|-
+|February 9, 2020
+|[[92nd Academy Awards]]
+|"[[Yesterday (The Beatles song)|Yesterday]]" <small>([[The Beatles]] cover)</small>
+|<ref>{{Cite magazine |last=Gonzales |first=Erica |date=February 9, 2020 |title=Billie Eilish Delivers a Haunting Performance at the 2020 Oscars |url=https://www.harpersbazaar.com/culture/art-books-music/a30837003/billie-eilish-performs-oscars-2020/ |access-date=November 13, 2024 |magazine=[[Harper's Bazaar]]}}</ref>
+|-
+|February 18, 2020
+|[[Brit Awards 2020]]
+|[[London]]
+|England
+|"[[No Time to Die (song)|No Time to Die]]"
+|<ref>{{Cite magazine |last=Lamarre |first=Carl |date=February 18, 2020 |title=Billie Eilish Flourishes With Debut Performance of Bond Song 'No Time to Die' at 2020 Brit Awards |url=https://www.billboard.com/music/awards/billie-eilish-no-time-to-die-2020-brit-awards-bond-song-8551314/ |access-date=November 13, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|November 22, 2020
+|[[American Music Awards of 2020]]
+|Los Angeles
+|United States
+| rowspan="2" |"[[Therefore I Am (song)|Therefore I Am]]"
+|<ref>{{Cite magazine |last=Ginsberg |first=Gab |date=November 22, 2020 |title=Watch Billie Eilish Pull Off a Staircase Stunt During 'Therefore I Am' Performance at the 2020 AMAs |url=https://www.billboard.com/music/awards/billie-eilish-performs-therefore-i-am-2020-amas-9488186/ |access-date=November 13, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|November 25, 2020
+|[[2020 ARIA Music Awards]]
+|[[Sydney]]{{Efn|Billie's performance was pre-recorded in Los Angeles and broadcast at the award show.}}
+|Australia
+|<ref>{{Cite web |date=November 25, 2020 |title=Billie Eilish wows fans with her incredible performance at ARIA Awards 2020 |url=https://www.thenews.com.pk/latest/749125-billie-eilish-wows-fans-with-her-incredible-performance-at-aria-awards-2020 |access-date=December 2, 2024 |website=[[The News International]]}}</ref>
+|-
+|March 14, 2021
+|[[63rd Annual Grammy Awards]]
+| rowspan="2" |Los Angeles
+| rowspan="5" |United States
+|"[[Everything I Wanted]]"
+|<ref>{{Cite web |last=Beresford |first=Trilby |date=March 14, 2021 |title=Grammys: Billie Eilish Performs "Everything I Wanted" Under Green Lighting on a Misty Stage |url=https://www.hollywoodreporter.com/news/general-news/billie-eilish-everything-i-wanted-2021-grammys-4147534/ |access-date=November 13, 2024 |website=[[The Hollywood Reporter]]}}</ref>
+|-
+|March 27, 2022
+|[[94th Academy Awards]]
+|"No Time to Die"
+|<ref>{{Cite magazine |last=Lynch |first=Joe |date=March 27, 2022 |title=Billie Eilish & FINNEAS Bring Moody 'No Time to Die' to 2022 Oscars |url=https://www.billboard.com/music/awards/oscars-2022-billie-eilish-finneas-no-time-to-die-1235049835/ |access-date=November 13, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|April 3, 2022
+|[[64th Annual Grammy Awards]]
+|[[Las Vegas]]
+|"[[Happier Than Ever (song)|Happier Than Ever]]"
+|<ref>{{Cite web |last=Willman |first=Chris |date=April 3, 2022 |title=Billie Eilish Rocks Out in Rain-Soaked Grammy Performance of 'Happier Than Ever' Wearing Taylor Hawkins Shirt |url=https://variety.com/2022/music/news/billie-eilish-grammys-performance-happier-than-ever-1235222123/ |access-date=November 13, 2024 |website=[[Variety (magazine)|Variety]]}}</ref>
+|-
+|February 4, 2024
+|[[66th Annual Grammy Awards]]
+| rowspan="2" |Los Angeles
+| rowspan="2"|"[[What Was I Made For?]]"
+|<ref>{{Cite magazine |last1=Spanos |first1=Brittany |last2=Madarang |first2=Charisma |date=February 4, 2024 |title=Billie Eilish Delivers Aching 'What Was I Made For?' Performance With Finneas At 2024 Grammys |url=https://www.rollingstone.com/music/music-news/billie-eilish-2024-grammys-performance-what-was-i-made-for-1234959158/ |access-date=November 13, 2024 |magazine=[[Rolling Stone]]}}</ref>
+|-
+|March 10, 2024
+|[[96th Academy Awards]]
+|<ref>{{Cite web |last1=Garcia |first1=Thania |last2=Thompson |first2=Jaden |date=March 10, 2024 |title=Billie Eilish Stuns the Oscars With 'What Was I Made For?' Live Performance, Earns Standing Ovation |url=https://variety.com/2024/music/news/billie-elish-what-was-i-made-for-performance-oscars-2024-1235893593/ |access-date=November 13, 2024 |website=[[Variety (magazine)|Variety]]}}</ref>
+|-
+|November 1, 2024
+|[[NRJ Music Award]]s 2024
+|[[Cannes]]
+|France
+|"[[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]"{{Efn|The performance was recorded from one of the [[Hit Me Hard And Soft: The Tour]] shows.}}
+|<ref>{{Cite web |last=Laura |date=November 2, 2024 |title=NRJ Music Awards 2024 - Billie Eilish interprète le poétique "Birds of a Feather" |url=https://www.nrj.fr/music-awards/videos/billie-eilish-interprete-le-poetique-birds-of-a-feather-71363376 |access-date=December 1, 2024 |website=[[NRJ]]}}</ref>
+|-
+|February 2, 2025
+|[[67th Annual Grammy Awards]]
+| rowspan="2" |Los Angeles
+| rowspan="2" |United States
+|"Birds of a Feather"
+|<ref>{{Cite web |last=Dailey |first=Hannah |date=February 2, 2025 |title=Billie Eilish Pays Tribute to L.A. With Nostalgic ‘Birds of a Feather’ Performance at the 2025 Grammys |url=https://www.billboard.com/music/awards/billie-eilish-birds-of-a-feather-2025-grammys-1235890355/ |access-date=February 4, 2025 |website=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|March 17, 2025
+|[[2025 iHeartRadio Music Awards]]
+|"[[Wildflower (Billie Eilish song)|Wildflower]]"
+|<ref>{{Cite web |last=Tate |first=Sarah |date=March 17, 2025 |title=Billie Eilish Captivates Crowd With Ethereal 'WILDFLOWER' Performance |url=https://www.iheart.com/content/2025-03-17-billie-eilish-captivates-crowd-with-ethereal-wildflower-performance/ |access-date=March 19, 2025 |website=[[iHeart Radio]]}}</ref>
+|}
+
+{{clear}}
+
+==TV shows and specials==
+{| class="wikitable sortable plainrowheaders" 
+|-
+! scope="col" style="width:10em;" | Date
+! scope="col" style="width:14em;" | Program
+! scope="col" style="width:7em;"  | City
+! scope="col" style="width:7em;"  | Country
+! scope="col" style="width:30em;" | Performed song(s)
+! scope="col" class="unsortable"  | {{Abbr|Ref.|Reference(s)}}
+|-
+|February 11, 2017
+|Lexus Amazing Performances
+| rowspan="2" |[[Los Angeles]]
+| rowspan="3" |United States
+| rowspan="3" |"[[Ocean Eyes (song)|Ocean Eyes]]"
+|<ref>{{Cite web |last=CBS New York |date=February 8, 2017 |title=Tune-in to see Billie Eilish on Lexus Amazing Performances FEB 11 at 11:35PM on WCBS2 |url=https://www.facebook.com/CBSNewYork/videos/tune-in-to-see-billie-eilish-on-lexus-amazing-performances-feb-11-at-1135pm-on-w/10154596298634024/ |access-date=December 5, 2024 |website=[[Facebook]]}}</ref>
+|-
+|September 20, 2017
+|''[[The Late Late Show with James Corden]]''
+|<ref>{{Cite web |last=Riddell |first=Rose |date=September 21, 2017 |title=Must-watch: Billie Eilish performs 'Ocean Eyes' live on The Late Late Show. |url=https://www.coupdemainmagazine.com/billie-eilish/13288 |access-date=November 14, 2024 |website=Coup de Main Magazine}}</ref>
+|-
+|October 18, 2017
+|[[MTV]] TRL
+|New York City
+|<ref>{{Cite web |last=Billie Eilish |date=October 18, 2017 |title=waaatch MTV today at 3:30p EST to see me live on #TRL ;)) |url=https://www.facebook.com/photo.php?fbid=689337824599369&id=399778650221956&set=a.400707963462358&_rdr |access-date=December 5, 2024 |website=[[Facebook]]}}</ref>
+|-
+|March 1, 2018
+|[[The Box Plus Network]]'s Fresh Focus Artist of the Month
+|[[London]]
+|England
+|"[[Bellyache (Billie Eilish song)|Bellyache]]"
+|<ref>{{Cite web |title=Fresh Focus: Billie Eilish / Fresh Brand |url=https://katcatstudio.com/box-fresh |access-date=December 8, 2024 |website=KatCats Studio}}</ref>
+|-
+|March 22, 2018
+|''[[The Tonight Show Starring Jimmy Fallon]]''
+|New York City
+| rowspan="2" |United States
+|{{Flat list|* "Bellyache"
+* "Call Me Back" <small> ([[The Strokes]] cover)</small>}}
+|<ref>{{Cite web |last=Graves |first=Shahlin |date=March 24, 2018 |title=Watch: Billie Eilish performs 'Bellyache' live on The Tonight Show. |url=https://www.coupdemainmagazine.com/billie-eilish/14034 |access-date=November 14, 2024 |website=Coup de Main Magazine}}</ref><ref>{{Cite magazine |last=Helman |first=Peter |date=April 4, 2018 |title=Watch Billie Eilish's Acoustic Cover of The Strokes from 'The Tonight Show' |url=https://www.billboard.com/music/pop/tonight-show-billie-eilish-acoustic-cover-the-strokes-call-me-back-8286344/ |access-date=December 5, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|October 10, 2018
+|''[[The Ellen DeGeneres Show]]''
+|Los Angeles
+|"[[You Should See Me in a Crown]]"
+|<ref>{{Cite web |last=Schatz |first=Lake |date=October 10, 2018 |title=Billie Eilish performs "you should see me in a crown" on Ellen: Watch |url=https://consequence.net/2018/10/billie-eilish-ellen-see-me-crown/ |access-date=November 14, 2014 |website=[[Consequence (publication)]]}}</ref>
+|-
+|February 19, 2019
+|''[[Quotidien]]''
+|[[Paris]]
+|France
+|"[[When the Party's Over (song)|When the Party's Over]]"
+|<ref>{{Cite web |last=Billie Eilish |date=February 21, 2019 |title=Mon live chez Quotidien |url=https://www.facebook.com/billieeilish/videos/mon-live-chez-quotidien-bitlybeq50r%C3%A9%C3%A9coutez-when-the-partys-over-bitlybeq12/831245150570254/ |access-date=December 6, 2024 |website=[[Facebook]]}}</ref>
+|-
+|March 28, 2019
+|''[[Jimmy Kimmel Live!]]''
+| rowspan="2" |Los Angeles
+| rowspan="6" |United States
+|{{Flat list|* "[[Bury a Friend]]"
+* "[[Bad Guy (Billie Eilish song)|Bad Guy]]"}}
+|<ref>{{Cite magazine |last=Acevedo |first=Angelica |date=April 1, 2019 |title=Billie Eilish Gives Ominous Performance Of 'Bury a Friend' On 'Jimmy Kimmel': Watch |url=https://www.billboard.com/music/pop/billie-eilish-performs-bury-a-friend-jimmy-kimmel-video-8504925/ |access-date=November 14, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref><ref>{{Cite web |last=Stuart |first=Juliette |date=May 14, 2019 |title=Billie Eilish performs 'Bad Guy' on Jimmy Kimmel Live. |url=https://www.coupdemainmagazine.com/billie-eilish/15655 |access-date=December 5, 2024 |website=Coup de Main Magazine}}</ref>
+|-
+|April 1, 2019
+|''The Ellen DeGeneres Show''
+|"When the Party's Over"
+|<ref>{{Cite magazine |last=Reed |first=Ryan |date=April 1, 2019 |title=Watch Billie Eilish Play Atmospheric 'When the Party's Over' on 'Ellen' |url=https://www.rollingstone.com/music/music-news/billie-eilish-when-the-partys-over-ellen-816368/ |access-date=November 14, 2024 |magazine=[[Rolling Stone]]}}</ref>
+|-
+|September 28, 2019
+|''[[Saturday Night Live]]''
+|New York City
+|{{flat list|*"Bad Guy" 
+*"[[I Love You (Billie Eilish song)|I Love You]]"}}
+|<ref>{{Cite magazine |last=Hughes |first=Hilary |date=September 29, 2019 |title=Billie Eilish Defies Gravity With 'SNL' Performance of 'Bad Guy': Watch |url=https://www.billboard.com/music/pop/billie-eilish-snl-bad-guy-i-love-you-acoustic-8531664/ |access-date=November 14, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|December 9, 2019
+|''The Late Late Show with James Corden''
+| rowspan="3" |Los Angeles
+|"Ocean Eyes" <small>(with [[Alicia Keys]])</small>
+|<ref>{{Cite web |last=Close |first=Paris |date=December 10, 2019 |title=Billie Eilish & Alicia Keys' 'Ocean Eyes' Duet Is What Dreams Are Made Of |url=https://www.iheart.com/content/2019-12-10-billie-eilish-alicia-keys-ocean-eyes-duet-is-what-dreams-are-made-of/ |access-date=November 14, 2024 |website=[[iHeartRadio]]}}</ref>
+|-
+|March 30, 2020
+|Homefest: James Corden's Late Late Show Special
+|"[[Everything I Wanted]]"
+|<ref>{{Cite web |last=Nattress |first=Katrina |date=April 1, 2020 |title=Billie Eilish and Finneas Perform From Home While Petting Puppies |url=https://www.iheart.com/content/2020-04-01-billie-eilish-and-finneas-perform-from-home-while-petting-puppies/ |access-date=November 27, 2024 |website=[[iHeart Radio]]}}</ref>
+|-
+|October 5, 2020
+|''The Tonight Show Starring Jimmy Fallon''
+|"[[No Time to Die (song)|No Time to Die]]"
+|<ref>{{Cite magazine |last=Gallagher |first=Ali |date=October 6, 2020 |title=Watch Billie Eilish perform 'No Time to Die' on 'Fallon' |url=https://www.nme.com/news/music/watch-billie-eilish-perform-no-time-to-die-on-fallon-2772710 |access-date=December 6, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|December 25, 2020
+|[[Music Station]] ULTRA SUPER LIVE
+| {{N/a}}
+|Japan
+|"Bad Guy"
+|<ref>{{Cite web |last=Ronald |title=Song List Released for "MUSIC STATION ULTRA SUPER LIVE 2020" |url=https://aramajapan.com/news/tvmovie/musicaward-show/song-list-released-for-music-station-ultra-super-live-2020/110746/ |access-date=December 1, 2024 |website=Arama Japan|date= December 18, 2020}}</ref>
+|-
+|May 10, 2021
+|''[[The Late Show with Stephen Colbert]]''
+| rowspan="2" |New York
+| rowspan="8" |United States
+|"[[Your Power]]"
+|<ref>{{Cite web |last=Kiefer |first=Halle |date=May 11, 2021 |title=Billie Eilish Brings 'Your Power' to the Desert for The Late Show With Stephen Colbert |url=https://www.vulture.com/2021/05/watch-billie-eilish-perform-your-power-on-the-late-show.html |access-date=November 14, 2024 |website=[[Vulture (magazine)|Vulture]]}}</ref>
+|-
+|August 9, 2021
+|''The Tonight Show Starring Jimmy Fallon''
+| rowspan="2" |"[[Happier Than Ever (song)|Happier Than Ever]]"
+|<ref>{{Cite magazine |last=Zemler |first=Emily |date=August 10, 2021 |title=Watch Billie Eilish Perform 'Happier Than Ever' on 'Fallon' |url=https://www.rollingstone.com/music/music-news/billie-eilish-happier-than-ever-fallon-1210062/ |access-date=December 6, 2024 |magazine=[[Rolling Stone]]}}</ref>
+|-
+|October 13, 2021
+|''Jimmy Kimmel Live!''
+|Los Angeles
+|<ref>{{Cite magazine |last=Zemler |first=Emily |date=October 14, 2021 |title=Billie Eilish Performs 'Happier Than Ever,' Punches Kimmel in the Stomach |url=https://www.rollingstone.com/music/music-news/billie-eilish-happier-than-ever-kimmel-1241909/ |access-date=November 14, 2024 |magazine=[[Rolling Stone]]}}</ref>
+|-
+|December 11, 2021
+| rowspan="2" |''Saturday Night Live''
+| rowspan="5" |New York City
+| {{Flat list|* "Happier Than Ever"
+* "[[Male Fantasy]]"}}
+|<ref>{{Cite magazine |last=Peters |first=Mitchell |date=December 12, 2021 |title=Billie Eilish Performs 'Happier Than Ever' & 'Male Fantasy' on 'Saturday Night Live': Watch |url=https://www.billboard.com/music/pop/billie-eilish-snl-performances-video-1235008427/ |access-date=November 14, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|December 16, 2023
+| {{Flat list|* "[[What Was I Made For?]]" 
+* "[[Have Yourself a Merry Little Christmas]]"}}
+|<ref>{{Cite magazine |last=Peters |first=Mitchell |date=December 17, 2023 |title=Billie Eilish Gives Emotional Performance of 'Barbie' Song 'What Was I Made For?' on 'SNL': Watch |url=https://www.billboard.com/music/music-news/billie-eilish-snl-barbie-song-greta-gerwig-video-1235560540/ |access-date=November 14, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|May 21, 2024
+| rowspan="2" |''The Late Show with Stephen Colbert''
+|"[[Lunch (song)|Lunch]]"
+|<ref>{{Cite magazine |last=Kaufman |first=Gil |date=May 22, 2024 |title=Billie Eilish Calls 'Hit Me Hard and Soft' the 'Most Genuine Thing I've Ever Made' on 'Late Show' |url=https://www.billboard.com/music/pop/billie-eilish-performance-lunch-talks-hit-me-hard-and-soft-colbert-1235689713/ |access-date=November 14, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|June 10, 2024
+|"The Greatest"
+|<ref>{{Cite magazine |last=Kaufman |first=Gil |date=June 11, 2024 |title=Billie Eilish Soars From a Whisper to a Scream During 'The Greatest' on 'Late Show' |url=https://www.billboard.com/music/pop/billie-eilish-the-greatest-live-debut-performance-late-show-1235706765/ |access-date=November 14, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|October 19, 2024
+|''Saturday Night Live''
+| {{Flat list|* "[[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]" 
+* "[[Wildflower (Billie Eilish song)|Wildflower]]"}}
+|<ref>{{Cite magazine |last=Peters |first=Mitchell |date=October 20, 2024 |title=Billie Eilish Appears Among the Clouds With Finneas for 'Birds of a Feather' & 'Wildflower' on 'SNL': Watch |url=https://www.billboard.com/music/music-news/billie-eilish-snl-birds-of-a-feather-wildflower-videos-1235806391/ |access-date=November 14, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|}
+
+{{clear}}
+
+==Radio shows and specials==
+{| class="wikitable sortable plainrowheaders" 
+|-
+! scope="col" style="width:10em;" | Date
+! scope="col" style="width:14em;" | Program
+! scope="col" style="width:7em;"  | City
+! scope="col" style="width:7em;"  | Country
+! scope="col" style="width:30em;" | Performed song(s)
+! scope="col" class="unsortable"  | {{Abbr|Ref.|Reference(s)}}
+|-
+|January 31, 2017
+|[[KCSN|We Found New Music with Grant Owens]]
+| rowspan="2" |[[Los Angeles]]
+| rowspan="2" |United States
+|"[[Ocean Eyes (song)|Ocean Eyes]]"
+|<ref>{{Cite web |title=Billie Eilish Performance + Interview |url=https://wefoundnewmusic.com/billie-eilish-performance-interview/ |access-date=November 30, 2024 |website=WFNM with Grant Owens|date=February 2017 }}</ref>
+|-
+|August 11, 2017
+|[[Heard Well]] Radio
+|{{Flat list|* "Ocean Eyes"
+* "[[Copycat (Billie Eilish song)|Copycat]]"}}
+|<ref>{{Cite web |last=Heard Well |date=August 17, 2018 |title=Billie Eilish + The Day of Her First Album Release (feat. Connor Franta) {{!}} Heard Well |url=https://www.youtube.com/watch?v=l4xgV2t5_Eo |access-date=December 5, 2024 |via=[[YouTube]]}}</ref><ref>{{Cite web |last=Billie Eilish |date=August 11, 2017 |title=hanging out on Heard Well radio playin sum new songs at 5 |url=https://www.facebook.com/billieeilish/photos/a.404613593071795/661158140750671/?type=3&theater |access-date=December 5, 2024 |website=[[Facebook]]}}</ref>
+|-
+|February 8, 2018
+|''[[Like a Version]]''
+|[[Sydney]]
+|Australia
+| {{Flat list| * "[[Bellyache (Billie Eilish song)|Bellyache]]" 
+* "[[Bad (Michael Jackson song)|Bad]]" <small>([[Michael Jackson]] cover)</small>}}
+|<ref>{{Cite web |date=February 8, 2018 |title=Billie Eilish - 'bellyache' |url=https://www.abc.net.au/triplej/like-a-version/billie-eilish---original/9412104 |access-date=November 27, 2024 |website=[[Triple J]]}}</ref><ref>{{Cite web |date=February 9, 2018 |title=Billie Eilish covers Michael Jackson 'Bad' for Like A Version [2018] |url=https://www.abc.net.au/triplej/like-a-version/billieeillishcover/9412110 |access-date=November 27, 2024 |website=[[Triple J]]}}</ref>
+|-
+|October 29, 2018
+|[[Q101 (internet radio)|Q101]] - The Lounge 
+|[[Chicago]]
+| rowspan="2" |United States
+| {{Flat list|* "Ocean Eyes " 
+* "[[When the Party's Over (song)|When the Party's Over]]"
+* "Bellyache"}}
+|<ref>{{Cite web |date=January 11, 2019 |title=Billie Eilish – Bellyache |url=https://www.q101.com/2019/01/11/billie-eilish-bellyache/ |access-date=November 27, 2024 |website=[[Q101 (internet radio)|Q101]]}}</ref><ref>{{Cite web |last=Q101 |date=January 9, 2019 |title=Billie Eilish - Ocean Eyes [Live In The Lounge] |url=https://www.youtube.com/watch?v=YL2HRdjDKnw |access-date=November 27, 2024 |via=[[YouTube]]}}</ref><ref>{{Cite web |last=Q101 |date=January 9, 2019 |title=Billie Eilish - When The Party's Over [Live In The Lounge] |url=https://www.youtube.com/watch?v=8zR6IZc-RTM |access-date=November 27, 2024 |via=[[YouTube]]}}</ref>
+|-
+|November 20, 2018
+|[[SiriusXM]]
+|[[New York City]]
+| {{Flat list| * "[[You Should See Me in a Crown]]" 
+* "When the Party's Over"
+* "Telegraph Ave." <small>([[Childish Gambino]] cover)</small>}}
+|<ref>{{Cite magazine |last=Engelman |first=Nicole |date=November 21, 2018 |title=Billie Eilish Performs Stripped-Down Cover of Childish Gambino's 'Telegraph Ave': Watch |url=https://www.billboard.com/music/music-news/billie-eilish-cover-childish-gambino-telegraph-ave-siriusxm-8486220/ |access-date=November 27, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|February 13, 2019
+|[[DR P3]]
+|[[Copenhagen]]
+|Denmark
+|{{Flat list|* "When the Party's Over"
+* "[[Bury a Friend]]"}}
+|<ref>{{Cite web |last=DR P3 |date=February 15, 2019 |title=Billie Eilish snakker om familie, musik og største frygt |url=https://www.youtube.com/watch?v=2T7wZWeYw3Q |access-date=December 6, 2024 |via=[[YouTube]]}}</ref>
+|-
+|February 23, 2019
+|[[NPO 3FM]]
+|[[Utrecht]]
+|Netherlands
+| {{Flat list| * "Ocean Eyes" 
+* "When the Party's Over"
+* "[[idontwannabeyouanymore]]"
+* "Bellyache"
+* "[[Bury a Friend]]"}}
+|<ref>{{Cite web |date=February 24, 2019 |title=Dit was de 3FM Exclusive met Billie Eilish |url=https://www.npo3fm.nl/nieuws/3fm-nieuws/a1221671-0803-45c7-adb8-c5edfbbaf703/dit-was-de-3fm-exclusive-met-billie-eilish |access-date=November 27, 2024 |website=[[3FM]]}}</ref> 
+|-
+|February 26, 2019
+|[[BBC Radio 1]]'s Future Sounds with Annie Mac
+|[[London]]
+|England
+| {{Flat list| * "You Should See Me in a Crown" 
+* "Idontwannabeyouanymore"
+* "Ocean Eyes"
+* "Bury a Friend" 
+* "When The Party's Over"
+* "[[You Don't Get Me High Anymore]]" <small>([[Phantogram (band)|Phantogram]] cover)</small>}}
+|<ref>{{Cite web |date=February 26, 2019 |title=Radio 1's Future Sounds: Billie Eilish performs live |url=https://www.bbc.co.uk/programmes/m0002nz4 |access-date=November 29, 2024 |website=[[BBC Radio 1]]}}</ref><ref>{{Cite web |last=Graves |first=Shahlin |date=March 1, 2019 |title=Watch: Billie Eilish x BBC Radio 1 live session at Maida Vale. |url=https://www.coupdemainmagazine.com/billie-eilish/15331 |access-date=December 6, 2024 |website=Coup De Main Magazine}}</ref>
+|-
+|February 19, 2019
+|[[Virgin Radio (France)|Virgin Radio France]]
+|[[Paris]]
+|France
+|{{Flat list|* "When the Party's Over"
+* "Bury a Friend"}}
+|<ref>{{Cite web |last=Billie Eilish Updates |date=February 19, 2019 |title=billie at @VirginRadiofr today |url=https://x.com/eilishupdates/status/1097947558503219201 |access-date=December 6, 2024 |website=[[Twitter|X]]}}</ref>
+|-
+|March 6, 2019
+|BBC Radio 1's Future Sounds with Annie Mac
+| rowspan="2" |London
+| rowspan="2" |England
+|"[[Wish You Were Gay]]"
+|<ref>{{Cite web |last=BB Radio 1 |date=March 6, 2019 |title=Billie Eilish performs 'wish you were gay' for Annie Mac |url=https://www.facebook.com/bbcradio1/videos/billie-eilish-performs-wish-you-were-gay-for-annie-mac/334977650695661/ |access-date=December 6, 2024 |website=[[Facebook]]}}</ref><ref>{{Cite web |date=March 6, 2019 |title=Billie Eilish Performs New Song "wish you were gay" on BBC Radio 1 |url=https://www.pmstudio.com/music/music.html?page=20190306-9053 |access-date=December 6, 2024 |website=pm studio world wide music news}}</ref>
+|-
+|March 31, 2019 
+|BBC Radio 1 Piano Sessions
+| {{Flat list| * "When The Party's Over" 
+* "The End Of The World" <small>([[Rob Dickinson]] cover)</small>}}
+|<ref>{{Cite web |last=Stuart |first=Juliette |date=April 3, 2019 |title=Watch: Billie Eilish covers 'The End Of The World'. |url=https://www.coupdemainmagazine.com/billie-eilish/15504 |access-date=November 29, 2024 |website=Coup de Main Magazine}}</ref><ref>{{Cite web |date=March 31, 2019 |title=Billie Eilish plays the Radio 1 Piano Sessions |url=https://www.bbc.co.uk/programmes/m0003p1j |access-date=November 29, 2024 |website=[[BBC Radio 1]]}}</ref>
+|-
+|May 2, 2019
+|[[Nova (radio network)|Nova]]'s Red Room
+|[[Melbourne]]
+|Australia
+| {{Flat list| * "[[Bad Guy (Billie Eilish song)|Bad Guy]]" 
+* "Idontwannabeyouanymore"
+* "[[My Strange Addiction (song)|My Strange Addiction]]"
+* "Bury a Friend" 
+* "[[All the Good Girls Go to Hell]]"
+* "When The Party's Over"}}
+|<ref>{{Cite web |last=Parker |first=Ally |date=May 2, 2019 |title=Watch: Billie Eilish live in Nova's Red Room |url=https://novafm.com.au/article/billie-eilishs-nova-red-room-performance-will-knock-your-socks |access-date=November 29, 2024 |website=[[Nova 100]]}}</ref><ref>{{Cite web |last=Universal Music Australia |date=October 12, 2022 |title=Billie Eilish - Live Set {{!}} Nova's Red Room (Australia 2019) |url=https://www.youtube.com/watch?v=dwANOwPYazI |access-date=November 29, 2024 |via=[[YouTube]]}}</ref>
+|-
+|September 29, 2019
+|''[[The Howard Stern Show]]''
+|New York City
+| rowspan="2" |United States
+| {{Flat list| * "All The Good Girls Go to Hell" 
+* "When The Party's Over"}}
+|<ref>{{Cite magazine |last=Aniftos |first=Rania |date=September 30, 2019 |title=Billie Eilish Says She Never Thought Fans Would Like 'Bad Guy': 'I Don't Know What People Want Anymore' |url=https://www.billboard.com/music/music-news/billie-eilish-never-thought-fans-would-like-bad-guy-8531799/ |access-date=November 29, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref><ref>{{Cite web |last=The Howard Stern Show |date=October 1, 2019 |title=Billie Eilish "When the Party's Over" Live on the Howard Stern Show |url=https://www.youtube.com/watch?v=ZzNuwjErYlE |access-date=November 29, 2024 |via=[[YouTube]]}}</ref>
+|-
+|December 3, 2020
+|[[Alt Nation]]
+|Los Angeles
+| {{Flat list| * "[[Therefore I Am (Billie Eilish song)|Therefore I Am]]" 
+* "[[Everything I Wanted]]"
+* "Ocean Eyes"
+* "[[Something (The Beatles song)|Something]]" <small>([[The Beatles]] cover)</small>}}
+|<ref>{{Cite web |date=December 3, 2020 |title=Get to Know Billie Eilish Better During a Special Performance and Interview on Alt Nation |url=https://www.siriusxm.com/blog/get-to-know-billie-eilish-better-during-a-special-performance-interview-on-alt-nation |access-date=November 29, 2024 |website=[[SiriusXM]]}}</ref>
+|-
+|July 29, 2021
+|Unserding Radio Exclusive Performance
+|{{N/a}}{{efn|Eilish's performance was pre-recorded and broadcast during the radio show.}}
+|Germany
+|{{Flat list|* "[[NDA (Billie Eilish song)|NDA]]"
+* "Billie Bossa Nova"}}
+|<ref>{{Cite web |date=July 29, 2021 |title=Exklusiv: Live-Session von Billie Eilish |url=https://www.unserding.de/unserding/musik/themen/20210729_billie_eilish_exklusiv_album_unserding_100.html |access-date=December 6, 2024 |website=UNSERDING}}</ref>
+|-
+|August 5, 2021
+|[[Live Lounge]]
+|London
+|England
+| {{Flat list| * "[[Getting Older]]" 
+* "[[NDA (Billie Eilish song)|NDA]]"
+* "I Didn't Change My Number"
+* "[[I'm in the Mood for Love]]" <small>([[Julie London]] cover)</small>}}
+|<ref>{{Cite magazine |last=Shaffer |first=Claire |date=August 5, 2021 |title=Billie Eilish Covers 'I'm in the Mood for Love' on BBC Radio 1's Live Lounge |url=https://www.rollingstone.com/music/music-news/billie-eilish-im-in-the-mood-for-love-bbc-radio-1-1208018/ |access-date=November 29, 2024 |magazine=[[Rolling Stone]]}}</ref>
+|-
+|December 13, 2021
+|''The Howard Stern Show''
+|New York City
+| rowspan="2" |United States
+| {{Flat list| * "Everybody Dies" 
+* "[[Your Power]]"}}
+|<ref>{{Cite web |date=December 13, 2021 |title=Billie Eilish Opens Up About Surviving COVID and Hosting 'SNL' |url=https://www.howardstern.com/news/2021/12/13/billie-eilish-performs-2-songs-live-in-studio-and-opens-up-about-surviving-covid-and-hosting-snl/ |access-date=November 29, 2024 |website=[[The Howard Stern Show]]}}</ref>
+|-
+|December 22, 2024
+|[[KCRW]]
+|[[Santa Monica]]
+|{{Flat list|* "The Greatest"
+* "[[Wildflower (Billie Eilish song)|Wildflower]]"
+* "[[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]"}}
+|<ref>{{Cite web |last=Carmel |first=Novena |date=December 9, 2024 |title=KCRW exclusive: Billie Eilish and Finneas in conversation |url=https://www.kcrw.com/music/shows/morning-becomes-eclectic/billie-eilish-finneas-hit-me-hard-and-soft-grammys-interview |access-date=December 22, 2024 |website=[[KCRW]]}}</ref>
+|}
+{{clear}}
+
+== Other performances ==
+{| class="wikitable plainrowheaders"
+|-
+! scope="col" | Date
+! scope="col" class="unsortable" | Event
+! scope="col" class="unsortable" | City
+! Country
+! Venue
+! scope="col" class="unsortable" | Performed song(s)
+! scope="col" class="unsortable" | {{Abbr|Ref.|Reference(s)}}
+|-
+|June 28, 2016
+|[[Shazam (music app)|Shazam]]
+| rowspan="3" |[[Los Angeles]]
+| rowspan="3" |United States
+|Shazam Los Angeles
+|{{N/a}}
+|<ref>{{Cite web |last=Ramon |date=June 28, 2016 |title=Thanks so much to @Billie_eilish for stopping by #ShazamLA today and playing some wonderful tunes! |url=https://x.com/RamonSmikle/status/747910000526270464 |access-date=December 8, 2024 |website=[[Twitter|X]]}}</ref>
+|-
+| August 8, 2016
+| [[Sofar Sounds]] 
+| {{N/a}}
+| "[[Six Feet Under (Billie Eilish song)|Six Feet Under]]"
+|<ref>{{Cite web |date=July 14, 2021 |title=12 Artists Who Played Sofar Before They Were Famous |url=https://www.sofarsounds.com/blog/articles/11-artists-who-played-sofar-before-they-were-famous1 |access-date=December 1, 2024 |website=[[Sofar Sounds]]}}</ref>
+|-
+|February 27, 2017
+|[[Nylon (magazine)|Nylon]]'s exclusive performance
+|Exquisite Studio
+| {{Flat list|* "[[Ocean Eyes (song)|Ocean Eyes]]" 
+* "Six Feet Under"
+* "[[Bellyache (Billie Eilish song)|Bellyache]]"}}
+|<ref>{{Cite web |last=Bryant |first=Taylor |date=February 27, 2017 |title=Watch Singer Billie Eilish's Exquisite Studio Performance |url=https://www.nylon.com/articles/billie-eilish-performance-video |access-date=December 1, 2024 |website=[[Nylon (magazine)|Nylon]]}}</ref>
+|-
+|August 15, 2017
+|[[A Colors Show]]
+|[[Berlin]]
+|Germany
+|Colors Studio
+|"[[Watch (Billie Eilish song)|Watch]]"
+|<ref>{{Cite web |title=Billie Eilish – watch {{!}} A COLORS SHOW |url=https://colorsxstudios.com/shows/billie-eilish-watch-a-colors-show |access-date=December 1, 2024 |website=[[ColorsxStudios]]}}</ref>
+|-
+|September 20, 2017
+|''[[Apple Music Up Next]]'' Session
+|Los Angeles
+| rowspan="12" |United States
+| {{N/a}}
+| {{Flat list|* "Bellyache" 
+* "Watch"
+* "Ocean Eyes"}}
+|<ref>{{Cite magazine |last=Stubblebine |first=Allison |date=September 20, 2017 |title=Billie Eilish Is Apple's New UpNext Artist: Exclusive |url=https://www.billboard.com/music/pop/apple-upnext-artist-billie-eilish-video-7972832/ |access-date=December 1, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref><ref>{{Cite web |date=September 20, 2017 |title=Up Next Session: Billie Eilish |url=https://music.apple.com/br/episode/up-next-session-billie-eilish/1276620460 |access-date=December 1, 2024 |website=[[Apple Music]]}}</ref>
+|-
+|October 7, 2017
+| rowspan="2" |Apple Store Performance
+|[[San Francisco]]
+|Apple Store at [[Union Square, San Francisco|Union Square]]
+|{{Flat list|* "[[Copycat (Billie Eilish song)|Copycat]]"
+* "[[Hotline Bling]]" <small>([[Drake (musician)|Drake]] cover)</small>
+* "[[Party Favor (song)|Party Favor]]"
+* "[[Idontwannabeyouanymore]]"
+* "Ocean Eyes"{{efn|Set list may be incomplete.}}}}
+|<ref>{{Cite web |last=Billie Eilish |date=October 7, 2017 |title=c u today san francisco #todayatapple |url=https://www.facebook.com/photo.php?fbid=684890935044058&id=399778650221956&set=a.400707963462358&locale=ga_IE |access-date=December 5, 2024 |website=[[Facebook]]}}</ref>
+|-
+|October 16, 2017
+|[[Brooklyn]]
+|Apple Store at [[Williamsburg, Brooklyn|Williamsburg]]
+| rowspan="2"{{N/a}}
+|<ref>{{Cite web |date=October 6, 2017 |title='@Apple Store Performance: @BillieEilish- Monday October 16th |url=https://nycplugged.com/apple-store-performance-billieeilish-monday-october-16th/ |access-date=December 5, 2024 |website=NYC Plugged}}</ref>
+|-
+|December 29, 2017
+|[[Brockhampton (band)|Brockhampton]]'s Prom
+|Los Angeles
+|[[El Rey Theatre (Los Angeles)|El Rey Theater]]
+|<ref>{{Cite web |last=Skelton |first=Eric |date=December 31, 2017 |title=Brockhampton's 2017 Prom Looked Amazing |url=https://www.complex.com/pigeons-and-planes/a/eric-skelton/brockhampton-2017-prom |access-date=December 1, 2024 |website=[[Complex Networks|Complex]]}}</ref>
+|-
+|February 5, 2018
+|[[General Pants Co.]] Performance
+|Sydney
+|General Pants Co. at [[George Street, Sydney|George Street]]
+|{{Flat list|* "Ocean Eyes"
+* "Copycat"
+* "Idontwannabeyouanymore"
+* "Watch"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "Bellyache"
+* "[[My Boy (Billie Eilish song)|My Boy]]"}}
+|<ref>{{Cite web |last=Graves |first=Shahlin |date=January 25, 2018 |title=Billie Eilish to play free all ages Sydney in-store. |url=https://www.coupdemainmagazine.com/billie-eilish/13817 |access-date=December 5, 2024 |website=Coup De Main Magazine}}</ref>
+|-
+|May 13, 2018
+|[[KITS|ALT 105.3]] BFD 2018
+|[[Concord, California|Concord]]
+|[[Concord Pavilion]]
+|{{Flat list|* "Bellyache"
+* "Idontwannabeyouanymore"
+* "Watch"
+* "[[Bored (Billie Eilish song)|Bored]]"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "Ocean Eyes"
+* "My Boy"
+* "Copycat"}}
+|<ref>{{Cite web |last=Riddell |first=Rose |date=July 2, 2018 |title=Watch: Billie Eilish debut 'Bitches Broken Hearts' live for the first time. |url=https://www.coupdemainmagazine.com/billie-eilish/14613 |access-date=December 5, 2018 |website=Coup De Main Magazine}}</ref><ref>{{Cite web |title=New ALT 105.3 BFD: Blink 182, The Dirty Heads, The War On Drugs, AWOLNATION & Judah and The Lion at Toyota Pavilion at Concord |url=https://www.concordamp.com/events/new-alt-105-3-bfd-blink-182-the-dirty-heads-the-war-on-drugs-awolnation-judah-and-the-lion/ |access-date=December 5, 2024 |website=Concord Pavilion Tickets|date=April 20, 2018 }}</ref>
+|-
+|October 27, 2018
+|[[Vevo]] LIFT Live Sessions
+|Brooklyn
+|Vevo Studio
+| {{Flat list| * "Bellyache" 
+* "[[When the Party's Over (song)|When the Party's Over]]"
+* "[[You Should See Me in a Crown]]"}}  
+|<ref>{{Cite web |last=Fanelli |first=Laurie |date=November 18, 2018 |title=Vevo LIFT series features intimate performances by Billie Eilish |url=https://www.eponymousreview.com/4400/vevo-lift-series-billie-eilish-2018/ |access-date=December 1, 2024 |website=Eponymous Review}}</ref>
+|-
+|October 27, 2017 
+| rowspan="2" |[[Mahogany Sessions]]
+| rowspan="3" |Los Angeles
+| rowspan="2" {{N/a}}
+|"Copycat"
+|<ref>{{Cite web |last=Riddell |first=Rose |date=October 30, 2017 |title=Watch: Billie Eilish perform 'COPYCAT' acoustic. |url=https://www.coupdemainmagazine.com/billie-eilish/13457 |access-date=December 1, 2024 |website=Coup de Main Magazine}}</ref>
+|-
+|November 2, 2017 
+|"Party Favor"
+|<ref>{{Cite web |last=Mahogany |date=November 2, 2017 |title=Billie Eilish - Party Favor (Acoustic) {{!}} Mahogany Session |url=https://www.youtube.com/watch?v=qdMnBgzSdeo |access-date=December 1, 2024 |via=[[YouTube]]}}</ref>
+|-
+|April 3, 2018
+|A Colors Show
+|Colors Studio
+|"Idontwannabeyouanymore"
+|<ref>{{Cite web |last=Graves |first=Shahlin |date=April 12, 2018 |title=Watch: Billie Eilish performs 'idontwannabeyouanymore' for Colors. |url=https://www.coupdemainmagazine.com/billie-eilish/14143 |access-date=December 1, 2024 |website=Coup de Main Magazine}}</ref>
+|-
+|September 15, 2018
+|[[Music Midtown]]{{Efn|Eilish appeared as a surprise guest performer on the [[Thirty Seconds to Mars]] set at [[Music Midtown]].}}
+|[[Atlanta]]
+|[[Piedmont Park]] 
+|"Hurricane" <small>(with [[Thirty Seconds to Mars]])</small>
+|<ref>{{Cite web |last=Hoffman |first=Lauren |date=September 17, 2018 |title=Thirty Seconds to Mars Joined by Billie Eilish for 'Hurricane' Performance |url=https://www.audacy.com/blogs/lauren-hoffman/thirty-seconds-mars-joined-billie-eilish-hurricane-performance |access-date=December 2, 2024 |website=[[Audacy]]}}</ref>
+|- 
+|November 6, 2018 
+|Vevo DSCVR Artists to Watch 2018
+| rowspan="2" |Los Angeles
+| {{N/a}}
+|"My Boy"
+|<ref>{{Cite magazine |last=Kress |first=Bryan |date=November 6, 2017 |title=Vevo Reveals First 2018 Artist To Watch Billie Eilish on 'dscvr' Series: Exclusive |url=https://www.billboard.com/pro/billie-eilish-vevo-2018-artist-to-watch-dscvr-series/ |access-date=December 1, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|November 18, 2018
+|Concert for Tommy's Field
+| rowspan="21" |United States
+|[[Orpheum Theatre (Los Angeles)|Orpheum Theater]]
+| {{Flat list|* "Bellyache" 
+* "Idontwannabeyouanymore"
+* "Copycat"
+* "When the Party's Over"
+* "Ocean Eyes"}}
+|<ref>{{Cite web |date=November 14, 2018 |title=Contest: Concert for Tommy's Field |url=https://thescenestar.typepad.com/ss/2018/11/contest-concert-for-tommys-field-at-the-orpheum.html |access-date=December 1, 2024 |website=The Scenestar}}</ref><ref>{{Cite web |title=Concert For Tommy's Field |url=https://dolosangeles.com/events/2018/11/18/the-concert-for-tommy-s-field |access-date=December 1, 2024 |website=DoLA}}</ref>
+|-
+|November 20, 2018
+|Apple Holiday Campaign Performance
+|[[Santa Monica]]
+|Apple Store at [[Third Street Promenade]] 
+|"[[Come Out and Play (Billie Eilish song)|Come Out and Play]]"
+|<ref>{{Cite web |last=Natividad |first=Angela |date=November 20, 2018 |title=Apple's Holiday Ad Is a Beautiful Ode to the Gifts We Carry Inside |url=https://musebyclios.com/advertising/apples-holiday-ad-beautiful-ode-gifts-we-carry-inside/ |access-date=December 5, 2024 |website=Muse by Clios}}</ref>
+|-
+|December 9, 2018
+|[[KROQ Almost Acoustic Christmas]]
+|[[Inglewood, California|Inglewood]]
+|[[Kia Forum]]
+|{{Flat list|* "Bellyache" 
+* "[[Bitches Broken Hearts]]"
+* "Idontwannabeyouanymore"
+* "Come Out and Play"
+* "You Should See Me in a Crown"
+* "When the Party's Over"
+* "Ocean Eyes"}}
+|<ref>{{Cite magazine |last=Baltin |first=Steve |date=December 10, 2018 |title=Billie Eilish, Smashing Pumpkins & More Make KROQ Almost Acoustic Xmas a Compelling Mix of Old & New |url=https://www.billboard.com/music/rock/kroq-almost-acoustic-xmas-recap-billie-eilish-smashing-pumpkins-8489543/ |access-date=December 5, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|December 10, 2018
+|[[KNRK]]'s December to Remember
+|[[Portland, Oregon|Portland]]
+|[[Crystal Ballroom (Portland, Oregon)|Crystal Ballroom]]
+|{{Flat list|* "My Boy"
+* "Idontwannabeyouanymore"
+* "Come Out and Play"
+* "Bored"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "Bitches Broken Hearts"
+* "Six Feet Under"
+* "Watch"
+* "When the Party's Over"
+* "You Should See Me in a Crown"
+* "[[Hostage (Billie Eilish song)|Hostage]]"
+* "Bellyache" 
+* "[[Lovely (Billie Eilish and Khalid song)|Lovely]]"
+* "Ocean Eyes"
+* "Copycat"}}
+|<ref>{{Cite web |last=Campuzano |first=Eder |date=October 11, 2018 |title=Death Cab, Young the Giant headline December to Remember 2018 |url=https://www.oregonlive.com/life-and-culture/erry-2018/10/ec8d6d8b1e173/death-cab-young-the-giant-head.html |access-date=December 5, 2024 |website=[[The Oregonian]]}}</ref>
+|-
+|December 11, 2018
+|[[KNDD]]'s [[Deck the Hall Ball]]
+|Seattle
+|[[WaMu Theater]]
+|{{Flat list|* "Bellyache" 
+* "Bitches Broken Hearts"
+* "Idontwannabeyouanymore"
+* "Come Out and Play"
+* "You Should See Me in a Crown"
+* "When the Party's Over"
+* "Ocean Eyes"
+* "Copycat"}}
+|<ref>{{Cite web |title=Deck The Hall Ball 2018 |url=https://sensoryaccess.org/deck-the-hall-ball-2018/ |access-date=December 5, 2024 |website=Sensory Access|date=December 13, 2018 }}</ref>
+|-
+|December 12, 2018
+|[[KYSR|Alt 98.7]] Share the Love Benefit Show
+|Los Angeles
+|[[Wiltern Theater]]
+|{{Flat list|* "My Boy"
+* "Idontwannabeyouanymore"
+* "Come Out and Play"
+* "Bored"
+* "Hotline Bling" <small>(Drake cover)</small>
+* "Party Favor"
+* "Bitches Broken Hearts"
+* "Six Feet Under"
+* "Watch"
+* "When the Party's Over"
+* "You Should See Me in a Crown"
+* "Hostage"
+* "Bellyache" 
+* "Lovely"
+* "Ocean Eyes"
+* "Copycat"}}
+|<ref>{{Cite web |last=Fadroski |first=Kelli Skye |date=November 26, 2018 |title=Billie Eilish and Bob Moses will headline ALT 98.7/FM's Share the Love Benefit Show |url=https://www.dailynews.com/2018/11/26/billie-eilish-and-bob-moses-will-headline-alt-98-7-fms-share-the-love-benefit-show/ |access-date=December 5, 2024 |website=[[Los Angeles Daily News]]}}</ref>
+|-
+|December 14, 2018
+|[[91X]] Wrex the Halls
+|[[San Diego]]
+|[[Valley View Casino Center]]
+|{{Flat list|* "My Boy"
+* "You Should See Me in a Crown"
+* "Bellyache" 
+* "Copycat"{{efn|Set list may be incomplete.}}}}
+|<ref>{{Cite web |title=Billie Eilish - 91X Wrex The Halls |url=https://theanthrocene.com/home/2019/1/19/billie-eilish-91x-wrex-the-halls |access-date=December 5, 2024 |website=The Anthrocene|date=December 16, 2018 }}</ref>
+|-
+|January 5, 2019
+|Sean Penn CORE Gala 2019
+|Los Angeles
+|Wiltern Theatre
+|{{Flat list|* "Ocean Eyes"
+* "Idontwannabeyouanymore"{{efn|Set list may be incomplete.}}}}
+|<ref>{{Cite web |last=Barsamian |first=Edward |date=January 6, 2019 |title=Sean Penn Hosts His Pre-Globes CORE Gala and Raises More Than $3 Million for Haiti Relief |url=https://www.vogue.com/article/sean-penn-core-haiti-gala-julia-roberts-anderson-cooper-los-angeles-party |access-date=December 6, 2024 |website=[[Vogue (magazine)|Vogue]]}}</ref>
+|-
+|April 1, 2019
+|[[MTV]] Push
+|Santa Monica
+| MTV/VH1 Studios
+| {{Flat list|* "When the Party's Over" 
+* "[[Xanny (song)|Xanny]]"
+* "[[Wish You Were Gay]]"}}
+|<ref>{{Cite web |last=MTV |date=April 1, 2019 |title=Meet our April #MTVPUSH artist, @billieeilish |url=https://x.com/MTV/status/1112731346202292224 |access-date=December 1, 2024 |website=[[Twitter|X]]}}</ref><ref>{{Cite web |last=MTV |title=Billie Eilish {{!}} MTV Push |url=https://www.youtube.com/playlist?list=PLBPLVvU_jvGuLkP4gAKMwhluT4gsMw2VD |access-date=December 1, 2024 |via=[[YouTube]]}}</ref>
+|-
+|April 5, 2019
+|[[Cleveland High School (Los Angeles)|Cleveland High School]] Performance
+|Los Angeles
+|Cleveland High School 
+|{{Flat list|* "Bellyache" 
+* "Idontwannabeyouanymore" 
+* "Ocean Eyes" 
+* "[[Bury a Friend]]" 
+* "When the Party's Over"}}
+|<ref>{{Cite web |last=Grover Cleveland Charter High School |date=April 6, 2019 |title=A snippet of our Cavaliers enjoying last Friday's Billie Eilish acoustic performance |url=https://www.facebook.com/clevelandcharterhighschool/videos/%EF%B8%8Fa-snippet-of-our-cavaliers-enjoying-last-fridays-billie-eilish-acoustic-perform/272417753661669/ |access-date=December 6, 2024 |website=[[Facebook]]}}</ref><ref>{{Cite web |last=LA This Week |date=April 9, 2019 |title=Billie Eilish at Cleveland H.S. |url=https://www.youtube.com/watch?v=f5mkJSNg8Oc |access-date=December 6, 2024 |via=[[YouTube]]}}</ref>
+|-
+|April 14, 2019
+|[[Coachella 2019]]{{Efn|Eilish appeared as a surprise guest performer on the second weekend of [[Khalid (American singer)|Khalid]]'s set on [[Coachella]].}}
+|[[Indio, California|Indio]]
+|[[Empire Polo Club]]
+|"Lovely" <small>(with [[Khalid (American singer)|Khalid]])</small>
+|<ref>{{Cite magazine |last=Havens |first=Lyndsey |date=April 15, 2019 |title=Khalid Brings Out Billie Eilish, Halsey, Normani & More For Coachella Debut |url=https://www.billboard.com/culture/events/khalid-billie-eilish-halsey-normani-coachella-debut-recap-8507066/ |access-date=December 2, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|July 20, 2019
+|[[Chanel J12]] Yacht Club Event
+|[[Shelter Island, New York|Shelter Island]]
+|[[Sunset Beach Hotel]]
+|{{Flat list|* "[[Bad Guy (Billie Eilish song)|Bad Guy]]" 
+* "Bellyache"
+* "Ocean Eyes"
+* "Bury a Friend"}}
+|<ref>{{Cite web |last=Bobb |first=Brooke |date=July 22, 2019 |title=Billie Eilish Shut Down Shelter Island With an Intimate Performance at The Chanel J12 Yacht Club |url=https://www.vogue.com/article/billie-eilish-chanel-j12-watch-shelter-island-sunset-beach |access-date=December 6, 2024 |website=[[Vogue (magazine)|Vogue]]}}</ref><ref>{{Cite magazine |last=Duboff |first=Josh |date=July 22, 2019 |title=Billie Eilish Travels to Shelter Island to Celebrate With Chanel—And the Fans Who Followed Her |url=https://www.vanityfair.com/style/2019/07/billie-eilish-chanel-j12-party |access-date=December 6, 2024 |magazine=[[Vanity Fair (magazine)|Vanity Fair]]}}</ref>
+|-
+|July 27, 2019
+|City of Hope 2019 Spirit of Life Gala
+|Las Vegas
+|[[Mandalay Bay Convention Center]]
+|{{Flat list|* "Bad Guy" 
+* "Ocean Eyes"{{efn|Set list incomplete.}}}}
+|<ref>{{Cite web |date=July 28, 2019 |title=Billie acoustic performance at the City of Hope 2019 Spirit of Life Gala in Las Vegas, NV (July 27, 2019) |url=https://www.billieforum.com/threads/billie-acoustic-performance-at-the-city-of-hope-2019-spirit-of-life-gala-in-las-vegas-nv-july-27-2019.238/ |access-date=December 6, 2024 |website=Billie Forum}}</ref>
+|-
+|September 17, 2019
+|[[Grammy Museum]]
+|Los Angeles
+|[[Grammy Museum at L.A. Live|Clive Davis Theater]]
+|{{Flat list|* "Bellyache"
+* "Ocean Eyes"
+* "[[All the Good Girls Go to Hell]]"
+* "Bad Guy"
+* "When the Party's Over"}}
+|<ref>{{Cite magazine |last=Grein |first=Paul |date=September 18, 2019 |title=10 Best Moments From Billie Eilish and Finneas' Performance/Q&A at the Grammy Museum |url=https://www.billboard.com/music/pop/10-best-moments-billie-eilish-finneas-grammy-museum-8530277/ |access-date=December 1, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref><ref>{{Cite web |last=Morris |first=Chris |date=September 18, 2019 |title=Billie Eilish Talks Depression, Fan Empathy, Soundcloud and Spiders at Grammy Museum |url=https://variety.com/2019/music/news/billie-eilish-grammy-museum-1203340928/ |access-date=December 1, 2024 |website=[[Variety (magazine)|Variety]]}}</ref>
+|-
+|September 18, 2019
+|[[SiriusXM]] and [[Pandora (service)|Pandora]] exclusive
+|[[West Hollywood]]
+|[[Troubadour (West Hollywood, California)|The Troubadour]]
+| {{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown"
+* "Idontwannabeyouanymore"
+* "Copycat"
+* "[[When I Was Older]]"
+* "Wish You Were Gay"
+* "Xanny"
+* "All the Good Girls Go to Hell"
+* "[[Ilomilo (song)|Ilomilo]]"
+* "Bellyache"
+* "Bitches Broken Hearts"
+* "[[I Love You (Billie Eilish song)|I Love You]]"
+* "Ocean Eyes"
+* "When the Party's Over"
+* "Bury a Friend"}}
+|<ref>{{Cite magazine |last=Aniftos |first=Rania |date=September 19, 2019 |title=Billie Eilish Performs Intimate Concert for SiriusXM in Los Angeles: Recap |url=https://www.billboard.com/music/music-news/billie-eilish-siriusxm-concert-los-angeles-recap-8530540/ |access-date=December 1, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|October 11, 2019
+|[[Austin City Limits]]
+|[[Austin, Texas|Austin]]
+|[[Moody Theater]]
+|{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown"
+* "Idontwannabeyouanymore"
+* "Copycat"
+* "When I Was Older"
+* "Wish You Were Gay"
+* "Xanny"
+* "All The Good Girls Go to Hell"
+* "Ilomilo"
+* "Bellyache"
+* "Ocean Eyes"
+* "When the Party's Over"
+* "Bury a Friend"
+* "Goodbye"}}
+|<ref>{{Cite web |last=Webb |first=Eric |date=October 7, 2019 |title=Giveaway alert: Wanna see Billie Eilish's 'Austin City Limits' taping? |url=https://www.statesman.com/story/entertainment/music/acl-fest/2019/10/07/giveaway-alert-wanna-see-billie-eilishs-austin-city-limits-taping/2591048007/ |access-date=December 1, 2024 |website=[[Austin American-Statesman]]}}</ref><ref>{{Cite web |date=January 30, 2020 |title=Billie Eilish reveals many dimensions on ACL's Season 45 |url=https://acltv.com/2020/01/30/billie-eilish-reveals-many-dimensions-on-acls-season-45/ |access-date=December 1, 2024 |website=[[Austin City Limits]]}}</ref>
+|-
+|October 19, 2019
+|We Can Survive 2019
+| rowspan="5" |Los Angeles
+|[[Hollywood Bowl]]
+|{{Flat list|* "Bad Guy"
+* "My Strange Addiction"
+* "You Should See Me in a Crown"
+* "Idontwannabeyouanymore"
+* "Copycat"
+* "All The Good Girls Go to Hell"
+* "Bellyache"
+* "Ocean Eyes"
+* "When the Party's Over"
+* "Bury a Friend"}}
+|<ref>{{Cite magazine |last=Aniftos |first=Rania |date=October 20, 2019 |title=Taylor Swift, Billie Eilish & More Supported a Great Cause at 7th Annual We Can Survive Concert: Recap |url=https://www.billboard.com/music/music-news/taylor-swift-lizzo-camila-cabello-we-can-survive-8533602/ |access-date=December 6, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|October 26, 2019
+|[[UNICEF]]'s Masquerade Ball
+|Kimpton La Peer Hotel
+|{{Flat list|* "Bad Guy"
+* "When the Party's Over"
+* "All The Good Girls Go to Hell"
+* "I Love You"}}
+|<ref>{{Cite magazine |last=Payne |first=Chris |date=October 29, 2019 |title=Billie Eilish Performs at UNICEF's Masquerade Ball, Heads to Halloween Horror Nights With James Blake |url=https://www.billboard.com/music/pop/billie-eilish-unicef-ball-halloween-horror-nights-8541275/ |access-date=December 1, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref><ref>{{Cite web |last=Corcoran |first=Nina |date=October 28, 2019 |title=Billie Eilish performs acoustic set at UNICEF's Masquerade Ball: Watch |url=https://consequence.net/2019/10/billie-eilish-acoustic-set-unicef-masquerade-ball/ |access-date=December 1, 2024 |website=[[Consequence (publication)|Consequence]]}}</ref>
+|-
+|December 4, 2019
+|Apple Music Awards 2019: Billie Eilish Live at the Steve Jobs Theater
+|[[Steve Jobs Theater]]
+|{{Flat list|* "Ocean Eyes"
+* "Bellyache"
+* "Copycat"
+* "8" / "Party Favor"
+* "Idontwannabeyouanymore"
+* "Wish You Were Gay"
+* "All The Good Girls Go to Hell"
+* "Xanny"
+* "Bad Guy"
+* "Ilomilo"
+* "Come Out and Play"
+* "Bury a Friend"
+* "Listen Before I Go"
+* "I Love You"
+* "[[Everything I Wanted]]"
+* "When the Party's Over"}}
+|<ref>{{Cite web |date=December 2, 2019 |title=Apple announces first ever Apple Music Awards |url=https://www.apple.com/newsroom/2019/12/apple-announces-first-ever-apple-music-awards/ |access-date=December 1, 2024 |website=[[Apple Music]]}}</ref>
+|-
+|January 23, 2020
+|[[Spotify]]'s Best New Artist Party 
+|The Lot Studios
+|{{Flat list|* "Bury a Friend"
+* "Xanny"
+* "All the Good Girls Go to Hell"
+* "Ocean Eyes"
+* "I Love You"
+* "Bad Guy"}}
+|<ref>{{Cite magazine |last=Havens |first=Lyndsey |date=January 24, 2020 |title=Here's What Went Down at Spotify's Best New Artist Party With Billie Eilish, Lil Nas X, Rosalia and More |url=https://www.billboard.com/pro/2020-grammys-spotify-best-new-artist-party-recap/ |access-date=December 6, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref><ref>{{Cite magazine |last=Hissong |first=Samantha |date=January 24, 2020 |title=Lizzo, Billie Eilish and Vibing Academy Members United at Spotify's Grammy-Week Party |url=https://www.rollingstone.com/music/music-news/spotify-best-new-artist-grammy-party-billie-eilish-lizzo-lil-nas-x-942738/ |access-date=December 6, 2024 |magazine=[[Rolling Stone]]}}</ref>
+|-
+|January 25, 2020
+|[[Universal Music Group]]'s Exclusive Grammy Showcase
+|Milk Studios
+|{{Flat list|* "All The Good Girls Go to Hell"
+* "Bad Guy"}}
+|<ref>{{Cite magazine |last=Havens |first=Lyndsey |date=January 26, 2020 |title=Inside Universal Music Group's Exclusive Artist Showcase With Maggie Rogers, Billie Eilish & More |url=https://www.billboard.com/music/awards/universal-music-groups-artist-showcase-billie-eilish-maggie-rogers-8549043/ |access-date=December 6, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|March 29, 2020
+|[[iHeartRadio]] Living Room Concert For America
+| colspan="3" rowspan="5" {{n/a}}{{efn|These events were held online.}}
+| rowspan="2" |"Bad Guy"
+|<ref>{{Cite magazine |last=Rowley |first=Glenn |date=March 30, 2020 |title=Watch the Full iHeart Living Room Concert For America With Elton John, Demi Lovato and More |url=https://www.billboard.com/music/music-news/iheart-living-room-concert-america-full-video-9346211/ |access-date=December 1, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|April 17, 2020
+|[[Some Good News|Some Good News Prom]]
+|<ref>{{Cite web |last=Corcoran |first=Nina |date=April 20, 2020 |title=John Krasinski Throws Virtual Prom with Billie Eilish, Jonas Brothers, Chance the Rapper: Watch |url=https://consequence.net/2020/04/john-krasinski-prom-billie-eilish-jonas-brothers/ |access-date=December 1, 2024 |website=[[Consequence (publication)|Consequence]]}}</ref>
+|-
+|April 18, 2020
+|''[[One World: Together at Home]]''
+|"[[Sunny (Bobby Hebb song)|Sunny]]" <small>([[Bobby Hebb]] cover)</small>
+|<ref>{{Cite magazine |last=Spanos |first=Brittany |date=April 19, 2020 |title=Billie Eilish, Finneas Cover Bobby Hebb's 'Sunny' for 'Together at Home' Concert |url=https://www.rollingstone.com/music/music-news/billie-eilish-finneas-bobby-hebb-sunny-together-at-home-985810/ |access-date=December 1, 2024 |magazine=[[Rolling Stone]]}}</ref>
+|-
+|April 22, 2020
+|[[Verizon]]'s Pay it Forward Live
+|{{Flat list|* "All The Good Girls Go to Hell"
+* "Ilomilo"
+* "Bad Guy"
+* "Everything I Wanted"}}
+|<ref>{{Cite magazine |last=Rowley |first=Glenn |date=April 23, 2020 |title=Billie Eilish and Finneas Share an Earth Day Message During 50-Minute 'Pay it Forward' At-Home Concert: Watch |url=https://www.billboard.com/music/pop/billie-eilish-finneas-pay-it-forward-concert-video-9364175/ |access-date=December 1, 2020 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|August 19, 2020
+|[[2020 Democratic National Convention]] 
+|"[[My Future]]"
+|<ref>{{Cite web |last=Aswad |first=Jem |date=August 19, 2020 |title=Billie Eilish Delivers Powerful Anti-Trump Speech, Sings 'My Future' at Democratic National Convention (Watch) |url=https://variety.com/2020/music/news/billie-eilish-anti-trump-speech-dnc-democratic-national-convention-watch-video-1234740733/ |access-date=December 2, 2024 |website=[[Variety (magazine)|Variety]]}}</ref>
+|-
+|August 26, 2020
+|''[[Tiny Desk (Home) Concert]]''
+|Los Angeles
+|United States
+|[[Finneas O'Connell|Finneas]]'s house
+|{{Flat list|* "My Future"
+* "Everything I Wanted"}}
+|<ref>{{Cite web |last=Thompson |first=Stephen |date=August 26, 2020 |title=Billie Eilish: Tiny Desk (Home) Concert |url=https://www.npr.org/2020/08/26/905493538/billie-eilish-tiny-desk-home-concert |access-date=December 1, 2024 |website=[[Tiny Desk Concerts]]}}</ref>
+|-
+|December 23, 2020
+|[[Q101 (internet radio)|Q101]]'s The Virtual Night We Stole Christmas
+| colspan="3" rowspan="2" {{n/a}}{{efn|These events were held online.}}
+|"[[Therefore I Am (song)|Therefore I Am]]"
+|<ref>{{Cite web |title=Virtual Stole |url=https://www.q101.com/virtual-stole/ |access-date=December 1, 2024 |website=[[Q101 (internet radio)|Q101]]}}</ref>
+|-
+|January 12, 2021
+|[[Consumer Technology Association|CES]] 2021
+|{{Flat list|* "My Future"
+* "Therefore I Am"}}
+|<ref>{{Cite web |title=CES 2021 to Feature iHeartMedia Session with Billie Eilish, Dua Lipa and Ryan Seacrest |url=https://www.iheartmedia.com/press/ces-2021-feature-iheartmedia-session-billie-eilish-dua-lipa-and-ryan-seacrest |access-date=December 6, 2024 |website=iHeart Media}}</ref>
+|-
+|February 25, 2021
+|''[[Billie Eilish: The World's a Little Blurry|The World's a Little Blurry]]'': Live Premiere Event 
+|Los Angeles
+|United States
+|{{N/a}}
+|"Ilomilo"
+|<ref>{{Cite magazine |last=Mamo |first=Heran |date=February 25, 2021 |title=Billie Eilish Performs 'Ilomilo' In Front of L.A. Skyline, Cries Over Favorite Fan Moment at 'Blurry' Live Premiere |url=https://www.billboard.com/music/music-news/billie-eilish-the-worlds-a-little-blurry-live-premiere-recap-9531833/ |access-date=December 6, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|September 20, 2021
+|[[Time 100|''Time'' 100]] performance
+| colspan="3" {{N/a}}{{Efn|This event was held online.}}
+|{{Flat list|* "Billie Bossa Nova"
+* "[[Getting Older]]"}}
+|<ref>{{Cite web |last=Avila |first=Daniela |date=September 15, 2021 |title=Billie Eilish and Kane Brown to Perform for TIME100 Broadcast Special — Find Out What They're Singing |url=https://people.com/music/billie-eilish-kane-brown-to-perform-time100/ |access-date=December 1, 2024 |website=[[People (magazine)|People]]}}</ref>
+|-
+|September 25, 2021
+|[[Global Citizen Live]]{{Efn|Eilish appeared as a surprise guest performer on the [[Coldplay]]'s set at [[Global Citizen Live]].}}
+|New York
+|United States
+|[[Great Lawn and Turtle Pond|Great Lawn]]
+|"[[Fix You]]" <small>(with [[Coldplay]])</small>
+|<ref>{{Cite magazine |last=Kreps |first=Daniel |date=September 26, 2021 |title=Watch Coldplay Bring Out Billie Eilish, Finneas for 'Fix You' at Global Citizen |url=https://www.rollingstone.com/music/music-news/coldplay-billie-eilish-finneas-bts-camila-cabello-shawn-mendes-global-citizen-1232428/ |access-date=December 2, 2024 |magazine=[[Rolling Stone]]}}</ref>
+|-
+|October 6, 2021
+|[[The New Yorker Festival]]
+| colspan="3" {{N/a}}{{Efn|This event was held online.}}
+|{{Flat list|* "Halley's Comet"
+* "No Time to Die"
+}}
+|<ref>{{Cite magazine |date=October 5, 2021 |title=The New Yorker Festival Preview: Billie Eilish |url=https://www.newyorker.com/culture/new-yorker-festival/the-new-yorker-festival-preview-billie-eilish |access-date=December 6, 2024 |magazine=[[The New Yorker]]}}</ref>
+|-
+|October 29, 2021 and October 31, 2021
+|[[The Nightmare Before Christmas]] in Concert
+|Los Angeles
+|United States
+|[[Banc of California Stadium]]
+|{{Flat list|* "Sally's Song"
+* "Simply Meant to Be" <small>(with [[Danny Elfman]])</small>}}
+|<ref>{{Cite magazine |last=Iasimone |first=Ashley |date=October 30, 2021 |title=Billie Eilish Performs as Sally at 'Nightmare Before Christmas' Concert: Watch |url=https://www.billboard.com/music/pop/billie-eilish-sally-nightmare-before-christmas-video-9653500/ |access-date=December 1, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|April 8, 2022
+|Global Citizen's Stand Up for Ukraine
+| colspan="3" {{N/a}}{{efn|This event was held online.}} 
+|"[[Your Power]]"{{Efn|Performance recorded from one of the [[Happier Than Ever, The World Tour]] shows.}}
+|<ref>{{Cite web |last=Dado |first=Natasha |date=April 9, 2022 |title=Celebrities and World Leaders Stand Up for Ukraine with Global Citizen Social Media Rally |url=https://people.com/politics/global-citizen-stand-up-for-ukraine-social-media-rally-video/ |access-date=December 7, 2024 |website=[[People (magazine)|People]]}}</ref>
+|-
+|July 14, 2022
+|[[Finneas O'Connell|Finneas]] Live at the Troubadour{{Efn|Eilish appeared as a surprise guest at [[Finneas O'Connell|Finneas]]' concert at the [[Troubadour (West Hollywood, California)|Troubadour]]}}
+|West Hollywood
+| rowspan="4" |United States
+|[[Troubadour (West Hollywood, California)|Troubadour]]
+|{{Flat list|* "Hostage"
+* "[[Happier Than Ever (song)|Happier Than Ever]]"}}
+|<ref>{{Cite web |title=Troubadour: History |url=https://troubadour.com/history/ |access-date=December 7, 2024 |website=[[Troubadour (West Hollywood, California)|Troubadour]]}}</ref>
+|-
+|July 27, 2022
+|Tribute to Peggy Lee and Frank Sinatra
+|Los Angeles
+|Hollywood Bowl
+|{{Flat list|* "[[Fever (Peggy Lee song)|Fever]]"
+* "[[Is That All There Is?]]" <small>(with [[Debbie Harry]])</small>}}
+|<ref>{{Cite web |last=Larsen |first=Peter |date=July 28, 2022 |title=Billie Eilish and an all-star lineup celebrate Frank Sinatra and Peggy Lee at the Hollywood Bowl |url=https://www.dailynews.com/2022/07/28/billie-eilish-and-an-all-star-lineup-celebrate-frank-sinatra-and-peggy-lee-at-the-hollywood-bowl/ |access-date=December 2, 2024 |website=[[Los Angeles Daily News]]}}</ref>
+|-
+|December 2, 2022
+|2022 [[Earthshot Prize]]
+|[[Boston]]{{Efn|Eilish's performance was pre-recorded and broadcast during the ceremony.}}
+|[[MGM Music Hall at Fenway|MGM Music Hall]]
+|"My Future"
+|<ref>{{Cite web |last=Leslau |first=Tania |date=December 1, 2022 |title=Billie Eilish performs remotely during star-studded Earthshot Prize ceremony |url=https://www.hellomagazine.com/celebrities/20221202158671/billie-eilish-earthshot-prize-ceremony/ |access-date=December 2, 2024 |website=[[Hello Magazine]]}}</ref>
+|-
+|April 15, 2023
+|[[Coachella 2023]]{{Efn|Eilish appeared as a surprise guest performer on the first weekend of [[Labrinth]]'s set at Coachella.}}
+|Indio
+|Empire Polo Club
+|"[[Never Felt So Alone]]" <small>(with [[Labrinth]])</small>
+|<ref>{{Cite web |last=Dunworth |first=Liberty |date=April 17, 2023 |title=Watch Billie Eilish make surprise appearance with Labrinth at Coachella 2023 |url=https://www.nme.com/news/music/watch-billie-eilish-make-surprise-appearance-with-labrinth-at-coachella-2023-watch-footage-setlist-3431407 |access-date=December 2, 2024 |website=[[NME]]}}</ref>
+|-
+|June 22, 2023
+|Power Our Planet: Live in Paris
+|[[Paris]]
+|France
+|[[Champ de Mars]]
+|{{Flat list|* "Your Power"
+* "Everything I Wanted"
+* "Happier Than Ever"}}
+|<ref>{{Cite web |last=Kekana |first=Chrizelda |date=June 27, 2023 |title=Inside Global Citizen's Power Our Planet: Live In Paris concert with Billie Eilish, Lenny Kravitz, H.E.R & others |url=https://www.timeslive.co.za/tshisa-live/tshisa-live/2023-06-27-inside-global-citizens-power-our-planet-live-in-paris-concert-with-billie-eilish-lenny-kravitz-her--others/ |access-date=December 1, 2024 |website=[[Times Live]]}}</ref>
+|-
+|July 19, 2023
+|[[This Is Why Tour]]{{Efn|Eilish appeared as a surprise guest at [[Paramore]]'s show in Los Angeles as part of the [[This Is Why Tour]].}}
+| rowspan="2" |Los Angeles
+| rowspan="6" |United States
+|Kia Forum
+|"All I Wanted" <small>(with [[Paramore]])</small>
+|<ref>{{Cite web |last=Bowenbank |first=Starr |date=July 20, 2023 |title=Billie Eilish Joins Hayley Williams for 'All I Wanted' at Paramore's Los Angeles Concert |url=https://www.billboard.com/music/music-news/billie-eilish-hayley-williams-all-i-wanted-paramore-show-1235375358/ |access-date=December 7, 2024 |website=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|December 3, 2023
+|Academy Museum Gala 2023
+|[[Academy Museum of Motion Pictures]] 
+|{{Flat list|* "[[What Was I Made For?]]"
+* "Happier Than Ever"{{efn|Set list incomplete.}}}}
+|<ref>{{Cite web |last=Chuba |first=Kirsten |date=December 4, 2023 |title=Academy Museum Gala Honoring Oprah, Meryl Streep Raises Over $10M at Third Annual Event |url=https://www.hollywoodreporter.com/news/local-news/academy-museum-gala-oprah-meryl-streep-raises-10-million-1235708970/ |access-date=December 7, 2024 |website=[[The Hollywood Reporter]]}}</ref>
+|-
+|April 12, 2024
+|[[Coachella 2024]]{{Efn|Eilish appeared as a surprise guest performer on the first weekend of [[Lana Del Rey]]'s set at Coachella.}}
+|Indio
+|Empire Polo Club
+|"Ocean Eyes" and "[[Video Games (Lana Del Rey song)|Video Games]]" <small>(with [[Lana Del Rey]])</small>
+|<ref>{{Cite magazine |last=Blistein |first=Jon |date=April 13, 2024 |title=Billie Eilish Duets With Lana Del Rey at Coachella |url=https://www.rollingstone.com/music/music-news/billie-eilish-joins-lana-del-rey-coachella-1235003938/ |access-date=December 2, 2024 |magazine=[[Rolling Stone]]}}</ref>
+|-
+|May 15, 2024
+|YouTube Brandcast
+|New York City
+|[[David Geffen Hall]]
+|{{Flat list|* "Ocean Eyes"
+* "Everything I Wanted"
+* "What Was I Made For?"}}
+|<ref>{{Cite web |last=Weprin |first=Alex |date=May 15, 2024 |title=Inside YouTube's Brandcast: Billie Eilish, Roger Goodell, AI Talk and Lots of Creators |url=https://www.hollywoodreporter.com/business/digital/inside-youtube-brandcast-billie-eilish-roger-goodell-ai-1235900630/ |access-date=December 2, 2024 |website=[[The Hollywood Reporter]]}}</ref>
+|-
+|July 29, 2024
+|[[Amazon Music]]'s Songline
+|Los Angeles
+| {{N/a}}
+|{{Flat list|* "Skinny" 
+* "[[L'Amour de Ma Vie]]"
+* "[[Wildflower (Billie Eilish song)|Wildflower]]" 
+* "[[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]"}}
+|<ref>{{Cite web |date=July 30, 2024 |title=Billie Eilish drops acoustic versions of 'Hit Me Hard and Soft' songs in Amazon Music's 'Songline' |url=https://tribune.com.pk/story/2484174/billie-eilish-drops-acoustic-versions-of-hit-me-hard-and-soft-songs-in-amazon-musics-songline |access-date=December 1, 2024 |website=[[The Express Tribune]]}}</ref>
+|-
+|August 11, 2024
+|[[2024 Summer Olympics closing ceremony]]
+|[[Long Beach]]
+|Rosie's Dog Beach
+|{{Flat list|* "Birds of a Feather"
+* "The Greatest"}}
+|<ref>{{Cite magazine |last=Iasimone |first=Ashley |date=August 11, 2024 |title=2024 Olympics Closing Ceremony: Billie Eilish Brings 'Birds of a Feather,' Snoop Dogg & Dr. Dre Deliver 'The Next Episode' & More |url=https://www.billboard.com/music/music-news/2024-olympics-closing-ceremony-performances-watch-1235750858/ |access-date=December 1, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|September 18, 2024
+|A Colors Show
+|Berlin
+|Germany
+|Colors Studio
+|"Wildflower"
+|<ref>{{Cite web |last=Kelly |first=Tyler Damara |date=September 19, 2024 |title=Billie Eilish returns to COLORS to perform "Wildflower" |url=https://www.thelineofbestfit.com/news/billie-eilish-returns-to-colors-to-perform-wildflower |access-date=December 1, 2024 |website=[[The Line of Best Fit]]}}</ref>
+|-
+|December 12, 2024
+|''Tiny Desk Concerts''
+|[[Washington, D.C.]]
+| rowspan="6" |United States
+|[[NPR Music|NPR]]'s office
+|{{Flat list|* "The Greatest" 
+* "L'Amour de Ma Vie"
+* "I Love You" 
+* "Birds of a Feather"}}
+|<ref>{{Cite web |last=Sayre |first=Anamaria Artemisa |date=December 12, 2024 |title=Billie Eilish: Tiny Desk Concert |url=https://www.npr.org/2024/12/11/g-s1-35737/billie-eilish-tiny-desk-concert |access-date=December 12, 2024 |website=[[NPR]]}}</ref>
+|-
+|December 17, 2024
+|Apple Music's Artist of the Year 2024 Live
+| rowspan="3" |Los Angeles
+|{{N/a}}
+|{{Flat list|* "Wildflower" 
+* "L'Amour de Ma Vie"
+* "The Greatest" 
+* "Birds of a Feather"}}
+|<ref>{{Cite web |last=Aniftos |first=Rania |date=December 17, 2024 |title=Billie Eilish Delivers Acoustic Rendition of 'L'Amour De Ma Vie' for Apple Music Artist of the Year Performance |url=https://www.billboard.com/music/music-news/billie-eilish-lamour-de-ma-vie-apple-music-artist-of-the-year-performance-1235860391/ |access-date=December 18, 2024 |website=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+| rowspan="2" |January 30, 2025
+| rowspan="2" |[[FireAid]]
+|Kia Forum
+|"Last Night on Earth" <small>(with</small> <small>[[Green Day]])</small>
+|<ref>{{Cite web |last=Daw |first=Stephen |date=January 30, 2025 |title=Billie Eilish Joins Green Day on Stage for Opening Performance at FireAid Benefit Concert |url=https://www.billboard.com/music/music-news/billie-eilish-green-day-last-night-on-earth-fireaid-1235888318/ |access-date=January 31, 2025 |website=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|[[Intuit Dome]]
+|{{Flat list|* "Wildflower"
+* "The Greatest" 
+* "Birds of a Feather"}}
+|<ref>{{Cite web |last=Ruggieri |first=Melissa |last2=McClellan |first2=Jennifer |date=January 31, 2025 |title=FireAid performances: Lady Gaga, Billie Eilish, No Doubt support LA wildfire recovery |url=https://www.usatoday.com/story/entertainment/music/2025/01/30/fireaid-concert-performances-live/78063818007/ |access-date=January 31, 2025 |website=[[USA Today]]}}</ref>
+|-
+|April 12, 2025
+|[[Coachella 2025]]{{Efn|Eilish appeared as a surprise guest performer on the first weekend of Charli XCX's set at Coachella.}}
+|Indio
+|Empire Polo Club
+|"[[Guess (song)|Guess]]" <small>(with [[Charli XCX]])</small>
+|<ref>{{Cite web |last=Corcoran |first=Nina |date=April 14, 2025 |title=Watch Charli XCX Bring Out Billie Eilish, Lorde, and Troye Sivan at Coachella 2025 |url=https://pitchfork.com/news/watch-charli-xcx-bring-out-billie-eilish-lorde-and-troye-sivan-at-coachella-2025/ |access-date=April 15, 2025 |website=[[Pitchfork (website)|Pitchfork]]}}</ref>
+|-
+|October 30, 2026
+|[[The Lost Tour]]
+|Los Angeles
+|Intuit Dome
+|"[[Savior Complex (Phoebe Bridgers song)|Savior Complex]]" <small>(with [[Phoebe Bridgers]])</small>
+|<ref>{{Cite web |last=Willman |first=Chris |date=October 31, 2026 |title=Phoebe Bridgers Makes L.A.’s Intuit Dome Into an Intimate Space Full of Love, Grief, Light Shows, ‘Peter Pan’ Cosplay and a Great Billie Eilish Duet: Concert Review |url=https://variety.com/2026/music/concert-reviews/phoebe-bridgers-concert-review-billie-eilish-intuit-dome-1236936235/ |access-date=October 31, 2026 |website=[[Variety (magazine) | Variety]]}}</ref>
+|}
+{{clear}}
+
+==Notes==
+{{Notelist}}
+
+{{clear}}
+
+== References ==
+{{Reflist}}
+
+{{Billie Eilish}}
+
+[[Category:Billie Eilish|LIve]]
+[[Category:Lists of concerts and performances of American artists|Eilish, Billie]]

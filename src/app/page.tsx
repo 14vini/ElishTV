@@ -3,7 +3,7 @@ import { ArrowUpRight } from 'lucide-react';
 import AppShell from '@/shared/ui/AppShell';
 import ContentRow from '@/shared/ui/ContentRow';
 import HeroCarousel from '@/shared/ui/HeroCarousel';
-import MediaCard, { CardImage } from '@/shared/ui/MediaCard';
+import MediaCard from '@/shared/ui/MediaCard';
 import Reveal from '@/shared/ui/Reveal';
 import SectionHeader from '@/shared/ui/SectionHeader';
 import VideoTile from '@/shared/ui/VideoTile';
@@ -17,6 +17,7 @@ import {
   getTours,
   type Film,
 } from '@/lib/catalog';
+import { eraCoverById } from '@/lib/era-covers';
 import { formatDatePt } from '@/lib/format';
 import { getNews } from '@/lib/server/news';
 import { buildSocialFeed } from '@/lib/server/social';
@@ -88,7 +89,7 @@ export default async function Home() {
           ))}
         </ContentRow>
 
-        <ContentRow title="Videoclipes" href="/videos">
+        <ContentRow title="Videoclipes" href="/videos?tab=clipes">
           {videos.map((film) => (
             <MediaCard key={film.slug} film={film} />
           ))}
@@ -107,28 +108,43 @@ export default async function Home() {
         </ContentRow>
 
         <ContentRow title="Explorar por era" href="/eras">
-          {eras.map((era) => (
-            <Link
-              key={era.id}
-              href={`/eras?era=${era.id}`}
-              className="group flex flex-col gap-gutter-sm rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-            >
-              <div className="atv-card-frame relative aspect-video w-full overflow-hidden rounded-md border border-outline-variant/25 bg-surface-container">
-                <CardImage
-                  src={era.image}
-                  alt={era.imageAlt}
-                  className="absolute inset-0 h-full w-full object-cover"
-                />
-                <div className="atv-sheen pointer-events-none absolute inset-0" aria-hidden="true" />
-              </div>
-              <div className="flex flex-col gap-gutter-xs px-gutter-xs">
-                <h3 className="line-clamp-1 font-title text-title-md text-on-surface">{era.title}</h3>
-                <p className="font-label text-label-md text-on-surface-variant tabular-nums">
-                  {era.numeral} · {era.years}
-                </p>
-              </div>
-            </Link>
-          ))}
+          {eras.map((era) => {
+            const cover = eraCoverById[era.id];
+            return (
+              <Link
+                key={era.id}
+                href={`/eras?era=${era.id}`}
+                className="group flex flex-col gap-gutter-sm rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              >
+                <div
+                  className="atv-card-frame relative aspect-video w-full overflow-hidden rounded-md border border-outline-variant/25"
+                  style={{
+                    backgroundColor: `color-mix(in srgb, ${era.color} 22%, var(--surface-container))`,
+                    backgroundImage: `linear-gradient(160deg, color-mix(in srgb, ${era.color} 26%, transparent) 0%, transparent 68%)`,
+                  }}
+                >
+                  <div className="absolute inset-0 flex items-center justify-center p-2.5 sm:p-3">
+                    {/* Capa oficial sempre por inteiro (quadrada, object-contain), sem corte. */}
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={cover?.src ?? era.image}
+                      alt={cover?.alt ?? era.imageAlt}
+                      loading="lazy"
+                      draggable={false}
+                      className="block h-full w-full object-contain drop-shadow-[0_12px_22px_rgba(0,0,0,0.38)]"
+                    />
+                  </div>
+                  <div className="atv-sheen pointer-events-none absolute inset-0" aria-hidden="true" />
+                </div>
+                <div className="flex flex-col gap-gutter-xs px-gutter-xs">
+                  <h3 className="line-clamp-2 font-title text-title-md text-on-surface">{era.title}</h3>
+                  <p className="font-label text-label-md text-on-surface-variant tabular-nums">
+                    {era.numeral} · {era.years}
+                  </p>
+                </div>
+              </Link>
+            );
+          })}
         </ContentRow>
 
         <section aria-label="Feed de notícias e postagens" className="flex flex-col gap-gutter-md">

@@ -1,6 +1,7 @@
 // Server-only: chronological tours & shows archive.
 // Setlist.fm supplies real setlists; Ticketmaster adds future dates; local curated data is the fallback.
 import { getCached } from './cache';
+import { archiveShows } from '../shows-archive-data';
 
 export type ShowSource = 'setlistfm' | 'ticketmaster' | 'local';
 
@@ -17,6 +18,7 @@ export interface Show {
   source: ShowSource;
   upcoming?: boolean;
   note?: string;
+  sourceUrl?: string;
 }
 
 export interface ShowsResult {
@@ -38,239 +40,39 @@ function numberEnv(name: string, fallback: number): number {
   return Number.isFinite(value) && value >= 0 ? value : fallback;
 }
 
-const localShows: Show[] = [
-  {
-    id: 'local-2018-10-20-oakland',
-    date: '2018-10-20',
-    year: 2018,
-    city: 'Oakland',
-    country: 'Estados Unidos',
-    venue: '',
-    tour: '1 by 1 Tour',
-    setlist: [],
-    source: 'local',
-    note: 'Cidade de abertura da 1 by 1 Tour.',
-  },
-  {
-    id: 'local-2019-04-13-coachella',
-    date: '2019-04-13',
-    year: 2019,
-    city: 'Indio',
-    country: 'Estados Unidos',
-    venue: 'Empire Polo Club',
-    tour: 'When We All Fall Asleep Tour',
-    setlist: [],
-    source: 'local',
-    note: 'Abertura da turnê no Coachella.',
-  },
-  {
-    id: 'local-2019-09-07-lollapalooza-berlin',
-    date: '2019-09-07',
-    year: 2019,
-    city: 'Berlim',
-    country: 'Alemanha',
-    venue: 'Olympiapark',
-    tour: 'When We All Fall Asleep Tour',
-    setlist: [],
-    source: 'local',
-    note: 'Lollapalooza Berlin.',
-  },
-  {
-    id: 'local-2019-10-19-we-can-survive',
-    date: '2019-10-19',
-    year: 2019,
-    city: 'Los Angeles',
-    country: 'Estados Unidos',
-    venue: 'Hollywood Bowl',
-    tour: 'Show avulso',
-    setlist: [],
-    source: 'local',
-    note: 'We Can Survive 2019.',
-  },
-  {
-    id: 'local-2019-11-17-corona-capital',
-    date: '2019-11-17',
-    year: 2019,
-    city: 'Cidade do México',
-    country: 'México',
-    venue: 'Autódromo Hermanos Rodríguez',
-    tour: 'When We All Fall Asleep Tour',
-    setlist: [],
-    source: 'local',
-    note: 'Encerramento da turnê após 66 shows.',
-  },
-  {
-    id: 'local-2020-03-09-miami',
-    date: '2020-03-09',
-    year: 2020,
-    city: 'Miami',
-    country: 'Estados Unidos',
-    venue: '',
-    tour: 'Where Do We Go? World Tour',
-    setlist: [],
-    source: 'local',
-    note: 'Abertura da primeira turnê em arenas; interrompida dias depois pela pandemia.',
-  },
-  {
-    id: 'local-2022-02-03-new-orleans',
-    date: '2022-02-03',
-    year: 2022,
-    city: 'Nova Orleans',
-    country: 'Estados Unidos',
-    venue: 'Smoothie King Center',
-    tour: 'Happier Than Ever, The World Tour',
-    setlist: [],
-    source: 'local',
-    note: 'Abertura da turnê.',
-  },
-  {
-    id: 'local-2022-04-16-coachella',
-    date: '2022-04-16',
-    year: 2022,
-    city: 'Indio',
-    country: 'Estados Unidos',
-    venue: 'Empire Polo Club',
-    tour: 'Happier Than Ever, The World Tour',
-    setlist: [],
-    source: 'local',
-    note: 'Headliner do Coachella (shows em 16 e 23 de abril).',
-  },
-  {
-    id: 'local-2022-06-10-the-o2',
-    date: '2022-06-10',
-    year: 2022,
-    city: 'Londres',
-    country: 'Reino Unido',
-    venue: 'The O2',
-    tour: 'Happier Than Ever, The World Tour',
-    setlist: [],
-    source: 'local',
-    note: 'Shows entre 10 e 16 de junho, gravados para Billie Eilish: Live at the O2.',
-  },
-  {
-    id: 'local-2022-06-24-glastonbury',
-    date: '2022-06-24',
-    year: 2022,
-    city: 'Pilton',
-    country: 'Reino Unido',
-    venue: 'Worthy Farm',
-    tour: 'Show avulso',
-    setlist: [],
-    source: 'local',
-    note: 'Headliner do Glastonbury.',
-  },
-  {
-    id: 'local-2022-12-13-kia-forum',
-    date: '2022-12-13',
-    year: 2022,
-    city: 'Inglewood',
-    country: 'Estados Unidos',
-    venue: 'Kia Forum',
-    tour: 'Happier Than Ever, The World Tour',
-    setlist: [],
-    source: 'local',
-    note: 'Hometown Encore: três shows entre 13 e 16 de dezembro.',
-  },
-  {
-    id: 'local-2024-08-11-olympics',
-    date: '2024-08-11',
-    year: 2024,
-    city: 'Long Beach',
-    country: 'Estados Unidos',
-    venue: 'Belmont Shore',
-    tour: 'Show avulso',
-    setlist: [],
-    source: 'local',
-    note: 'Cerimônia de encerramento das Olimpíadas de 2024.',
-  },
-  {
-    id: 'local-2024-09-29-quebec-city',
-    date: '2024-09-29',
-    year: 2024,
-    city: 'Quebec City',
-    country: 'Canadá',
-    venue: 'Videotron Centre',
-    tour: 'HIT ME HARD AND SOFT: The Tour',
-    setlist: [],
-    source: 'local',
-    note: 'Abertura da sétima turnê headline.',
-  },
-  {
-    id: 'local-2025-07-10-the-o2',
-    date: '2025-07-10',
-    year: 2025,
-    city: 'Londres',
-    country: 'Reino Unido',
-    venue: 'The O2',
-    tour: 'HIT ME HARD AND SOFT: The Tour',
-    setlist: [],
-    source: 'local',
-    note: 'Residência de seis noites em julho de 2025.',
-  },
-  {
-    id: 'local-2025-07-19-co-op-live',
-    date: '2025-07-19',
-    year: 2025,
-    city: 'Manchester',
-    country: 'Reino Unido',
-    venue: 'Co-op Live',
-    tour: 'HIT ME HARD AND SOFT: The Tour',
-    setlist: [],
-    source: 'local',
-    note: 'Shows de 19 a 23 de julho, gravados para o filme 3D de 2026.',
-  },
-  {
-    id: 'local-2025-11-23-san-francisco',
-    date: '2025-11-23',
-    year: 2025,
-    city: 'São Francisco',
-    country: 'Estados Unidos',
-    venue: 'Chase Center',
-    tour: 'HIT ME HARD AND SOFT: The Tour',
-    setlist: [],
-    source: 'local',
-    note: 'Encerramento da turnê após 106 shows.',
-  },
-  {
-    id: 'local-2027-06-23-glastonbury',
-    date: '2027-06-23',
-    year: 2027,
-    city: 'Pilton',
-    country: 'Reino Unido',
-    venue: 'Worthy Farm',
-    tour: 'Festival',
-    setlist: [],
-    source: 'local',
-    upcoming: true,
-    note: 'Glastonbury 2027: headliner anunciada em novembro de 2026.',
-  },
-  {
-    id: 'local-2027-06-30-roskilde',
-    date: '2027-06-30',
-    year: 2027,
-    city: 'Roskilde',
-    country: 'Dinamarca',
-    venue: 'Roskilde Festival',
-    tour: 'Festival',
-    setlist: [],
-    source: 'local',
-    upcoming: true,
-    note: 'Roskilde Festival 2027: headliner anunciada em novembro de 2026.',
-  },
-  {
-    id: 'local-2027-07-03-bst-hyde-park',
-    date: '2027-07-03',
-    year: 2027,
-    city: 'Londres',
-    country: 'Reino Unido',
-    venue: 'Hyde Park',
-    tour: 'Festival',
-    setlist: [],
-    source: 'local',
-    upcoming: true,
-    note: 'BST Hyde Park 2027: headliner anunciada em novembro de 2026.',
-  },
-];
+function slugifyCity(city: string): string {
+  return city
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+// Complete static archive of Billie Eilish shows (7 headlining tours + verified festivals/one-offs).
+// Generated from Wikipedia tour-date tables; see research/shows/README.md and src/lib/shows-archive-data.ts.
+const localShows: Show[] = (() => {
+  const usedIds = new Map<string, number>();
+  return archiveShows.map((seed) => {
+    const baseId = `archive-${seed.date}-${slugifyCity(seed.city)}`;
+    const count = (usedIds.get(baseId) ?? 0) + 1;
+    usedIds.set(baseId, count);
+    return {
+      id: count === 1 ? baseId : `${baseId}-${count}`,
+      date: seed.date,
+      year: Number(seed.date.slice(0, 4)),
+      city: seed.city,
+      country: seed.country,
+      venue: seed.venue,
+      tour: seed.tour,
+      setlist: [],
+      source: 'local' as const,
+      ...(seed.upcoming ? { upcoming: true } : {}),
+      ...(seed.note ? { note: seed.note } : {}),
+      ...(seed.sourceUrl ? { sourceUrl: seed.sourceUrl } : {}),
+    };
+  });
+})();
 
 function sortShows(shows: Show[]): Show[] {
   return [...shows].sort((a, b) => b.date.localeCompare(a.date) || a.city.localeCompare(b.city));
@@ -294,6 +96,7 @@ function dedupeShows(shows: Show[]): Show[] {
       ...next,
       setlist: next.setlist.length > 0 ? next.setlist : other.setlist,
       note: next.note ?? other.note,
+      sourceUrl: next.sourceUrl ?? other.sourceUrl,
     });
   }
   return sortShows([...byKey.values()]);
@@ -504,7 +307,7 @@ export async function getShows(): Promise<ShowsResult> {
 
   if (!setlistfmConfigured && !ticketmasterConfigured) {
     return localFallbackResult(
-      'SETLISTFM_API_KEY e TICKETMASTER_API_KEY não configuradas. Exibindo o arquivo local de shows (sem setlists). Preencha o .env para carregar todos os shows e setlists reais.',
+      `Arquivo com ${archiveShows.length} shows (Wikipedia). Configure SETLISTFM_API_KEY para setlists reais e TICKETMASTER_API_KEY para datas futuras.`,
       false,
     );
   }
@@ -559,7 +362,7 @@ export async function getShows(): Promise<ShowsResult> {
   } catch (error) {
     const detail = error instanceof Error ? error.message : 'erro desconhecido';
     return localFallbackResult(
-      `Não foi possível carregar o Setlist.fm agora (${detail}). Exibindo o arquivo local de shows.`,
+      `Não foi possível carregar o Setlist.fm agora (${detail}). Exibindo o arquivo de ${archiveShows.length} shows (Wikipedia) sem setlists.`,
       setlistfmConfigured,
     );
   }

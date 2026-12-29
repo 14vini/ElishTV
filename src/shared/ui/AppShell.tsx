@@ -12,6 +12,7 @@ export default function AppShell({
   mainClassName,
   accent = DEFAULT_ERA_ACCENT,
   overHero = false,
+  immersive = false,
 }: {
   children: React.ReactNode;
   active: string;
@@ -19,9 +20,28 @@ export default function AppShell({
   mainClassName?: string;
   accent?: string;
   overHero?: boolean;
+  immersive?: boolean;
 }) {
+  const eraSurfaceStyle = { '--era-accent': accent } as React.CSSProperties;
+
+  if (immersive) {
+    return (
+      <div
+        data-era-surface=""
+        className="era-surface flex min-h-screen flex-col text-on-surface"
+        style={eraSurfaceStyle}
+      >
+        <main className="flex flex-1 flex-col">{children}</main>
+      </div>
+    );
+  }
+
   return (
-    <div className="flex min-h-screen flex-col bg-background text-on-surface">
+    <div
+      data-era-surface=""
+      className="era-surface flex min-h-screen flex-col text-on-surface"
+      style={eraSurfaceStyle}
+    >
       <div
         aria-hidden="true"
         className="pointer-events-none fixed inset-x-0 top-0 z-50 h-px opacity-70"
@@ -40,6 +60,12 @@ export default function AppShell({
           </span>
           <div className="flex flex-wrap items-center gap-gutter-md">
             <Link
+              href="/music"
+              className="font-label text-label-md text-on-surface-variant transition-colors hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            >
+              Música
+            </Link>
+            <Link
               href="/videos"
               className="font-label text-label-md text-on-surface-variant transition-colors hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
@@ -50,6 +76,12 @@ export default function AppShell({
               className="font-label text-label-md text-on-surface-variant transition-colors hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
               Shows
+            </Link>
+            <Link
+              href="/eras"
+              className="font-label text-label-md text-on-surface-variant transition-colors hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            >
+              Eras
             </Link>
             <Link
               href="/timeline"

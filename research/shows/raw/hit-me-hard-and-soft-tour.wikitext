@@ -1,0 +1,754 @@
+{{Short description|2024–25 concert tour by Billie Eilish}}
+{{About|the concert tour|the concert film|Billie Eilish – Hit Me Hard and Soft: The Tour (Live in 3D){{!}}''Billie Eilish – Hit Me Hard and Soft: The Tour (Live in 3D)''}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=May 2026}}
+{{Infobox concert
+| concert_tour_name = Hit Me Hard and Soft: The Tour
+| image             = Hit Me Hard and Soft the Tour.png
+| caption           = Promotional poster
+| image_size        = 220px
+| border            = yes
+| artist            = [[Billie Eilish]]
+| album             = ''[[Hit Me Hard and Soft]]''
+| location          = {{Flatlist|
+* Asia
+* Europe
+* North America
+* Oceania
+}}
+| start_date        = {{Start date|2024|09|29}}
+| end_date          = {{End date|2025|11|23}}
+| number_of_shows   = 106
+| support_acts      = {{flatlist|
+* [[Nat & Alex Wolff]]
+* [[Towa Bird]]
+* [[The Marías]]
+* [[Ashnikko]]
+* [[Finneas]]
+* [[Tom Odell]]
+* [[Magdalena Bay (duo)|Magdalena Bay]]
+* [[Syd (singer)|Syd]]
+* [[Lola Young]]
+* [[Yoasobi]]
+* [[Fujii Kaze]]
+* [[Men I Trust]]
+* [[Young Miko]]
+* [[Lucy Dacus]]
+}}
+| last_tour         = [[Happier Than Ever, The World Tour]]<br />(2022–2023)
+| this_tour         = '''Hit Me Hard and Soft: The Tour'''<br />(2024–2025)
+| website           = {{URL|billieeilish.com}}
+| attendance        = 1.84 million (106 shows){{citation needed|date=November 2026}}
+| gross             = $276.6 million (106 shows){{citation needed|date=November 2026}}
+}}
+
+'''Hit Me Hard and Soft: The Tour''' was the seventh headlining [[concert tour]] by American singer-songwriter [[Billie Eilish]], in support of her third studio album ''[[Hit Me Hard and Soft]]'' (2024). The tour, which was announced on April 29, 2024, started on September 29, 2024, at the [[Videotron Centre]] in [[Quebec City]], and concluded on November 23, 2025, at [[Chase Center]] in [[San Francisco]]. [[Nat & Alex Wolff]], [[Towa Bird]], [[The Marías]], [[Young Miko]], [[Ashnikko]], [[Finneas]], [[Tom Odell]], [[Lola Young]], [[Syd (singer)|Syd]], [[Magdalena Bay (duo)|Magdalena Bay]], [[Yoasobi]], [[Fujii Kaze]], and [[Men I Trust]] performed as supporting acts.
+
+[[Billie Eilish – Hit Me Hard and Soft: The Tour (Live in 3D)|An accompanying 3D concert film]], documenting the [[Manchester]] shows and co-directed by Eilish and [[James Cameron]], was theatrically released by [[Paramount Pictures]] on May 8, 2026. A live album, ''[[Hit Me Hard and Soft: The Tour (Live)]]'', was released the same month, similarly featuring performances from Manchester. The film was nominated for [[Best Music Film]] at the [[69th Annual Grammy Awards]].
+
+== Background and development ==
+[[Billie Eilish]] announced the release of her third studio album, ''[[Hit Me Hard and Soft]]'', on April 8, 2024.<ref>{{Cite magazine |last=Dailey |first=Hannah |date=April 8, 2024 |title=Billie Eilish Announces Third Album 'Hit Me Hard and Soft': Here's When It Arrives |url=https://www.billboard.com/music/music-news/billie-eilish-new-album-hit-me-hard-and-soft-release-date-1235651340/ |access-date=December 10, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref> On April 29, a few weeks before the album's release, she announced the dates for Hit Me Hard and Soft: The Tour.<ref name="tourannouncement">{{cite magazine |last=Shafer |first=Ellise |title=Billie Eilish Reveals 'Hit Me Hard and Soft' World Tour, Starting in September |url=https://variety.com/2024/music/news/billie-eilish-hit-me-hard-and-soft-world-tour-1235985242/ |magazine=[[Variety (magazine)|Variety]] |access-date=April 30, 2024 |archive-url=https://web.archive.org/web/20240430153940/https://variety.com/2024/music/news/billie-eilish-hit-me-hard-and-soft-world-tour-1235985242/ |archive-date=April 30, 2024 |date=April 29, 2024 |url-status=live}}</ref> The announcement was followed by a tour trailer posted on her official [[YouTube]] account consisting of a compilation of videos from her previous concerts and a teaser of the song "[[Lunch (song)|Lunch]]", which she previously teased at [[Coachella]].<ref>{{cite web |last=Knight |first=Kathryn |date=April 15, 2024 |title=Billie Eilish Previews 3 Unreleased Songs From New Album At Coachella |url=https://www.capitalfm.com/news/music/billie-eilish-unreleased-songs-coachella/ |access-date=October 3, 2024 |publisher=[[Capital (radio network)|Capital]]}}</ref> She announced 81 dates across North America, Oceania, and Europe. On September 30, she announced two additional dates for [[Inglewood, California|Inglewood]] to be held on December 20 and 21 at the [[Kia Forum]], bringing the total to five shows at the venue.<ref>{{cite magazine |last=Lind |first=J.R. |date=September 30, 2024 |title=Billie Eilish Adds 2 Kia Forum Shows |url=https://news.pollstar.com/2024/09/30/billie-eilish-adds-2-kia-forum-shows/ |access-date=June 24, 2026 |magazine=[[Pollstar]]}}</ref> On May 19, 2025, Eilish announced two shows in Japan and a second North American leg.<ref name="moredates">{{Cite magazine |last=Irvin |first=Jack |date=May 19, 2025 |title=Billie Eilish Will Return to the U.S. for Second Leg of Hit Me Hard and Soft Tour: Dates and How to Get Tickets |url=https://people.com/billie-eilish-hit-me-hard-and-soft-tour-north-american-dates-11737779 |access-date=May 19, 2025 |magazine=[[People (magazine)|People]]}}</ref>
+
+== Ticketing ==
+Tickets for the tour were sold primarily by [[Ticketmaster]] and the sales for the US leg started on April 30, 2024, with a pre-sale for [[American Express]] Card Members only. There were some additional pre-sales throughout the week, with remaining tickets sold during the general sale, which began on May 3.<ref>{{Cite magazine |last=Kaufman |first=Gil |date=April 29, 2024 |title=Billie Eilish Announces Dates for Hit Me Hard and Soft 2024-2025 World Tour |url=https://www.billboard.com/music/pop/billie-eilish-dates-hit-me-hard-and-soft-2024-2025-world-tour-1235668667/ |access-date=December 10, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+
+To prevent [[ticket scalping]], Eilish used Ticketmaster's Face Value Exchange, where those who purchased tickets could only resell their ticket for the same price they initially paid. Eilish also chose to make the tickets mobile only and restricted from transfer. To further support fair access, ticket delivery was delayed until two weeks prior to the date of the concert.<ref>{{Cite news |last=Rosenbloom |first=Alli |date=May 17, 2024 |title=With 'Hit Me Hard and Soft,' Billie Eilish is continuing to do things her own way. It keeps paying off |url=https://edition.cnn.com/2024/05/16/entertainment/hit-me-hard-and-soft-billie-eilish/index.html |access-date=December 10, 2024 |publisher=[[CNN]]}}</ref><ref>{{Cite web |last=Jordan |first=Chris |date=May 3, 2024 |title=Billie Eilish takes a stand against scalpers with no transfer tickets for upcoming tour |url=https://www.app.com/story/entertainment/music/2024/05/02/billie-eilish-tour-tickets-transfer-hit-me-hard-soft-scalpers-ticketmaster/73543244007/ |access-date=December 10, 2024 |website=App.}}</ref>
+
+== Staging and production ==
+Hit Me Hard and Soft: The Tour featured a highly immersive 360º stage design, allowing Eilish to connect with the audience from all angles and creating a consistently intimate atmosphere despite the arena scale.<ref>{{Cite web |last=Currie-Inglizian |first=Anais |date=December 19, 2025 |title='Hit Me Hard and Soft: The Tour' Review |url=https://hellgatelance.com/8616/arts-entertainment/hit-me-hard-and-soft-the-tour-review/ |access-date=June 21, 2026 |website=Hellgate Lance}}</ref> The stage design included an enormous LED floor that acted as a constantly changing visual surface, synchronized with the music and lighting design. It also featured two sunken band pits, eight multimedia towers positioned around the arena, and massive overhead screens that shifted and transformed during the performance, shaping the visual identity of each song.<ref name=momentfactory>{{Cite web |title=Billie Eilish {{!}} HIT ME HARD AND SOFT {{!}} The Tour |url=https://momentfactory.com/products/billie-eilish-hit-me-hard-and-soft-the-tour |access-date=June 24, 2026 |website=[[Moment Factory]]}}</ref> 
+
+A floating platform and a luminescent LED cube suspended above the stage further expanded the vertical dimension of the production, functioning as a central visual element that displayed dynamic imagery and abstract visuals.<ref name=momentfactory/> The show also featured a B-stage, located at the corner of the arena, where Eilish performed some songs, strengthening the sense of unpredictability and closeness with the audience.<ref name="ATE review">{{Cite web |last=Roach |first=Sydney |date=December 16, 2024 |title=Hit Me Hard And Soft Tour Review |url=https://www.alltheedge.com/reviews/2024/12/16/hit-me-hard-and-soft-tour-review/?utm_source=chatgpt.com |access-date=June 21, 2026 |website=All The Edge}}</ref>
+
+== Concert synopsis ==
+The show had an approximate duration of one hour and thirty minutes. It begins with all arena lights turned off, with only the LED cube in the center of the stage remaining illuminated. An instrumental track starts playing, containing a portion of the lyrics and melody of "[[The Greatest (Billie Eilish song)|The Greatest]]". The cube is gradually lifted until Eilish appears on top of it.<ref name="ATE review" /> She then opens the show with "[[Chihiro (song)|Chihiro]]", singing part of the song on top of the cube before descending to perform the remaining section on the main stage.<ref name="BroadwayWorld2024">{{Cite web |last=Eng |first=Alyson |date=December 6, 2024 |title=Review: Billie Eilish Unleashes her HIT ME HARD AND SOFT TOUR in Vancouver |url=https://www.broadwayworld.com/vancouver/article/Review-Billie-Eilish-Unleashes-her-HIT-ME-HARD-AND-SOFT-TOUR-in-Vancouver-20241206 |access-date=June 21, 2026 |website=[[BroadwayWorld]]}}</ref> The next track is "[[Lunch (song)|Lunch]]", during which Eilish runs across the entire stage, giving attention to all sides of the arena.<ref name="BroadwayWorld2024" /> She then performs "[[NDA (song)|NDA]]" and "[[Therefore I Am (song)|Therefore I Am]]".<ref name="Clture review">{{Cite web |last=Goins |first=Zach |date=October 20, 2025 |title=Billie Eilish's Hit Me Hard and Soft Tour is a visual, auditory, and emotional spectacle showcasing the pop star's range and depth |url=https://clture.org/billie-eilish-tour-review/ |access-date=June 21, 2026 |website=Clture}}</ref>
+[[File:BillieEilishO2140725-58 - 54666403081.jpg|thumb|Eilish performing "The Greatest" at [[the O2 Arena]] in [[London]] on July 14, 2025|alt=Eilish sitting on a raised platform and singing into a handheld microphone]]
+Eilish takes a short break to speak with the audience and then continues with "[[Wildflower (Billie Eilish song)|Wildflower]]", keeping the performance focused at the center of the stage.<ref>{{Cite news |last=Arnold |first=Chuck |date=October 17, 2024 |title=Billie Eilish brings 'Birds of a Feather' together at Madison Square Garden: review |url=https://nypost.com/2024/10/17/entertainment/billie-eilish-brings-birds-of-a-feather-together-at-msg-review/?utm_source=chatgpt.com |access-date=June 21, 2026 |newspaper=[[New York Post]]}}</ref> Afterward, she pauses again to talk to the fans and asks them to remain silent for the next song, "[[When the Party's Over (song)|When the Party's Over]]". She sits on the stage floor and begins the song a cappella, looping her own vocals to build harmonies.<ref name="Harvard Crimson">{{Cite news |last=Gause |first=Najya S. |date=October 29, 2024 |title=Concert Review: Billie Eilish Hits Boston Hard, Soft, Quiet, and Loud at TD Garden |url=https://www.thecrimson.com/article/2024/10/29/billie-eilish-boston-concert-review-hit-me-hard-and-soft/?utm_source=chatgpt.com |access-date=June 21, 2026 |newspaper=[[The Harvard Crimson]]}}</ref> Eilish continues the show with "The Diner", followed by "[[Ilomilo (song)|Ilomilo]]".<ref>{{Cite web |last=Clark |first=Kaylen |date=October 25, 2024 |title=HIT ME HARD AND SOFT Tour Review |url=https://thegrovesscriptor.com/2920/ae/hit-me-hard-and-soft-tour-review/ |access-date=June 21, 2026 |website=The Groves Scriptor}}</ref> "[[Bad Guy (Billie Eilish song)|Bad Guy]]" comes next, during which she once again moves and runs across the entire stage while filming her band members and herself using a vlog-style camera that projects live footage onto the screens.<ref name="Harvard Crimson" /> In "The Greatest", Eilish performs the entire song on a suspended platform in the middle of the stage.<ref>{{Cite web |last=Ferguson |first=Neil |date=December 9, 2024 |title=Billie Eilish Owns the Spotlight at 'HIT ME HARD AND SOFT' Tour Stop at Portland's Moda Center (SHOW REVIEW) |url=https://glidemagazine.com/308297/billie-eilish-owns-the-spotlight-at-hit-me-hard-and-soft-tour-stop-in-portland-or-show-review/ |access-date=June 21, 2026 |website=Glide Magazine}}</ref> 
+
+She then begins the most acoustic section of the show, performing seated at the center of the stage alongside her backing vocalists and longtime best friends, Jane and Ava Horner.<ref name="Harvard Crimson" /> With a guitar in hand, she sings and plays "[[Your Power]]" (during early shows she performed "[[Male Fantasy]]" instead). She then performs "Skinny", followed by "TV", again playing the guitar while standing up.<ref name="Denis Billboard">{{Cite magazine |last=Denis |first=Kyle |date=October 17, 2024 |title=Billie Eilish Enraptures Madison Square Garden With 'Hit Me Hard and Soft' Tour: 8 Best Moments |url=https://www.billboard.com/lists/billie-eilish-hit-me-hard-and-soft-tour-best-moments-new-york-madison-square-garden/billie-builds-when-the-partys-over-from-scratch/ |access-date=November 5, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref> A short interlude featuring a segment of "Bittersuite" follows, leading into "[[Bury a Friend]]" and then "[[Oxytocin (song)|Oxytocin]]". During the beginning of "[[Guess (song)|Guess]]", Eilish disappears from the main stage and reappears on the B-stage, being launched up into the air.<ref name="ATE review" /> Still on the B-stage, she performs "[[Everything I Wanted]]", again taking the vlog-style camera and filming fans while moving down from the stage into the crowd.<ref name="Harvard Crimson" /> 
+
+Eilish returns to the main stage, where she performs shortened piano versions of "[[Lovely (Billie Eilish and Khalid song)|Lovely]]", "[[Idontwannabeyouanymore]]", and "[[Ocean Eyes (song)|Ocean Eyes]]".<ref name="Denis Billboard" /> The next track is "[[L'Amour de Ma Vie]]" and its extended edit, "Over Now". She performs the second part of the song on a suspended platform above the stage.<ref>{{Cite web |date=December 10, 2025 |title=Billie Eilish live in Philadelphia, PA! // HIT ME HARD AND SOFT TOUR 2025 |url=https://www.melissakacar.com/2025/11/billie-eilish-live-in-philadelphia-pa-hit-me-hard-and-soft-tour-young-miko.html |access-date=June 21, 2026 |website=Melissa Kacar (blog)}}</ref> She pauses once again to speak with the fans and introduces her band members, thanking everyone involved in the making of the tour as well as the audience. "[[What Was I Made For?]]" follows, with Eilish sitting at the edge of the stage and interacting with fans.<ref name="Clture review" /> She then performs a shortened version of "[[Happier Than Ever (song)|Happier Than Ever]]", playing the rock section on electric guitar.<ref name="Denis Billboard" /> The last song is "[[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]", during which confetti falls over the audience. Eilish says goodbye to the fans as the instrumental outro of "[[Blue (Billie Eilish song)|Blue]]" plays in the background. She then descends from the stage, picks up the vlog-style camera and films herself running through the crowd toward the backstage.<ref name="ATE review" />
+
+== Critical reception ==
+The tour was received with rave reviews from critics. Lindsay Zoladz of ''[[The New York Times]]'' praised Eilish's ability to bring the intimacy of her songs to the arena stage, noting her "suddenly transforming acoustic numbers into arena-rocking power ballads and playing the adoring audience like a well-tuned instrument".<ref>{{Cite news |last=Zoladz |first=Lindsay |date=September 30, 2024 |title=Billie Eilish Brings a Master Class in Intimacy to the Arena Stage |url=https://www.nytimes.com/2024/09/30/arts/music/billie-eilish-hit-me-hard-and-soft-tour-review.html |access-date=November 5, 2024 |newspaper=[[The New York Times]]|url-access=subscription}}</ref> Melissa Ruggieri of ''[[USA Today]]'' pointed to Eilish's authenticity with her audience, saying that "There is no artifice to her. No questioning her level of sincerity when she tells fans at the end of the show, 'I will always cherish you ... I will always fight for you.{{Single+double}}<ref>{{Cite news |last=Ruggiere |first=Melissa |date=October 5, 2024 |title=Billie Eilish tells fans 'I will always fight for you' at US tour opener |url=https://www.usatoday.com/story/entertainment/music/2024/10/05/billie-eilish-hit-me-hard-and-soft-concert-tour-review/75525568007/ |access-date=November 5, 2024 |newspaper=[[USA Today]]}}</ref>
+
+Writing for ''[[The Guardian]]'', Rob LeDonne complimented Eilish's ability to connect with the audience, calling her "the master of playful confidence, a quality on full display".<ref>{{Cite news |last=LeDonne |first=Rob |date=October 17, 2024 |title=Billie Eilish review – a bravura arena set offers both energy and intimacy |url=https://www.theguardian.com/music/2024/oct/17/billie-eilish-msg-review |access-date=November 5, 2024 |newspaper=[[The Guardian]]}}</ref> Kyle Denis from ''[[Billboard (magazine)|Billboard]]'' highlighted the fact that Eilish plays multiple instruments throughout the show, showcasing her ability on piano, acoustic guitar and electric guitar: "From writing to acting, the world has been getting familiar with Billie's countless talents for years — but seeing her flaunt most of them in one setting never gets old."<ref name="Denis Billboard"/> For ''[[Variety (magazine)|Variety]]'', Chris Willman called Eilish "a special gift ... to the pop landscape", complimenting her vocals during the show and noting that she became "one of pop's best vocalists".<ref name="Willman-2024">{{Cite magazine |last=Willman |first=Chris |date=December 22, 2024 |title=Billie Eilish Sings 'O Holy Night' as Part of a Wholly Captivating U.S. Tour Finale: Concert Review |url=https://variety.com/2024/music/concert-reviews/billie-eilish-tour-finale-kia-forum-concert-review-1236257554/ |access-date=January 8, 2025 |magazine=[[Variety (magazine)|Variety]]}}</ref>
+
+Brendan Hay of ''[[Spin (magazine)|Spin]]'' wrote that every element of the show "highlighted her unique ability to blend pulse-pounding beats with gentle vocals for a vibe I can only describe as 'grandly intimate{{Single+double}}.<ref>{{Cite magazine |last=Hay |first=Brendan |date=December 17, 2024 |title='You Are Safe Here, You Are Seen, and I Love Ya': Billie Eilish Hits L.A. Hard and Soft |url=https://www.spin.com/2024/12/billie-eilish-live-review/ |access-date=January 8, 2025 |magazine=[[Spin (magazine)|Spin]]}}</ref> ''[[Deadline Hollywood|Deadline]]''{{'}}s Anthony D'Alessandro said that the show has a lot of standout moments, noting that Eilish's "performance wattage is what's bedazzling in how she can take the singles from her recent chill, self-reflective album ''Hit Me Hard and Soft'' and turn them up onstage to 11 (in Spinal Tap volume speak), whether it's bass or belting".<ref>{{Cite web |last=D'Alessandro |first=Anthony |date=December 19, 2024 |title=Billie Eilish Hits 'Em Hard & Bright In Hometown Return & L.A. Audiences Are Happier Than Ever – Review |url=https://deadline.com/2024/12/billie-eilish-concert-review-los-angeles-1236234197/ |access-date=January 8, 2025 |website=[[Deadline Hollywood]]}}</ref> Nui Te Koha from the ''[[Herald Sun]]'' in Melbourne said that Eilish "redefined the meaning of a truly spectacular arena concert. She is a siren of the times, a natural performer, and deeply cares about her fans." The writer added that "for all the bells and whistles, and there were many, the show always tapped into the essence of a singer-songwriter who crafted, and recorded, significant pop masterpieces in her bedroom and became a global megastar".<ref>{{Cite news |last=Koha |first=Nui |date=March 5, 2025 |title=Billie Eilish is one of the greatest performers of our time — and her Melbourne concert hit every mark |url=https://www.heraldsun.com.au/news/victoria/billie-eilish-is-one-of-the-greatest-performers-of-our-time-and-her-melbourne-concert-hit-every-mark/news-story/14f8804eed6724217de58d7605b42093 |access-date=April 17, 2025 |newspaper=[[Herald Sun]]|url-access=subscription}}</ref>
+
+The European leg of the tour received rave reviews from critics. Annabel Nugent from ''[[The Independent]]'' gave four stars out of five and wrote that "Professional though she is ... Eilish still manages to feel spontaneous. What she lacks in back-up dancers and choreography, she makes up for in pure, Duracell bunny energy."<ref>{{Cite news |last=Nugent |first=Annabel |date=July 11, 2025 |title=Billie Eilish shows off an introvert's approach to pop spectacle at her London show |url=https://www.the-independent.com/arts-entertainment/music/reviews/billie-eilish-hit-me-hard-and-soft-london-tour-b2787062.html |access-date=July 11, 2025 |newspaper=[[The Independent]]}}</ref>
+Rob Meyers from ''[[Clash (magazine)|Clash]]'' called Eilish "an enigma; a screen first child of her generation" and "a true talent with the voice of an angel, building a legacy one wounded confessional at a time".<ref>{{Cite magazine |last=Meyers |first=Rob |date=July 11, 2025 |title=Live Report: Billie Eilish – The O2, London |url=https://www.clashmusic.com/live/live-report-billie-eilish-the-o2-london/|access-date=July 11, 2025 |magazine=[[Clash (magazine)|Clash]]}}</ref> Katie Hawthorne from ''The Guardian'' also gave four stars out of five and called Eilish "pop's sharpest commentator" as she "plays with fame's power dynamics" and "balances intimacy and spectacle, filming her screaming fans as she paces a stage akin to a boxing ring". Hawthorne added that "Eilish is the rare pop star just as interested in watching her audience perform, and it feels both intimate and combative to be looked at like that".<ref>{{Cite news |last=Hawthorne |first=Katie |date=July 11, 2025 |title=Billie Eilish review – pop's sharpest commentator plays with fame's power dynamics |url=https://www.theguardian.com/music/2025/jul/08/billie-eilish-review-pops-sharpest-commentator-plays-with-fames-power-dynamics|access-date=July 11, 2025 |newspaper=[[The Guardian]]}}</ref>
+Thomas Turner from ''[[The Line of Best Fit]]'' called Eilish the "forerunner" of Gen Z, writing that she "has always had a symbiotic relationship with the zeitgeist and pushed forward the envelope of pop culture". Turner also noted the amount of care put into the show, calling her a "gladiator on display, hurtling between all vantage points to allow everyone in attendance a near front row seat".<ref>{{Cite magazine |last=Turner |first=Thomas |date=July 11, 2025 |title=Billie Eilish sharpens her sword live in London |url=https://www.thelineofbestfit.com/features/live/billie-eilish-o2-arena-london-july-2025-gen-z-gladiator|access-date=July 11, 2025 |magazine=[[The Line of Best Fit]]}}</ref>
+
+== Commercial performance ==
+At [[Sydney]]'s [[Qudos Bank Arena]], Hit Me Hard and Soft: The Tour broke the 18-year-old single event attendance record previously set by [[Justin Timberlake]]'s [[FutureSex/LoveShow]]. The new record set on February 28, 2025, boasted 21,001 attendees, surpassing the previous mark of 20,839 held by Timberlake for the November 13, 2007, show. Three of the four dates broke the previous arena attendance record.<ref>{{Cite web |author=<!--Not stated--> |date=December 19, 2024 |title=Billie Eilish Sets New Record For The Highest Single Event Attendance At Qudos Bank Arena|url=https://qudosbankarena.com.au/billie-eilish-sets-new-record-for-the-highest-single-event-attendance-at-qudos-bank-arena |access-date=June 24, 2026 |publisher=[[Qudos Bank Arena]]}}</ref> At [[Prague]]'s [[O2 Arena (Prague)|O2 Arena]], the tour broke the seven-year-old single event attendance record previously set by [[Metallica]]'s [[WorldWired Tour]]. The new record set on June 1, 2025, generated 20,209 attendees, surpassing the previous mark of 20,174 held by the band for the April 2, 2018, show.<ref>{{Cite web |author=<!--Not stated--> |date=June 2, 2025 |title=Billie Eilish v O2 areně přepsala historii. Překonala rekordní návštěvnost haly a přivezla dokonalý zážitek|url=https://www.o2arena.cz/billie-eilish-v-o2-arene-prepsala-historii-prekonala-rekordni-navstevnost-haly-a-privezla-dokonaly-zazitek/ |access-date=June 24, 2026 |publisher=[[O2 Arena (Prague)|O2 Arena]] |language=cs |trans-title=Billie Eilish rewrote history at the O2 Arena. She broke the record for attendance and delivered a perfect experience}}</ref>
+
+In 2025, ''[[Forbes]]'' listed Eilish as the 16th-highest-paid musician, grossing an estimated $190 million from 70 shows during the year. She was the youngest member of the year's top earners' club.<ref>{{Cite magazine|last1=Di Licosa|first1=Martina|last2=Craig|first2=Matt|title=The Highest-Paid Musicians of 2025|date=December 30, 2025 |url=https://www.forbes.com/sites/martinadilicosa/2025/12/30/the-highest-paid-musicians-of-2025/|magazine=[[Forbes]]|access-date=June 24, 2026|url-access=subscription|archive-url=https://web.archive.org/web/20251230235920/https://www.forbes.com/sites/martinadilicosa/2025/12/30/the-highest-paid-musicians-of-2025/|archive-date=December 30, 2025|url-status=live}}</ref>
+
+==Film==
+{{Main|Billie Eilish – Hit Me Hard and Soft: The Tour (Live in 3D){{!}}''Billie Eilish – Hit Me Hard and Soft: The Tour (Live in 3D)''|Hit Me Hard and Soft: The Tour (Live){{!}}''Hit Me Hard and Soft: The Tour (Live)''}}
+A concert film documenting the tour's [[Manchester]] shows, titled ''[[Billie Eilish – Hit Me Hard and Soft: The Tour (Live in 3D)]]'', was first teased in July 2025 and later set for theatrical release by [[Paramount Pictures]] in November. Released on May 8, 2026, it was co-directed and co-produced by Eilish and Canadian filmmaker [[James Cameron]].<ref>{{Cite web |last=D'Alessandro |first=Anthony |date=November 23, 2025 |title=Paramount Sets Spring Release For James Cameron's Billie Eilish 3D Concert Film 'Hit Me Hard And Soft' |url=https://deadline.com/2025/11/billie-eilish-james-cameron-concert-movie-paramont-1236626983/ |access-date=November 24, 2025 |website=Deadline}}</ref><ref>{{cite web|url=https://deadline.com/2026/01/billie-eilish-concert-film-release-date-shift-1236697088/|title=Billie Eilish Concert Film ''Hit Me Hard and Soft: The Tour (Live in 3D)'' Shifts to May Release|last=Gomez|first=Dessi|date=January 26, 2026|website=[[Deadline Hollywood]]|access-date=June 23, 2026}}</ref> Parallel to the release of the film, Eilish also announced a limited edition vinyl of ''[[Hit Me Hard and Soft: The Tour (Live)]]'' on April 16, featuring all the songs performed on the tour's set list.<ref name="filmmusic">{{Cite web |author=<!--Not stated--> |date=April 24, 2026 |title='Billie Eilish: Hit Me Hard and Soft – The Tour (Live)' Soundtrack Album Announced |url=https://filmmusicreporter.com/2026/04/24/billie-eilish-hit-me-hard-and-soft-the-tour-live-soundtrack-album-announced/ |access-date=June 24, 2026 |website=Film Music Reporter}}</ref> Eilish released the tour's intro track on streaming platforms on April 24,<ref>{{Cite web |last=Cuevas |first=Gabi |date=April 24, 2026 |title=Billie Eilish releases intro track from HIT ME HARD AND SOFT TOUR to streaming |url=https://www.melodicmag.com/news/new-music/billie-eilish-releases-intro-track-from-hit-me-hard-and-soft-tour-to-streaming/ |access-date=May 12, 2026 |website=Melodic Magazine}}</ref> and the album arrived on May 1.<ref name="filmmusic"/> At the [[69th Annual Grammy Awards]], ''Hit Me Hard and Soft: The Tour (Live in 3D)'' received a nomination for [[Best Music Film]].<ref>{{Cite magazine |last=Willman |first=Chris |date=November 16, 2026 |title=Grammy Nominations 2027: Raye Leads With 11 Noms as Rosalía, Olivia Rodrigo, Ella Langley and Other Female Artists Dominate |url=https://variety.com/2026/music/news/grammy-nominations-raye-olivia-rodrigo-ella-langley-rosalia-1236948743/ |access-date=November 25, 2026 |magazine=[[Variety (magazine)|Variety]] |url-status=live |archive-url=https://web.archive.org/web/20261116202210/https://variety.com/2026/music/news/grammy-nominations-raye-olivia-rodrigo-ella-langley-rosalia-1236948743/ |archive-date=November 16, 2026}}</ref>
+
+== Activism and impact ==
+=== Political statements ===
+During the concert in [[Atlanta]] on November 3, 2024, two days before the [[2024 United States presidential election|United States presidential election]], Eilish encouraged the audience to support Democratic nominee [[Kamala Harris]], saying that "a lot is at stake".<ref>{{Cite web |last=Williams |first=Kyann-Sian |date=November 4, 2024 |title=Billie Eilish: 'If you support me, you support women and I hope that you will vote for Kamala Harris' |url=https://www.nme.com/news/music/billie-eilish-urges-fans-to-vote-for-kamala-harris-at-atlanta-concert-3809287 |access-date=June 27, 2026 |website=[[NME]]}}</ref> At her following concert in [[Nashville]] on November 6, one day after Republican nominee [[Donald Trump]] won the election, Eilish said that she had considered canceling the show because of the outcome, but she decided that "the people that need this show are the people that are here". Before performing "[[Your Power]]", she described Trump as "someone who hates women so, so deeply" and dedicated the song to "all the women out there. I love you, I support you." She also performed a cover of "[[Yesterday (song)|Yesterday]]" by [[the Beatles]].<ref>{{Cite web |last=Peters |first=Daniel |date=November 7, 2024 |title=Billie Eilish calls Donald Trump 'someone who hates women' at Nashville concert |url=https://www.nme.com/news/music/billie-eilish-calls-donald-trump-someone-who-hates-women-at-nashville-concert-3810471 |access-date=June 27, 2026 |website=[[NME]]}}</ref>
+
+=== Environmental sustainability ===
+Hit Me Hard and Soft: The Tour expanded Eilish's partnership with nonprofit organizations [[Reverb (organization)|Reverb]] and Support+Feed to promote environmental [[sustainability]] through a series of initiatives aimed at reducing the tour's [[ecological footprint]]. Measures included Eco-Action Villages at every venue,<ref name="impact-report">{{Cite web |author=<!--Not stated--> |title=Hit Me Hard and Soft: The Tour – Impact Report |url=https://reverb.org/impact_report/hit-me-hard-and-soft-the-tour/ |access-date=June 26, 2026 |publisher=[[Reverb (organization)|Reverb]]}}</ref> including [[the O2 Arena]] in [[London]]—where fans could learn about taking [[action on global warming]] and watch a pre-recorded short film narrated by Eilish—and [[Co-op Live]] in Manchester.<ref>{{Cite news |title=Billie Eilish Brought Vegan Policy To 6-Night Run At O2 Arena In London |last=Barba |first=Rovelyn |date=July 19, 2025 |url=https://www.musictimes.com/articles/109436/20250719/billie-eilish-brought-strict-vegan-policy-6-night-run-o2-arena-london.htm |publisher=Music Times |access-date=June 26, 2026}}</ref><ref>{{Cite news |last=Pell |first=Miranda |title=Billie Eilish at Co-op Live|date=July 14, 2025 |url=https://www.manchestereveningnews.co.uk/whats-on/music-nightlife-news/billie-eilish-co-op-live-32058756|newspaper=[[Manchester Evening News]]|access-date=June 26, 2026}}</ref> There were also free water refill stations, reduced use of [[single-use plastic]]s, sustainable merchandise, promotion of public transportation, and expanded plant-based food options for audiences and crew. According to Reverb, the tour generated more than 215,000 fan actions supporting environmental causes, eliminated over 135,000 plastic bottles and 1{{nbsp}}million disposable cups, and delivered the equivalent of 7.7{{nbsp}}million plant-based meals.<ref name="impact-report"/>
+
+In partnership with Support+Feed and Reverb, Eilish organized Overheated, an environmental activism event that was previously held in London in 2022 and 2023.<ref>{{Cite web |last=Kress |first=Bryan |date=May 3, 2022 |title=Billie Eilish Announces London Climate Summit Overheated |url=https://consequence.net/2022/05/billie-eilish-overheated-climate-summit/ |access-date=June 27, 2026 |website=[[Consequence (website)|Consequence]]}}</ref><ref>{{Cite web |last=Cochrane |first=Greg |date=August 31, 2023 |title=Overheated: Billie Eilish and mother 'proud' to platform change makers at London climate event |url=https://www.nme.com/news/music/overheated-billie-eilish-mother-maggie-baird-interview-london-climate-event-3491598 |access-date=June 27, 2026 |website=[[NME]]}}</ref> The 2024 edition expanded the initiative internationally with a major event on November 3 at the [[State Farm Arena]] in Atlanta, bringing together climate activists, experts, and organizations to discuss climate change, sustainable food systems, and environmental justice.<ref>{{Cite magazine |last=Kim |first=Chiara |date=October 24, 2024 |title=Billie Eilish and Mom Maggie Baird Announce OVERHEATED U.S. Event: 'We Need Everyone to Be a Climate Activist' |url=https://people.com/billie-eilish-mom-maggie-baird-announce-overheated-event-climate-activism-8733691 |access-date=June 27, 2026 |magazine=[[People (magazine)|People]]}}</ref> The event was livestreamed globally via Eilish's official [[YouTube]] channel, allowing remote audiences to watch the full program in real time.<ref>{{Cite web |author=<!--Not stated--> |date=October 29, 2024 |title=Billie Eilish to speak at Overheated climate conference Nov. 3 |url=https://www.gpb.org/news/2024/10/29/billie-eilish-speak-at-overheated-climate-conference-nov-3 |access-date=June 27, 2026 |publisher=[[Georgia Public Broadcasting]]}}</ref> The project expanded in 2025 with two additional editions held in [[Berlin]] at Festsaal Kreuzberg on May 9 and in London at the O2 on July 14, both also livestreamed on YouTube and featuring panel discussions, workshops, a Community Village, and activists focused on sustainable fashion and environmental action, continuing the aim of promoting climate awareness and community engagement through education and collaboration.<ref>{{Cite magazine |last=Pearl |first=Wendy |date=April 17, 2025 |title=Billie Eilish And Support+Feed To Host 'Overheated' In Berlin And London |url=https://news.pollstar.com/2025/04/17/billie-eilish-and-supportfeed-host-overheated-in-berlin-and-london/ |access-date=June 27, 2026 |magazine=[[Pollstar]]}}</ref>
+
+In April 2025, ''[[Pollstar]]'' announced the creation of the "Billie Eilish Award for Sustainability" in recognition of her leadership in promoting sustainable practices across touring, merchandising, physical music releases, and other aspects of the music industry.<ref>{{Cite magazine |author=<!--Not stated--> |date=April 15, 2025 |title=Pollstar Announces Inaugural Billie Eilish Award for Sustainability |url=https://news.pollstar.com/2025/04/15/pollstar-announces-inaugural-billie-eilish-award-for-sustainability/ |access-date=June 27, 2026 |magazine=[[Pollstar]]}}</ref> In October 2025, during ''[[The Wall Street Journal]]''{{'s}} Innovator Awards, where she received the Music Innovator Award, Eilish announced that US$11.5{{nbsp}}million of the tour's earnings were donated to organizations supporting food equity, [[climate justice]], and carbon reduction.<ref>{{Cite web |last=Hecht |first=Julia |date=October 30, 2025 |title=Billie Eilish announces $11M donation to environmental groups, urges billionaires to do the same |url=https://www.nbcnewyork.com/entertainment/entertainment-news/billie-eilish-announces-11m-donation-environmental-groups-billionaires/6411989/ |access-date=June 26, 2026 |publisher=[[WNBC]]}}</ref> During her speech, she encouraged the billionaires in the room to also donate their money. Her remarks, particularly "If you're a billionaire, why are you a billionaire?", garnered controversy.<ref>{{Cite news |last=Williams |first=Zoe |date=November 5, 2025 |title=Why the anger with Billie Eilish? Because it's against the rules to say what we all know about billionaires |url=https://www.theguardian.com/commentisfree/2025/nov/05/billie-eilish-billionaires-super-rich |access-date=June 26, 2026 |newspaper=[[The Guardian]]}}</ref> In 2026, ''[[National Geographic]]'' described the tour as a model for sustainable live events, highlighting its emphasis on operational changes and audience engagement rather than relying primarily on [[carbon offsetting]].<ref>{{Cite magazine |last=Battan |first=Carrie |date=April 24, 2026 |title=Billie Eilish on inventing a greener kind of concert: 'I have to try to make a change' |url=https://www.nationalgeographic.com/environment/article/billie-eilish-sustainable-green-tour |access-date=June 26, 2026 |magazine=[[National Geographic]]}}</ref>
+
+== Accolades ==
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+Awards and nominations for Hit Me Hard and Soft: The Tour
+! scope="col" | Year
+! scope="col" | Award
+! scope="col" | Category
+! scope="col" | Result
+! class="unsortable" | {{abbr|Ref.|Reference}}
+|-
+! scope="row" rowspan="5" | 2025
+! scope="row" rowspan="2" | [[2025 iHeartRadio Music Awards|iHeartRadio Music Awards]]
+| Favorite Tour Style
+| {{nom}}
+| style="text-align:center" rowspan="2" |<ref>{{Cite magazine |last=Grein |first=Paul |url=https://www.billboard.com/music/awards/2025-iheartradio-music-awards-winners-list-1235924293/ |title=Benson Boone, Gracie Abrams & More Win Big at 2025 iHeartRadio Music Awards: Full Winners List |date=March 17, 2025 |access-date=June 24, 2026 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+| Favorite Tour Photographer{{efn|name=Henry|Henry Hwu}}
+| {{nom}}
+|-
+! scope="row" | [[Pollstar|''Pollstar'' Awards]]
+| Pop Tour of the Year
+| {{won}}
+| style="text-align:center;" | <ref>{{Cite magazine |last=Areliz |first=Oscar |date=April 17, 2025 |title=Pollstar Awards 2025: Chappell Roan, Stevie Nicks, Missy Elliott, Jelly Roll, Taylor Swift, Bad Bunny & Billie Eilish Among Honorees |url=https://news.pollstar.com/2025/04/17/pollstar-awards-2025-chappell-roan-stevie-nicks-missy-elliott-jelly-roll-taylor-swift-bad-bunny-billie-eilish-among-honorees/|magazine=Pollstar|access-date=June 24, 2026}}</ref>
+|-
+! scope="row" | [[American Music Awards of 2025|American Music Awards]]
+| [[American Music Award for Favorite Touring Artist|Favorite Touring Artist]]
+| {{won}}
+| style="text-align:center" |<ref>{{Cite web |last=Oganesyan |first=Natalie |date=May 26, 2025 |title=Billie Eilish Dominates American Music Awards With Success In All Nominated Categories – See The Full Winners List |url=https://deadline.com/2025/05/american-music-awards-2025-winners-list-1236411280/ |access-date=May 28, 2025 |website=Deadline Hollywood}}</ref>
+|-
+! scope="row" | Excellence In Concessions Awards
+| Best Sustainability Initiative
+| {{won}}
+| style="text-align:center;" | <ref>{{Cite magazine |last=Pittman |first=Sarah |date=August 20, 2025 |title=Best Sustainability Initiative: Billie Eilish's 'Hit Me Hard And Soft: The Tour' (2025 Excellence In Concessions Awards) |url=https://news.pollstar.com/2025/08/20/best-sustainability-initiative-billie-eilishs-hit-me-hard-and-soft-the-tour-2025-excellence-in-concessions-awards/|magazine=Pollstar|access-date=June 24, 2026}}</ref>
+|-
+! scope="row" rowspan="8" | 2026
+! scope="row" rowspan="3" | [[2026 iHeartRadio Music Awards|iHeartRadio Music Awards]]
+| Favorite Tour Style
+| {{Nom}}
+| rowspan="3" style="text-align:center;"| <ref>{{cite magazine |last=Grein |first=Paul |title=2026 iHeartRadio Music Awards nominations: full list |url=https://www.billboard.com/lists/2026-iheartradio-music-awards-nominations-list/general-categories/ |magazine=[[Billboard (magazine)|Billboard]] |access-date=January 8, 2026 |archive-url=https://archive.today/20260108154515/https://www.billboard.com/lists/2026-iheartradio-music-awards-nominations-list/general-categories/ |archive-date=January 8, 2026 |date=January 8, 2026 |url-status=live}}</ref>
+|-
+| Favorite Tour Photographer{{efn|name=Henry}}
+| {{Nom}}
+|-
+| Favorite Tour Tradition{{efn|"When the Party's Over" silent loop}}
+| {{Nom}}
+|-
+! scope="row" rowspan="3" | ''Pollstar'' Awards
+| Major Tour of the Year
+| {{nom}}
+| rowspan="3" style="text-align:center;" | <ref>{{Cite magazine |date=January 7, 2026 |title=Nominations Announced For 37th Annual Pollstar Awards |url=https://news.pollstar.com/2026/01/07/nominations-announced-for-37th-annual-pollstar-awards/|magazine=[[Pollstar]]|access-date=January 27, 2026}}</ref>
+|-
+| Pop Tour of the Year
+| {{nom}}
+|-
+| Road Warrior of the Year{{efn|Nicole Massey}}
+| {{nom}}
+|-
+! scope="row" | [[Ticketmaster|Ticketmaster Awards (Italy)]]
+| Best Production Design
+| {{nom}}
+| style="text-align:center" |<ref>{{cite web|author=<!--Not stated-->|url=https://blog.ticketmaster.it/ticketmaster-news/ticketmaster-awards-2026-e-tempo-di-votare-scopri-categorie-e-nomination-7921/|title=Ticketmaster Awards 2026: è tempo di votare! Scopri categorie e nomination|trans-title=Ticketmaster Awards 2026: It's time to vote! Discover categories and nominations|language=it|access-date=January 27, 2026|date=January 26, 2026|publisher=[[Ticketmaster]]|archive-url=https://archive.today/20260127110447/https://blog.ticketmaster.it/ticketmaster-news/ticketmaster-awards-2026-e-tempo-di-votare-scopri-categorie-e-nomination-7921/|archive-date=January 27, 2026}}</ref>
+|-
+! scope="row" | Ticketmaster Awards (Spain)
+| Best Tour of the Year
+| {{nom}}
+| style="text-align:center" |<ref>{{cite web|last=Morales|first=Daniel|url=https://blog.ticketmaster.es/post/estos-son-los-nominados-a-los-ticketmaster-awards-2026-38950/|title=Estos son los nominados a los Ticketmaster Awards 2026|trans-title=These are the nominees for the 2026 Ticketmaster Awards|language=es|access-date=June 24, 2026|date=January 26, 2026|publisher=Ticketmaster|archive-url=https://web.archive.org/web/20260126192156/https://blog.ticketmaster.es/post/estos-son-los-nominados-a-los-ticketmaster-awards-2026-38950/|archive-date=January 26, 2026|url-status=live}}</ref>
+|}
+
+== Set list ==
+This set list is from the September 29, 2024, concert in [[Quebec City]].<ref>{{cite web |last=Prance |first=Sam |title=Billie Eilish Hit Me Hard And Soft Tour setlist: Every song revealed |url=https://www.capitalfm.com/news/music/billie-eilish-hit-me-hard-and-soft-tour-setlist-songs/|publisher=[[Capital (radio network)|Capital]] |access-date=September 30, 2024|date=September 30, 2024}}</ref> It does not represent all concerts for the duration of the tour.
+
+{{Div col}}
+# "[[Chihiro (song)|Chihiro]]"
+# "[[Lunch (song)|Lunch]]"
+# "[[NDA (song)|NDA]]"
+# "[[Therefore I Am (song)|Therefore I Am]]"
+# "[[Wildflower (Billie Eilish song)|Wildflower]]"
+# "[[When the Party's Over (song)|When the Party's Over]]"
+# "The Diner"
+# "[[Ilomilo (song)|Ilomilo]]"
+# "[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+# "[[The Greatest (Billie Eilish song)|The Greatest]]"
+# "[[Male Fantasy]]"
+# "Skinny"
+# "TV"
+# "[[Bury a Friend]]"
+# "[[Oxytocin (song)|Oxytocin]]"
+# "[[You Should See Me in a Crown]]"
+# "[[Guess (song)|Guess]]"
+# "[[Everything I Wanted]]"
+# "[[Blue (Billie Eilish song)|Blue]]"
+# "[[Lovely (Billie Eilish and Khalid song)|Lovely]]" / "[[Idontwannabeyouanymore]]" / "[[Ocean Eyes (song)|Ocean Eyes]]"
+# "[[L'Amour de Ma Vie]]" / "Over Now" (extended edit)
+# "[[What Was I Made For?]]"
+# "[[Happier Than Ever (song)|Happier Than Ever]]"
+# "[[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]"
+{{Div col end}}
+
+===Notes===
+* Starting with the show in Boston, "You Should See Me in a Crown" was removed from the set list.<ref>{{cite web |last=Alterisio |first=Heather |date=October 12, 2024 |title=Review & setlist: Billie Eilish packs a heart-wrenching punch via Hit Me Hard and Soft stop in Boston |url=https://www.boston.com/culture/concert-reviews/2024/10/12/review-setlist-billie-eilish-td-garden-boston-hit-me-hard-soft-tour-concert/|access-date=October 19, 2024 |website=[[Boston.com]] }}</ref>
+* During the last show in New York City, "Male Fantasy" was replaced with "[[I Love You (Billie Eilish song)|I Love You]]".<ref>{{Cite web |last=Hargrove |first=Sydney |date=October 18, 2024 |title=Experiencing The Magic Of Billie Eilish's HIT ME HARD AND SOFT Tour With American Express |url=https://theknockturnal.com/experiencing-the-magic-of-billie-eilishs-hit-me-hard-and-soft-tour-with-american-express/ |access-date=January 17, 2025 |website=The Knockturnal}}</ref>
+* Starting with the show in Nashville, "Male Fantasy" was removed from the set list and replaced with "[[Your Power]]". Eilish covered [[the Beatles]]' "[[Yesterday (song)|Yesterday]]" in place of "Skinny".<ref>{{Cite news |last=Gibbs |first=Audrey |date=November 6, 2024 |title=Billie Eilish addresses Donald Trump win in Nashville: 'Someone who hates women so, so deeply is about to be president' |url=https://www.tennessean.com/story/entertainment/music/2024/11/06/billie-eilish-addresses-trumps-presidential-win-at-nashville-concert/76092108007/ |access-date=November 7, 2024 |newspaper=[[The Tennessean]]|url-access=subscription}}</ref>
+* During the first show in Inglewood, Eilish covered "[[I'll Be Home for Christmas]]".<ref name="NME-christmas">{{Cite web |last=Molloy |first=Laura |date=December 23, 2024 |title=Watch Billie Eilish cover 'O Holy Night' at Los Angeles show |url=https://www.nme.com/news/music/watch-billie-eilish-cover-o-holy-night-at-los-angeles-show-3824457 |access-date=January 17, 2025 |website=[[NME]] |archive-url=https://web.archive.org/web/20241223172829/https://www.nme.com/news/music/watch-billie-eilish-cover-o-holy-night-at-los-angeles-show-3824457 |archive-date=December 23, 2024 |url-status=live}}</ref>
+* During the second and fifth shows in Inglewood, Eilish sang "[[Bored (Billie Eilish song)|Bored]]".<ref name="Willman-2024" /> On the second show, she covered "[[Have Yourself a Merry Little Christmas]]". On the fifth show, she covered "[[O Holy Night]]".<ref name="NME-christmas"/><ref name="Willman-2024" />
+* During the third show in Inglewood, Eilish brought out [[Charli XCX]] to sing "Guess".<ref>{{Cite magazine |last=Calcagno |first=Michael |date=December 18, 2024 |title=Here Are the Best Photos From Billie Eilish's Hit Me Hard and Soft Tour Stop in Los Angeles |url=https://www.billboard.com/photos/billie-eilish-hit-me-hard-and-soft-tour-los-angeles-photos-1235860958/ |access-date=December 18, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref> Eilish also covered "[[Silver Bells]]".<ref name="NME-christmas"/>
+* During the fourth show in Inglewood, Eilish sang "I Love You" in place of "Your Power" and covered "[[Silent Night]]".<ref>{{Cite magazine |last=Eggertsen |first=Chris |date=December 21, 2024 |title=Billie Eilish's 6 Best Moments From Hit Me So Hard and Soft Tour's Penultimate U.S. Date at Kia Forum |url=https://www.billboard.com/lists/billie-eilish-hit-me-hard-and-soft-tour-kia-forum-night-4-best-moments/speaking-of-silent-night/ |access-date=January 17, 2025 |magazine=[[Billboard (magazine)|Billboard]]}}</ref><ref name="NME-christmas"/>
+* Starting with the first show in Brisbane, "Idontwannabeyouanymore" was removed from the set list and replaced with "Blue" ("Born Blue" version).<ref>{{Cite magazine |last=Varvaris |first=Mary |date=February 18, 2025 |title=Billie Eilish 'Hit Me Hard And Soft' Australian Tour Setlist Revealed |url=https://themusic.com.au/news/billie-eilish-hit-me-hard-and-soft-australian-tour-setlist-revealed/ODGGKi0sLy4/19-02-25 |access-date=June 24, 2026 |magazine=[[The Music (magazine)|The Music]]}}</ref>
+* During the first and second shows in Amsterdam, Eilish covered "[[Creep (Radiohead song)|Creep]]" by [[Radiohead]].<ref>{{Cite magazine |last=Dailey |first=Hannah |date=May 5, 2025 |title=Billie Eilish Has a Laughing Fit During Her Stunning Cover of Radiohead's 'Creep' at Amsterdam Show |url=https://www.billboard.com/music/music-news/billie-eilish-covers-radiohead-creep-amsterdam-1235962567/ |access-date=May 18, 2025 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+* During the show in Berlin, Eilish covered "[[Fix You]]" by [[Coldplay]].<ref>{{Cite magazine |last=Baum |first=Kristina |date=May 9, 2025 |title=Billie Eilish Live in Berlin: Setlist, Fotos und Videos der Show |trans-title=Billie Eilish Live in Berlin: Setlist, Photos and Videos of the Show |url=https://www.rollingstone.de/billie-eilish-berlin-live-setlist-fotos-videos-3001085/ |url-status=live |archive-url=https://web.archive.org/web/20250510021642/https://www.rollingstone.de/billie-eilish-berlin-live-setlist-fotos-videos-3001085/ |archive-date=May 10, 2025 |access-date=June 24, 2026 |magazine=[[Rolling Stone Germany]] |language=de}}</ref>
+* Starting with the second show in Cologne, "Halley's Comet" was added to the set list in place of "TV".<ref>{{Cite web |author=<!--Not stated--> |date=June 2, 2025 |title=Konzert-Review: Billie Eilish in Köln |trans-title=Billie Eilish in Cologne |url=https://laut.de/News/Konzert-Review-Billie-Eilish-in-Koeln--02-06-2025-21131? |access-date=June 24, 2026 |website=[[laut.de]]|language=de}}</ref>
+* During the show in Prague and the second show in Kraków, Eilish covered "[[Somewhere Only We Know]]" by [[Keane (band)|Keane]].<ref>{{Cite web |last=Bielecki |first=Noel |date=December 16, 2025 |title=Billie Eilish faz cover de 'Somewhere Only We Know' em show da turnê |url=https://radiomixfm.com.br/billie-eilish-faz-cover-de-somewhere-only-we-know-em-show-da-turne/ |access-date=June 19, 2026 |website=[[Mix FM (Brazil)|Mix FM]]|language=pt}}</ref>
+* During the first show in Paris, Eilish covered "[[The Only Exception]]" by [[Paramore]].<ref>{{Cite magazine |last=Lynch |first=Jessica |date=November 6, 2025 |title=Billie Eilish Delivers Stripped-Back Cover of Paramore's 'The Only Exception' |url=https://www.billboard.com/music/pop/billie-eilish-paramore-cover-paris-1235996004/ |access-date=June 18, 2026 |magazine=[[Billboard (magazine)|Billboard]]}}</ref> On the second show, she covered "[[Michelle (song)|Michelle]]" by the Beatles.<ref>{{Cite web |last=Bernstein |first=Scott |date=June 12, 2025 |title=Très Bien: Billie Eilish Covers The Beatles' 'Michelle' In Paris |url=https://www.jambase.com/article/billie-eilish-beatles-cover-michelle-paris-video-setlist |access-date=June 19, 2026 |website=[[JamBase]]}}</ref>
+* During the third and fourth shows in London, Eilish covered "[[Moon River]]" by [[Henry Mancini]].<ref>{{Cite news |last=Empire |first=Kitty |date=July 16, 2025 |title=Billie Eilish's stage whispers |url=https://observer.co.uk/music/pop/article/billie-eilishs-stage-whispers-london-o2-review |access-date=June 18, 2026 |newspaper=[[The Observer]]}}</ref>
+* During the second show in Philadelphia, Eilish covered "[[I'm in the Mood for Love]]" by [[Jimmy McHugh]] and [[Dorothy Fields]].<ref>{{Cite web |last=Ford |first=Jackson |date=November 5, 2025 |title=Like 'Birds of a Feather,' Philly Flocks to Billie Eilish |url=https://www.34st.com/article/2025/11/billie-eilish-hit-me-hard-and-soft-tour-philadelphia-xfinity-live |access-date=June 19, 2026 |website=34th Street}}</ref>
+* During the second shows in Raleigh and Elmont, Eilish covered "[[I Fall in Love Too Easily]]" by [[Jule Styne]] and [[Sammy Cahn]].<ref>{{Cite magazine |last=Lewis |first=Mick |date=October 28, 2025 |title=Billie Eilish - UBS Arena (Long Island, NY) - October 26, 2025 |url=https://bigtakeover.com/concerts/billie-eilish-ubs-arena-long-island-ny-october-26-2025 |access-date=June 19, 2026 |magazine=[[The Big Takeover]]}}</ref>
+* During the first show in Austin, Eilish covered "[[Cry Me a River (Arthur Hamilton song)|Cry Me a River]]" by [[Arthur Hamilton]].<ref>{{Cite web |last=Kahn |first=Andy |date=November 14, 2025 |title=Billie Eilish Covers 1950s Jazz Classic 'Cry Me A River' In Austin |url=https://www.jambase.com/article/billie-eilish-cry-me-a-river-cover-austin-video |access-date=June 19, 2026 |website=[[JamBase]]}}</ref>
+* During the first show in San Francisco, Eilish covered "[[Another Love (Tom Odell song)|Another Love]]" by [[Tom Odell]].<ref>{{Cite web |last=Hu |first=Jane |date=November 23, 2025 |title=REVIEW: Billie Eilish winds down Hit Me Hard and Soft tour at Chase Center |url=https://riffmagazine.com/reviews/billie-eilish-20251122/ |access-date=June 21, 2026 |website=Riff Magazine}}</ref>
+
+==Tour dates==
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|+List of 2024 concerts, showing date, city, country, venue, opening acts, attendance, and gross revenue<ref name="tourannouncement"/><ref>{{Cite magazine |author=<!--Not stated--> |date=October 7, 2024 |title=Billie Eilish |url=https://www.pollstar.com/artists/billie-eilish-218743|access-date=October 7, 2024 |magazine=[[Pollstar]]|url-access=registration}}</ref>{{failed verification|date=June 2026}}
+|-	
+! scope="col" style="width:12em;"| Date (2024)
+! scope="col" style="width:10em;"| City
+! scope="col" style="width:10em;"| Country
+! scope="col" style="width:16em;"| Venue
+! scope="col" style="width:11em;" |Opening act(s)
+! scope="col" style="width:10em;"| Attendance
+! scope="col" style="width:10em;"| Revenue
+|-
+! scope="row" style="text-align:center;"| September 29
+| [[Quebec City]]
+| rowspan="3"| [[Canada]]
+| [[Videotron Centre]]
+| rowspan="12"| [[Nat & Alex Wolff]]
+| 17,931 / 17,931
+| $2,475,992
+|-
+! scope="row" style="text-align:center;"| October 1
+| rowspan="2"| [[Toronto]]
+| rowspan="2"| [[Scotiabank Arena]]
+| rowspan="2"| 35,271 / 35,271
+| rowspan="2"| $5,349,324
+|-
+! scope="row" style="text-align:center;"| October 2
+|-
+! scope="row" style="text-align:center;"| October 4
+| [[Baltimore]]
+| rowspan="21"| [[United States]]
+| [[CFG Bank Arena]]
+| 14,250 / 14,250
+| $2,484,677
+|-
+! scope="row" style="text-align:center;"| October 5
+| [[Philadelphia]]
+| [[Wells Fargo Center (Philadelphia)|Wells Fargo Center]]
+| 18,236 / 18,236
+| $3,376,805
+|-
+! scope="row" style="text-align:center;"| October 7
+| [[Detroit]]
+| [[Little Caesars Arena]]
+| 18,060 / 18,060
+| $2,887,485
+|-
+! scope="row" style="text-align:center;"| October 9
+| [[Newark, New Jersey|Newark]]
+| [[Prudential Center]]
+| 17,106 / 17,106
+| $3,094,655
+|-
+! scope="row" style="text-align:center;"| October 11
+| [[Boston]]
+| [[TD Garden]]
+| 16,057 / 16,057
+| $2,907,737
+|-
+! scope="row" style="text-align:center;"| October 13
+| [[Pittsburgh]]
+| [[PPG Paints Arena]]
+| 17,934 / 17,934
+| $2,805,523
+|-
+! scope="row" style="text-align:center;"| October 16
+| rowspan="3"| [[New York City]]
+| rowspan="3"| [[Madison Square Garden]]
+| rowspan="3"| 54,866 / 54,866
+| rowspan="3"| $9,498,638
+|-
+! scope="row" style="text-align:center;"| October 17
+|-
+! scope="row" style="text-align:center;"| October 18
+|-
+! scope="row" style="text-align:center;"| November 2
+| rowspan="2"| [[Atlanta]]
+| rowspan="2"| [[State Farm Arena]]
+| rowspan="6"| [[Towa Bird]]
+| rowspan="2"| 33,936 / 33,936
+| rowspan="2"| $5,338,546
+|-
+! scope="row" style="text-align:center;"| November 3
+|-
+! scope="row" style="text-align:center;"| November 6
+| [[Nashville]]
+| [[Bridgestone Arena]]
+| 16,897 / 16,897
+| $2,824,541
+|-
+! scope="row" style="text-align:center;"| November 8
+|[[Cincinnati]]
+|[[Heritage Bank Center]]
+| 16,941 / 16,941
+| $2,680,660
+|-
+! scope="row" style="text-align:center;"| November 10
+| rowspan="2"| [[Saint Paul, Minnesota|Saint Paul]]
+| rowspan="2"| [[Xcel Energy Center]]
+| rowspan="2"| 35,547 / 35,547 
+| rowspan="2"| $5,888,989
+|-
+! scope="row" style="text-align:center;"| November 11
+|-
+! scope="row" style="text-align:center;"| November 13
+| rowspan="2"| [[Chicago]]
+| rowspan="2"| [[United Center]]
+| rowspan="6"| Nat & Alex Wolff
+| rowspan="2"| 36,295 / 36,295
+| rowspan="2"| $6,284,841
+|-
+! scope="row" style="text-align:center;"| November 14
+|-
+! scope="row" style="text-align:center;"| November 16
+| [[Kansas City]]
+| [[T-Mobile Center]]
+| 17,231 / 17,231
+| $2,742,517
+|-
+! scope="row" style="text-align:center;"| November 17
+| [[Omaha]]
+| [[CHI Health Center]]
+| 14,926 / 14,926
+| $2,752,120
+|-
+! scope="row" style="text-align:center;"| November 19
+| rowspan="2"| [[Denver]]
+| rowspan="2"| [[Ball Arena]]
+| rowspan="2"| 33,691 / 33,691
+| rowspan="2"| $5,670,178
+|-
+! scope="row" style="text-align:center;"| November 20
+|-
+! scope="row" style="text-align:center;"| December 3
+| [[Vancouver]]
+| Canada
+| [[Rogers Arena]]
+| rowspan="8"| [[The Marías]]
+| 17,228 / 17,228
+| $2,492,298
+|-
+! scope="row" style="text-align:center;"| December 5
+| rowspan="2"| [[Seattle]]
+| rowspan="11" | United States
+| rowspan="2"| [[Climate Pledge Arena]]
+| rowspan="2"| 32,402 / 32,402
+| rowspan="2"| $5,736,051
+|-
+! scope="row" style="text-align:center;"| December 6
+|-
+! scope="row" style="text-align:center;"| December 8
+| [[Portland, Oregon|Portland]]
+| [[Moda Center]]
+| 16,938 / 16,938
+| $2,749,017
+|-
+! scope="row" style="text-align:center;"| December 10
+| rowspan="2"| [[San Jose, California|San Jose]]
+| rowspan="2"| [[SAP Center]]
+| rowspan="2"| 33,678 / 33,678
+| rowspan="2"| $5,611,600
+|-
+! scope="row" style="text-align:center;"| December 11
+|-
+! scope="row" style="text-align:center;"| December 13
+| [[Glendale, Arizona|Glendale]]
+| [[Desert Diamond Arena]]
+| 17,356 / 17,356
+| $2,847,233
+|-
+! scope="row" style="text-align:center;"| December 15
+| rowspan="5" | [[Inglewood, California|Inglewood]]{{efn|Labeled as [[Los Angeles]] in promotional material}}
+| rowspan="5" | [[Kia Forum]]
+| rowspan="5" | 83,909 / 83,909
+| rowspan="5" | $15,387,674
+|-
+! scope="row" style="text-align:center;"| December 16
+| Towa Bird
+|-
+! scope="row" style="text-align:center;"| December 17
+|Nat & Alex Wolff
+|-
+! scope="row" style="text-align:center;"| December 20
+|[[Ashnikko]]
+|-
+! scope="row" style="text-align:center;"| December 21
+|[[Finneas]]
+|}
+
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|+ List of 2025 concerts, showing date, city, country, venue, opening acts, attendance, and gross revenue<ref name="tourannouncement"/><ref name="moredates"/>
+! scope="col" style="width:12em;"| Date (2025)
+! scope="col" style="width:10em;"| City
+! scope="col" style="width:10em;"| Country
+! scope="col" style="width:16em;"| Venue
+! scope="col" style="width:11em;"|Opening act(s)
+! scope="col" style="width:10em;"| Attendance
+! scope="col" style="width:10em;"| Revenue
+|-
+! scope="row" style="text-align:center;"| February 18
+| rowspan="4"| [[Brisbane]]
+| rowspan="12"| [[Australia]]
+| rowspan="4"| [[Brisbane Entertainment Centre]]
+| rowspan="12" | [[Ashnikko]]
+| rowspan="4"| 55,108 / 55,108
+| rowspan="4"| $6,705,829
+|-
+! scope="row" style="text-align:center;"| February 19
+|-
+! scope="row" style="text-align:center;"| February 21
+|-
+! scope="row" style="text-align:center;"| February 22
+|-
+! scope="row" style="text-align:center;"| February 24
+| rowspan="4"| [[Sydney]]
+| rowspan="4"| [[Qudos Bank Arena]]
+| rowspan="4"| 79,314 / 79,314
+| rowspan="4"| $9,644,744
+|-
+! scope="row" style="text-align:center;"| February 25
+|-
+! scope="row" style="text-align:center;"| February 27
+|-
+! scope="row" style="text-align:center;"| February 28
+|-
+! scope="row" style="text-align:center;"| March 4
+| rowspan="4"| [[Melbourne]]
+| rowspan="4"| [[Rod Laver Arena]]
+| rowspan="4"| 69,957 / 69,957
+| rowspan="4"| $8,274,935
+|-
+! scope="row" style="text-align:center;"| March 5
+|-
+! scope="row" style="text-align:center;"| March 7
+|-
+! scope="row" style="text-align:center;"| March 8
+|-
+! scope="row" style="text-align:center;"| April 23
+| rowspan="2"| [[Stockholm]]
+| rowspan="2"| [[Sweden]]
+| rowspan="2"| [[Avicii Arena]]
+| rowspan="17"| [[Tom Odell]]
+| rowspan="2"| 30,483 / 30,483
+| rowspan="2"| $3,585,691
+|-
+! scope="row" style="text-align:center;"| April 24
+|-
+! scope="row" style="text-align:center;"| April 26
+| [[Bærum]]{{efn|Labeled as [[Oslo]] in promotional material}}
+| [[Norway]]
+| [[Unity Arena]]
+| 25,293 / 25,293
+| $3,061,896
+|-
+! scope="row" style="text-align:center;"| April 28
+| rowspan="2"| [[Copenhagen]]
+| rowspan="2"| [[Denmark]]
+| rowspan="2"| [[Royal Arena]]
+| rowspan="2"| 31,050 / 31,050
+| rowspan="2"| $3,926,559
+|-
+! scope="row" style="text-align:center;"| April 29
+|-
+! scope="row" style="text-align:center;"| May 2
+| [[Hanover]]
+| [[Germany]]
+| [[ZAG-Arena]]
+| 14,692 / 14,692
+| $1,702,077
+|-
+! scope="row" style="text-align:center;"| May 4
+| rowspan="3"| [[Amsterdam]]
+| rowspan="3"| [[Netherlands]]
+| rowspan="3"| [[Ziggo Dome]]
+| rowspan="3"| 50,082 / 50,082
+| rowspan="3"| $6,106,814
+|-
+! scope="row" style="text-align:center;"| May 5
+|-
+! scope="row" style="text-align:center;"| May 7
+|-
+! scope="row" style="text-align:center;"| May 9
+| [[Berlin]]
+| rowspan="3"| Germany
+| [[Uber Arena]]
+| 16,539 / 16,539
+| $1,967,510
+|-
+! scope="row" style="text-align:center;"| May 29
+| rowspan="2"| [[Cologne]]
+| rowspan="2"| [[Lanxess Arena]]
+| rowspan="2"| 34,975 / 34,975
+| rowspan="2"| $3,883,180
+|-
+! scope="row" style="text-align:center;"| May 30
+|-
+! scope="row" style="text-align:center;"| June 1
+| [[Prague]]
+| [[Czech Republic]]
+| [[O2 Arena (Prague)|O2 Arena]]
+| 20,209 / 20,209
+| $2,420,530
+|-
+! scope="row" style="text-align:center;"| June 3
+| rowspan="2"| [[Kraków]]
+| rowspan="2"| [[Poland]]
+| rowspan="2"| [[Tauron Arena]]
+| rowspan="2"| 38,355 / 38,355
+| rowspan="2"| $4,305,383
+|-
+! scope="row" style="text-align:center;"| June 4
+|-
+! scope="row" style="text-align:center;"| June 6
+| [[Vienna]]
+| [[Austria]]
+| [[Wiener Stadthalle]]
+| 15,988 / 15,988
+| $2,037,793
+|-
+! scope="row" style="text-align:center;"| June 8
+| [[Casalecchio di Reno]]{{efn|Labeled as [[Bologna]] in promotional material}}
+| [[Italy]]
+| [[Unipol Arena]]
+| 15,342 / 15,342
+| $1,848,710
+|-
+! scope="row" style="text-align:center;"| June 10
+| rowspan="2"| [[Paris]]
+| rowspan="2"| [[France]]
+| rowspan="2"| [[Accor Arena]]
+| rowspan="2"| [[Lola Young]]
+| rowspan="2"| 34,000 / 34,000
+| rowspan="2"| $4,464,243
+|-
+! scope="row" style="text-align:center;"| June 11
+|-
+! scope="row" style="text-align:center;"| June 14
+| rowspan="2"| [[Barcelona]]
+| rowspan="2"| [[Spain]]
+| rowspan="2"| [[Palau Sant Jordi]]
+| rowspan="2"| Tom Odell
+| rowspan="2"| 36,447 / 36,447
+| rowspan="2"| $4,625,540
+|-
+! scope="row" style="text-align:center;"| June 15
+|-
+! scope="row" style="text-align:center;"| July 7
+| rowspan="2"| [[Glasgow]]
+| rowspan="2"| [[Scotland]]
+| rowspan="2"| [[OVO Hydro]]
+| rowspan="5"| [[Syd (singer)|Syd]]
+| rowspan="2"| 27,840 / 27,840
+| rowspan="2"| $4,604,525
+|-
+! scope="row" style="text-align:center;"| July 8
+|-
+! scope="row" style="text-align:center;"| July 10
+| rowspan="6"| [[London]]
+| rowspan="10"| [[England]]
+| rowspan="6"| [[The O2 Arena]]
+| rowspan="6"| 114,763 / 114,763
+| rowspan="6"| $19,845,671
+|-
+! scope="row" style="text-align:center;"| July 11
+|-
+! scope="row" style="text-align:center;"| July 13
+|-
+! scope="row" style="text-align:center;"| July 14
+| rowspan="3"| [[Magdalena Bay (duo)|Magdalena Bay]]
+|-
+! scope="row" style="text-align:center;"| July 16
+|-
+! scope="row" style="text-align:center;"| July 17
+|-
+! scope="row" style="text-align:center;"| July 19
+| rowspan="4"| [[Manchester]]
+| rowspan="4"| [[Co-op Live]]
+| rowspan="6"| Syd
+| rowspan="4"| 77,931 / 77,931
+| rowspan="4"| $12,724,050
+|-
+! scope="row" style="text-align:center;"| July 20
+|-
+! scope="row" style="text-align:center;"| July 22
+|-
+! scope="row" style="text-align:center;"| July 23
+|-
+! scope="row" style="text-align:center;"| July 26
+| rowspan="2"| [[Dublin]]
+| rowspan="2"| [[Republic of Ireland|Ireland]]
+| rowspan="2"| [[3Arena (Dublin)|3Arena]]
+| rowspan="2"| 24,630 / 24,630
+| rowspan="2"| $3,741,599
+|-
+! scope="row" style="text-align:center;"| July 27
+|-
+! scope="row" style="text-align:center;" |August 16
+| rowspan="2" |[[Saitama (city)|Saitama]]{{efn|Labeled as [[Tokyo]] in promotional material}}
+| rowspan="2" |[[Japan]]
+| rowspan="2" |[[Saitama Super Arena]]
+| [[Yoasobi]]<ref name=saitamaopen>{{cite news |author=<!--Not stated--> |title=ビリー・アイリッシュの来日公演にYOASOBIと藤井 風が出演、チケットは完売間近 |trans-title=YOASOBI and Fujii Kaze will be performing at Billie Eilish's upcoming concert in Japan, and tickets are almost sold out |url=https://bezzy.jp/2025/08/71976/ |access-date=August 11, 2025 |work=Bezzy |date=August 11, 2025 |language=ja}}</ref>
+| rowspan="2" | 64,009 / 64,009
+| rowspan="2" | $8,582,699
+|-
+! scope="row" style="text-align:center;" |August 17
+| [[Fujii Kaze]]<ref name=saitamaopen/>
+|-
+! scope="row" style="text-align:center;" |October 9
+| rowspan="3"| [[Miami]]
+| rowspan="21"| United States
+| rowspan="3"| [[Kaseya Center]]
+| rowspan="3"| Tom Odell
+| rowspan="3"| 53,082 / 53,082
+| rowspan="3"| $7,988,102
+|-
+! scope="row" style="text-align:center;"| October 11
+|-
+! scope="row" style="text-align:center;"| October 12
+|-
+! scope="row" style="text-align:center;" | October 14
+|[[Orlando, Florida|Orlando]]
+|[[Kia Center]]
+| rowspan="8" | [[Young Miko]]
+| 16,626 / 16,626
+| $2,634,182
+|-
+! scope="row" style="text-align:center;" | October 16
+| rowspan="2"| [[Raleigh]]
+| rowspan="2"| [[Lenovo Center]]
+| rowspan="2"| 35,770 / 35,770
+| rowspan="2" | $5,130,857
+|-
+! scope="row" style="text-align:center;"| October 17
+|-
+! scope="row" style="text-align:center;" | October 19
+| rowspan="2"| [[Charlotte, North Carolina|Charlotte]]
+| rowspan="2"| [[Spectrum Center]]
+| rowspan="2"| 35,471 / 35,471
+| rowspan="2" | $5,271,605
+|-
+! scope="row" style="text-align:center;"| October 20
+|-
+! scope="row" style="text-align:center;"| October 23
+|Philadelphia
+|[[Xfinity Mobile Arena]]
+| 18,997 / 18,997
+|$3,069,858
+|-
+! scope="row" style="text-align:center;" | October 25
+| rowspan="2" | [[Elmont, New York|Elmont]]{{efn|Labeled as [[Long Island]] in promotional material}}
+| rowspan="2" | [[UBS Arena]]
+| rowspan="2" | 32,959 / 32,959
+| rowspan="2" | $6,143,019
+|-
+! scope="row" style="text-align:center;"| October 26
+|-
+! scope="row" style="text-align:center;" | November 7
+| rowspan="2"| [[New Orleans]]
+| rowspan="2"| [[Smoothie King Center]]
+| rowspan="6" | [[Men I Trust]]
+| rowspan="2"| 31,160 / 31,160
+| rowspan="2" | $4,673,660
+|-
+! scope="row" style="text-align:center;"| November 8
+|-
+! scope="row" style="text-align:center;" | November 10
+| rowspan="2"| [[Tulsa]]
+| rowspan="2"| [[BOK Center]]
+| rowspan="2"| 34,373 / 34,373
+| rowspan="2"| $5,060,951
+|-
+! scope="row" style="text-align:center;"| November 11
+|-
+! scope="row" style="text-align:center;" | November 13
+| rowspan="2"| [[Austin, Texas|Austin]]
+| rowspan="2"| [[Moody Center]]
+| rowspan="2"| 28,853 / 28,853
+| rowspan="2" | $4,664,536
+|-
+! scope="row" style="text-align:center;"| November 14
+|-
+! scope="row" style="text-align:center;" | November 18
+| rowspan="2"| [[Phoenix, Arizona|Phoenix]]
+| rowspan="2"| [[Mortgage Matchup Center]]
+| rowspan="4"| [[Lucy Dacus]]
+| rowspan="2"| 30,438 / 30,438
+| rowspan="2"| $4,673,815
+|-
+! scope="row" style="text-align:center;"| November 19
+|-
+! scope="row" style="text-align:center;" | November 22
+| rowspan="2" | [[San Francisco]]
+| rowspan="2" | [[Chase Center]]
+| rowspan="2"| 32,856 / 32,856
+| rowspan="2" | $5,023,088
+|-
+! scope="row" style="text-align:center;"| November 23
+|-
+! colspan="5"| Total
+! 1,846,005  / 1,846,005 (100%)
+! $276,623,644
+|-
+|}
+
+== Footnotes ==
+{{Notelist}}
+
+== References ==
+{{Reflist}}
+
+{{Billie Eilish}}
+
+[[Category:2024 concert tours]]
+[[Category:2025 concert tours]]
+[[Category:Billie Eilish concert tours]]
+[[Category:Concert tours of Europe]]
+[[Category:Concert tours of North America]]
+[[Category:Concert tours of Oceania]]
+[[Category:Concert tours of the United States]]
+[[Category:Concert tours of Canada]]
+[[Category:Concert tours of the United Kingdom]]
+[[Category:Concert tours of Ireland]]
+[[Category:Concert tours of Germany]]
+[[Category:Concert tours of Switzerland]]
+[[Category:Concert tours of Belgium]]
+[[Category:Concert tours of the Netherlands]]
+[[Category:Concert tours of France]]
+[[Category:Concert tours of Australia]]
+[[Category:Concert tours of Sweden]]
+[[Category:Concert tours of Denmark]]
+[[Category:Concert tours of Norway]]
+[[Category:Concert tours of Poland]]
+[[Category:Concert tours of Austria]]
+[[Category:Concert tours of Italy]]
+[[Category:Concert tours of Spain]]
+[[Category:Concert tours of Japan]]

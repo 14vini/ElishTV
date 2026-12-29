@@ -31,7 +31,7 @@ export interface YouTubeVideosResult {
 export interface YouTubeSearchResult {
   query: string;
   videos: HubVideo[];
-  source: 'youtube-api' | 'unconfigured' | 'quota' | 'fallback';
+  source: 'youtube-api' | 'youtube-web' | 'unconfigured' | 'quota' | 'fallback';
   configured: boolean;
   fetchedAt?: string;
   stale?: boolean;
@@ -399,6 +399,106 @@ async function loadSearchResults(apiKey: string, query: string, maxResults: numb
   });
 }
 
+const YT_WEB_HEADERS = {
+  'User-Agent':
+    'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36',
+  'Accept-Language': 'en-US,en;q=0.9,pt-BR;q=0.8',
+  Accept: 'text/html,application/xhtml+xml',
+};
+
+function ytText(value: unknown): string {
+  if (!value || typeof value !== 'object') return '';
+  const record = value as { runs?: Array<{ text?: string }>; simpleText?: string };
+  if (Array.isArray(record.runs)) return record.runs.map((run) => run.text ?? '').join('');
+  return typeof record.simpleText === 'string' ? record.simpleText : '';
+}
+
+function clockToSeconds(text: string): number | undefined {
+  const parts = text.split(':').map((part) => Number(part));
+  if (parts.length < 2 || parts.some((part) => !Number.isFinite(part))) return undefined;
+  return parts.reduce((total, part) => total * 60 + part, 0);
+}
+
+function collectVideoRenderers(node: unknown, out: Record<string, unknown>[], limit: number): void {
+  if (out.length >= limit) return;
+  if (Array.isArray(node)) {
+    for (const item of node) {
+      collectVideoRenderers(item, out, limit);
+      if (out.length >= limit) return;
+    }
+    return;
+  }
+  if (!node || typeof node !== 'object') return;
+  const record = node as Record<string, unknown>;
+  if (record.videoRenderer && typeof record.videoRenderer === 'object') {
+    out.push(record.videoRenderer as Record<string, unknown>);
+    if (out.length >= limit) return;
+  }
+  for (const [key, value] of Object.entries(record)) {
+    if (key === 'videoRenderer') continue;
+    if (value && typeof value === 'object') {
+      collectVideoRenderers(value, out, limit);
+      if (out.length >= limit) return;
+    }
+  }
+}
+
+/**
+ * Busca pública no YouTube (sem chave) usando a página de resultados e o ytInitialData.
+ * É o fallback de cota zero para vídeos de fãs por show quando YOUTUBE_API_KEY não está definida.
+ */
+async function loadKeylessWebSearch(query: string, maxResults: number): Promise<HubVideo[]> {
+  const url = `https://www.youtube.com/results?search_query=${encodeURIComponent(query)}&hl=en-US&gl=US`;
+  const response = await fetch(url, {
+    headers: YT_WEB_HEADERS,
+    cache: 'no-store',
+    signal: AbortSignal.timeout(12_000),
+  });
+  if (!response.ok) throw new Error(`YouTube busca pública ${response.status}`);
+  const html = await response.text();
+  const marker = 'var ytInitialData = ';
+  const start = html.indexOf(marker);
+  const end = start >= 0 ? html.indexOf(';</script>', start) : -1;
+  if (start < 0 || end < 0) throw new Error('YouTube busca pública sem ytInitialData');
+  const data = JSON.parse(html.slice(start + marker.length, end)) as unknown;
+  const renderers: Record<string, unknown>[] = [];
+  collectVideoRenderers(data, renderers, Math.max(maxResults * 3, 18));
+
+  const seen = new Set<string>();
+  const videos: HubVideo[] = [];
+  for (const renderer of renderers) {
+    const id = typeof renderer.videoId === 'string' ? renderer.videoId : '';
+    if (!/^[A-Za-z0-9_-]{11}$/.test(id) || seen.has(id)) continue;
+    seen.add(id);
+    const title = ytText(renderer.title) || 'Vídeo';
+    const owner = ytText(renderer.ownerText) || ytText(renderer.longBylineText) || 'YouTube';
+    const lengthText = ytText(renderer.lengthText);
+    const seconds = clockToSeconds(lengthText);
+    // Ignora Shorts curtos em resultados de shows; o canal oficial cobre Shorts na outra aba.
+    if (seconds !== undefined && seconds <= 61) continue;
+    const thumbnails = (renderer.thumbnail as { thumbnails?: Array<{ url?: string }> } | undefined)?.thumbnails;
+    const thumbnail =
+      thumbnails && thumbnails.length > 0 && thumbnails[thumbnails.length - 1]?.url
+        ? (thumbnails[thumbnails.length - 1].url as string)
+        : thumbFor(id);
+    const publishedText = ytText(renderer.publishedTimeText);
+    const description = ytText(renderer.descriptionSnippet);
+    videos.push({
+      id,
+      title,
+      description: description || (publishedText ? `Publicado ${publishedText.toLowerCase()}` : undefined),
+      thumbnail,
+      duration: formatVideoDuration(seconds) ?? lengthText ?? undefined,
+      seconds,
+      isShort: false,
+      url: `https://www.youtube.com/watch?v=${id}`,
+      channelTitle: owner,
+    });
+    if (videos.length >= maxResults) break;
+  }
+  return videos;
+}
+
 export async function searchYouTubeVideos(
   rawQuery: string,
   options: { maxResults?: number } = {},
@@ -406,20 +506,49 @@ export async function searchYouTubeVideos(
   const query = rawQuery.trim().slice(0, 160);
   const searchUrl = `https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`;
   const apiKey = youtubeApiKey();
-  if (!apiKey) {
-    return {
-      query,
-      videos: [],
-      source: 'unconfigured',
-      configured: false,
-      searchUrl,
-      message:
-        'YOUTUBE_API_KEY não configurada. Defina a chave no .env para buscar vídeos automaticamente; por enquanto use a busca manual no YouTube.',
-    };
-  }
-
   const maxResults = Math.min(Math.max(options.maxResults ?? 8, 1), 12);
   const ttlMs = minutesEnv('YOUTUBE_SEARCH_CACHE_TTL_MINUTES', 7 * 24 * 60);
+  if (!apiKey) {
+    try {
+      const cached = await getCached(
+        `youtube:web-search:${query.toLowerCase()}:${maxResults}`,
+        ttlMs,
+        () => loadKeylessWebSearch(query, maxResults),
+        { allowStale: true },
+      );
+      if (cached.value.length > 0) {
+        return {
+          query,
+          videos: cached.value,
+          source: 'youtube-web',
+          configured: false,
+          fetchedAt: cached.cachedAt,
+          stale: cached.stale,
+          searchUrl,
+          message: cached.stale ? 'Exibindo resultados salvos em cache.' : undefined,
+        };
+      }
+      return {
+        query,
+        videos: [],
+        source: 'fallback',
+        configured: false,
+        searchUrl,
+        message:
+          'Nenhum vídeo foi encontrado para essa busca. Tente outro termo ou abra a busca diretamente no YouTube.',
+      };
+    } catch (error) {
+      const detail = error instanceof Error ? error.message : 'erro desconhecido';
+      return {
+        query,
+        videos: [],
+        source: 'fallback',
+        configured: false,
+        searchUrl,
+        message: `Não foi possível buscar vídeos automaticamente agora (${detail}). Use a busca manual no YouTube ou configure YOUTUBE_API_KEY.`,
+      };
+    }
+  }
   try {
     const cached = await getCached(
       `youtube:search:${query.toLowerCase()}:${maxResults}`,

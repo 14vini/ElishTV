@@ -1,0 +1,274 @@
+{{Short description|2018–2019 concert tour by Billie Eilish}}
+{{Infobox concert
+| concert_tour_name = 1 by 1 Tour
+| artist            = [[Billie Eilish]]
+| image             = 1 by 1 Tour German promo.jpg
+| image_size        = 220px
+| image_caption     = Promotional poster example
+| location          = {{Flatlist|
+* Europe
+* North America
+}}
+| album             = ''[[Don't Smile at Me]]''
+| start_date        = {{Start date|2018|10|20}}
+| end_date          = {{Start date|2019|03|09}}
+| number_of_shows   = 44
+| support_acts      = {{Flatlist|
+* [[Childish Major]]
+* [[EarthGang]]
+* [[Finneas O'Connell|Finneas]]}}
+| last_tour         = [[Where's My Mind Tour]]<br/>(2018)
+| next_tour         = [[When We All Fall Asleep Tour]]<br/>(2019)
+| this_tour         = '''1 by 1 Tour'''<br/>(2018–2019)
+}}
+
+The '''1 by 1 Tour''' (stylized in all lowercase) was the third concert tour by American singer-songwriter [[Billie Eilish]], launched in support of her debut EP ''[[Don't Smile at Me]]'' (2017). The tour began on October 20, 2018 in [[Oakland, California|Oakland]], [[California]], and concluded on March 9, 2019 in [[Barcelona]], [[Spain]].
+
+The tour was first announced with its North American dates on July 23, 2018,<ref>{{Cite magazine |last=Reed |first=Ryan |date=2018-07-23 |title=Billie Eilish Plots North American Tour |url=https://www.rollingstone.com/music/music-news/billie-eilish-plots-north-american-tour-702528/ |access-date=2023-03-21 |magazine=Rolling Stone |language=en-US |archive-date=2018-10-25 |archive-url=https://web.archive.org/web/20181025190154/https://www.rollingstone.com/music/music-news/billie-eilish-plots-north-american-tour-702528/ |url-status=live }}</ref><ref name=":0">{{Cite web |date=2018-07-23 |title=BILLIE EILISH ANNOUNCES NORTH AMERICAN 1 BY 1 TOUR |url=https://www.umusic.ca/press-releases/billie-eilish-announces-north-american-1-1-tour/ |access-date=2023-03-21 |website=Umusic |language=en-US |archive-date=2022-12-01 |archive-url=https://web.archive.org/web/20221201051438/https://www.umusic.ca/press-releases/billie-eilish-announces-north-american-1-1-tour/ |url-status=live }}</ref><ref name=":1">{{Cite web |last=Scarpino |first=Gina |title=Billie Eilish announces 1 By 1 North American Tour |url=https://www.beyondthestagemagazine.com/billie-eilish-announces-1-by-1-north-american-tour/ |access-date=2023-03-21 |website=Beyond The Stage Magazine |date=23 July 2018 |language=en-US |archive-date=2022-05-22 |archive-url=https://web.archive.org/web/20220522070033/https://www.beyondthestagemagazine.com/billie-eilish-announces-1-by-1-north-american-tour/ |url-status=live }}</ref> and the European leg was later announced on July 27, 2018.<ref name=":2">{{Cite web |title=Billie Eilish Unveils New Spring Tour Dates {{!}} Strife Mag |url=https://www.strifemag.com/artists/billie-eilish/billie-eilish-unveils-new-spring-tour-dates/ |access-date=2023-03-21 |website=Strife Mag {{!}} For all your alternative music & culture news |date=27 August 2018 |language=en-US |archive-date=2022-12-01 |archive-url=https://web.archive.org/web/20221201045936/https://www.strifemag.com/artists/billie-eilish/billie-eilish-unveils-new-spring-tour-dates/ |url-status=live }}</ref>
+
+== Set list ==
+This set list is representative of the tour's final concert on March 9, 2019, in [[Barcelona]], [[Spain]]. It does not represent all dates throughout the tour. Eilish performed 8 songs from ''[[Don't Smile at Me]]'', 5 standalone singles and 4 songs from ''[[When We All Fall Asleep, Where Do We Go?]]''.<ref>{{Cite web |title=Billie Eilish Wraps Up "1 BY 1" European Tour |url=http://www.lntvglobal.com/defaultblog/article/billie-eilish-wraps-up-1-by-1-european-tour/ |access-date=2023-09-28 |website=LNTV}}</ref>
+
+# "[[My Boy (Billie Eilish song)|My Boy]]"
+# "[[Idontwannabeyouanymore]]"
+# "[[Lovely (Billie Eilish and Khalid song)|Lovely]]"
+# "[[Bored (Billie Eilish song)|Bored]]"
+# "[[When I Was Older]]"
+# "[[Party Favor (song)|Party Favor]]"
+# "[[Wish You Were Gay]]"
+# "[[Bitches Broken Hearts]]"
+# "[[Six Feet Under (Billie Eilish song)|Six Feet Under]]"
+# "[[Watch (Billie Eilish song)|Watch]]" / "[[&Burn]]"
+# "[[You Should See Me in a Crown]]"
+# "[[Hostage (Billie Eilish song)|Hostage]]"
+# "[[Bury a Friend]]"
+# "[[Bellyache (Billie Eilish song)|Bellyache]]"
+# "[[When the Party's Over (song)|When the Party's Over]]"
+# "[[Ocean Eyes (song)|Ocean Eyes]]"
+# "[[Copycat (Billie Eilish song)|Copycat]]"
+# "6.18.18" (unreleased)
+
+== Shows ==
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|+List of concerts showing date, city, country and venue
+|-
+! scope="col" style="width:12em;"| Date
+! scope="col" style="width:10em;"| City
+! scope="col" style="width:10em;"| Country
+! scope="col" style="width:16em;"| Venue
+! scope="col" style="width:10em;"| Opening acts
+|-
+! colspan="5" |Leg 1 – North America<ref name=":3">{{Cite web |date= |title=Upcoming Dates {{!}} Billie Eilish |url=https://www.billieeilish.com/tour |url-status=dead |archive-url=https://web.archive.org/web/20181016161046/https://www.billieeilish.com/tour |archive-date=2018-10-16 |access-date=2023-03-21 |website=Billie Eilish}}</ref><ref name=":0" /><ref name=":1" /><ref>{{Cite web |last=Jacobs |first=Dana |date=2018-11-05 |title=Billie Eilish – 1 BY 1 Tour |url=https://www.melodicmag.com/2018/11/05/billie-eilish-1-by-1-tour/ |access-date=2023-03-21 |website=// MELODIC Magazine |language=en-US |archive-date=2020-05-23 |archive-url=https://web.archive.org/web/20200523144530/https://www.melodicmag.com/2018/11/05/billie-eilish-1-by-1-tour/ |url-status=live }}</ref><ref>{{Cite web |last=Oscar |date=2018-07-23 |title=Billie Eilish Announces 2018 '1 By 1' North American Tour |url=https://www.pursuitofdopeness.com/2018/07/billie-eilish-announces-2018-1-by-1-north-american-tour/ |access-date=2023-03-21 |website=Pursuit Of Dopeness |language=en-US |archive-date=2023-03-21 |archive-url=https://web.archive.org/web/20230321191633/https://www.pursuitofdopeness.com/2018/07/billie-eilish-announces-2018-1-by-1-north-american-tour/ |url-status=live }}</ref><ref>{{Cite web |date=2018-11-05 |title=KROQ Almost Acoustic Christmas Announces 2018 Lineup Featuring The Smashing Pumpkins, Florence + The Machine and Chvrches - |url=https://music.mxdwn.com/2018/11/05/news/kroq-almost-acoustic-christmas-announces-2018-lineup-featuring-smashing-pumpkins-florence-the-machine-and-chvrches/ |access-date=2023-03-21 |website=mxdwn Music |language=en-US |archive-date=2021-10-23 |archive-url=https://web.archive.org/web/20211023210311/https://music.mxdwn.com/2018/11/05/news/kroq-almost-acoustic-christmas-announces-2018-lineup-featuring-smashing-pumpkins-florence-the-machine-and-chvrches/ |url-status=live }}</ref><ref>{{Cite web |title=Dec 10, 2018: 94.7 KNRK December to Remember 2018 |url=https://www.concertarchives.org/concerts/94-7-s-december-to-remember |access-date=2023-03-21 |website=Concert Archives |archive-date=2023-03-21 |archive-url=https://web.archive.org/web/20230321191647/https://www.concertarchives.org/concerts/94-7-s-december-to-remember |url-status=live }}</ref><ref>{{Cite web |date=2018-10-11 |title=Death Cab for Cutie Headlines Deck the Hall Ball 2018 |url=https://www.seattleweekly.com/arts/death-cab-for-cutie-headlines-deck-the-hall-ball-2018/ |access-date=2023-03-21 |website=Seattle Weekly |language=en-US |archive-date=2023-01-17 |archive-url=https://web.archive.org/web/20230117105706/https://www.seattleweekly.com/arts/death-cab-for-cutie-headlines-deck-the-hall-ball-2018/ |url-status=live }}</ref><ref>{{Cite web |title=ALT 98.7 Share the Love Benefit Show in Los Angeles at The Wiltern |url=https://dola.com/events/2018/12/12/alt-98-7-share-the-love-benefit-show-presented-by-subaru |access-date=2023-03-20 |archive-date=2023-03-21 |archive-url=https://web.archive.org/web/20230321191637/https://dola.com/events/2018/12/12/alt-98-7-share-the-love-benefit-show-presented-by-subaru |url-status=live }}</ref><ref>{{Cite web |last=Staff • • |first=SoundDiego |title=91x Announces 2018 Wrex the Halls Lineup |url=https://www.nbcsandiego.com/news/local/91x-announces-2018-wrex-the-halls/170950/ |access-date=2023-03-21 |website=NBC 7 San Diego |date=9 October 2018 |language=en-US |archive-date=2022-01-23 |archive-url=https://web.archive.org/web/20220123085407/https://www.nbcsandiego.com/news/local/91x-announces-2018-wrex-the-halls/170950/ |url-status=live }}</ref>
+|-
+|October 20, 2018
+|[[Oakland, California|Oakland]]
+| rowspan="5" |[[United States]]
+|[[Fox Oakland Theatre|Fox Theatre]]
+| rowspan="21" |[[Childish Major]]<br>[[Finneas O'Connell|Finneas]]
+|-
+|October 21, 2018
+|[[Sacramento, California|Sacramento]]
+|Ace of Spades
+|-
+|October 23, 2018
+|[[Portland, Oregon|Portland]]
+|[[Roseland Theater]]
+|-
+|October 24, 2018
+|[[Seattle]]
+|[[The Showbox]]
+|-
+|October 28, 2018
+|[[Chicago]]
+|[[Metro Chicago|Metro]]
+|-
+|October 30, 2018
+| rowspan="2" |[[Toronto]]
+| rowspan="2" |[[Canada]]
+| rowspan="2" |[[Phoenix Concert Theatre]]
+|-
+|October 31, 2018
+|-
+|November 2, 2018
+|[[Boston]]
+| rowspan="19" |United States
+|[[House of Blues Boston|House of Blues]]
+|-
+|November 3, 2018
+|[[New York City|New York]]
+|[[Irving Plaza]]
+|-
+|November 4, 2018
+|[[Philadelphia]]
+|[[Union Transfer]]
+|-
+|November 5, 2018
+|New York
+|[[Brooklyn Steel]]
+|-
+|November 7, 2018 <small>(5:30 PM)</small>
+| rowspan="2" |[[Washington, D.C.]]
+| rowspan="2" |[[9:30 Club]]
+|-
+|November 7, 2018 <small>(8:30 PM)</small>
+|-
+|November 9, 2018
+|[[Atlanta]]
+|[[Variety Playhouse]]
+|-
+|November 13, 2018
+|[[Dallas]]
+|[[Granada Theater (Dallas)|Granada Theater]]
+|-
+|November 14, 2018
+|[[Austin, Texas|Austin]]
+|[[Emo's]]
+|-
+|November 16, 2018
+|[[Phoenix, Arizona|Phoenix]]
+|The Van Buren
+|-
+|November 17, 2018
+|[[San Diego]]
+|[[Soma San Diego|Soma]] <small>(mainstage)</small>
+|-
+|November 20, 2018
+| rowspan="3" |[[Los Angeles]]
+| rowspan="3" |[[The Fonda Theatre]]
+|-
+|November 21, 2018
+|-
+|November 23, 2018
+|-
+|December 9, 2018{{Efn|The show on December 9, 2018 was part of [[KROQ Almost Acoustic Christmas]].}}
+|[[Inglewood, California|Inglewood]]
+|[[Kia Forum|The Forum]]
+| rowspan="5" {{n/a}}
+|-
+|December 10, 2018{{Efn|The show on December 10, 2018 was part of [[KNRK]]'s December to Remember.}}
+|Portland
+|[[Crystal Ballroom (Portland, Oregon)|Crystal Ballroom]]
+|-
+|December 11, 2018{{Efn|The show on December 11, 2018 was part of [[KNDD]]'s [[Deck the Hall Ball]].}}
+|Seattle
+|[[WaMu Theater]]
+|-
+|December 12, 2018{{Efn|The show on December 12, 2018 was part of the [[KYSR|Alt 98.7]] Share the Love Benefit Show.}}
+|Los Angeles
+|[[Wiltern Theatre]]
+|-
+|December 14, 2018{{Efn|The show on December 14, 2018 was part of [[91X]] Wrex the Halls.}}
+|San Diego
+|[[Pechanga Arena]]
+|-
+! colspan="5" |Leg 2 – Europe<ref name=":3" /><ref name=":2" /><ref>{{Citation |title=Billie Eilish / New Slang - Thursday 7th March at New Slang, 9:00pm, 18+ |url=https://www.banquetrecords.com/billie-eilish-new-slang/new-slang%2C-9%3A00pm%2C-18%2B/NSBE070319 |access-date=2023-03-21 |language=en |archive-date=2023-03-21 |archive-url=https://web.archive.org/web/20230321191640/https://www.banquetrecords.com/billie-eilish-new-slang/new-slang%2C-9%3A00pm%2C-18%2B/NSBE070319 |url-status=live }}</ref><ref>{{Cite web |title=Billie Eilish Wraps Up "1 BY 1" European Tour |url=http://www.lntvglobal.com/defaultblog/article/billie-eilish-wraps-up-1-by-1-european-tour/ |access-date=2023-03-21 |website=LNTV}}</ref><ref>{{Cite web |title=Billie Eilish is very much awake: new concert in Barcelona and debut in Madrid in September |url=https://www.primaverasound.com/en/news/billie-eilish-is-very-much-awake-new-concert-in-barcelona-and-debut-in-madrid-in-september |access-date=2023-03-21 |website=www.primaverasound.com |archive-date=2021-05-08 |archive-url=https://web.archive.org/web/20210508160759/https://www.primaverasound.com/en/news/billie-eilish-is-very-much-awake-new-concert-in-barcelona-and-debut-in-madrid-in-september |url-status=live }}</ref>
+|-
+|February 11, 2019
+|[[Berlin]]
+| rowspan="2" |[[Germany]]
+|[[:de:Kesselhaus in der Kulturbrauerei|Kesselhaus in der Kulturbrauerei]]
+| rowspan="17" |[[EarthGang]]<br>Finneas
+|-
+|February 12, 2019
+|[[Hamburg]]
+|Uebel & Gefährlich
+|-
+|February 13, 2019
+|[[Copenhagen]]
+|[[Denmark]]
+|[[Vega, Copenhagen|Vega]]
+|-
+|February 15, 2019
+|[[Stockholm]]
+|[[Sweden]]
+|[[Fryshuset]]
+|-
+|February 17, 2019
+|[[Frankfurt]]
+|Germany
+|Gibson
+|-
+|February 18, 2019
+|[[Paris]]
+|[[France]]
+|[[La Cigale]]
+|-
+|February 21, 2019
+|[[Milan]]
+|[[Italy]]
+|Fabrique
+|-
+|February 22, 2019
+|[[Zürich]]
+|[[Switzerland]]
+|Halle 622
+|-
+|February 24, 2019
+|[[Utrecht]]
+|[[Netherlands]]
+|[[TivoliVredenburg]] <small>(Ronda)</small>
+|-
+|February 25, 2019
+|[[Brussels]]
+|[[Belgium]]
+|Salle de la Madeleine
+|-
+|February 27, 2019
+|[[Manchester]]
+|[[England]]
+|[[Manchester Academy]]
+|-
+|February 28, 2019
+|[[Glasgow]]
+|[[Scotland]]
+|[[SWG3]]
+|-
+|March 2, 2019
+|[[Birmingham]]
+| rowspan="6" |England
+|[[Digbeth Institute|O<sub>2</sub> Institute]]
+|-
+|March 4, 2019
+| rowspan="5" |[[London]]
+| rowspan="3" |[[Shepherd's Bush Empire|O<sub>2</sub> Shepherd's Bush Empire]]
+|-
+|March 5, 2019
+|-
+|March 6, 2019
+|-
+|March 7, 2019 <small>(7 PM)</small>
+| rowspan="2" |PRYZM Kingston
+|-
+|March 7, 2019 <small>(9 PM)</small>{{Efn|The second show on March 7, 2019 was an acoustic set played as part of the New Slang club night.}}
+|{{n/a}}
+|-
+|March 9, 2019
+|[[Barcelona]]
+|[[Spain]]
+|Sant Jordi Club
+|EarthGang<br>Finneas
+|}
+
+== Notes ==
+{{Notelist}}
+
+== References ==
+{{reflist}}
+
+{{Billie Eilish}}
+
+[[Category:2018 concert tours]]
+[[Category:2019 concert tours]]
+[[Category:Billie Eilish concert tours]]
+[[Category:Concert tours of Belgium]]
+[[Category:Concert tours of Canada]]
+[[Category:Concert tours of Denmark]]
+[[Category:Concert tours of France]]
+[[Category:Concert tours of Germany]]
+[[Category:Concert tours of Italy]]
+[[Category:Concert tours of Spain]]
+[[Category:Concert tours of Sweden]]
+[[Category:Concert tours of Switzerland]]
+[[Category:Concert tours of the Netherlands]]
+[[Category:Concert tours of the United Kingdom]]
+[[Category:Concert tours of the United States]]

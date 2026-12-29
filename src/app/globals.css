@@ -7,6 +7,7 @@
 [data-theme='dark'] {
   color-scheme: dark;
   --background: #10131b;
+  --era-base-background: #10131b;
   --surface: #10131b;
   --surface-dim: #10131b;
   --surface-bright: #363941;
@@ -59,6 +60,7 @@
 [data-theme='light'] {
   color-scheme: light;
   --background: #f9f9ff;
+  --era-base-background: #f9f9ff;
   --surface: #f9f9ff;
   --surface-dim: #d7dae4;
   --surface-bright: #f9f9ff;
@@ -175,6 +177,39 @@
 }
 
 @layer components {
+  /* Fundo da página na cor da era (AppShell). O tom é um color-mix limpo da cor da
+     era com o background do tema — sem blur/backdrop-filter. Também sobrescreve
+     --background localmente para que fades/bg-background dos filhos acompanhem o tom.
+     Escuro: 16% da cor da era; claro: 12% (mantém contraste forte do texto). */
+  .era-surface {
+    --era-tint-strength: 16%;
+    --background: color-mix(
+      in srgb,
+      var(--era-accent, #0a84ff) var(--era-tint-strength),
+      var(--era-base-background, #10131b)
+    );
+    background-color: var(--background);
+    background-image: linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--era-accent, #0a84ff) 14%, transparent) 0%,
+      color-mix(in srgb, var(--era-accent, #0a84ff) 4%, transparent) 28%,
+      transparent 56%
+    );
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    transition: background-color 500ms var(--motion-ease-out);
+  }
+
+  [data-theme='light'] .era-surface {
+    --era-tint-strength: 12%;
+    background-image: linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--era-accent, #0a84ff) 9%, transparent) 0%,
+      color-mix(in srgb, var(--era-accent, #0a84ff) 3%, transparent) 26%,
+      transparent 48%
+    );
+  }
+
   .liquid-glass {
     background: linear-gradient(135deg, var(--glass-from) 0%, var(--glass-to) 100%);
     box-shadow: var(--glass-shadow);
@@ -668,6 +703,7 @@
   .atv-sheen,
   .atv-sheen::after,
   .atv-card-media,
+  .era-surface,
   .atv-lift,
   .atv-avatar,
   .atv-nav-pill,

@@ -18,3 +18,15 @@ Real photos sourced from Wikimedia Commons (downloaded for local demo use, resiz
 | `real-billie.jpg` | [BillieEilishO2140725-39 - 54665577407 (cropped).jpg](https://commons.wikimedia.org/wiki/File:BillieEilishO2140725-39_-_54665577407_(cropped).jpg) | CC BY 4.0 | Raph_PH |
 | `real-finneas.jpg` | [Finneas - Tribeca 2026 - 3.jpg](https://commons.wikimedia.org/wiki/File:Finneas_-_Tribeca_2026_-_3.jpg) | CC BY-SA 4.0 | Jorge Jaramillo |
 | `real-james-cameron.jpg` | [James Cameron at 53rd Saturn Awards 2026-01 (cropped).jpg](https://commons.wikimedia.org/wiki/File:James_Cameron_at_53rd_Saturn_Awards_2026-01_(cropped).jpg) | CC BY 4.0 | Kevin Paul |
+
+## Album covers
+
+Official album/EP artwork (1000×1000 px JPG) downloaded from the Apple Music / iTunes artwork CDN through the public iTunes Lookup API (`itunes.apple.com/lookup?id=<collectionId>&country=US`, artwork resized from `100x100bb` to `1000x1000bb`). The covers are used as references in this non-commercial fan archive; all artwork and rights remain with their respective owners (© Darkroom/Interscope Records).
+
+| File | Release | Apple Music collection ID |
+| --- | --- | --- |
+| `covers/era-dont-smile-at-me.jpg` | *don't smile at me* (EP, 2017) | 1440898929 |
+| `covers/era-when-we-all-fall-asleep.jpg` | *WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?* (Album, 2019) | 1450695723 |
+| `covers/era-happier-than-ever.jpg` | *Happier Than Ever* (Album, 2021) | 1564530526 |
+| `covers/era-hit-me-hard-and-soft.jpg` | *HIT ME HARD AND SOFT* (Album, 2024) | 1739659134 |
+| `covers/guitar-songs.jpg` | *Guitar Songs* (EP, 2022) | 1635388716 |

@@ -1,9 +1,10 @@
 'use client';
 
 import { useEffect, useRef, useState, type FormEvent } from 'react';
-import { ChevronDown, ExternalLink, ListMusic, LoaderCircle, Search } from 'lucide-react';
+import { ChevronDown, ExternalLink, ListMusic, LoaderCircle, Play, Search } from 'lucide-react';
 import YouTubePlayer from '@/shared/ui/YouTubePlayer';
 import { formatDatePt } from '@/lib/format';
+import { cn } from '@/lib/utils';
 import type { HubVideo } from '@/lib/server/youtube';
 
 interface SearchMeta {
@@ -268,10 +269,25 @@ export default function ShowMedia({
                         src={video.thumbnail}
                         alt={video.title}
                         loading="lazy"
-                        className="absolute inset-0 h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]"
+                        className="absolute inset-0 h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter motion-reduce:transition-none group-hover:scale-[1.03]"
                       />
+                      <span
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/0 transition-colors duration-surface-enter ease-surface-enter group-hover:bg-black/25 group-focus-visible:bg-black/25"
+                      >
+                        <span
+                          className={cn(
+                            'inline-flex size-10 items-center justify-center rounded-full bg-white/95 text-media shadow-[0_10px_28px_-8px_rgba(0,0,0,0.8)] transition-[opacity,transform] duration-surface-enter ease-surface-enter motion-reduce:transition-none',
+                            isActive
+                              ? 'opacity-100'
+                              : 'opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 motion-safe:group-hover:scale-105',
+                          )}
+                        >
+                          <Play className="ml-0.5 size-4" fill="currentColor" />
+                        </span>
+                      </span>
                       {video.duration ? (
-                        <span className="absolute right-2 bottom-2 rounded-sm bg-media/85 px-1.5 py-0.5 font-label text-label-sm text-on-media tabular-nums">
+                        <span className="absolute right-2 bottom-2 rounded-md border border-white/10 bg-black/75 px-1.5 py-0.5 font-label text-label-sm text-on-media tabular-nums">
                           {video.duration}
                         </span>
                       ) : null}

@@ -1,0 +1,737 @@
+{{Short description|2022–23 concert tour by Billie Eilish}}
+{{Use mdy dates|date=October 2022}}
+{{Infobox concert
+| concert_tour_name = Happier Than Ever, The World Tour
+| image             = Billie Eilish - Happier Than Ever, The World Tour.png
+| caption           = Promotional poster for the tour
+| image_size        = 220px
+| border            = 
+| type              = World
+| artist            = [[Billie Eilish]]
+| album             = ''[[Happier Than Ever]]''
+| location          = {{hlist|Asia|Europe|North America|Oceania|South America}}
+| start_date        = February 3, 2022
+| end_date          = April 2, 2023
+| number_of_legs    = 6
+| last_tour         = [[Where Do We Go? World Tour]]<br/> (2020)
+| this_tour         = '''Happier Than Ever, The World Tour'''<br>(2022–2023)
+| next_tour         = [[Hit Me Hard and Soft: The Tour]]<br>(2024–2025)
+| number_of_shows   = 88
+| attendance        =
+| gross             = $131.7 million (79 shows){{Citation needed|date=February 2025}}
+| support_acts      = {{Flatlist|
+* [[Tkay Maidza]]
+* [[Dora Jar]]
+* [[Duckwrth]]
+* [[Jessie Reyez]]
+* [[Jungle (band)|Jungle]]
+* [[Arlo Parks]]
+* [[Girl in Red]]
+* [[Sampa the Great]]
+* [[Omar Apollo]]
+}}
+}}
+
+'''Happier Than Ever, The World Tour''' was the sixth headlining [[concert tour]] and first full arena tour by American singer-songwriter [[Billie Eilish]], in support of her second studio album ''[[Happier Than Ever]]'' (2021).<ref>{{cite web|title=Billie Eilish Announces 2022 Tour|url=https://pitchfork.com/news/billie-eilish-announces-2022-tour/|website=Pitchfork|date=May 21, 2021|access-date=February 13, 2022|archive-date=August 5, 2021|archive-url=https://web.archive.org/web/20210805113140/https://pitchfork.com/news/billie-eilish-announces-2022-tour/|url-status=live}}</ref><ref>{{cite web|title=Billie Eilish Announces Happier Than Ever, The World Tour|url=https://www.livenationentertainment.com/2021/05/billie-eilish-announces-happier-than-ever-the-world-tour/|website=Live Nation Entertainment|date=May 21, 2021|access-date=February 13, 2022|archive-date=February 13, 2022|archive-url=https://web.archive.org/web/20220213175133/https://www.livenationentertainment.com/2021/05/billie-eilish-announces-happier-than-ever-the-world-tour/|url-status=live}}</ref> The tour commenced on February 3, 2022, at the [[Smoothie King Center]] in [[New Orleans]], Louisiana, and concluded on April 2, 2023, at the [[Arena VFG]] in [[Guadalajara]], Mexico.
+
+== Background ==
+On May 21, 2021, the tour was announced through a [[YouTube]] video posted to her official page. In the short clip, the artist sits alone in the auditorium, while at the end of the visual, the camera points to Eilish's official website.<ref>{{Cite web|url=https://www.complex.com/music/billie-eilish-happier-than-ever-world-tour|title=Billie Eilish Announces Happier Than Ever World Tour|work=[[Complex (magazine)|Complex]]|first=Tara C.|last=Mahadevan|date=May 21, 2021|access-date=February 18, 2022|archive-date=January 24, 2022|archive-url=https://web.archive.org/web/20220124193101/https://www.complex.com/music/billie-eilish-happier-than-ever-world-tour|url-status=live}}</ref> Subsequently, Eilish posted further announcements through other social media pages such as [[Twitter]].<ref>{{cite web|url=https://www.nme.com/news/music/billie-eilish-announces-happier-than-ever-2022-world-tour-dates-2946067|title=Billie Eilish announces 'Happier Than Ever' 2022 world tour dates|work=[[NME]]|first=Damian|last=Jones|date=May 21, 2021|access-date=February 18, 2022|archive-date=May 31, 2021|archive-url=https://web.archive.org/web/20210531184946/https://www.nme.com/news/music/billie-eilish-announces-happier-than-ever-2022-world-tour-dates-2946067|url-status=live}}</ref> The tour used [[Ticketmaster]]'s Verified fan program in North America.<ref name="udm">{{cite web|title=Billie Eilish Announces 'Happier Than Ever' World Tour|url=https://www.udiscovermusic.com/news/billie-eilish-happier-than-ever-tour/|website=[[uDiscover Music]]|access-date=February 13, 2022|date=May 21, 2021|first=Sam|last=Armstrong|archive-date=January 25, 2022|archive-url=https://web.archive.org/web/20220125021129/https://www.udiscovermusic.com/news/billie-eilish-happier-than-ever-tour/|url-status=live}}</ref> It initially consisted of 50 dates (32 in North America and 18 in Europe).<ref name="udm"/><ref>{{cite magazine|url=https://www.rollingstone.com/music/music-news/billie-eilish-tour-dates-happier-than-ever-1173067/|title=Billie Eilish Plots 'Happier Than Ever' World Tour|magazine=[[Rolling Stone]]|first=Jon|last=Blistein|date=May 21, 2021|access-date=February 18, 2022|archive-date=February 18, 2022|archive-url=https://web.archive.org/web/20220218114407/https://www.rollingstone.com/music/music-news/billie-eilish-tour-dates-happier-than-ever-1173067/|url-status=live}}</ref> Tickets sold out quickly, leading to the addition of more dates.<ref>{{Cite web|url=https://www.manchestereveningnews.co.uk/whats-on/music-nightlife-news/extra-date-added-billie-eilish-20695799|title=Extra date added for Billie Eilish Happier Than Ever tour due to huge demand|work=[[Manchester Evening News]]|date=May 28, 2021|access-date=February 18, 2022|archive-date=February 18, 2022|archive-url=https://web.archive.org/web/20220218114407/https://www.manchestereveningnews.co.uk/whats-on/music-nightlife-news/extra-date-added-billie-eilish-20695799|url-status=live}}</ref> A third and fourth leg, with locations in Oceania and Latin America, respectively, were also added to the tour.<ref>{{cite web|url=http://www.noise11.com/news/billie-eilish-reveals-big-tour-for-australia-and-new-zealand-20211007|title=Billie Eilish Reveals Big Tour For Australia and New Zealand|work=[[Noise11]]|first=Paul|last=Cashmere|date=October 7, 2021|access-date=February 18, 2022|archive-date=February 18, 2022|archive-url=https://web.archive.org/web/20220218114410/http://www.noise11.com/news/billie-eilish-reveals-big-tour-for-australia-and-new-zealand-20211007|url-status=live}}</ref><ref>{{Cite web |last=Villa |first=Lucas |date=2023-03-06 |title=Billie Eilish Enlists This Latino to Open for Her in Mexico |url=https://remezcla.com/music/billie-eilish-enlists-this-latino-to-open-for-her-in-mexico/ |access-date=2023-07-01 |website=Remezcla |language=en-US |archive-date=July 1, 2023 |archive-url=https://web.archive.org/web/20230701175339/https://remezcla.com/music/billie-eilish-enlists-this-latino-to-open-for-her-in-mexico/ |url-status=live }}</ref>
+
+Eilish worked with [[Apple Music]] to exclusively host a film of one of the concerts, specifically one of her shows at the [[The O2 Arena|O2 Arena]] in London. She billed the film as a way for fans who missed out on tickets to experience the tour for themselves, wanting more people to recognize her for her showmanship live.<ref>{{Cite magazine |last=Aniftos |first=Rania |date=September 29, 2022 |title=Billie Eilish Shares Why Her Upcoming Concert Livestream Is 'Important' to Her: 'Touring Is an Extension of Me as an Artist' |url=https://www.billboard.com/music/music-news/billie-eilish-zane-lowe-interview-happier-than-ever-concert-livestream-1235146616/ |access-date=October 26, 2022 |magazine=[[Billboard (magazine)|Billboard]] |language=en-US |archive-date=May 17, 2023 |archive-url=https://archive.today/20230517235738/https://www.billboard.com/music/music-news/billie-eilish-zane-lowe-interview-happier-than-ever-concert-livestream-1235146616/ |url-status=live }}</ref><ref>{{Cite magazine |last=Lonsdale |first=John |date=September 30, 2022 |title=How to Watch Billie Eilish's 'Happier Than Ever' World Tour Livestream Concert on Apple Music |url=https://www.rollingstone.com/music/music-news/billie-eilish-happier-than-ever-livestream-concert-watch-free-1234602977/ |access-date=October 26, 2022 |magazine=[[Rolling Stone]] |language=en-US |archive-date=May 17, 2023 |archive-url=https://archive.today/20230517235649/https://www.rollingstone.com/music/music-news/billie-eilish-happier-than-ever-livestream-concert-watch-free-1234602977/ |url-status=live }}</ref><ref>{{Cite web |last=Young |first=David James |date=September 27, 2022 |title=Billie Eilish to Commemorate End of ''Happier Than Ever'' World Tour with Apple Music Livestream |url=https://www.nme.com/news/music/billie-eilish-to-commemorate-end-of-happier-than-ever-world-tour-with-apple-music-livestream-3317487 |access-date=October 26, 2022 |website=[[NME]] |language=en-GB |archive-date=October 26, 2022 |archive-url=https://web.archive.org/web/20221026030503/https://www.nme.com/news/music/billie-eilish-to-commemorate-end-of-happier-than-ever-world-tour-with-apple-music-livestream-3317487 |url-status=live }}</ref> Eilish previewed the film by sharing performances of two tracks from the album—"[[Therefore I Am (song)|Therefore I Am]]" and "I Didn't Change My Number"—through her [[YouTube]] account.<ref>{{Cite magazine |last=Dailey |first=Hannah |date=October 3, 2022 |title=Watch Billie Eilish Perform 'Therefore I Am' and 'I Didn't Change My Number' Live in Concert |url=https://www.billboard.com/music/music-news/billie-eilish-performs-therefore-i-am-live-concert-video-1235149099/ |access-date=October 26, 2022 |magazine=[[Billboard (magazine)|Billboard]] |language=en-US |archive-date=October 26, 2022 |archive-url=https://web.archive.org/web/20221026030458/https://www.billboard.com/music/music-news/billie-eilish-performs-therefore-i-am-live-concert-video-1235149099/ |url-status=live }}</ref> An extended cut of the film was also released in limited cinemas worldwide on January 27, 2023.<ref>{{Cite web |last=Powster |title=Billie Eilish: Live at The O2 (Extended Cut) In Cinemas {{!}} Official Website {{!}} January 27, 2023 |url=https://www.billieattheo2.com/ |access-date=2023-01-27 |website=Billie Eilish: Live at The O2 (Extended Cut) In Cinemas {{!}} Official Website {{!}} January 27, 2023 |language=en |archive-date=January 27, 2023 |archive-url=https://web.archive.org/web/20230127161259/https://www.billieattheo2.com/ |url-status=live }}</ref> It was directed by [[Sam Wrench]].<ref name="sr">{{Cite web|url=https://screenrant.com/andrea-bocelli-30-the-celebration-director-sam-wrench-interview/|title=''Andrea Bocelli 30: The Celebration'' Director Sam Wrench on Capturing Live Show Magic for the Screen|first=Owen|last=Danoff|date=4 November 2024|website=[[Screen Rant]]|access-date=12 June 2025}}</ref><ref name="forbes">{{Cite magazine |last=Roush |first=Ty |date=September 1, 2023 |title=Taylor Swift's ''The Eras Tour'' Movie Earns $26 Million In Presale Tickets—AMC's Single-Day Record |url=https://www.forbes.com/sites/tylerroush/2023/09/01/taylor-swifts-the-eras-tour-earns-26-million-in-presale-tickets-amcs-single-day-record/ |url-access=limited |url-status=live |archive-url=https://web.archive.org/web/20230902073336/https://www.forbes.com/sites/tylerroush/2023/09/01/taylor-swifts-the-eras-tour-earns-26-million-in-presale-tickets-amcs-single-day-record/ |archive-date=September 2, 2023 |access-date=September 2, 2023 |magazine=[[Forbes (magazine)|Forbes]]}}</ref>
+
+==Concert synopsis==
+The show begins with strobing lights, white backdrops, whilst Eilish is catapulted from under the stage to perform "[[Bury a Friend]]", accompanied by a drummer, Andrew Marshall, and her brother, [[Finneas]], on guitar.<ref name="cos">{{Cite web|url=https://consequence.net/2022/02/billie-eilish-concert-review-happier-than-ever-tour/|title=Billie Eilish Kicks Off 'Happier Than Ever Tour' in New Orleans: Recap + Photos|work=[[Consequence (publication)|Consequence]]|first=Marisa|last=Clogher|date=February 4, 2022|access-date=February 18, 2022|archive-date=February 6, 2022|archive-url=https://web.archive.org/web/20220206161307/https://consequence.net/2022/02/billie-eilish-concert-review-happier-than-ever-tour/|url-status=live}}</ref><ref name="nola">{{cite web|url=https://www.nola.com/entertainment_life/keith_spera/article_9b2e1190-8599-11ec-a88f-5f6291795bfb.html|title=Billie Eilish launched her Happier Than Ever tour in New Orleans. Here's how it went.|website=[[Nola.com]]|first=Keith|last=Spera|date=February 4, 2022|access-date=February 18, 2022|archive-date=February 18, 2022|url-access=subscription|archive-url=https://web.archive.org/web/20220218134613/https://www.nola.com/entertainment_life/keith_spera/article_9b2e1190-8599-11ec-a88f-5f6291795bfb.html|url-status=live}}</ref> It is followed by the "slinkier" and "hard-hitting" track "I Didn't Change My Number".<ref name="rs">{{cite magazine|url=https://www.rollingstone.com/music/music-features/billie-eilish-concert-review-happier-than-ever-tour-1294492/|title=Opening Night of the First Billie Eilish Tour in Two Years Was Everything Fans Hoped For (Plus Rain)|magazine=Rolling Stone|first=Brittany|last=Spanos |date=February 4, 2022|access-date=February 18, 2022|archive-date=February 4, 2022|archive-url=https://web.archive.org/web/20220204141718/https://www.rollingstone.com/music/music-features/billie-eilish-concert-review-happier-than-ever-tour-1294492/|url-status=live}}</ref><ref name="nyt">{{Cite web|url=https://www.nytimes.com/2022/02/20/arts/music/billie-eilish-happier-than-ever-tour-review.html|title=At Billie Eilish's Arena Show, the Only Spectacle Is Herself|work=[[The New York Times]]|first=Lindsay|last=Zoladz|date=February 20, 2022|access-date=March 15, 2022|archive-date=March 14, 2022|archive-url=https://web.archive.org/web/20220314235521/https://www.nytimes.com/2022/02/20/arts/music/billie-eilish-happier-than-ever-tour-review.html|url-status=live}}</ref> Next, she sings "[[NDA (song)|NDA]]", while the stage projects a street and the monitors display cars swerving, later transitioning to "[[Therefore I Am (song)|Therefore I Am]]", when the screens turn red.<ref name="cos"/> The singer proceeds with a "hypnotic" shortened rendition of "[[My Strange Addiction (song)|My Strange Addiction]]"<ref name="inq">{{Cite web|url=https://www.inquirer.com/entertainment/billie-eilish-concert-philadelphia-review-20220214.html|title=Billie Eilish finally makes it to the Wells Fargo Center {{!}} Review|website=[[Inquirer.com]]|first=Dan|last=DeLuca|date=February 14, 2022|access-date=February 18, 2022|archive-date=February 18, 2022|archive-url=https://web.archive.org/web/20220218114410/https://www.inquirer.com/entertainment/billie-eilish-concert-philadelphia-review-20220214.html|url-status=live}}</ref> and a "downshifted" and shortened version of "[[Idontwannabeyouanymore]]" before transitioning to "[[Lovely (Billie Eilish and Khalid song)|Lovely]]".<ref name="nola"/> During the shortened "[[You Should See Me in a Crown]]" performance, Eilish instructs her fans to stay still "like ''[[Squid Game]]''" and scream as loud as they possibly can.<ref name="rs"/>
+
+The "Billie Bossa Nova" performance is "turned into a libidinous rager" with backdrops projecting faceless, scantily clad dancing bodies.<ref name="nyt"/> According to ''[[The New York Times]]''{{'}} Lindsay Zoladz, the performance of "Goldwing" is a "kinetic call-and-response number", where she asks fans to sing, and then she asks fans to sing from their lowest voice possible to their loudest voice possible.<ref name="nyt"/> Later, she follows with the "quieter" song "Halley's Comet" on select shows.<ref name="inq"/> On select shows, Eilish performs "[[No Time to Die (song)|No Time to Die]]" next, Eilish performs "[[Oxytocin (song)|Oxytocin]]", which also includes a fragment of "[[Copycat (Billie Eilish song)|Copycat]]". The artist additionally asks fans to get as low as possible, so all of them can jump at once.<ref name="cos"/><ref name="rs"/>
+
+[[File:BillieEilishO2160622 (43 of 45) (52152970696) (cropped).jpg|thumb|left|alt=Billie Eilish and Finneas O'Connell seated at center stage, holding their acoustic guitars|The tour's acoustic interlude. Eilish first performed the two tracks from her second extended play, ''[[Guitar Songs]]'', during this section.]]
+
+To begin the tour's acoustic interlude, Finneas joins Eilish on stage so they can perform "[[Your Power]]" with guitars.<ref name="inq" /> In select concerts, starting with the first night at Manchester on June 7, the two debut the song "TV". Alongside "The 30th", it is part of Eilish's two-track extended play ''[[Guitar Songs]]'', released in July 2022.<ref name=":6">{{Cite web |last=Petridis |first=Alexis |author-link=Alexis Petridis |date=June 8, 2022 |title=Billie Eilish Review – Still an Icon of Disaffected, Hyper-Creative Youth |url=https://www.theguardian.com/music/2022/jun/08/billie-eilish-review-still-an-icon-of-disaffected-hyper-creative-youth |url-status=live |archive-url=https://web.archive.org/web/20220714060840/https://www.theguardian.com/music/2022/jun/08/billie-eilish-review-still-an-icon-of-disaffected-hyper-creative-youth |archive-date=July 14, 2022 |access-date=August 25, 2022 |website=[[The Guardian]]}}</ref><ref name=":1">{{Cite web |last=Willman |first=Chris |date=July 21, 2022 |title=Billie Eilish Releases Two New Acoustic Tracks, 'TV' and 'The 30th,' Under ''Guitar Songs'' Umbrella |url=https://variety.com/2022/music/news/billie-eilish-releases-two-new-songs-tv-30th-guitar-songs-1235322117/ |url-status=live |archive-url=https://web.archive.org/web/20220721191827/https://variety.com/2022/music/news/billie-eilish-releases-two-new-songs-tv-30th-guitar-songs-1235322117/ |archive-date=July 21, 2022 |access-date=August 25, 2022 |website=[[Variety (magazine)|Variety]] |language=en-US}}</ref> She and Finneas performed "The 30th" in place of "TV" for the first time in the tour's Manila concert; Eilish remarked that "The 30th" was hard to sing for her due to its personal lyrics.<ref>{{Cite web |last=Tomada |first=Nathalie M. |date=August 18, 2022 |title=Billie Eilish's Concert Rules & How Pinoy Fans Happily Complied |url=https://www.philstar.com/entertainment/2022/08/18/2203316/billie-eilishs-concert-rules-how-pinoy-fans-happily-complied |access-date=August 25, 2022 |website=[[The Philippine Star]] |archive-date=August 21, 2022 |archive-url=https://web.archive.org/web/20220821200543/https://www.philstar.com/entertainment/2022/08/18/2203316/billie-eilishs-concert-rules-how-pinoy-fans-happily-complied |url-status=live }}</ref><ref>{{Cite web |last=Wang |first=Nickie |date=August 16, 2022 |title=Billie Eilish Plays Riveting Set to a Sold-Out Manila Concert |url=https://manilastandard.net/showbitz/music-concerts/314252258/billie-eilish-plays-riveting-set-to-a-sold-out-manila-concert.html |access-date=August 25, 2022 |website=[[Manila Standard]] |archive-date=August 25, 2022 |archive-url=https://web.archive.org/web/20220825105742/https://manilastandard.net/showbitz/music-concerts/314252258/billie-eilish-plays-riveting-set-to-a-sold-out-manila-concert.html |url-status=live }}</ref> When they do not perform "TV" or "The 30th", Finneas returns to the keyboard, leaving Eilish at center stage to sing "[[Male Fantasy]]" by herself.<ref name="nola" /><ref name="rs" /> On select shows, such as the entire Australian leg, she and Finneas perform "[[I Love You (Billie Eilish song)|I Love You]]" to start the acoustic section, mashing it up with "Your Power".
+
+It is followed by the "[[Not My Responsibility]]" interlude, after which she segues into "Overheated", during which she is on the crane, which is featured in all shows in Australia, all shows in Europe except Pilton, and all shows in North America.<ref name="nola" /> After that, the singer asks the fans to do a Mexican wave with their phones in select shows, such as the entire Australian leg, then performs a [[Mashup (music)|mashup]] of "[[Bellyache (Billie Eilish song)|Bellyache]]", "[[Ocean Eyes (song)|Ocean Eyes]]", and "[[Bored (Billie Eilish song)|Bored]]".<ref name="rs" /> On the shows where she gets off the crane, she goes back to the stage, touching fans' hands as she passes by them. Upon returning back to the stage, she performs "[[Getting Older]]" on select shows, with home videos of the singer and her family being shown on the backdrops.<ref name="cos" /><ref name="rs" /> On select shows, such as the entire Australian leg, "Getting Older" is shortened. She then performs "[[Lost Cause]]" during select shows, before she has a talk with the audience, and asks fans to hug the person next to them, and give that person a hug. She follows the talk with a performance of "[[When the Party's Over (song)|When the Party's Over]]". For "[[All the Good Girls Go to Hell]]," the screens present the effects of [[climate change]],<ref name="inq" /> such as polar bears on melting ice caps, pollution, oil spills, and wildfires. The visuals turn from flames to completely red during the song's chorus.<ref name="cos" />
+
+[[File:Billie Eilish @ The O2, 2022.jpg|thumb|Eilish performing at [[The O2]], London, during the Happier Than Ever Tour]]
+
+Eilish starts an [[encore]] with "[[Everything I Wanted]]", which is called "relatively breezy" by Keith Spera of ''[[The Times-Picayune/The New Orleans Advocate|The New Orleans Advocate]]''.<ref name="nola"/> Before she starts, singing, she asks fans to give the people next to them a hug. She follows it with a performance of "[[Bad Guy (Billie Eilish song)|Bad Guy]]", which sees her jumping around the stage, and confetti shooting up from the ceiling.<ref name="cos"/> "[[Happier Than Ever (song)|Happier Than Ever]]" is the concluding song of the show, where Finneas plays the electric guitar,<ref name="nola"/> and Eilish headbangs during the second half of the song. "Goodbye" plays in the background as the show's outro, where she touches fans' hands.<ref name="rs"/>
+
+== Set list ==
+This set list is for the show in [[Pittsburgh]], Pennsylvania on February 8, 2022. It is not intended to represent all concerts for the tour.<ref name="Setlist">{{cite web|last=Mervis|first=Scott|url=https://www.post-gazette.com/ae/music/2022/02/08/Billie-Eilish-Pittsburgh-concert-PPG-Paints-Arena-review/stories/202202080126|work=Pittsburgh Post-Gazette|date=February 8, 2022|access-date=February 11, 2022|title=Review: Billie Eilish's Pittsburgh debut is a joyful display of her dark-edged pop|url-status=live|archive-date=February 9, 2022|archive-url=https://web.archive.org/web/20220209231440/https://www.post-gazette.com/ae/music/2022/02/08/Billie-Eilish-Pittsburgh-concert-PPG-Paints-Arena-review/stories/202202080126}}</ref>
+{{Div col|colwidth=30em}}
+#"[[Bury a Friend]]" 
+#"I Didn't Change My Number"
+#"[[NDA (song)|NDA]]"
+#"[[Therefore I Am (song)|Therefore I Am]]"
+#"[[My Strange Addiction (song)|My Strange Addiction]]"
+#"[[Idontwannabeyouanymore]]"
+#"[[Lovely (Billie Eilish and Khalid song)|Lovely]]"
+#"[[You Should See Me in a Crown]]"
+#"Billie Bossa Nova"
+#"Goldwing" 
+#"Halley's Comet"
+#"[[Oxytocin (song)|Oxytocin]]" {{small|(contains an excerpt from "[[Copycat (Billie Eilish song)|Copycat]]")}}
+#"[[Ilomilo (song)|Ilomilo]]"
+#"[[Your Power]]" {{small|(with [[Finneas O'Connell|Finneas]])}}
+#"[[Male Fantasy]]"
+#"[[Not My Responsibility]]" {{small|(interlude)}}
+#"Overheated"
+#"[[Bellyache (Billie Eilish song)|Bellyache]]"
+#"[[Ocean Eyes (song)|Ocean Eyes]]"
+#"[[Bored (Billie Eilish song)|Bored]]"
+#"[[Getting Older]]"
+#"[[Lost Cause (Billie Eilish song)|Lost Cause]]"
+#"[[When the Party's Over (song)|When the Party's Over]]"
+#"[[All the Good Girls Go to Hell]]"
+#"[[Everything I Wanted]]"
+#"[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+#"[[Happier Than Ever (song)|Happier Than Ever]]"
+#"Goodbye" {{small|(outro)}}
+{{div col end}}
+
+=== Notes ===
+* Starting on June 7, 2022, "TV" was added to the setlist.<ref name=":6" /> Similarly, Eilish added "The 30th" to shows in Manila, Seoul, Kuala Lumpur, and Tokyo. 
+* Starting on December 13, 2022, "[[Xanny (song)|Xanny]]", "[[My Future]]", and "[[Bitches Broken Hearts]]" were added to the setlist.
+* Starting on March 24, 2023, "[[Wish You Were Gay]]" was added to the setlist.
+* Starting with the first show in Sydney, "Halley's Comet" was permanently removed from the setlist.
+* During the first Hometown Encore show in Inglewood, [[Labrinth]] joined Eilish onstage to perform "Mount Everest" and "[[Never Felt So Alone]]".<ref>{{Cite web |last=Tangcay |first=Jazz |date=December 13, 2022 |title=Billie Eilish Hometown Encore Concert Features Labrinth Surprise, Christmas Spirit |url=https://variety.com/2022/music/news/billie-eilish-hometown-encore-concert-labrinth-christmas-1235460612/ |website=[[Variety (magazine)|Variety]]}}</ref>
+* During the second Hometown Encore show in Inglewood, [[Dave Grohl]] and [[Phoebe Bridgers]] joined Eilish onstage do perform "[[My Hero (song)|My Hero]]" and "[[Motion Sickness (Phoebe Bridgers song)|Motion Sickness]]".<ref>{{Cite web |last=Shanfeld |first=Ethan |date=December 16, 2022 |title=Billie Eilish Duets With Dave Grohl and Phoebe Bridgers at Los Angeles Concert |url=https://variety.com/2022/music/news/billie-eilish-dave-grohl-phoebe-bridgers-los-angeles-1235463368/ |website=[[Variety (magazine)|Variety]]}}</ref>
+* During the last Hometown Encore show in Inglewood, [[Khalid (American singer)|Khalid]] and [[Donald Glover]] joined Eilish onstage to perform "Lovely", "[[Location (Khalid song)|Location]]" and "[[Redbone (song)|Redbone]]".<ref>{{Cite magazine |last=Lasimone |first=Ashley |date=December 17, 2022 |title=Billie Eilish Welcomes Childish Gambino, Khalid to the Stage in Los Angeles |url=https://www.billboard.com/music/music-news/billie-eilish-childish-gambino-khalid-los-angeles-1235188920/ |magazine=[[Billboard (magazine)|Billboard]]}}</ref> At all three shows, Eilish also sang a cover of "[[Have Yourself a Merry Little Christmas]]".<ref>{{Cite web |last=Rettig |first=James |date=December 14, 2022 |title=Watch Billie Eilish Sing "Have Yourself A Merry Little Christmas" At Hometown Show |url=https://www.stereogum.com/2208496/billie-eilish-have-yourself-a-merry-little-christmas/news/ |website=[[Stereogum]]}}</ref>
+
+== Tour dates ==<!-- If there is more information later, please feel free to add, as long as it's sourced.-->
+{{Unsourced section|date=February 2025}}
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|+List of 2022 concerts showing date, city, country, venue, opening act, attendance, and gross revenue <ref>{{cite web |title=12ft &#124; |url=https://12ft.io/proxy?q=http://www.billboard.com/pro/bad-bunny-tops-february-2022-boxscore-tour-ticket-sales |url-status=live |archive-url=https://web.archive.org/web/20220717033500/https://12ft.io/proxy?q=http%3A%2F%2Fwww.billboard.com%2Fpro%2Fbad-bunny-tops-february-2022-boxscore-tour-ticket-sales |archive-date=July 17, 2022 |access-date=July 17, 2022}}</ref><ref>{{Cite web |title=BILLIE EILISH ANNOUNCED AS 2022 FRIDAY NIGHT HEADLINER |date=October 4, 2021 |url=https://www.glastonburyfestivals.co.uk/billie-eilish-announced-as-2022-friday-night-headliner/ |url-status=live |archive-url=https://web.archive.org/web/20220425172640/https://www.glastonburyfestivals.co.uk/billie-eilish-announced-as-2022-friday-night-headliner/ |archive-date=April 25, 2022 |access-date=May 7, 2022}}</ref>
+|-
+! scope="col" style="width:12em;"| Date<br>(2022)
+! scope="col" style="width:10em;"| City
+! scope="col" style="width:10em;"| Country
+! scope="col" style="width:16em;"| Venue
+! scope="col" style="width:10em;"| Opening acts
+!scope="col" style="width:10em;"| Attendance
+!scope="col" style="width:10em;"| Revenue
+|-
+|February 3
+|[[New Orleans]]
+|rowspan="22" |[[United States]]
+|[[Smoothie King Center]]
+|{{N/A}}
+|12,113 / 12,113
+|$1,554,074
+|-
+|February 5
+|[[Atlanta]]
+|[[State Farm Arena]]
+| rowspan="5" |[[Tkay Maidza]]
+|11,486 / 11,486
+|$1,502,389
+|-
+|February 6
+|[[Charlotte, North Carolina|Charlotte]]
+|[[Spectrum Center]]
+|11,589 / 11,589
+|$1,410,027
+|-
+|February 8
+|[[Pittsburgh]]
+|[[PPG Paints Arena]]
+|12,402 / 12,402
+|$1,421,176
+|-
+|February 9
+|[[Washington, D.C.]]
+|[[Capital One Arena]]
+|13,367 / 13,367
+|$1,817,846
+|-
+|February 10
+|[[State College, Pennsylvania|State College]]{{Efn|Promoted as University Park}}
+|[[Bryce Jordan Center]]
+|11,453 / 11,453
+|$1,292,145
+|-
+|February 12
+|[[Buffalo, New York|Buffalo]]
+|[[KeyBank Center]]
+| rowspan="7" |[[Dora Jar]]{{efn|[[Willow Smith|Willow]] was originally slated to open for Eilish, but later dropped out due to production limitations.<ref>{{Cite web|url=https://www.billboard.com/music/pop/willow-smith-drops-out-billie-eilish-tour-1235028749/|title=Willow Drops Out of Billie Eilish Tour Due to 'Production Limitations'|publisher=[[Billboard (magazine)|Billboard]]|access-date=February 12, 2022|archive-date=February 9, 2022|archive-url=https://web.archive.org/web/20220209143534/https://www.billboard.com/music/pop/willow-smith-drops-out-billie-eilish-tour-1235028749/|url-status=live}}</ref>|name=|group=}}
+|12,161 / 12,161
+|$1,366,921
+|-
+|February 13
+|[[Philadelphia]]
+|[[Wells Fargo Center (Philadelphia)|Wells Fargo Center]]
+|12,495 / 12,495
+|$1,600,257
+|-
+|February 15
+|[[Elmont, New York|Elmont]]
+|[[UBS Arena]]
+|11,084 / 11,084 
+|$1,574,391
+|-
+|February 18
+| rowspan="2" |[[New York City]]
+| rowspan="2" |[[Madison Square Garden]]
+| rowspan="2" |26,976 / 26,976
+| rowspan="2" |$3,927,430
+|-
+|February 19
+|-
+|February 20
+|[[Boston]]
+|[[TD Garden]]
+|12,910 / 12,910
+|$1,698,934
+|-
+|February 22
+|[[Newark, New Jersey|Newark]]
+|[[Prudential Center]]
+|12,511 / 12,511
+|$1,711,256
+|-
+|March 8
+|[[Birmingham, Alabama|Birmingham]]
+|[[Legacy Arena]]
+| rowspan="18" |[[Duckwrth]]
+|10,181 / 10,181
+|$1,400,413
+|-
+|March 9
+|[[Nashville, Tennessee|Nashville]]
+|[[Bridgestone Arena]]
+|13,434 / 13,434 
+|$1,833,956
+|-
+|March 11
+|[[Louisville, Kentucky|Louisville]]
+|[[KFC Yum! Center]]
+|16,003 / 16,003
+|$1,911,428
+|-
+|March 12
+|[[Detroit]]
+|[[Little Caesars Arena]]
+|15,322 / 15,322
+|$1,953,284
+|-
+|March 14
+|[[Chicago]]
+|[[United Center]]
+|13,852 / 13,852 
+|$1,770,396
+|-
+|March 15
+|[[Saint Paul, Minnesota|Saint Paul]]
+|[[Xcel Energy Center]]
+|14,924 / 14,924
+|$1,793,012
+|-
+|March 16
+|[[Omaha, Nebraska|Omaha]]
+|[[CHI Health Center Omaha]]
+|14,496 / 14,496 
+|$1,748,369
+|-
+|March 19
+|[[Denver]]
+|[[Ball Arena]]
+|12,862 / 12,862
+|$1,749,222
+|-
+|March 21
+|[[Salt Lake City]]
+|[[Delta Center|Vivint Arena]]
+|11,689 / 11,689
+|$1,566,407
+|-
+|March 24
+|[[Vancouver]]
+|[[Canada]]
+|[[Rogers Arena]]
+|13,154 / 13,154
+|$1,666,407
+|-
+|March 25
+| rowspan="2" |[[Seattle]]
+| rowspan="12" |United States
+| rowspan="2" |[[Climate Pledge Arena]]
+| rowspan="2" |28,554 / 28,554
+| rowspan="2" |$3,980,733
+|-
+|March 26
+|-
+|March 29
+|[[San Francisco]]
+|[[Chase Center]]
+|13,207 / 13,207
+|$1,894,223
+|-
+|March 30
+|[[Sacramento, California|Sacramento]]
+|[[Golden 1 Center]]
+|13,579 / 13,579 
+|$1,959,433
+|-
+|April 1
+|[[Paradise, Nevada|Paradise]]{{Efn|Labeled as [[Las Vegas]] in promotional material.}}
+|[[T-Mobile Arena]]
+|14,772 / 14,772
+|$1,884,691
+|-
+|April 2
+| rowspan="2" |[[Glendale, Arizona|Glendale<!--Do not change to Phoenix. The venue's address is in Glendale.-->]]
+| rowspan="2" |[[Desert Diamond Arena|Gila River Arena]]
+| rowspan="2" |27,068 / 27,068
+| rowspan="2" |$3,758,290
+|-
+|April 4{{efn|The concert on April 4, 2022, in Glendale at the Gila River Arena was originally scheduled for April 3, 2022, however due to conflicts with the new [[64th Annual Grammy Awards]] date the show was postponed.}}
+|-
+|April 6
+| rowspan="3" |[[Inglewood, California|Inglewood]]{{Efn|name=Inglewood|Labeled as [[Los Angeles]] in promotional material.}}
+| rowspan="3" |[[Kia Forum]]
+| rowspan="3" |41,321 / 41,321
+| rowspan="3" |$5,715,143
+|-
+|April 8
+| rowspan="2" |Dora Jar
+|-
+|April 9
+|-
+|April 16{{Efn|Part of the 2022 [[Coachella Valley Music and Arts Festival]]|name=Coachella}}
+| rowspan="2" |[[Indio, California|Indio]]
+| rowspan="2" |[[Empire Polo Club]]
+| rowspan="2" {{n/a}}
+| rowspan="2" {{n/a}}
+| rowspan="2" {{n/a}}
+|-
+|April 23{{Efn|name=Coachella}}
+|-
+|June 3
+|[[Belfast]]
+|[[Northern Ireland]]
+|[[Odyssey Place|The SSE Arena]]
+|rowspan="2"|[[Jessie Reyez]]
+|9,259  / 9,549
+|$907,993
+|-
+|June 4
+|rowspan="2"|[[Dublin]]
+|rowspan="2"|[[Republic of Ireland|Ireland]]
+|rowspan="2"|[[3Arena (Dublin)|3Arena]]
+| rowspan="2" |24,304 / 24,304 
+| rowspan="2" |$2,158,637
+|-
+|June 5
+|[[Jungle (band)|Jungle]]
+|-
+| June 7
+| rowspan="2" |[[Manchester]]
+| rowspan="5" |[[England]]
+| rowspan="2" |[[Manchester Arena|AO Arena]]
+| Jessie Reyez
+| rowspan="2" |30,643 / 30,643
+| rowspan="2" |$2,829,606
+|-
+|June 8
+|Jungle
+|-
+|June 10
+|rowspan="3"|[[London]]
+|rowspan="3"|[[The O2 Arena|The O<sub>2</sub> Arena]]
+|rowspan="5"|Jessie Reyez
+| rowspan="3" |106,803 / 106,803{{Efn|Attendance and box score data combined for all shows in London.|name=London}}
+| rowspan="3" |$10,083,194{{Efn|name=London}}
+|-
+|June 11
+|-
+|June 12
+|-
+|June 14
+|[[Glasgow]]
+|[[Scotland]]
+|[[OVO Hydro]]
+|12,803 / 12,803
+|$1,160,754
+|-
+|June 15
+|[[Birmingham]]
+| rowspan="2" |England
+|[[Arena Birmingham|Utilita Arena]]
+|13,486 / 13,486
+|$1,266,418
+|-
+|June 16
+|London
+|The O<sub>2</sub> Arena
+|Jungle
+|{{n/a}}{{Efn|name=London}}
+|{{n/a}}{{Efn|name=London}}
+|-
+|June 18
+|[[Amsterdam]]
+|[[Netherlands]]
+|[[Ziggo Dome]]
+|rowspan="4"|Jessie Reyez
+|16,439 / 16,439
+|$1,183,385
+|-
+|June 19
+|[[Frankfurt]]
+|rowspan="2"|[[Germany]]
+|[[Festhalle Frankfurt|Festhalle]]
+|10,772 / 10,772
+|$868,130
+|-
+|June 21
+|[[Cologne]]
+|[[Lanxess Arena]]
+|16,554 / 16,554
+|$1,213,211
+|-
+|June 22
+|[[Paris]]
+|[[France]]
+|[[Accor Arena]]
+|13,783 / 13,783
+|$1,050,891
+|-
+|June 24{{Efn|This concert was part of the [[Glastonbury Festival]]}}
+|[[Pilton, Somerset|Pilton]]
+| rowspan="3" |England
+|[[Worthy Farm]]
+| {{n/a}}
+| rowspan="3" {{n/a}}{{Efn|name=London}}
+| rowspan="3" {{n/a}}{{Efn|name=London}}
+|-
+|June 25
+| rowspan="2" |London
+| rowspan="2" |The O<sub>2</sub> Arena
+|[[Arlo Parks]]
+|-
+|June 26
+|[[Girl in Red]]
+|-
+|June 28
+|[[Antwerp]]
+|[[Belgium]]
+|[[Sportpaleis]]
+|rowspan="3"|Jessie Reyez
+|20,793 / 20,793
+|$1,472,283
+|-
+|June 30
+|[[Berlin]]
+|Germany
+|[[Uber Arena|Mercedes-Benz Arena]]
+|13,935 / 13,935
+|$1,078,408
+|-
+|July 2
+|[[Zurich|Zürich]]
+|[[Switzerland]]
+|[[Hallenstadion]]
+|13,000 / 13,000
+|$1,528,765
+|-
+|August 13
+|[[Pasay]]{{Efn|name=Pasay|Labeled as [[Manila]] in promotional material.}}
+|[[Philippines]]
+|[[SM Mall of Asia Arena|Mall of Asia Arena]]
+|rowspan="6" {{n/a}}
+|9,515 / 9,515
+|$1,412,663
+|-
+|August 15
+|[[Seoul]]
+|[[South Korea]]
+|[[Gocheok Sky Dome]]
+|22,513 / 22,513
+|$2,378,464
+|-
+|August 18
+|[[Kuala Lumpur]]
+|[[Malaysia]]
+|[[Bukit Jalil National Stadium]]
+|24,963 / 30,000
+|$2,725,442
+|-
+|August 21
+| colspan="2" |[[Singapore]]
+|[[National Stadium, Singapore|Singapore National Stadium]]
+|30,041 / 34,996
+|$4,205,981
+|-
+|August 24
+|[[Pak Kret]]{{Efn|name=Pak Kret|Labeled as [[Bangkok]] in promotional material.}}
+|[[Thailand]]
+|[[Impact Arena]]
+|10,833 / 10,833
+|$1,733,142
+|-
+|August 26
+|[[Tokyo]]
+|[[Japan]]
+|[[Ariake Arena]]
+|10,166 / 10,166
+|$1,408,060
+|-
+|September 8
+|rowspan="3"|[[Auckland]]
+|rowspan="3"|[[New Zealand]]
+|rowspan="3"|[[Spark Arena]]
+|rowspan="5"|Dora Jar
+|rowspan="3"|36,151 / 36,151
+|rowspan="3"|$3,579,366
+|-
+|September 9
+|-
+|September 10
+|-
+|September 13
+|rowspan="3"|[[Sydney]]
+|rowspan="12"|[[Australia]]
+|rowspan="3"|[[Sydney SuperDome|Qudos Bank Arena]]
+|rowspan="3" |48,049 / 48,049
+|rowspan="3" |$5,057,316
+|-
+|September 14
+|-
+|September 15
+|rowspan="3"|[[Sampa the Great]]
+|-
+|September 17
+|rowspan="3"|[[Brisbane]]
+|rowspan="3"|[[Brisbane Entertainment Centre]]
+|rowspan="3"|33,897 / 33,897
+|rowspan="3"|$3,447,322
+|-
+|September 18
+|-
+|September 19
+|rowspan="3"|Dora Jar
+|-
+|September 22
+|rowspan="4"|[[Melbourne]]
+|rowspan="4"|[[Rod Laver Arena]]
+|rowspan="4"|54,759 / 54,759
+|rowspan="4"|$7,483,178
+|-
+|September 23
+|-
+|September 24
+|rowspan="4"|Sampa the Great
+|-
+|September 26
+|-
+|September 29
+|rowspan="2"|[[Perth]]
+|rowspan="2"|[[RAC Arena]]
+|rowspan="2"|28,869 / 28,869
+|rowspan="2"|$2,716,658
+|-
+|September 30
+|-
+|December 13
+| rowspan="3" |Inglewood{{Efn|name=Inglewood}}
+| rowspan="3" |United States
+| rowspan="3" |Kia Forum
+| rowspan="3" {{N/A}}
+| rowspan="3" |42,642 / 42,642
+| rowspan="3" |$6,038,828
+|-
+|December 15
+|-
+|December 16
+|}
+
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|+List of 2023 concerts showing date, city, country, venue, opening act, attendance, and gross revenue
+|-
+! scope="col" style="width:12em;"| Date<br>(2023)
+! scope="col" style="width:10em;"| City
+! scope="col" style="width:10em;"| Country
+! scope="col" style="width:16em;"| Venue
+! scope="col" style="width:10em;"| Opening acts
+!scope="col" style="width:10em;"| Attendance
+!scope="col" style="width:10em;"| Revenue
+|-
+|March 17{{Efn|Part of Lollapalooza|name=Lollapalooza}}
+|[[Santiago]]
+|[[Chile]]
+|Parque Bicentenario de Cerrilos
+|rowspan="5" {{N/A}}
+|rowspan="5" {{N/A}}
+|rowspan="5" {{N/A}}
+|-
+|March 19{{Efn||name=Lollapalooza}}
+|[[San Isidro, Buenos Aires|San Isidro]]{{Efn|name=San Isidro|Labeled as [[Buenos Aires]] in promotional material.}}
+|[[Argentina]]
+|[[Hipódromo de San Isidro]]
+|-
+|March 22{{Efn|Part of Asuncionico|name=Asuncionico}}
+|[[Luque]]{{Efn|name=Luque|Labeled as [[Asunción]] in promotional material.}}
+|[[Paraguay]]
+|[[Parque Olímpico, Paraguay|Parque Olímpico]]
+|-
+|March 24{{Efn||name=Lollapalooza}}
+|[[São Paulo]]
+|[[Brazil]]
+|[[Interlagos Circuit]]
+|-
+|March 26{{Efn|Part of [[Festival Estéreo Picnic#2023|Festival Estéreo Picnic]]|name=Estereo Picnic}}
+|[[Bogotá]]
+|[[Colombia]]
+|Campo de Golf Briceño
+|-
+|March 30{{Efn|The concert in Mexico City at Foro Sol on March 30, 2023, was originally scheduled for March 29. However, due to adverse weather conditions, the show was postponed to the following day.<ref>{{Cite web |date=2023-03-30 |title=Billie Eilish's Show Was Canceled Due To Rain But She Made It Special |url=https://uproxx.com/pop/billie-eilish-acoustic-set-concert-canceled-mexico/ |access-date=2023-03-30 |website=UPROXX |language=en-US |archive-date=March 30, 2023 |archive-url=https://web.archive.org/web/20230330122841/https://uproxx.com/pop/billie-eilish-acoustic-set-concert-canceled-mexico/ |url-status=live }}</ref>}}
+|[[Mexico City]]
+| rowspan="3" |[[Mexico]]
+|[[Estadio GNP Seguros|Foro Sol]]
+|[[Omar Apollo]]
+| 51,894 / 51,894
+| $3,889,949
+|-
+|March 31{{Efn|Part of [[Pal Norte]]|name=Tecate Pal Norte}}
+|[[Monterrey]]
+|[[Fundidora Park]]
+|{{n/a}}
+|{{n/a}}
+|{{n/a}}
+|-
+|April 2
+|[[Guadalajara]]
+|[[Arena VFG]]
+|Omar Apollo
+| 12,845 / 12,845
+| $1,424,040
+|-
+! colspan="5" |Total
+! 1,155,016 / 1,165,008
+! $131,764,337
+|}
+
+===Cancelled dates===
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|+ List of cancelled concerts showing date, city, country, venue, and reason for cancellation
+|-
+! scope="col" style="width:12em;" | Date
+! scope="col" style="width:10em;" | City
+! scope="col" style="width:10em;" | Country
+! scope="col" style="width:16em;" | Venue
+! scope="col" style="width:10em;" | Reason
+|-
+|February 15, 2022
+|[[Montreal]]
+| rowspan="2" |Canada
+|[[Bell Centre]]
+| rowspan="2" |[[COVID-19 pandemic in Canada]]<ref name="Postponements">{{cite web|title=Billie Eilish postpones a number of 'Happier Than Ever' tour dates|url=https://www.nme.com/news/music/billie-eilish-postpones-a-number-of-us-tour-dates-3146212|website=nme.com|date=January 25, 2022|access-date=February 13, 2022|archive-date=February 13, 2022|archive-url=https://web.archive.org/web/20220213174302/https://www.nme.com/news/music/billie-eilish-postpones-a-number-of-us-tour-dates-3146212|url-status=live}}</ref><ref>{{cite web |last1=Kennedy |first1=John R. |title=Billie Eilish Cancels Concerts In Montreal, Toronto |url=https://www.iheartradio.ca/news/billie-eilish-cancels-concerts-in-montreal-toronto-1.17855145 |website=iHeartRadio |access-date=May 26, 2022 |date=May 25, 2022 |archive-date=May 25, 2022 |archive-url=https://web.archive.org/web/20220525001537/https://www.iheartradio.ca/news/billie-eilish-cancels-concerts-in-montreal-toronto-1.17855145 |url-status=live }}</ref>
+|-
+|February 16, 2022
+|[[Toronto]]
+|[[Scotiabank Arena]]
+|-
+|}
+
+==Accolades==
+{| class="wikitable sortable plainrowheaders"
+|-
+! scope="col" | Award
+! scope="col" | Year{{efn|Indicates the year of ceremony. Each year is linked to the article about the awards held that year, wherever possible.}}
+! scope="col" | Category
+! scope="col" | Result
+! scope="col" class="unsortable"| {{Abbr|Ref.|References}}
+|-
+! rowspan="2" scope="row" | [[Madison Square Garden]]
+| rowspan="2" style="text-align:center;" | 2022
+| rowspan="3" | Sold Out Award
+| {{won}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |author=Variety Staff |date=2019-10-09 |title=Billie Eilish's American Arena Tour Is an Immediate Sellout |url=https://variety.com/2019/music/news/billie-eilish-arena-tour-sells-out-immediately-1203365238/ |access-date=2023-05-29 |website=Variety |language=en-US |archive-date=May 29, 2023 |archive-url=https://web.archive.org/web/20230529160145/https://variety.com/2019/music/news/billie-eilish-arena-tour-sells-out-immediately-1203365238/ |url-status=live }}</ref>
+|-
+|{{won}}
+|-
+!scope="row" |[[Lanxess Arena]]
+|style="text-align:center;" |2022
+|{{won}}
+|style="text-align:center;" |<ref>{{Cite web |last=M |first=Elisabeth |date=2022-06-22 |title=Rund 16.000 Fans in der LANXESS arenaBillie Eilish-KonzertSold Out in KölnDer Sold-Out-Award der LANXESS arena ging an die Fans {{!}} music-colonia |url=https://music-colonia.de/rund-16-000-fans-in-der-lanxess-arenabillie-eilish-konzertsold-out-in-koelnder-sold-out-award-der-lanxess-arena-ging-an-die-fans/ |access-date=2023-05-29 |language=de-DE |archive-date=May 29, 2023 |archive-url=https://web.archive.org/web/20230529160147/https://music-colonia.de/rund-16-000-fans-in-der-lanxess-arenabillie-eilish-konzertsold-out-in-koelnder-sold-out-award-der-lanxess-arena-ging-an-die-fans/ |url-status=live }}</ref>
+|-
+!scope="row" |[[The O2 Arena|The O2]]
+|style="text-align:center;" |2022
+|Sustainable First-time Award
+|{{won}}
+|style="text-align:center;" |<ref>{{Cite web |date=2022-06-23 |title=The O2 Presents Billie Eilish With Sustainable First-Time Award - Pollstar News |url=https://news.pollstar.com/2022/06/23/billie-eilish-receives-sustainable-o2-first-time-award/ |access-date=2023-05-29 |website=news.pollstar.com |language=en-US |archive-date=April 5, 2023 |archive-url=https://web.archive.org/web/20230405150647/https://news.pollstar.com/2022/06/23/billie-eilish-receives-sustainable-o2-first-time-award/ |url-status=live }}</ref>
+|-
+!scope="row" |[[People's Choice Awards]]
+|style="text-align:center;" |[[48th People's Choice Awards|2023]]
+|Concert Tour of the Year 
+|{{nom}}
+|style="text-align:center;" |<ref>{{Cite web |date=2022-12-07 |title=People's Choice Awards 2022 Winners: The Complete List |url=https://www.eonline.com/news/1357016/peoples-choice-awards-2022-winners-the-complete-list |access-date=2023-05-29 |website=E! Online |archive-date=January 11, 2023 |archive-url=https://web.archive.org/web/20230111160430/https://www.eonline.com/news/1357016/peoples-choice-awards-2022-winners-the-complete-list |url-status=live }}</ref>
+|-
+! scope="row" |[[Ticketmaster|Ticketmaster Awards (Germany)]]
+| rowspan="4" style="text-align:center;" |2023
+| rowspan="2" |International Live Act of the Year
+|{{nom}}
+|style="text-align:center;" |<ref>{{Cite web |last=Kaulbersch |first=Niklas |date=2023-01-09 |title=Ticketmaster Awards 2023: Stimme jetzt für deine Lieblingsevents ab und gewinne einen Ticketmaster Gutschein {{!}} Ticketmaster Blog |url=https://blog.ticketmaster.de/tipps/ticketmaster-awards-2023-voting-gewinnspiel-12833/ |access-date=2023-05-29 |website=Ticketmaster Deutschland Blog |language=en |archive-date=April 20, 2023 |archive-url=https://web.archive.org/web/20230420185513/https://blog.ticketmaster.de/tipps/ticketmaster-awards-2023-voting-gewinnspiel-12833/ |url-status=live }}</ref>
+|-
+!scope="row" |[[Ticketmaster|Ticketmaster Awards (Netherlands)]]
+| {{nom}}
+|style="text-align:center;" |<ref>{{Cite web |last=Ticketmaster |first=Robin van |date=2023-01-20 |title=Winnaars Ticketmaster Awards 2023 bekend |url=https://blog.ticketmaster.nl/win/winnaars-ticketmaster-award-2023-bekend-8560 |access-date=2023-05-29 |website=Ticketmaster Blog |language=en |archive-date=June 2, 2023 |archive-url=https://web.archive.org/web/20230602041347/https://blog.ticketmaster.nl/win/winnaars-ticketmaster-award-2023-bekend-8560 |url-status=live }}</ref>
+|-
+!scope="row" |[[Ticketmaster|Ticketmaster Awards (Switzerland)]]
+|Entertainment <small>(2nd)</small>
+|{{won}}
+|style="text-align:center;" |<ref>{{Cite web |last=Ticketmaster |date=2023-01-24 |title=Ticketmaster Awards 2023: Schweizer Fans lieben das Openair Frauenfeld und die Schweizer Fussball-Nati |url=https://blog.ticketmaster.ch/de/ticketmaster-awards/ticketmaster-awards-2023-schweizer-fans-lieben-das-openair-frauenfeld-und-die-schweizer-fussball-nati-3930 |access-date=2023-05-29 |website=Ticketmaster Schweiz Blog |language=en |archive-date=April 21, 2023 |archive-url=https://web.archive.org/web/20230421073004/https://blog.ticketmaster.ch/de/ticketmaster-awards/ticketmaster-awards-2023-schweizer-fans-lieben-das-openair-frauenfeld-und-die-schweizer-fussball-nati-3930 |url-status=live }}</ref>
+|-
+!scope="row" |[[Ticketmaster|Ticketmaster Awards (UK)]]
+|International Live Act of the Year
+|{{nom}}
+|style="text-align:center;" |<ref>{{Cite web |last=Devlin |first=Caitlin |date=2023-01-18 |title=The winners of the 2023 Ticketmaster Awards |url=https://discover.ticketmaster.co.uk/music/the-winners-of-the-2023-ticketmaster-awards-56167/ |access-date=2023-05-29 |website=Ticketmaster UK |language=en |archive-date=January 21, 2023 |archive-url=https://archive.today/20230121123606/https://discover.ticketmaster.co.uk/music/the-winners-of-the-2023-ticketmaster-awards-56167/ |url-status=live }}</ref>
+|-
+!scope="row" |[[Pollstar|Pollstar Awards]]
+|style="text-align:center;" |2023
+|Pop Tour of the Year
+|{{won}}
+|style="text-align:center;" |<ref>{{Cite web |date=2023-02-22 |title=Harry Styles, Bad Bunny Among 2023 Pollstar Award Winners; Chappelle, Grohl & Henley Make Surprise Cameos - Pollstar News |url=https://news.pollstar.com/2023/02/22/harry-styles-bad-bunny-among-2023-pollstar-award-winners-chappelle-grohl-henley-make-surprise-cameos/ |access-date=2023-05-29 |website=news.pollstar.com |language=en-US |archive-date=February 23, 2023 |archive-url=https://archive.today/20230223120045/https://news.pollstar.com/2023/02/22/harry-styles-bad-bunny-among-2023-pollstar-award-winners-chappelle-grohl-henley-make-surprise-cameos/ |url-status=live }}</ref>
+|-
+!scope="row" |Music Forward Foundation Awards
+|style="text-align:center;" |2023
+|Tour Honoree
+|{{won}}
+|style="text-align:center;" |<ref>{{Cite web |url=https://musicforwardfoundation.org/music-forward-brunch/ |access-date=2023-10-03 |website=Music Forward Foundation |archive-date=September 26, 2023 |archive-url=https://web.archive.org/web/20230926001928/https://musicforwardfoundation.org/music-forward-brunch/ |url-status=live |title=Music Forward Foundation }}</ref>
+|}
+
+==Notes==
+{{Notelist}}
+
+== References ==
+{{Reflist}}
+
+{{Billie Eilish}}
+
+[[Category:2022 concert tours]]
+[[Category:2023 concert tours]]
+[[Category:Billie Eilish concert tours]]
+[[Category:Concert tours of Europe]]
+[[Category:Concert tours of North America]]
+[[Category:Concert tours of Oceania]]
+[[Category:Concert tours of Asia]]
+[[Category:Concert tours of the United States]]
+[[Category:Concert tours of Canada]]
+[[Category:Concert tours of the United Kingdom]]
+[[Category:Concert tours of Ireland]]
+[[Category:Concert tours of Germany]]
+[[Category:Concert tours of Switzerland]]
+[[Category:Concert tours of Belgium]]
+[[Category:Concert tours of the Netherlands]]
+[[Category:Concert tours of France]]
+[[Category:Concert tours of the Philippines]]
+[[Category:Concert tours of South Korea]]
+[[Category:Concert tours of Malaysia]]
+[[Category:Concert tours of Singapore]]
+[[Category:Concert tours of Thailand]]
+[[Category:Concert tours of Japan]]
+[[Category:Concert tours of Australia]]
+[[Category:Concert tours of New Zealand]]
+[[Category:Concert tours of Chile]]
+[[Category:Concert tours of Argentina]]
+[[Category:Concert tours of Paraguay]]
+[[Category:Concert tours of Brazil]]
+[[Category:Concert tours of Colombia]]
+[[Category:Concert tours of Mexico]]

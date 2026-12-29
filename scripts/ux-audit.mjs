@@ -188,12 +188,19 @@ try {
     await screenshot('desktop-film-detail');
     await click("document.querySelector('a[href^=\"/watch/\"]')");
     await waitFor("location.pathname === '/watch/birds-of-a-feather'");
-    await sleep(500);
+    await waitFor("document.body.innerText.includes('Voltar aos detalhes')");
+    const immersive = await evaluate("!document.querySelector('header') && !document.querySelector('nav[aria-label=\"Mobile navigation\"]')");
+    expect(immersive, 'YouTube watch page should use the immersive full-screen layout');
     await screenshot('desktop-watch-youtube');
+    await click("document.querySelector('button[aria-label^=\"Reproduzir \"]')");
+    await waitFor("Boolean(document.querySelector('iframe[src*=\"youtube\"], [role=\"alert\"]'))", 12000);
   });
 
   await scenario('desktop-shows-archive', async () => {
     await goto('/shows', "document.body.innerText.includes('Arquivo cronológico')");
+    const showCount = await evaluate("document.querySelectorAll('main a[href^=\"/shows/\"]').length");
+    expect(showCount >= 300, `Expected the full shows archive (300+), got ${showCount}`);
+    await screenshot('desktop-shows');
     await click("Array.from(document.querySelectorAll('main a[href^=\"/shows/\"]')).find(a => !a.innerText.includes('Em breve'))");
     await waitFor("location.pathname.startsWith('/shows/')");
     await sleep(500);
@@ -201,6 +208,11 @@ try {
     expect(hasSetlist, 'Show page missing Setlist panel');
     const hasSearch = await evaluate("Boolean(document.querySelector('#show-video-query'))");
     expect(hasSearch, 'Show page missing video search input');
+    // Keyless YouTube fallback should find fan videos and show the in-page player (or a clear fallback message).
+    await waitFor(
+      "Boolean(document.querySelector('button[aria-label^=\"Reproduzir \"]')) || document.body.innerText.includes('Abrir busca no YouTube')",
+      20000,
+    );
     await screenshot('desktop-show-detail');
     await goto('/shows', "document.body.innerText.includes('Arquivo cronológico')");
     await click("Array.from(document.querySelectorAll('main a[href^=\"/shows/\"]')).find(a => a.innerText.includes('Em breve'))");
@@ -212,15 +224,17 @@ try {
   });
 
   await scenario('desktop-videos-switch', async () => {
-    await goto('/videos', "document.body.innerText.includes('Vídeos Oficiais')");
-    await screenshot('desktop-videos');
+    await goto('/videos?tab=canal', "document.body.innerText.includes('Canal oficial')");
+    await waitFor("document.body.innerText.includes('Fila oficial')");
+    await screenshot('desktop-videos-channel');
     await click("Array.from(document.querySelectorAll('main button')).find(b => b.innerText.trim().startsWith('CHIHIRO'))");
     await waitFor("location.search.includes('v=BY_XwvKogC8')");
     await waitFor("document.querySelector('main h2')?.innerText.includes('CHIHIRO')");
   });
 
   await scenario('desktop-player-click-to-load', async () => {
-    await goto('/videos', "document.body.innerText.includes('Vídeos Oficiais')");
+    await goto('/videos?tab=canal', "document.body.innerText.includes('Canal oficial')");
+    await waitFor("document.body.innerText.includes('Fila oficial')");
     await click("document.querySelector('button[aria-label^=\"Reproduzir \"]')");
     await waitFor("Boolean(document.querySelector('iframe[src*=\"youtube\"], [role=\"alert\"]'))", 12000);
     const state = await evaluate(
@@ -232,6 +246,80 @@ try {
     );
     await sleep(1200);
     await screenshot('desktop-videos-playing');
+  });
+
+  await scenario('desktop-clips-organization', async () => {
+    await goto('/videos', "document.body.innerText.includes('Videoclipes')");
+    await waitFor("document.querySelectorAll('main a[href^=\"/watch/\"]').length >= 20");
+    const modes = await evaluate(
+      "['Todos','Por era','Por álbum'].every((label) => Array.from(document.querySelectorAll('main button')).some((b) => b.innerText.trim().startsWith(label)))",
+    );
+    expect(modes, 'Missing gallery mode buttons (Todos / Por era / Por álbum)');
+    await screenshot('desktop-videos-clips');
+    await click("Array.from(document.querySelectorAll('main button')).find(b => b.innerText.trim() === 'Por era')");
+    await waitFor("document.body.innerText.includes('ERA IV')");
+    await click("Array.from(document.querySelectorAll('main button')).find(b => b.innerText.trim() === 'Por álbum')");
+    await waitFor("document.body.innerText.includes('Singles e trilhas')");
+    await screenshot('desktop-videos-clips-albums');
+    await click("document.querySelector('main a[href^=\"/watch/\"]')");
+    await waitFor("location.pathname.startsWith('/watch/')");
+  });
+
+  await scenario('desktop-music-discography', async () => {
+    await goto('/music', "document.body.innerText.includes('Discografia')");
+    await waitFor(
+      "(() => { const imgs = Array.from(document.querySelectorAll('main img[src*=\"/images/covers/\"]')); return imgs.length >= 5 && imgs[0].complete && imgs[0].naturalWidth > 0; })()",
+    );
+    await screenshot('desktop-music-albums');
+    await click("Array.from(document.querySelectorAll('[role=\"tab\"]')).find(b => b.innerText.includes('Todas as músicas'))");
+    await waitFor("document.querySelectorAll('[role=\"tabpanel\"] li').length >= 50");
+    const songsText = await evaluate("document.querySelector('[role=\"tabpanel\"]')?.innerText || ''");
+    expect(songsText.includes('ocean eyes') && songsText.includes('HIT ME HARD AND SOFT'), 'All songs list missing expected tracks');
+    const externalLinks = await evaluate("document.querySelectorAll('[role=\"tabpanel\"] a[href^=\"https://\"]').length");
+    expect(externalLinks >= 50, `Expected YouTube/Spotify/Apple links per song, got ${externalLinks}`);
+    await screenshot('desktop-music-songs');
+    await click("Array.from(document.querySelectorAll('[role=\"tab\"]')).find(b => b.innerText.includes('Singles'))");
+    await waitFor("document.body.innerText.includes('Sam Smith') || document.body.innerText.includes('Khalid') || document.querySelectorAll('[role=\"tabpanel\"] li').length >= 10");
+  });
+
+  await scenario('desktop-eras-color-covers', async () => {
+    await goto('/eras', "document.body.innerText.includes('Arquivo das eras')");
+    await waitFor(
+      "(() => { const img = document.querySelector('main img[src*=\"/images/covers/era-\"]'); return Boolean(img) && img.complete && img.naturalWidth > 0; })()",
+    );
+    const before = await evaluate(
+      "({ bg: getComputedStyle(document.querySelector('[data-era-surface]')).backgroundColor, cover: document.querySelector('main img[src*=\"/images/covers/era-\"]')?.getAttribute('src') || '' })",
+    );
+    await click("Array.from(document.querySelectorAll('nav[aria-label=\"Filtrar por era\"] a')).find(a => a.innerText.includes('Happier'))");
+    await waitFor("location.search.includes('era=happier-than-ever')");
+    await sleep(900);
+    const after = await evaluate(
+      "({ bg: getComputedStyle(document.querySelector('[data-era-surface]')).backgroundColor, cover: document.querySelector('main img[src*=\"/images/covers/era-\"]')?.getAttribute('src') || '' })",
+    );
+    expect(after.cover.includes('happier-than-ever'), `Era hero cover did not switch: ${after.cover}`);
+    expect(before.bg !== after.bg, `Background color did not change with era (${before.bg} -> ${after.bg})`);
+    await screenshot('desktop-eras-happier');
+  });
+
+  await scenario('desktop-carousel-scroll', async () => {
+    await goto('/', "document.body.innerText.includes('Continuar assistindo')");
+    const rowLabel = 'Conteúdo: Top 10 no Eilish TV+';
+    const before = await evaluate(
+      `(() => { const row = document.querySelector('[role="region"][aria-label="${rowLabel}"]'); return row ? row.scrollLeft : -1; })()`,
+    );
+    expect(before >= 0, 'ContentRow region "Top 10 no Eilish TV+" not found');
+    await click("document.querySelector('button[aria-label=\"Rolar Top 10 no Eilish TV+ para a direita\"]')");
+    await sleep(1000);
+    const after = await evaluate(
+      `(() => { const row = document.querySelector('[role="region"][aria-label="${rowLabel}"]'); return row ? row.scrollLeft : -1; })()`,
+    );
+    expect(after > before, `ContentRow did not scroll with arrow (${before} -> ${after})`);
+    const slideBefore = await evaluate("document.querySelector('button[aria-label^=\"Show slide \"][aria-current=\"true\"]')?.getAttribute('aria-label') || ''");
+    await click("document.querySelector('button[aria-label=\"Próximo slide\"]')");
+    await sleep(900);
+    const slideAfter = await evaluate("document.querySelector('button[aria-label^=\"Show slide \"][aria-current=\"true\"]')?.getAttribute('aria-label') || ''");
+    expect(slideAfter && slideAfter !== slideBefore, `Hero carousel did not advance with arrow (${slideBefore} -> ${slideAfter})`);
+    await screenshot('desktop-home-after-carousel');
   });
 
   await scenario('desktop-news-language', async () => {
@@ -280,8 +368,8 @@ try {
     await setViewport(390, 844, true);
     await goto('/', "document.body.innerText.includes('Continuar assistindo')");
     const tabs = await evaluate("Array.from(document.querySelectorAll('nav[aria-label=\"Mobile navigation\"] a')).map(a => a.innerText.trim())");
-    expect(tabs.length === 5, `Expected 5 mobile tabs, got ${tabs.length}`);
-    expect(tabs.join(',').includes('Início') && tabs.join(',').includes('Shows'), 'Mobile tabs labels missing');
+    expect(tabs.length === 6, `Expected 6 mobile tabs, got ${tabs.length}`);
+    expect(tabs.join(',').includes('Início') && tabs.join(',').includes('Shows') && tabs.join(',').includes('Música'), 'Mobile tabs labels missing');
     const homeOverflow = await evaluate('document.documentElement.scrollWidth - window.innerWidth');
     expect(homeOverflow <= 1, `Home horizontal overflow ${homeOverflow}px`);
     await screenshot('mobile-home');
@@ -291,7 +379,7 @@ try {
     const showsOverflow = await evaluate('document.documentElement.scrollWidth - window.innerWidth');
     expect(showsOverflow <= 1, `Shows horizontal overflow ${showsOverflow}px`);
     await screenshot('mobile-shows');
-    await goto('/videos', "document.body.innerText.includes('Vídeos Oficiais')");
+    await goto('/videos', "document.body.innerText.includes('Videoclipes')");
     const videosOverflow = await evaluate('document.documentElement.scrollWidth - window.innerWidth');
     expect(videosOverflow <= 1, `Videos horizontal overflow ${videosOverflow}px`);
     await screenshot('mobile-videos');
@@ -299,6 +387,10 @@ try {
     const newsOverflow = await evaluate('document.documentElement.scrollWidth - window.innerWidth');
     expect(newsOverflow <= 1, `News horizontal overflow ${newsOverflow}px`);
     await screenshot('mobile-news');
+    await goto('/music', "document.body.innerText.includes('Discografia')");
+    const musicOverflow = await evaluate('document.documentElement.scrollWidth - window.innerWidth');
+    expect(musicOverflow <= 1, `Music horizontal overflow ${musicOverflow}px`);
+    await screenshot('mobile-music');
   });
 
   const failed = results.filter((item) => !item.ok);

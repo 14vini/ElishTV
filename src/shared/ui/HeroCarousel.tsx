@@ -1,13 +1,33 @@
 'use client';
 
 import Link from 'next/link';
-import { useEffect, useRef, useState } from 'react';
-import { Check, Play, Plus } from 'lucide-react';
-import type { Film } from '@/lib/catalog';
+import {
+  useEffect,
+  useRef,
+  useState,
+  type KeyboardEvent,
+  type MouseEvent,
+  type PointerEvent,
+} from 'react';
+import { Check, ChevronLeft, ChevronRight, Play, Plus } from 'lucide-react';
+import { getEraAccent, type Film } from '@/lib/catalog';
 import { cn } from '@/lib/utils';
 import Button from './Button';
 
 const AUTO_ADVANCE_MS = 6000;
+const SWIPE_DISTANCE_PX = 48;
+const SWIPE_FLICK_DISTANCE_PX = 24;
+const SWIPE_FLICK_VELOCITY_PX_PER_MS = 0.5;
+const DRAG_INTENT_PX = 10;
+
+type SwipeState = {
+  pointerId: number;
+  pointerType: string;
+  startX: number;
+  startY: number;
+  startTime: number;
+  moved: boolean;
+};
 
 export default function HeroCarousel({ slides }: { slides: Film[] }) {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -17,8 +37,21 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
   const [resetToken, setResetToken] = useState(0);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
   const wasPausedRef = useRef(false);
+  const swipeRef = useRef<SwipeState | null>(null);
+  const suppressClickRef = useRef(false);
+  const sectionRef = useRef<HTMLElement>(null);
 
   const isPaused = isHovered || isFocusWithin;
+
+  // Home background follows the era of the active slide (smoothly via .era-surface).
+  useEffect(() => {
+    if (slides.length === 0) return;
+    const slide = slides[Math.min(activeIndex, slides.length - 1)];
+    const root = sectionRef.current?.closest<HTMLElement>('[data-era-surface]');
+    if (root && slide) {
+      root.style.setProperty('--era-accent', getEraAccent(slide.eraId));
+    }
+  }, [activeIndex, slides]);
 
   useEffect(() => {
     const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -67,20 +100,170 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
     setResetToken((token) => token + 1);
   };
 
+  const goToSlide = (direction: 1 | -1) => {
+    if (slides.length <= 1) return;
+    selectSlide((safeIndex + direction + slides.length) % slides.length);
+  };
+
+  function handlePointerDown(event: PointerEvent<HTMLElement>) {
+    if (!event.isPrimary) return;
+    if (event.pointerType === 'mouse' && event.button !== 0) return;
+    suppressClickRef.current = false;
+    if (slides.length <= 1) return;
+    swipeRef.current = {
+      pointerId: event.pointerId,
+      pointerType: event.pointerType,
+      startX: event.clientX,
+      startY: event.clientY,
+      startTime: performance.now(),
+      moved: false,
+    };
+  }
+
+  function handlePointerMove(event: PointerEvent<HTMLElement>) {
+    const swipe = swipeRef.current;
+    if (!swipe || swipe.pointerId !== event.pointerId) return;
+
+    const deltaX = event.clientX - swipe.startX;
+    const deltaY = event.clientY - swipe.startY;
+
+    if (!swipe.moved) {
+      const absX = Math.abs(deltaX);
+      const absY = Math.abs(deltaY);
+      if (absX < DRAG_INTENT_PX && absY < DRAG_INTENT_PX) return;
+      // Vertical gesture: let the page scroll (touch uses `touch-action: pan-y`).
+      if (absY >= absX) {
+        swipeRef.current = null;
+        return;
+      }
+      swipe.moved = true;
+      suppressClickRef.current = true;
+      // Capture only after a real drag starts so plain clicks still hit links/buttons.
+      if (swipe.pointerType !== 'touch') {
+        try {
+          event.currentTarget.setPointerCapture(event.pointerId);
+        } catch {
+          // Capture can fail if the pointer is no longer active.
+        }
+      }
+    }
+
+    if (swipe.pointerType !== 'touch') {
+      event.preventDefault();
+    }
+  }
+
+  function releaseCapture(section: HTMLElement, pointerId: number) {
+    if (section.hasPointerCapture(pointerId)) {
+      section.releasePointerCapture(pointerId);
+    }
+  }
+
+  function handlePointerUp(event: PointerEvent<HTMLElement>) {
+    const swipe = swipeRef.current;
+    if (!swipe || swipe.pointerId !== event.pointerId) return;
+    swipeRef.current = null;
+    releaseCapture(event.currentTarget, event.pointerId);
+
+    if (!swipe.moved) return;
+
+    const deltaX = event.clientX - swipe.startX;
+    const deltaY = event.clientY - swipe.startY;
+    const elapsed = Math.max(1, performance.now() - swipe.startTime);
+    const velocity = Math.abs(deltaX) / elapsed;
+    const absX = Math.abs(deltaX);
+    const absY = Math.abs(deltaY);
+    const horizontalDominant = absX > absY * 1.2;
+    const isDrag = absX >= SWIPE_DISTANCE_PX;
+    const isFlick =
+      absX >= SWIPE_FLICK_DISTANCE_PX &&
+      velocity >= SWIPE_FLICK_VELOCITY_PX_PER_MS &&
+      absX > absY * 1.5;
+
+    if (horizontalDominant && (isDrag || isFlick)) {
+      goToSlide(deltaX < 0 ? 1 : -1);
+    }
+    // `suppressClickRef` stays set so the click that follows this drag is swallowed.
+  }
+
+  function handlePointerCancel(event: PointerEvent<HTMLElement>) {
+    const swipe = swipeRef.current;
+    if (!swipe || swipe.pointerId !== event.pointerId) return;
+    swipeRef.current = null;
+    suppressClickRef.current = false;
+    releaseCapture(event.currentTarget, event.pointerId);
+  }
+
+  function handleLostPointerCapture(event: PointerEvent<HTMLElement>) {
+    const swipe = swipeRef.current;
+    if (!swipe || swipe.pointerId !== event.pointerId) return;
+    swipeRef.current = null;
+    suppressClickRef.current = false;
+  }
+
+  function handlePointerLeave(event: PointerEvent<HTMLElement>) {
+    const swipe = swipeRef.current;
+    if (!swipe || swipe.pointerId !== event.pointerId || swipe.moved) return;
+    swipeRef.current = null;
+  }
+
+  function handleClickCapture(event: MouseEvent<HTMLElement>) {
+    // Keyboard-synthesized clicks have `detail === 0` and are never suppressed.
+    if (!suppressClickRef.current || event.detail === 0) return;
+    suppressClickRef.current = false;
+    event.preventDefault();
+    event.stopPropagation();
+  }
+
+  function handleKeyDown(event: KeyboardEvent<HTMLElement>) {
+    if (event.altKey || event.ctrlKey || event.metaKey) return;
+    const target = event.target as HTMLElement | null;
+    if (target && (target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName))) {
+      return;
+    }
+    if (event.key === 'ArrowLeft') {
+      event.preventDefault();
+      goToSlide(-1);
+    } else if (event.key === 'ArrowRight') {
+      event.preventDefault();
+      goToSlide(1);
+    }
+  }
+
+  const heroArrowClass =
+    'liquid-glass-dark absolute top-1/2 z-20 inline-flex size-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-white/25 text-on-media transition-[scale,border-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-105 hover:border-white/50 active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:size-11';
+
   return (
     <section
+      ref={sectionRef}
       aria-label="Featured Concert Film"
       aria-roledescription="carousel"
+      tabIndex={0}
+      onKeyDown={handleKeyDown}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
-      onFocus={() => setIsFocusWithin(true)}
+      onFocus={(event) => {
+        // A pointer click that focuses the section itself shouldn't pause auto-advance;
+        // keyboard focus (:focus-visible) and any inner control focus still do.
+        const target = event.target as HTMLElement;
+        if (target === event.currentTarget && !target.matches(':focus-visible')) return;
+        setIsFocusWithin(true);
+      }}
       onBlur={(event) => {
         const nextFocused = event.relatedTarget;
         if (!(nextFocused instanceof Node) || !event.currentTarget.contains(nextFocused)) {
           setIsFocusWithin(false);
         }
       }}
-      className="relative grid min-h-[560px] w-full overflow-hidden bg-media text-on-media md:min-h-[680px]"
+      onPointerDown={handlePointerDown}
+      onPointerMove={handlePointerMove}
+      onPointerUp={handlePointerUp}
+      onPointerCancel={handlePointerCancel}
+      onLostPointerCapture={handleLostPointerCapture}
+      onPointerLeave={handlePointerLeave}
+      onDragStart={(event) => event.preventDefault()}
+      onClickCapture={handleClickCapture}
+      className="relative grid min-h-[560px] w-full touch-pan-y select-none overflow-hidden bg-media text-on-media focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-accent md:min-h-[680px]"
     >
       {slides.map((film, index) => {
         const isActive = index === safeIndex;
@@ -103,6 +286,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
             <img
               src={film.image}
               alt={film.imageAlt}
+              draggable={false}
               className={cn(
                 'atv-kenburns absolute inset-0 h-full w-full object-cover',
                 isActive && 'atv-kenburns-active',
@@ -203,6 +387,27 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
           </div>
         );
       })}
+
+      {slides.length > 1 ? (
+        <>
+          <button
+            type="button"
+            aria-label="Slide anterior"
+            onClick={() => goToSlide(-1)}
+            className={cn(heroArrowClass, 'left-2 sm:left-4')}
+          >
+            <ChevronLeft className="size-5" aria-hidden="true" />
+          </button>
+          <button
+            type="button"
+            aria-label="Próximo slide"
+            onClick={() => goToSlide(1)}
+            className={cn(heroArrowClass, 'right-2 sm:right-4')}
+          >
+            <ChevronRight className="size-5" aria-hidden="true" />
+          </button>
+        </>
+      ) : null}
     </section>
   );
 }

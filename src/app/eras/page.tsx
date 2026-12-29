@@ -1,12 +1,13 @@
 import Link from 'next/link';
+import { ArrowDown } from 'lucide-react';
 import AppShell from '@/shared/ui/AppShell';
 import EmptyState from '@/shared/ui/EmptyState';
-import EraDitherGradient from '@/shared/ui/EraDitherGradient';
 import MediaCard from '@/shared/ui/MediaCard';
 import Reveal from '@/shared/ui/Reveal';
 import SectionHeader from '@/shared/ui/SectionHeader';
 import { cn } from '@/lib/utils';
 import { eras, getEra, getEraAccent, getFilmsByEra } from '@/lib/catalog';
+import { eraCoverById } from '@/lib/era-covers';
 
 export default async function ErasPage({
   searchParams,
@@ -16,40 +17,79 @@ export default async function ErasPage({
   const { era: eraParam } = await searchParams;
   const selected = getEra(eraParam ?? '') ?? eras[0];
   const eraFilms = getFilmsByEra(selected.id);
+  const cover = eraCoverById[selected.id] ?? {
+    src: selected.image,
+    alt: selected.imageAlt,
+  };
 
   return (
     <AppShell active="eras" accent={getEraAccent(selected.id)}>
       <section
-        aria-label={`${selected.title} era`}
-        className="relative flex min-h-[380px] w-full items-end overflow-hidden sm:min-h-[460px]"
+        key={selected.id}
+        aria-label={`${selected.title} — era`}
+        className="relative w-full overflow-hidden border-b border-outline-variant/20"
       >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          key={selected.id}
-          src={selected.image}
-          alt={selected.imageAlt}
-          className="atv-hero-media absolute inset-0 h-full w-full object-cover"
-        />
-        <EraDitherGradient
-          accent={selected.color}
-          variant="overlay"
-          className="opacity-70 mix-blend-screen"
-        />
-        {/* Scrim for text legibility, strongest on the left where the copy sits */}
-        <div className="absolute inset-0 bg-gradient-to-r from-media/80 via-media/30 to-transparent" />
-        {/* Soft top darkening and bottom fade that melts into the page background */}
-        <div className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-surface to-transparent" />
+        {/* Tinta da era no topo, limpa e sem blur: acompanha a cor do fundo da página. */}
         <div
-          key={`copy-${selected.id}`}
-          className="atv-copy-enter relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-sm px-gutter-md pb-24 [text-shadow:0_1px_18px_rgba(11,14,21,0.55)] sm:px-page-margin sm:pb-28"
-        >
-          <span className="font-label text-label-sm text-media-primary tabular-nums">
-            {selected.numeral} · {selected.years}
-          </span>
-          <h1 className="font-display text-display-lg text-on-media">{selected.title}</h1>
-          <p className="max-w-2xl font-body text-body-md text-pretty text-on-media-variant sm:text-body-lg">
-            {selected.description}
-          </p>
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0"
+          style={{
+            background: `linear-gradient(180deg, color-mix(in srgb, ${selected.color} 18%, transparent) 0%, transparent 62%)`,
+          }}
+        />
+
+        <div className="relative mx-auto grid w-full max-w-[1360px] items-center gap-gutter-xl px-gutter-md pt-gutter-xl pb-gutter-xl sm:px-page-margin lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)] lg:gap-16 lg:pt-16 lg:pb-20">
+          <div
+            key={`copy-${selected.id}`}
+            className="atv-copy-enter flex min-w-0 flex-col items-start gap-gutter-md"
+          >
+            <span className="inline-flex items-center gap-gutter-sm rounded-full border border-outline-variant/30 bg-surface-container px-gutter-md py-1.5 font-label text-label-sm uppercase tracking-wider text-on-surface-variant tabular-nums">
+              <span
+                aria-hidden="true"
+                className="size-2 shrink-0 rounded-full"
+                style={{ backgroundColor: selected.color }}
+              />
+              {selected.numeral} · {selected.years}
+            </span>
+            <h1 className="font-display text-display-lg text-balance text-on-surface">
+              {selected.title}
+            </h1>
+            <p className="max-w-xl font-body text-body-lg text-pretty text-on-surface-variant">
+              {selected.description}
+            </p>
+            <a
+              href="#filmes-da-era"
+              className="group inline-flex items-center gap-2 rounded-full border border-outline-variant/30 bg-surface-container px-gutter-md py-2 font-label text-label-lg text-on-surface transition-[background-color,border-color,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:bg-surface-container-high active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            >
+              Filmes e vídeos da era
+              <ArrowDown
+                className="size-4 transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:translate-y-0.5"
+                aria-hidden="true"
+              />
+            </a>
+          </div>
+
+          <div className="flex w-full justify-center lg:justify-end">
+            <figure
+              key={`cover-${selected.id}`}
+              className="atv-soft-enter relative w-full max-w-[300px] sm:max-w-[360px] lg:max-w-[400px]"
+            >
+              <div
+                className="overflow-hidden rounded-xl border border-white/10 bg-surface-container"
+                style={{
+                  boxShadow: `0 28px 64px -28px color-mix(in srgb, ${selected.color} 55%, rgba(0, 0, 0, 0.75)), 0 0 0 1px color-mix(in srgb, ${selected.color} 22%, transparent)`,
+                }}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={cover.src}
+                  alt={cover.alt}
+                  draggable={false}
+                  className="block aspect-square h-full w-full object-contain"
+                />
+              </div>
+            </figure>
+          </div>
         </div>
       </section>
 
@@ -74,11 +114,21 @@ export default async function ErasPage({
                   href={`/eras?era=${era.id}`}
                   aria-current={isActive ? 'page' : undefined}
                   className={cn(
-                    'shrink-0 rounded-full px-gutter-md py-gutter-sm font-label text-label-lg whitespace-nowrap transition-[color,background-color,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] active:scale-[0.95] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
+                    'shrink-0 rounded-full px-gutter-md py-gutter-sm font-label text-label-lg whitespace-nowrap transition-[color,background-color,box-shadow,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] active:scale-[0.95] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
                     isActive
-                      ? 'bg-inverse-surface text-inverse-on-surface'
+                      ? 'text-on-surface'
                       : 'text-on-surface-variant hover:bg-on-surface/10 hover:text-on-surface',
                   )}
+                  style={
+                    isActive
+                      ? {
+                          backgroundColor:
+                            'color-mix(in srgb, var(--era-accent) 30%, var(--surface-container-highest))',
+                          boxShadow:
+                            'inset 0 0 0 1.5px color-mix(in srgb, var(--era-accent) 60%, transparent)',
+                        }
+                      : undefined
+                  }
                 >
                   {era.title}
                 </Link>
@@ -87,7 +137,7 @@ export default async function ErasPage({
           </nav>
         </div>
 
-        <section className="atv-reveal flex flex-col gap-gutter-md">
+        <section id="filmes-da-era" className="atv-reveal flex scroll-mt-24 flex-col gap-gutter-md">
           <Reveal>
             <SectionHeader title="Filmes e visuais desta era" />
           </Reveal>
