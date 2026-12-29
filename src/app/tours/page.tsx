@@ -6,6 +6,8 @@ import SectionHeader from '@/shared/ui/SectionHeader';
 import TourPreviewCard from '@/shared/ui/TourPreviewCard';
 import { getTours, notableShows, tours } from '@/lib/catalog';
 
+export const dynamic = 'force-dynamic';
+
 const MONTHS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
 
 function formatDate(iso: string): string {

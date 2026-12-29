@@ -2,6 +2,8 @@ import Link from 'next/link';
 import AppShell from '@/shared/ui/AppShell';
 import { getEraAccent, getFilm, timeline } from '@/lib/catalog';
 
+export const dynamic = 'force-dynamic';
+
 const MONTHS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
 
 function formatDate(iso: string): string {

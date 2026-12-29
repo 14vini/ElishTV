@@ -5,7 +5,7 @@ import AppShell from '@/shared/ui/AppShell';
 import MusicExplorer from './MusicExplorer';
 import { albums, allSongs, clipCount } from '@/lib/discography';
 
-export const dynamic = 'force-static';
+export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   title: 'Discografia — Eilish TV+',
