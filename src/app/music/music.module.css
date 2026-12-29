@@ -96,6 +96,129 @@
   }
 }
 
+@keyframes spinVinyl {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Textura de vinil: sulcos radiais + brilho cônico (inspirado na tela Music & Vinyl do Stitch). */
+:global(.vinylGrooves) {
+  background-image:
+    radial-gradient(circle at center, transparent 28%, rgba(255, 255, 255, 0.06) 28.5%, transparent 29%),
+    repeating-radial-gradient(
+      circle at center,
+      rgba(255, 255, 255, 0.045) 0px,
+      rgba(255, 255, 255, 0.045) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    conic-gradient(
+      from 40deg,
+      rgba(255, 255, 255, 0.14) 0deg,
+      transparent 55deg,
+      transparent 145deg,
+      rgba(255, 255, 255, 0.1) 195deg,
+      transparent 250deg,
+      rgba(255, 255, 255, 0.14) 360deg
+    );
+}
+
+.vinylCard {
+  position: relative;
+}
+
+.sleeveDisc {
+  transform: translate3d(0, 0, 0);
+  transition:
+    transform 560ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 460ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.sleeveDiscActive {
+  transform: translate3d(18%, 0, 0);
+}
+
+.vinylSpin {
+  animation: spinVinyl 9s linear infinite;
+  animation-play-state: paused;
+}
+
+.vinylSpinAlways {
+  animation: spinVinyl 10s linear infinite;
+}
+
+@media (hover: hover) {
+  .vinylCard:hover .sleeveDisc,
+  .vinylCard:focus-visible .sleeveDisc {
+    transform: translate3d(33%, 0, 0);
+    box-shadow: 0 26px 46px -16px rgba(0, 0, 0, 0.9);
+  }
+
+  .vinylCard:hover .sleeveDiscActive,
+  .vinylCard:focus-visible .sleeveDiscActive {
+    transform: translate3d(37%, 0, 0);
+  }
+
+  .vinylCard:hover .vinylSpin,
+  .vinylCard:focus-visible .vinylSpin {
+    animation-play-state: running;
+  }
+}
+
+.playerCard {
+  isolation: isolate;
+}
+
+.tonearm {
+  transform: rotate(-2deg);
+  transform-origin: 78% 12%;
+  transition: transform 640ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (hover: hover) {
+  .playerCard:hover .tonearm,
+  .playerCard:focus-within .tonearm {
+    transform: rotate(7deg);
+  }
+}
+
+@keyframes eqBounce {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.eq span {
+  display: block;
+  width: 2px;
+  height: 100%;
+  border-radius: 9999px;
+  background-color: currentColor;
+  transform-origin: bottom;
+  animation: eqBounce 900ms ease-in-out infinite;
+}
+
+.eq span:nth-child(1) {
+  animation-delay: -0.25s;
+}
+
+.eq span:nth-child(2) {
+  animation-delay: -0.55s;
+}
+
+.eq span:nth-child(3) {
+  animation-delay: -0.1s;
+}
+
 .cardEnter {
   animation: cardRise 460ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
 }
@@ -116,5 +239,28 @@
   .albumEnter,
   .cardEnter {
     animation: none;
+  }
+
+  .vinylSpin,
+  .vinylSpinAlways,
+  .eq span {
+    animation: none;
+  }
+
+  .sleeveDisc,
+  .tonearm {
+    transition: none;
+  }
+
+  .vinylCard:hover .sleeveDisc,
+  .vinylCard:focus-visible .sleeveDisc,
+  .vinylCard:hover .sleeveDiscActive,
+  .vinylCard:focus-visible .sleeveDiscActive {
+    transform: translate3d(18%, 0, 0);
+  }
+
+  .playerCard:hover .tonearm,
+  .playerCard:focus-within .tonearm {
+    transform: rotate(-2deg);
   }
 }

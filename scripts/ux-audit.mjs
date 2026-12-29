@@ -301,6 +301,21 @@ try {
     await screenshot('desktop-music-albums');
     const hasClipAction = await evaluate("document.querySelectorAll('a[aria-label^=\"Assistir ao clipe\"]').length >= 1");
     expect(hasClipAction, 'Album tracklist should expose a Clipe/Assistir action');
+    // Vinyl disc slides out of the sleeve when hovering an album cover.
+    const discSel = "[role=\"radio\"][aria-label^=\"Happier Than Ever\"] [data-vinyl-disc]";
+    await mouseMove(10, 10);
+    await sleep(600);
+    const discBefore = await evaluate(`getComputedStyle(document.querySelector('${discSel}')).transform`);
+    const albumRect = await evaluate(
+      "(() => { const el = document.querySelector('[role=\"radio\"][aria-label^=\"Happier Than Ever\"]'); if (!el) return null; const r = el.getBoundingClientRect(); return { x: r.x + r.width * 0.35, y: r.y + r.height * 0.35 }; })()",
+    );
+    expect(albumRect, 'Album card Happier Than Ever not found');
+    await mouseMove(albumRect.x, albumRect.y);
+    await sleep(750);
+    const discAfter = await evaluate(`getComputedStyle(document.querySelector('${discSel}')).transform`);
+    expect(discAfter !== discBefore, `Vinyl disc should slide out on hover (${discBefore} -> ${discAfter})`);
+    await screenshot('desktop-music-vinyl-hover');
+    await mouseMove(10, 10);
     await click("Array.from(document.querySelectorAll('[role=\"tab\"]')).find(b => b.innerText.includes('Todas as músicas'))");
     await waitFor("document.querySelectorAll('[role=\"tabpanel\"] li').length >= 50");
     const songsText = await evaluate("document.querySelector('[role=\"tabpanel\"]')?.innerText || ''");
