@@ -691,6 +691,18 @@
   font-size: clamp(2rem, 5.2vw, 3.7rem);
 }
 
+/* No hero o título fica sempre sobre vídeo/imagem escura: mistura o acento com branco
+   nos dois temas para não perder contraste (no claro o .era-title puxaria para o escuro). */
+.hero-era-title.era-title {
+  color: color-mix(in srgb, var(--era-accent, var(--accent)) 62%, #f4f6ff);
+  text-shadow: 0 2px 22px rgba(0, 0, 0, 0.45);
+}
+
+[data-theme='light'] .hero-era-title.era-title {
+  color: color-mix(in srgb, var(--era-accent, var(--accent)) 38%, #ffffff);
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.55);
+}
+
 .hero-era-title.era-font-dont-smile-at-me {
   font-size: clamp(2.15rem, 5.8vw, 4.25rem);
 }

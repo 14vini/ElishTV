@@ -256,7 +256,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
       onPointerLeave={handlePointerLeave}
       onDragStart={(event) => event.preventDefault()}
       onClickCapture={handleClickCapture}
-      className="group relative grid min-h-[470px] w-full touch-pan-y select-none overflow-hidden bg-background text-on-surface focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-accent md:min-h-[560px]"
+      className="group relative grid min-h-[470px] w-full touch-pan-y select-none overflow-hidden bg-media text-on-media focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-accent md:min-h-[560px]"
     >
       {slides.map((film, index) => {
         const isActive = index === safeIndex;
@@ -301,7 +301,11 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                 }}
               />
             ) : null}
-            <div className="absolute inset-0 z-[2] bg-gradient-to-t from-background via-background/80 to-transparent" />
+            {/* Scrim preto e curto: o vídeo fica limpo no topo/centro e só a base escurece para o texto. */}
+            <div className="pointer-events-none absolute inset-x-0 top-0 z-[2] h-24 bg-gradient-to-b from-black/45 to-transparent" />
+            <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[2] h-[82%] bg-gradient-to-t from-black/92 via-black/48 to-transparent sm:h-[70%] sm:via-black/35" />
+            <div className="pointer-events-none absolute inset-y-0 left-0 z-[2] hidden w-[60%] bg-gradient-to-r from-black/70 via-black/28 to-transparent md:block" />
+            <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[3] h-14 bg-gradient-to-t from-background to-transparent" />
 
             <div className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-3 px-gutter-md pb-gutter-lg pt-gutter-xl sm:px-page-margin md:flex-row md:items-end md:justify-between md:gap-gutter-lg md:pb-gutter-xl">
               <div
@@ -315,7 +319,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                   <span className="rounded-sm bg-media/75 px-1.5 py-0.5 font-label text-label-sm text-on-media">
                     tv+
                   </span>
-                  <span className="font-label text-label-md text-on-surface-variant tabular-nums">
+                  <span className="font-label text-label-md text-white/78 tabular-nums">
                     {film.type}
                     {film.type === 'Concert Film' ? ' · Live' : ''} · {film.year} · {film.duration}
                   </span>
@@ -334,7 +338,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                   {film.title}
                 </h1>
 
-                <p className="max-w-prose font-body text-body-md text-pretty text-on-surface-variant sm:text-body-lg">
+                <p className="max-w-prose font-body text-body-md text-pretty text-white/82 sm:text-body-lg">
                   {film.description}
                 </p>
 
@@ -345,7 +349,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                   </Button>
                   <Link
                     href={`/films/${film.slug}`}
-                    className="inline-flex items-center justify-center rounded-full border border-outline-variant/40 bg-surface-container/70 px-5 py-2.5 font-label text-label-lg text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                    className="inline-flex items-center justify-center rounded-full border border-white/25 bg-white/10 px-5 py-2.5 font-label text-label-lg text-on-media backdrop-blur-sm transition-colors duration-state-change ease-state-change hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                   >
                     More Info
                   </Link>
@@ -353,7 +357,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                     <button
                       type="button"
                       onClick={() => activePreviewRef.current?.enableSound()}
-                      className="inline-flex items-center justify-center gap-2 rounded-full border border-outline-variant/40 bg-media/85 px-5 py-2.5 font-label text-label-lg text-on-media transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                      className="inline-flex items-center justify-center gap-2 rounded-full border border-white/25 bg-media/85 px-5 py-2.5 font-label text-label-lg text-on-media backdrop-blur-sm transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                     >
                       <Volume2 className="size-4" aria-hidden="true" />
                       Ativar som
@@ -383,17 +387,17 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                         className={cn(
                           'relative block h-1.5 overflow-hidden rounded-full transition-[width,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]',
                           isDotActive
-                            ? 'w-8 bg-on-surface/25'
-                            : 'w-1.5 bg-on-surface/30 hover:bg-on-surface/50',
+                            ? 'w-8 bg-white/25'
+                            : 'w-1.5 bg-white/35 hover:bg-white/60',
                         )}
                       >
                         {isDotActive && showDotProgress ? (
                           <span
                             key={`${safeIndex}-${resetToken}`}
-                            className="hero-dot-progress absolute inset-0 origin-left rounded-full bg-on-surface"
+                            className="hero-dot-progress absolute inset-0 origin-left rounded-full bg-white"
                           />
                         ) : isDotActive ? (
-                          <span className="absolute inset-0 rounded-full bg-on-surface" />
+                          <span className="absolute inset-0 rounded-full bg-white" />
                         ) : null}
                       </span>
                     </button>
