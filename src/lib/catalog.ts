@@ -310,6 +310,7 @@ export const films: Film[] = [
     ],
     progress: 0.61,
     remaining: '38m left',
+    topRank: 6,
     categorySlugs: ['concert-films', 'spatial-audio-visuals'],
   },
   {
@@ -326,6 +327,7 @@ export const films: Film[] = [
     formats: ['4K'],
     directors: 'Dave Meyers',
     cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    topRank: 8,
     categorySlugs: ['music-videos'],
   },
   {
@@ -344,6 +346,7 @@ export const films: Film[] = [
     cast: [
       { name: 'Billie Eilish', role: 'Performer & Director', image: '/images/real-billie.jpg' },
     ],
+    topRank: 7,
     categorySlugs: ['music-videos', 'awards-performances'],
   },
   {
@@ -375,6 +378,7 @@ export const films: Film[] = [
       "Billie Eilish's early single, written and produced by Finneas O'Connell, first released in 2016 and later included on the EP don't smile at me.",
     formats: ['HD'],
     cast: [{ name: 'Billie Eilish', role: 'Performer', image: '/images/real-billie.jpg' }],
+    topRank: 10,
     categorySlugs: ['music-videos'],
   },
   {
@@ -725,6 +729,7 @@ export const films: Film[] = [
     formats: ['HD'],
     directors: 'Joe Sabia',
     cast: [{ name: 'Billie Eilish', role: 'Interviewee', image: '/images/real-billie.jpg' }],
+    topRank: 9,
     categorySlugs: ['interviews'],
   },
   {

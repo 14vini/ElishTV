@@ -203,6 +203,38 @@ try {
     await screenshot('desktop-film-overview');
   });
 
+  await scenario('desktop-home-editorial', async () => {
+    await goto('/', "document.body.innerText.includes('Mais no acervo')");
+    const layout = await evaluate(
+      "(() => { const spotlight = document.querySelector('[data-weekly-spotlight]')?.getAttribute('data-weekly-spotlight') || ''; const ranks = document.querySelectorAll('[data-rank]').length; const eras = document.querySelectorAll('main section[aria-label=\"Explorar por era\"] a[href^=\"/eras\"]').length; const archiveLinks = document.querySelectorAll('main section[aria-label=\"Mais no acervo\"] a').length; const oldRows = ['Ao vivo & especiais', 'Últimos vídeos oficiais', 'Entrevistas'].filter((t) => Array.from(document.querySelectorAll('main section h2')).some((h) => h.innerText === t)); return { spotlight, ranks, eras, archiveLinks, oldRows }; })()",
+    );
+    expect(
+      layout.spotlight && layout.ranks === 10 && layout.eras >= 4 && layout.archiveLinks >= 5 && layout.oldRows.length === 0,
+      `Home editorial layout unexpected: ${JSON.stringify(layout)}`,
+    );
+    const continueCards = await evaluate(
+      "(() => { const cards = Array.from(document.querySelectorAll('[data-continue-slug]')); return { count: cards.length, labels: cards.map((c) => c.innerText.includes('Faltam ')), progressbar: cards.every((c) => Boolean(c.querySelector('[role=\"progressbar\"]'))) }; })()",
+    );
+    expect(
+      continueCards.count >= 3 && continueCards.labels.every(Boolean) && continueCards.progressbar,
+      `Continue watching cards unexpected: ${JSON.stringify(continueCards)}`,
+    );
+    // Progresso local: item salvo entra na frente; concluído sai da lista.
+    await evaluate(
+      "localStorage.setItem('eilish-tv:watch-progress', JSON.stringify([{ slug: 'chihiro', title: 'CHIHIRO', type: 'Music Video', year: 2024, duration: '5m 24s', eraId: 'hit-me-hard-and-soft', imageAlt: 'CHIHIRO', artworkSrc: '/images/real-hmhas-tour-detroit.jpg', progress: 0.4, updatedAt: Date.now() }, { slug: 'live-at-the-o2', title: 'Billie Eilish: Live at the O2 (Extended Cut)', type: 'Concert Film', year: 2023, duration: '1h 45m', eraId: 'happier-than-ever', imageAlt: 'O2', artworkSrc: '/images/real-happier-o2-2022.jpg', progress: 1, updatedAt: Date.now() - 1000 }]))",
+    );
+    await goto('/', "Boolean(document.querySelector('[data-continue-slug]'))");
+    const merged = await evaluate(
+      "(() => { const cards = Array.from(document.querySelectorAll('[data-continue-slug]')); return { slugs: cards.map((c) => c.getAttribute('data-continue-slug')), firstText: cards[0]?.innerText || '' }; })()",
+    );
+    expect(
+      merged.slugs[0] === 'chihiro' && !merged.slugs.includes('live-at-the-o2') && merged.firstText.includes('Faltam '),
+      `Local progress merge failed: ${JSON.stringify(merged)}`,
+    );
+    await evaluate("localStorage.removeItem('eilish-tv:watch-progress')");
+    await screenshot('desktop-home-editorial');
+  });
+
   await scenario('desktop-film-unified-player', async () => {
     await goto('/', "document.body.innerText.includes('Top 10')");
     await click("Array.from(document.querySelectorAll('main a[href^=\"/films/\"]')).find(a => a.href.includes('birds-of-a-feather'))");

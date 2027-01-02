@@ -256,7 +256,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
       onPointerLeave={handlePointerLeave}
       onDragStart={(event) => event.preventDefault()}
       onClickCapture={handleClickCapture}
-      className="group relative grid min-h-[470px] w-full touch-pan-y select-none overflow-hidden bg-media text-on-media focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-accent md:min-h-[560px]"
+      className="group relative grid min-h-[470px] w-full touch-pan-y select-none overflow-hidden bg-media text-on-media focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-accent md:min-h-[620px] lg:min-h-[660px]"
     >
       {slides.map((film, index) => {
         const isActive = index === safeIndex;
@@ -311,7 +311,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
               <div
                 key={isActive ? `copy-${safeIndex}` : 'copy-idle'}
                 className={cn(
-                  'flex max-w-2xl flex-col gap-3 sm:gap-4',
+                  'flex max-w-3xl flex-col gap-3 sm:gap-4',
                   isActive && 'atv-copy-enter',
                 )}
               >

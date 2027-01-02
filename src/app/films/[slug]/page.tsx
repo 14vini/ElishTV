@@ -227,7 +227,22 @@ export default async function FilmPage({ params }: { params: Promise<{ slug: str
                       boxShadow: `0 34px 80px -34px ${hexToRgba(accent, 0.55)}, 0 22px 54px -28px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.1)`,
                     }}
                   >
-                    <YouTubePlayer videoId={youtubeId} title={film.title} />
+                    <YouTubePlayer
+                      videoId={youtubeId}
+                      title={film.title}
+                      progressMeta={{
+                        slug: film.slug,
+                        title: film.title,
+                        type: film.type,
+                        year: film.year,
+                        duration: film.duration,
+                        eraId: film.eraId,
+                        imageAlt: film.imageAlt,
+                        artworkSrc: artwork.src,
+                        artworkFallbackSrc: artwork.fallbackSrc,
+                        artworkFinalSrc: film.image,
+                      }}
+                    />
                   </div>
                 </div>
 

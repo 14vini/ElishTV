@@ -17,6 +17,11 @@ import {
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { isTouchLikeDevice } from '@/lib/device';
+import {
+  findWatchProgress,
+  saveWatchProgress,
+  type WatchProgressMeta,
+} from '@/lib/watch-progress';
 
 type PlayerVariant = 'default' | 'theater' | 'embed';
 
@@ -170,11 +175,14 @@ export default function YouTubePlayer({
   title = 'Player de vídeo',
   variant = 'default',
   className,
+  progressMeta,
 }: {
   videoId: string;
   title?: string;
   variant?: PlayerVariant;
   className?: string;
+  /** Quando presente, salva o progresso real no navegador e retoma de onde parou. */
+  progressMeta?: WatchProgressMeta;
 }) {
   const openUrl = `https://www.youtube.com/watch?v=${videoId}`;
   const isEmbed = variant === 'embed';
@@ -184,6 +192,11 @@ export default function YouTubePlayer({
   const playerRef = useRef<YTPlayer | null>(null);
   const keyHandlerRef = useRef<(event: KeyboardEvent) => void>(() => {});
   const hideTimerRef = useRef<number | null>(null);
+  const progressMetaRef = useRef(progressMeta);
+  progressMetaRef.current = progressMeta;
+  const pendingResumeRef = useRef<number | null>(null);
+  const resumedRef = useRef(false);
+  const lastProgressSaveRef = useRef(0);
 
   const [activatedId, setActivatedId] = useState<string | null>(() => (isEmbed ? videoId : null));
   const [attempt, setAttempt] = useState(0);
@@ -287,6 +300,16 @@ export default function YouTubePlayer({
     const mount = document.createElement('div');
     frame.replaceChildren(mount);
 
+    // Retoma de onde parou (fração salva no navegador) quando o vídeo tem progresso salvo.
+    const metaAtMount = progressMetaRef.current;
+    const savedAtMount = metaAtMount ? findWatchProgress(metaAtMount.slug) : null;
+    pendingResumeRef.current =
+      savedAtMount && savedAtMount.progress > 0.02 && savedAtMount.progress < 0.95
+        ? savedAtMount.progress
+        : null;
+    resumedRef.current = false;
+    lastProgressSaveRef.current = 0;
+
     loadYouTubeApi()
       .then((YT) => {
         if (cancelled) return;
@@ -312,8 +335,20 @@ export default function YouTubePlayer({
               setReady(true);
               setMuted(player.isMuted());
               setVolume(Math.round(player.getVolume?.() ?? 100));
-              setDuration(player.getDuration());
+              const readyDuration = player.getDuration();
+              setDuration(readyDuration);
               setBuffered(player.getVideoLoadedFraction?.() ?? 0);
+              const resumeAt = pendingResumeRef.current;
+              if (resumeAt !== null && readyDuration > 0) {
+                const target = readyDuration * resumeAt;
+                try {
+                  player.seekTo(target, true);
+                  setCurrent(target);
+                  resumedRef.current = true;
+                } catch {
+                  // Tenta novamente quando a reprodução começar.
+                }
+              }
               // No toque, o usuário inicia pelo botão nativo do YouTube dentro do iframe.
               if (!touchLike) player.playVideo();
             },
@@ -325,9 +360,39 @@ export default function YouTubePlayer({
               const nextDuration = player.getDuration();
               setDuration(nextDuration);
               setBuffered(player.getVideoLoadedFraction?.() ?? 0);
+              const nextTime =
+                event.data === STATE_ENDED ? nextDuration : player.getCurrentTime();
               if (event.data === STATE_ENDED) setCurrent(nextDuration);
               else if (event.data === STATE_PLAYING || event.data === STATE_PAUSED || event.data === STATE_BUFFERING) {
-                setCurrent(player.getCurrentTime());
+                setCurrent(nextTime);
+              }
+
+              const resumeAt = pendingResumeRef.current;
+              if (
+                !resumedRef.current &&
+                resumeAt !== null &&
+                nextDuration > 0 &&
+                (event.data === STATE_PLAYING || event.data === STATE_BUFFERING)
+              ) {
+                const target = nextDuration * resumeAt;
+                try {
+                  player.seekTo(target, true);
+                  setCurrent(target);
+                } catch {
+                  // Ignora: o player continua do início.
+                }
+                resumedRef.current = true;
+              }
+
+              const meta = progressMetaRef.current;
+              if (
+                meta &&
+                nextDuration > 0 &&
+                (event.data === STATE_PAUSED || event.data === STATE_ENDED) &&
+                Number.isFinite(nextTime)
+              ) {
+                saveWatchProgress(meta, nextTime / nextDuration);
+                lastProgressSaveRef.current = Date.now();
               }
             },
             onError: (event) => {
@@ -349,6 +414,16 @@ export default function YouTubePlayer({
     return () => {
       cancelled = true;
       const player = playerRef.current;
+      const meta = progressMetaRef.current;
+      if (player && meta) {
+        try {
+          const total = player.getDuration();
+          const time = player.getCurrentTime();
+          if (total > 0 && time > 0) saveWatchProgress(meta, time / total);
+        } catch {
+          // Player já desmontado.
+        }
+      }
       playerRef.current = null;
       try {
         player?.destroy();
@@ -365,9 +440,19 @@ export default function YouTubePlayer({
     const intervalId = window.setInterval(() => {
       const player = playerRef.current;
       if (!player) return;
-      setCurrent(player.getCurrentTime());
-      setDuration(player.getDuration());
+      const nextDuration = player.getDuration();
+      const nextTime = player.getCurrentTime();
+      setCurrent(nextTime);
+      setDuration(nextDuration);
       setBuffered(player.getVideoLoadedFraction?.() ?? 0);
+
+      // Salva o progresso real a cada ~5s enquanto o vídeo está rodando.
+      const now = Date.now();
+      const meta = progressMetaRef.current;
+      if (meta && nextDuration > 0 && now - lastProgressSaveRef.current >= 5000) {
+        lastProgressSaveRef.current = now;
+        saveWatchProgress(meta, nextTime / nextDuration);
+      }
     }, 250);
     return () => window.clearInterval(intervalId);
   }, [active, ready, playerState]);

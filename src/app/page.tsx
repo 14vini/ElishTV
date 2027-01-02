@@ -1,31 +1,34 @@
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import AppShell from '@/shared/ui/AppShell';
+import ArchiveHighlights from '@/shared/ui/ArchiveHighlights';
 import ContentRow from '@/shared/ui/ContentRow';
-import ContinueWatchingThumb from '@/shared/ui/ContinueWatchingThumb';
+import ContinueWatchingRow from '@/shared/ui/ContinueWatchingRow';
+import EraShowcase from '@/shared/ui/EraShowcase';
 import HeroCarousel from '@/shared/ui/HeroCarousel';
 import MediaCard from '@/shared/ui/MediaCard';
 import Reveal from '@/shared/ui/Reveal';
 import SectionHeader from '@/shared/ui/SectionHeader';
+import TopTenRow from '@/shared/ui/TopTenRow';
 import TourPreviewCard from '@/shared/ui/TourPreviewCard';
-import VideoTile from '@/shared/ui/VideoTile';
+import WeeklySpotlight from '@/shared/ui/WeeklySpotlight';
 import {
   eras,
   films,
   getContinueWatching,
   getEraAccent,
   getFilm,
+  getFilmArtwork,
   getMusicVideos,
   getTopFilms,
   tours as tourList,
   type Film,
 } from '@/lib/catalog';
-import { eraCoverById } from '@/lib/era-covers';
-import { getEraTitleClass } from '@/lib/era-brand';
 import { formatDatePt } from '@/lib/format';
 import { getNews } from '@/lib/server/news';
 import { buildSocialFeed } from '@/lib/server/social';
 import { getOfficialVideos } from '@/lib/server/youtube';
+import type { ContinueEntry } from '@/lib/watch-progress';
 
 export const dynamic = 'force-dynamic';
 
@@ -51,6 +54,37 @@ export default async function Home() {
   }
 
   const continuing = getContinueWatching();
+  const continueEntries: ContinueEntry[] = continuing.map((film) => {
+    const artwork = getFilmArtwork(film);
+    return {
+      slug: film.slug,
+      title: film.title,
+      type: film.type,
+      year: film.year,
+      duration: film.duration,
+      eraId: film.eraId,
+      imageAlt: film.imageAlt,
+      artworkSrc: artwork.src,
+      artworkFallbackSrc: artwork.fallbackSrc,
+      artworkFinalSrc: film.image,
+      progress: film.progress ?? 0,
+      remaining: film.remaining,
+    };
+  });
+
+  // Destaque da semana: um título curado por semana (muda automaticamente).
+  const spotlightPool = [
+    'the-worlds-a-little-blurry',
+    'happier-than-ever-a-love-letter-to-los-angeles',
+    'live-at-the-o2',
+    'hit-me-hard-and-soft-the-tour',
+  ]
+    .map((slug) => getFilm(slug))
+    .filter((film): film is Film => Boolean(film));
+  const weekNumber = Math.floor(Date.now() / (7 * 24 * 60 * 60 * 1000));
+  const spotlight =
+    spotlightPool.length > 0 ? spotlightPool[weekNumber % spotlightPool.length] : undefined;
+
   const top = getTopFilms().slice(0, 10);
   const videos = getMusicVideos();
   const interviews = films.filter((film) => film.type === 'Interview');
@@ -65,11 +99,9 @@ export default async function Home() {
       <HeroCarousel slides={heroSlides} />
 
       <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-section px-gutter-md pb-section sm:px-page-margin">
-        <ContentRow title="Continuar assistindo">
-          {continuing.map((film) => (
-            <ContinueWatchingThumb key={film.slug} film={film} />
-          ))}
-        </ContentRow>
+        {spotlight ? <WeeklySpotlight film={spotlight} /> : null}
+
+        <ContinueWatchingRow initial={continueEntries} />
 
         <ContentRow title="Turnês em vídeo" href="/tours">
           {tourList.map((tour) => (
@@ -83,74 +115,15 @@ export default async function Home() {
           ))}
         </ContentRow>
 
-        <ContentRow title="Ao vivo & especiais" href="/search">
-          {liveAndSpecials.map((film) => (
-            <MediaCard key={film.slug} film={film} />
-          ))}
-        </ContentRow>
+        <TopTenRow films={top} />
 
-        <ContentRow title="Últimos vídeos oficiais" href="/videos?tab=canal">
-          {officialVideos.slice(0, 8).map((video) => (
-            <VideoTile key={video.id} video={video} />
-          ))}
-        </ContentRow>
+        <EraShowcase eras={eras} />
 
-        <ContentRow title="Top 10 no Eilish TV+">
-          {top.map((film, index) => (
-            <MediaCard key={film.slug} film={film} rank={index + 1} />
-          ))}
-        </ContentRow>
-
-        <ContentRow title="Entrevistas" href="/search?category=interviews">
-          {interviews.map((film) => (
-            <MediaCard key={film.slug} film={film} />
-          ))}
-        </ContentRow>
-
-        <ContentRow title="Explorar por era" href="/eras">
-          {eras.map((era) => {
-            const cover = eraCoverById[era.id];
-            return (
-              <Link
-                key={era.id}
-                href={`/eras?era=${era.id}`}
-                className="group flex flex-col gap-gutter-sm rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-              >
-                <div
-                  className="atv-card-frame relative aspect-video w-full overflow-hidden rounded-md border border-outline-variant/25"
-                  style={{
-                    backgroundColor: `color-mix(in srgb, ${era.color} 22%, var(--surface-container))`,
-                    backgroundImage: `linear-gradient(160deg, color-mix(in srgb, ${era.color} 26%, transparent) 0%, transparent 68%)`,
-                  }}
-                >
-                  <div className="absolute inset-0 flex items-center justify-center p-2.5 sm:p-3">
-                    {/* Capa oficial sempre por inteiro (quadrada, object-contain), sem corte. */}
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={cover?.src ?? era.image}
-                      alt={cover?.alt ?? era.imageAlt}
-                      loading="lazy"
-                      draggable={false}
-                      className="block h-full w-full object-contain drop-shadow-[0_12px_22px_rgba(0,0,0,0.38)]"
-                    />
-                  </div>
-                  <div className="atv-sheen pointer-events-none absolute inset-0" aria-hidden="true" />
-                </div>
-                <div className="flex flex-col gap-gutter-xs px-gutter-xs">
-                  <h3
-                    className={`line-clamp-2 text-title-md ${getEraTitleClass(era.id)}`}
-                    style={{ '--era-accent': era.color } as React.CSSProperties}
-                  >
-                    {era.title}
-                  </h3>
-                  <p className="font-label text-label-md text-on-surface-variant tabular-nums">
-                    {era.numeral} · {era.years}
-                  </p>
-                </div>
-              </Link>
-            );
-          })}
-        </ContentRow>
+        <ArchiveHighlights
+          specials={liveAndSpecials}
+          interviews={interviews}
+          videos={officialVideos}
+        />
 
         <section aria-label="Feed de notícias e postagens" className="flex flex-col gap-gutter-md">
           <Reveal>

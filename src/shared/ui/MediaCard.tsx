@@ -2,7 +2,7 @@
 
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { getFilmArtwork, type Film } from '@/lib/catalog';
+import { getEra, getFilmArtwork, type Film } from '@/lib/catalog';
 import { cn } from '@/lib/utils';
 
 const useIsomorphicLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect;
@@ -86,13 +86,17 @@ export default function MediaCard({
   meta,
   rank,
   showProgress = false,
+  showBadges = false,
   stacked = false,
   className,
 }: {
   film: Film;
   meta?: string;
+  /** Posição no ranking: exibe o número grande vazado ao lado da capa (estilo Top 10). */
   rank?: number;
   showProgress?: boolean;
+  /** Exibe selos de qualidade (4K, Dolby...) na capa e era/ano/duração nos metadados. */
+  showBadges?: boolean;
   /** Exibe duas camadas decorativas atrás da miniatura, como uma pilha de cards (usado em /eras). */
   stacked?: boolean;
   className?: string;
@@ -100,6 +104,8 @@ export default function MediaCard({
   const label = meta ?? `${film.type} · ${film.year} · ${film.duration}`;
   const progress = showProgress && film.progress !== undefined ? film.progress : null;
   const artwork = getFilmArtwork(film);
+  const era = getEra(film.eraId);
+  const ranked = rank !== undefined;
 
   return (
     <Link
@@ -110,7 +116,28 @@ export default function MediaCard({
       )}
     >
       {/* Wrapper: em modo stacked reserva espaço abaixo para as camadas da pilha (sem layout shift). */}
-      <div className={cn('relative', stacked && 'pb-4')}>
+      <div
+        className={cn(
+          'relative',
+          stacked && 'pb-4',
+          ranked && 'pl-[3.6rem] sm:pl-[4.2rem]',
+        )}
+      >
+        {ranked ? (
+          <span
+            aria-hidden="true"
+            data-rank={rank}
+            data-double={rank >= 10 ? 'true' : undefined}
+            style={
+              {
+                '--rank-stroke': `color-mix(in srgb, ${era?.color ?? 'var(--accent)'} 62%, var(--on-surface))`,
+              } as React.CSSProperties
+            }
+            className="atv-rank-number pointer-events-none absolute bottom-0 left-0 z-0 select-none"
+          >
+            {rank}
+          </span>
+        ) : null}
         {stacked ? (
           <>
             <span
@@ -123,7 +150,12 @@ export default function MediaCard({
             />
           </>
         ) : null}
-        <div className="atv-card-frame relative z-10 aspect-video w-full overflow-hidden rounded-md border border-outline-variant/25 bg-surface-container">
+        <div
+          className={cn(
+            'atv-card-frame relative aspect-video w-full overflow-hidden rounded-md border border-outline-variant/25 bg-surface-container',
+            'z-10',
+          )}
+        >
           <CardImage
             src={artwork.src}
             fallbackSrc={artwork.fallbackSrc}
@@ -132,13 +164,17 @@ export default function MediaCard({
             className="absolute inset-0 h-full w-full object-cover"
           />
           <div className="atv-sheen pointer-events-none absolute inset-0" aria-hidden="true" />
-          {rank !== undefined ? (
-            <span
-              aria-hidden="true"
-              className="absolute bottom-gutter-xs left-gutter-md font-display text-display-lg leading-none text-on-media tabular-nums drop-shadow-[0_2px_12px_rgba(0,0,0,0.6)]"
-            >
-              {rank}
-            </span>
+          {showBadges ? (
+            <div className="pointer-events-none absolute top-2 left-2 z-[2] flex flex-wrap gap-1">
+              {film.formats.slice(0, 2).map((format) => (
+                <span
+                  key={format}
+                  className="rounded-sm border border-white/10 bg-media/80 px-1.5 py-0.5 font-label text-label-sm leading-none text-on-media backdrop-blur-sm"
+                >
+                  {format}
+                </span>
+              ))}
+            </div>
           ) : null}
           {progress !== null ? (
             <div
@@ -154,11 +190,45 @@ export default function MediaCard({
           ) : null}
         </div>
       </div>
-      <div className="flex flex-col gap-gutter-xs px-gutter-xs">
-        <h3 className="line-clamp-1 font-title text-title-md text-on-surface">{film.title}</h3>
-        <p className="font-label text-label-md text-on-surface-variant tabular-nums">
-          {progress !== null && film.remaining ? `${film.remaining} · ${label}` : label}
-        </p>
+      <div
+        className={cn(
+          'flex flex-col gap-gutter-xs',
+          ranked
+            ? 'pr-gutter-xs pl-[calc(3.6rem+4px)] sm:pl-[calc(4.2rem+4px)]'
+            : 'px-gutter-xs',
+        )}
+      >
+        <h3 className="line-clamp-1 font-title text-title-md text-on-surface">
+          {ranked ? <span className="sr-only">Top {rank}: </span> : null}
+          {film.title}
+        </h3>
+        {showBadges ? (
+          <p className="flex flex-wrap items-center gap-x-1.5 gap-y-0.5 font-label text-label-md text-on-surface-variant tabular-nums">
+            <span className="inline-flex items-center gap-1.5">
+              <span
+                aria-hidden="true"
+                className="size-2 rounded-full"
+                style={{
+                  backgroundColor: era?.color ?? 'var(--accent)',
+                  boxShadow: `0 0 10px color-mix(in srgb, ${era?.color ?? 'var(--accent)'} 65%, transparent)`,
+                }}
+              />
+              {era?.numeral ?? film.eraId}
+            </span>
+            <span aria-hidden="true">·</span>
+            <span>{film.year}</span>
+            {progress === null ? (
+              <>
+                <span aria-hidden="true">·</span>
+                <span>{film.duration}</span>
+              </>
+            ) : null}
+          </p>
+        ) : (
+          <p className="font-label text-label-md text-on-surface-variant tabular-nums">
+            {progress !== null && film.remaining ? `${film.remaining} · ${label}` : label}
+          </p>
+        )}
       </div>
     </Link>
   );

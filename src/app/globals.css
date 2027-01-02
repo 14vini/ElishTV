@@ -688,7 +688,7 @@
 /* Tamanho do título no hero: cada fonte tem largura/altura diferentes.
    Clamp responsivo para caber o maior título de cada era em 390px e 1440px. */
 .hero-era-title {
-  font-size: clamp(2rem, 5.2vw, 3.7rem);
+  font-size: clamp(2rem, 5.6vw, 4.4rem);
 }
 
 /* No hero o título fica sempre sobre vídeo/imagem escura: mistura o acento com branco
@@ -704,19 +704,48 @@
 }
 
 .hero-era-title.era-font-dont-smile-at-me {
-  font-size: clamp(2.15rem, 5.8vw, 4.25rem);
+  font-size: clamp(2.15rem, 6.2vw, 4.95rem);
 }
 
 .hero-era-title.era-font-when-we-all-fall-asleep {
-  font-size: clamp(1.85rem, 5.2vw, 3.7rem);
+  font-size: clamp(1.85rem, 5.6vw, 4.2rem);
 }
 
 .hero-era-title.era-font-happier-than-ever {
-  font-size: clamp(1.75rem, 4.8vw, 3.4rem);
+  font-size: clamp(1.75rem, 5.2vw, 3.9rem);
 }
 
 .hero-era-title.era-font-hit-me-hard-and-soft {
-  font-size: clamp(2rem, 5.6vw, 4.1rem);
+  font-size: clamp(2rem, 6vw, 4.75rem);
+}
+
+/* Top 10 estilo Netflix: número grande vazado (só contorno) à esquerda da capa. */
+.atv-rank-number {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(5.4rem, 8.4vw, 8rem);
+  line-height: 0.72;
+  letter-spacing: -0.07em;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: transparent;
+  -webkit-text-stroke: 2.5px
+    var(--rank-stroke, color-mix(in srgb, var(--on-surface) 62%, transparent));
+  paint-order: stroke fill;
+  pointer-events: none;
+}
+
+.atv-rank-number[data-double='true'] {
+  font-size: clamp(4.4rem, 6.8vw, 6.4rem);
+}
+
+[data-theme='light'] .atv-rank-number {
+  -webkit-text-stroke-width: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atv-rank-number {
+    transition: none;
+  }
 }
 
 @keyframes appleTvFadeUp {

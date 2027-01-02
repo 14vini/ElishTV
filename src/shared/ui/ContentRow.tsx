@@ -32,11 +32,14 @@ export default function ContentRow({
   href,
   children,
   className,
+  itemClassName,
 }: {
   title: string;
   href?: string;
   children: ReactNode;
   className?: string;
+  /** Largura/estilo de cada item do carrossel (padrão: cards 16:9). */
+  itemClassName?: string;
 }) {
   const trackRef = useRef<HTMLDivElement>(null);
   const dragRef = useRef<DragState | null>(null);
@@ -260,7 +263,7 @@ export default function ContentRow({
     );
 
   return (
-    <section className={cn('group/row relative flex flex-col gap-gutter-md', className)}>
+    <section className={cn('group/row relative flex flex-col gap-gutter-md overflow-x-clip', className)}>
       <Reveal className="flex flex-col gap-gutter-md">
         <SectionHeader title={title} href={href} />
 
@@ -322,7 +325,14 @@ export default function ContentRow({
             )}
           >
             {Children.map(children, (child) => (
-              <div className="w-[72vw] shrink-0 snap-start sm:w-[300px] lg:w-[330px]">{child}</div>
+              <div
+                className={
+                  itemClassName ??
+                  'w-[72vw] shrink-0 snap-start sm:w-[300px] lg:w-[330px]'
+                }
+              >
+                {child}
+              </div>
             ))}
           </div>
         </div>
