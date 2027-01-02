@@ -16,6 +16,7 @@ import {
   VolumeX,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import { isTouchLikeDevice } from '@/lib/device';
 
 type PlayerVariant = 'default' | 'theater' | 'embed';
 
@@ -198,6 +199,7 @@ export default function YouTubePlayer({
   const [canFullscreen, setCanFullscreen] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [hasFinePointer, setHasFinePointer] = useState(false);
+  const [touchLike, setTouchLike] = useState(() => isTouchLikeDevice());
   const [controlFocused, setControlFocused] = useState(false);
   const [controlsPinned, setControlsPinned] = useState(true);
 
@@ -206,7 +208,9 @@ export default function YouTubePlayer({
   const buffering = playerState === STATE_BUFFERING;
   const ended = playerState === STATE_ENDED;
   const showPoster = !isEmbed && !active;
-  const showControls = active && ready && !failed;
+  // Em celulares/Safari o vídeo é controlado pelo player nativo do YouTube:
+  // o WebKit só inicia a reprodução com toque direto no iframe.
+  const showControls = active && ready && !failed && !touchLike;
   const disabled = !ready;
   // Only auto-hide on fine-pointer (mouse) devices, while playing and not keyboard-focused inside the controls.
   const canAutoHide = showControls && playing && !isEmbed && hasFinePointer && !controlFocused;
@@ -249,6 +253,14 @@ export default function YouTubePlayer({
     return () => query.removeEventListener('change', update);
   }, []);
 
+  useEffect(() => {
+    const coarse = window.matchMedia('(hover: none), (pointer: coarse)');
+    const update = () => setTouchLike(isTouchLikeDevice());
+    update();
+    coarse.addEventListener('change', update);
+    return () => coarse.removeEventListener('change', update);
+  }, []);
+
   // Reset transient playback state whenever the video changes so the poster shows fresh.
   useEffect(() => {
     setActivatedId(isEmbed ? videoId : null);
@@ -283,13 +295,13 @@ export default function YouTubePlayer({
           width: '100%',
           height: '100%',
           playerVars: {
-            autoplay: 1,
+            autoplay: touchLike ? 0 : 1,
             rel: 0,
             modestbranding: 1,
             playsinline: 1,
-            controls: 0,
-            disablekb: 1,
-            fs: 0,
+            controls: touchLike ? 1 : 0,
+            disablekb: touchLike ? 0 : 1,
+            fs: touchLike ? 1 : 0,
             iv_load_policy: 3,
             origin: window.location.origin,
           },
@@ -302,8 +314,8 @@ export default function YouTubePlayer({
               setVolume(Math.round(player.getVolume?.() ?? 100));
               setDuration(player.getDuration());
               setBuffered(player.getVideoLoadedFraction?.() ?? 0);
-              // Both paths start from a user gesture (poster click or embed page load), so try to autoplay.
-              player.playVideo();
+              // No toque, o usuário inicia pelo botão nativo do YouTube dentro do iframe.
+              if (!touchLike) player.playVideo();
             },
             onStateChange: (event) => {
               if (cancelled) return;
@@ -345,7 +357,7 @@ export default function YouTubePlayer({
       }
       frame.replaceChildren();
     };
-  }, [active, videoId, attempt]);
+  }, [active, videoId, attempt, touchLike]);
 
   // Poll time / buffered fraction while playback is running.
   useEffect(() => {
@@ -662,7 +674,7 @@ export default function YouTubePlayer({
           </div>
         ) : null}
 
-        {active && ready && !failed ? (
+        {showControls ? (
           <button
             type="button"
             tabIndex={-1}
@@ -673,7 +685,7 @@ export default function YouTubePlayer({
           />
         ) : null}
 
-        {active && ready && !failed && buffering ? (
+        {!touchLike && active && ready && !failed && buffering ? (
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 z-[4] flex items-center justify-center bg-black/25"
@@ -685,7 +697,7 @@ export default function YouTubePlayer({
           </div>
         ) : null}
 
-        {active && ready && !failed && !playing && !buffering ? (
+        {!touchLike && active && ready && !failed && !playing && !buffering ? (
           <span
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 z-[3] flex items-center justify-center"

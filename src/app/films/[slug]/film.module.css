@@ -1,0 +1,106 @@
+/* Página unificada de detalhes + player: arte do filme como fundo à esquerda,
+   com blur/degradação para a direita e para baixo até sumir na cor de fundo da era. */
+
+.hero {
+  isolation: isolate;
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    #000 0%,
+    #000 30%,
+    rgba(0, 0, 0, 0.86) 48%,
+    rgba(0, 0, 0, 0.42) 70%,
+    transparent 93%
+  );
+  mask-image: linear-gradient(
+    to right,
+    #000 0%,
+    #000 30%,
+    rgba(0, 0, 0, 0.86) 48%,
+    rgba(0, 0, 0, 0.42) 70%,
+    transparent 93%
+  );
+}
+
+.backdropImg {
+  object-position: left center;
+  filter: blur(1.5px) saturate(1.06);
+  transform: scale(1.04);
+  transform-origin: left center;
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    #000 0%,
+    #000 44%,
+    rgba(0, 0, 0, 0.72) 70%,
+    rgba(0, 0, 0, 0.26) 87%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    #000 0%,
+    #000 44%,
+    rgba(0, 0, 0, 0.72) 70%,
+    rgba(0, 0, 0, 0.26) 87%,
+    transparent 100%
+  );
+}
+
+/* Scrim com a cor de fundo da página: texto legível à esquerda e corte limpo na base. */
+.scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--background, #10131b) 64%, transparent) 0%,
+      color-mix(in srgb, var(--background, #10131b) 38%, transparent) 40%,
+      color-mix(in srgb, var(--background, #10131b) 8%, transparent) 66%,
+      transparent 84%
+    ),
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--background, #10131b) 14%, transparent) 0%,
+      transparent 30%,
+      color-mix(in srgb, var(--background, #10131b) 68%, transparent) 80%,
+      var(--background, #10131b) 100%
+    );
+}
+
+@media (max-width: 767px) {
+  .backdrop {
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      #000 0%,
+      #000 45%,
+      rgba(0, 0, 0, 0.5) 75%,
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to bottom,
+      #000 0%,
+      #000 45%,
+      rgba(0, 0, 0, 0.5) 75%,
+      transparent 100%
+    );
+  }
+
+  .scrim {
+    background:
+      linear-gradient(
+        180deg,
+        color-mix(in srgb, var(--background, #10131b) 16%, transparent) 0%,
+        color-mix(in srgb, var(--background, #10131b) 58%, transparent) 38%,
+        color-mix(in srgb, var(--background, #10131b) 88%, transparent) 66%,
+        var(--background, #10131b) 100%
+      );
+  }
+}

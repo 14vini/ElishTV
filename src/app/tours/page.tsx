@@ -54,7 +54,7 @@ export default function ToursPage() {
           <SectionHeader title="Turnês" aside={`${tours.length} turnês`} />
           <div className="grid grid-cols-2 gap-gutter-sm sm:grid-cols-3 sm:gap-gutter-md lg:grid-cols-4">
             {tours.map((tour) => (
-              <TourPreviewCard key={tour.slug} tour={tour} className="w-full" />
+              <TourPreviewCard key={tour.slug} tour={tour} autoPreviewOnTouch syncSurfaceAccent className="w-full" />
             ))}
           </div>
         </section>

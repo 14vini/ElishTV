@@ -195,32 +195,30 @@ try {
     const headerCapsule = await evaluate("Boolean(document.querySelector('header'))");
     expect(headerCapsule, 'Header not rendered');
     await screenshot('desktop-home');
-    await click("document.querySelector('main a[href^=\"/watch/\"]')");
-    await waitFor("location.pathname.startsWith('/watch/')");
+    await click("document.querySelector('main a[href^=\"/films/\"]:not([href*=\"#player\"])')");
+    await waitFor("location.pathname.startsWith('/films/')");
     await sleep(500);
     const hasWhere = await evaluate("document.body.innerText.includes('Onde assistir')");
-    expect(hasWhere, 'Watch page missing Onde assistir');
-    await screenshot('desktop-watch');
+    expect(hasWhere, 'Film page missing Onde assistir');
+    await screenshot('desktop-film-overview');
   });
 
-  await scenario('desktop-film-to-watch', async () => {
+  await scenario('desktop-film-unified-player', async () => {
     await goto('/', "document.body.innerText.includes('Top 10')");
     await click("Array.from(document.querySelectorAll('main a[href^=\"/films/\"]')).find(a => a.href.includes('birds-of-a-feather'))");
     await waitFor("location.pathname === '/films/birds-of-a-feather'");
     await waitFor("document.querySelector('h1')?.innerText.includes('BIRDS OF A FEATHER')");
     await screenshot('desktop-film-detail');
-    await click("document.querySelector('a[href^=\"/watch/\"]')");
-    await waitFor("location.pathname === '/watch/birds-of-a-feather'");
-    await waitFor("document.body.innerText.includes('Voltar aos detalhes')");
-    await waitFor("Boolean(document.querySelector('button[aria-label^=\"Reproduzir \"]'))");
+    // Player e detalhes vivem na mesma tela: sem cliques extras de navegação.
+    await waitFor("Boolean(document.querySelector('#player button[aria-label^=\"Reproduzir \"]'))");
     const layout = await evaluate(
-      "(() => { const header = Boolean(document.querySelector('header')); const btn = document.querySelector('button[aria-label^=\"Reproduzir \"]'); const rect = btn ? btn.getBoundingClientRect() : null; const huge = Boolean(document.querySelector('.h-dvh')); return { header, huge, width: rect ? Math.round(rect.width) : 0, height: rect ? Math.round(rect.height) : 0 }; })()",
+      "(() => { const header = Boolean(document.querySelector('header')); const btn = document.querySelector('#player button[aria-label^=\"Reproduzir \"]'); const rect = btn ? btn.getBoundingClientRect() : null; const huge = Boolean(document.querySelector('.h-dvh')); return { header, huge, width: rect ? Math.round(rect.width) : 0, height: rect ? Math.round(rect.height) : 0, where: document.body.innerText.includes('Onde assistir') }; })()",
     );
-    expect(layout.header && !layout.huge, `YouTube watch page should use the compact normal layout: ${JSON.stringify(layout)}`);
+    expect(layout.header && !layout.huge && layout.where, `Film page should unify player and details: ${JSON.stringify(layout)}`);
     expect(layout.width <= 1000 && layout.width >= 320, `Player width should be compact (<=1000px), got ${layout.width}`);
     await screenshot('desktop-watch-youtube');
-    await click("document.querySelector('button[aria-label^=\"Reproduzir \"]')");
-    await waitFor("Boolean(document.querySelector('iframe[src*=\"youtube\"], [role=\"alert\"]'))", 12000);
+    await click("document.querySelector('#player button[aria-label^=\"Reproduzir \"]')");
+    await waitFor("Boolean(document.querySelector('#player iframe[src*=\"youtube\"], #player [role=\"alert\"]'))", 12000);
   });
 
   await scenario('desktop-shows-archive', async () => {
@@ -284,7 +282,7 @@ try {
   await scenario('desktop-clips-organization', async () => {
     await goto('/videos', "document.body.innerText.includes('Videoclipes')");
     await waitFor("Boolean(document.querySelector('section[aria-label=\"Palco do clipe selecionado\"]'))");
-    await waitFor("document.querySelectorAll('main a[href^=\"/watch/\"]').length >= 20");
+    await waitFor("document.querySelectorAll('main a[href^=\"/films/\"][href*=\"#player\"]').length >= 20");
     const modes = await evaluate(
       "['Todos','Por era','Por álbum'].every((label) => Array.from(document.querySelectorAll('main button')).some((b) => b.innerText.trim().startsWith(label)))",
     );
@@ -292,7 +290,7 @@ try {
     await screenshot('desktop-videos-clips');
     // Hovering a card in the drawer should select it in the Apple TV-style stage.
     const cardRect = await evaluate(
-      "(() => { const card = Array.from(document.querySelectorAll('main a[href^=\"/watch/\"]')).find((a) => (a.getAttribute('aria-label') || '').includes('CHIHIRO')); if (!card) return null; card.scrollIntoView({ block: 'center' }); const r = card.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2 }; })()",
+      "(() => { const card = Array.from(document.querySelectorAll('main a[href^=\"/films/\"][href*=\"#player\"]')).find((a) => (a.getAttribute('aria-label') || '').includes('CHIHIRO')); if (!card) return null; card.scrollIntoView({ block: 'center' }); const r = card.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2 }; })()",
     );
     expect(cardRect, 'CHIHIRO clip card not found in drawer');
     await mouseMove(10, 10);
@@ -308,8 +306,8 @@ try {
     await click("Array.from(document.querySelectorAll('main button')).find(b => b.innerText.trim() === 'Por álbum')");
     await waitFor("document.body.innerText.includes('Singles e trilhas')");
     await screenshot('desktop-videos-clips-albums');
-    await click("document.querySelector('main a[href^=\"/watch/\"]')");
-    await waitFor("location.pathname.startsWith('/watch/')");
+    await click("document.querySelector('main a[href^=\"/films/\"][href*=\"#player\"]')");
+    await waitFor("location.pathname.startsWith('/films/')");
   });
 
   await scenario('desktop-music-discography', async () => {
@@ -365,17 +363,87 @@ try {
       "(() => { const img = document.querySelector('main img[src*=\"/images/covers/era-\"]'); return Boolean(img) && img.complete && img.naturalWidth > 0; })()",
     );
     const before = await evaluate(
-      "({ bg: getComputedStyle(document.querySelector('[data-era-surface]')).backgroundColor, cover: document.querySelector('main img[src*=\"/images/covers/era-\"]')?.getAttribute('src') || '' })",
+      "({ bg: getComputedStyle(document.querySelector('[data-era-surface]')).backgroundColor, cover: document.querySelector('main [data-era-cover-active] img')?.getAttribute('src') || '' })",
     );
     await click("Array.from(document.querySelectorAll('nav[aria-label=\"Filtrar por era\"] a')).find(a => a.innerText.includes('Happier'))");
     await waitFor("location.search.includes('era=happier-than-ever')");
     await sleep(900);
     const after = await evaluate(
-      "({ bg: getComputedStyle(document.querySelector('[data-era-surface]')).backgroundColor, cover: document.querySelector('main img[src*=\"/images/covers/era-\"]')?.getAttribute('src') || '' })",
+      "({ bg: getComputedStyle(document.querySelector('[data-era-surface]')).backgroundColor, cover: document.querySelector('main [data-era-cover-active] img')?.getAttribute('src') || '' })",
     );
     expect(after.cover.includes('happier-than-ever'), `Era hero cover did not switch: ${after.cover}`);
     expect(before.bg !== after.bg, `Background color did not change with era (${before.bg} -> ${after.bg})`);
     await screenshot('desktop-eras-happier');
+  });
+
+  await scenario('desktop-dynamic-era-backgrounds', async () => {
+    const surfaceState = () =>
+      "(() => { const el = document.querySelector('[data-era-surface]'); return { bg: getComputedStyle(el).backgroundColor, active: el.hasAttribute('data-era-active') }; })()";
+
+    // Sem seleção de cor: fundo cinza escuro neutro.
+    await goto('/shows', "document.body.innerText.includes('Arquivo cronológico')");
+    const neutral = await evaluate(surfaceState());
+    expect(
+      !neutral.active && neutral.bg === 'rgb(16, 19, 27)',
+      `Neutral page should keep the gray background (${JSON.stringify(neutral)})`,
+    );
+
+    // Música: o álbum selecionado pinta o fundo com a cor da era.
+    await goto('/music', "document.body.innerText.includes('Discografia')");
+    await sleep(700);
+    const albumBefore = await evaluate(surfaceState());
+    await click("document.querySelector('[role=\"radio\"][aria-label^=\"Happier Than Ever\"]')");
+    await waitFor(
+      "document.querySelector('[role=\"radio\"][aria-label^=\"Happier Than Ever\"]')?.getAttribute('aria-checked') === 'true'",
+    );
+    await sleep(800);
+    const albumAfter = await evaluate(surfaceState());
+    expect(
+      albumAfter.active && albumAfter.bg !== albumBefore.bg,
+      `Album selection should tint the background (${albumBefore.bg} -> ${albumAfter.bg})`,
+    );
+
+    // Vídeos: o clipe selecionado no palco troca o fundo.
+    await goto('/videos', "document.body.innerText.includes('Videoclipes')");
+    await waitFor("document.querySelectorAll('main a[href^=\"/films/\"][href*=\"#player\"]').length >= 20");
+    const videoBefore = await evaluate(surfaceState());
+    const otherEraRect = await evaluate(
+      "(() => { const card = Array.from(document.querySelectorAll('main a[href^=\"/films/\"][href*=\"#player\"]')).find((a) => (a.getAttribute('aria-label') || '').includes('everything i wanted')); if (!card) return null; card.scrollIntoView({ block: 'center', inline: 'center', behavior: 'instant' }); const r = card.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2 }; })()",
+    );
+    expect(otherEraRect, 'everything i wanted clip card not found');
+    await mouseMove(10, 10);
+    await sleep(300);
+    await mouseMove(otherEraRect.x, otherEraRect.y);
+    await waitFor(
+      "Array.from(document.querySelectorAll('section[aria-label=\"Palco do clipe selecionado\"] h2')).some((h) => h.innerText.includes('everything i wanted'))",
+      5000,
+    );
+    await sleep(800);
+    const videoAfter = await evaluate(surfaceState());
+    expect(
+      videoAfter.bg !== videoBefore.bg,
+      `Clip selection should tint the background (${videoBefore.bg} -> ${videoAfter.bg})`,
+    );
+
+    // Tour: hover pinta o fundo com a cor da turnê e sair volta ao neutro.
+    await goto('/tours', "document.body.innerText.includes('Turnês')");
+    await sleep(400);
+    const tourRect = await evaluate(
+      "(() => { const card = document.querySelector('main a[href=\"/tours/hit-me-hard-and-soft-tour\"]'); if (!card) return null; card.scrollIntoView({ block: 'center' }); const r = card.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2 }; })()",
+    );
+    expect(tourRect, 'Tour card not found on /tours');
+    await mouseMove(10, 10);
+    await sleep(250);
+    await mouseMove(tourRect.x, tourRect.y);
+    await waitFor("document.querySelector('[data-era-surface]').hasAttribute('data-era-active')", 4000);
+    await sleep(700);
+    const tourHover = await evaluate(surfaceState());
+    expect(
+      tourHover.active && tourHover.bg !== neutral.bg,
+      `Tour hover should tint the background (${tourHover.bg})`,
+    );
+    await mouseMove(10, 10);
+    await waitFor("!document.querySelector('[data-era-surface]').hasAttribute('data-era-active')", 4000);
   });
 
   await scenario('desktop-tour-preview-hover', async () => {

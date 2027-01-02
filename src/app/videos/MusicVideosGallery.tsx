@@ -7,6 +7,7 @@ import type {
   MusicVideoLibrary,
 } from '@/lib/music-videos';
 import { cn } from '@/lib/utils';
+import { useEraAccent } from '@/shared/ui/EraSurface';
 import ClipDrawer, { type ClipDrawerGroup } from './ClipDrawer';
 import ClipStage from './ClipStage';
 
@@ -66,6 +67,9 @@ export default function MusicVideosGallery({ library }: { library: MusicVideoLib
   const selectedIndex = selectedVideo
     ? allVideos.findIndex((video) => video.slug === selectedVideo.slug)
     : -1;
+
+  // Fundo da página acompanha a cor da era do clipe selecionado no palco.
+  useEraAccent(selectedVideo?.accent);
 
   const groups = useMemo<ClipDrawerGroup[]>(() => {
     if (view === 'todos') {

@@ -47,7 +47,7 @@ export default function SongActions({
     <div className={cn('flex flex-wrap items-center gap-1.5', className)}>
       {item.youtubeSlug ? (
         <Link
-          href={`/watch/${item.youtubeSlug}`}
+          href={`/films/${item.youtubeSlug}#player`}
           aria-label={`Assistir ao clipe de ${label}`}
           className={watchLinkClass}
         >

@@ -25,7 +25,7 @@ export default function ContinueWatchingThumb({
 
   return (
     <Link
-      href={`/watch/${film.slug}`}
+      href={`/films/${film.slug}#player`}
       className={cn(
         'group block w-full rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background',
         className,

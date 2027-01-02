@@ -8,8 +8,9 @@ import {
   useState,
 } from 'react';
 import { cn } from '@/lib/utils';
+import { isTouchLikeDevice } from '@/lib/device';
 
-export type PreviewStatus = 'idle' | 'loading' | 'playing' | 'blocked' | 'error';
+export type PreviewStatus = 'idle' | 'loading' | 'playing' | 'muted' | 'blocked' | 'error';
 
 export interface YouTubePreviewHandle {
   enableSound: () => void;
@@ -119,6 +120,7 @@ const YouTubePreview = forwardRef<
   const frameRef = useRef<HTMLDivElement>(null);
   const playerRef = useRef<YTPreviewPlayer | null>(null);
   const playingRef = useRef(false);
+  const soundOnRef = useRef(false);
   const blockedTimerRef = useRef<number | null>(null);
   const onStatusRef = useRef(onStatusChange);
   const [playing, setPlaying] = useState(false);
@@ -146,12 +148,14 @@ const YouTubePreview = forwardRef<
   useImperativeHandle(ref, () => ({
     enableSound() {
       audioUnlockedByGesture = true;
+      soundOnRef.current = true;
       const player = playerRef.current;
       if (!player) return;
       try {
         player.unMute();
         player.setVolume?.(100);
         player.playVideo();
+        if (playingRef.current) report('playing');
       } catch {
         // Se o player ainda não estiver pronto, o efeito tenta novamente no onReady.
       }
@@ -187,17 +191,22 @@ const YouTubePreview = forwardRef<
       }
     };
 
+    const touchLike = isTouchLikeDevice();
+    const wantsSound = !muted;
+    // No toque (iOS Safari/WebKit) o autoplay só funciona mudo; o som vem no gesto do usuário.
+    const startMuted = touchLike || wantsSound === false;
+    soundOnRef.current = !wantsSound;
+
     loadPreviewApi()
       .then((YT) => {
         if (cancelled) return;
-        const wantsSound = !muted;
         playerRef.current = new YT.Player(mount, {
           videoId,
           width: '100%',
           height: '100%',
           playerVars: {
             autoplay: 1,
-            mute: wantsSound ? 0 : 1,
+            mute: startMuted ? 1 : 0,
             controls: 0,
             loop: 1,
             playlist: videoId,
@@ -213,22 +222,29 @@ const YouTubePreview = forwardRef<
             onReady: (event) => {
               if (cancelled) return;
               try {
-                if (wantsSound) {
+                if (startMuted) {
+                  event.target.mute();
+                } else if (wantsSound) {
+                  soundOnRef.current = true;
                   event.target.unMute();
                   event.target.setVolume?.(100);
-                } else {
-                  event.target.mute();
                 }
                 event.target.playVideo();
               } catch {
                 // tratado abaixo pelo timer de bloqueio
               }
-              if (wantsSound) {
-                clearBlockedTimer();
+              clearBlockedTimer();
+              if (wantsSound && !touchLike) {
                 blockedTimerRef.current = window.setTimeout(() => {
                   if (cancelled || playingRef.current) return;
                   report('blocked');
                 }, 1500);
+              } else if (touchLike) {
+                // Mesmo mudo, se o autoplay não começar, oferece o fallback de toque.
+                blockedTimerRef.current = window.setTimeout(() => {
+                  if (cancelled || playingRef.current) return;
+                  report('blocked');
+                }, 2200);
               }
             },
             onStateChange: (event) => {
@@ -237,7 +253,8 @@ const YouTubePreview = forwardRef<
                 playingRef.current = true;
                 setPlaying(true);
                 clearBlockedTimer();
-                report('playing');
+                if (!wantsSound || soundOnRef.current) report('playing');
+                else report('muted');
               }
             },
             onError: () => {

@@ -2,11 +2,12 @@
 
 import { useEffect, useRef, useState, type CSSProperties, type SyntheticEvent } from 'react';
 import Link from 'next/link';
-import { Play, Volume2 } from 'lucide-react';
+import { Play, Volume2, VolumeX } from 'lucide-react';
 import { getEraAccent, type Tour } from '@/lib/catalog';
 import { getEraTitleClass } from '@/lib/era-brand';
 import { getTourPreview } from '@/lib/tour-previews';
 import { cn } from '@/lib/utils';
+import { useEraAccent } from './EraSurface';
 import YouTubePreview, {
   type PreviewStatus,
   type YouTubePreviewHandle,
@@ -24,22 +25,29 @@ const HOVER_DELAY_MS = 260;
 export default function TourPreviewCard({
   tour,
   autoPreviewOnTouch = false,
+  syncSurfaceAccent = false,
   className,
 }: {
   tour: Tour;
   autoPreviewOnTouch?: boolean;
+  /** Pinta o fundo da página com a cor da turnê enquanto o card está em hover/foco. */
+  syncSurfaceAccent?: boolean;
   className?: string;
 }) {
   const preview = getTourPreview(tour.slug);
+  const eraAccent = getEraAccent(tour.eraId);
   const cardRef = useRef<HTMLAnchorElement>(null);
   const previewRef = useRef<YouTubePreviewHandle>(null);
   const hoverTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const [surfaceHighlight, setSurfaceHighlight] = useState(false);
   const [hovered, setHovered] = useState(false);
   const [inView, setInView] = useState(false);
   const [touchLike, setTouchLike] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(false);
   const [videoFailed, setVideoFailed] = useState(false);
   const [previewStatus, setPreviewStatus] = useState<PreviewStatus>('idle');
+
+  useEraAccent(syncSurfaceAccent ? (surfaceHighlight ? eraAccent : null) : undefined);
 
   useEffect(() => {
     const coarse = window.matchMedia('(hover: none), (pointer: coarse)');
@@ -83,6 +91,7 @@ export default function TourPreviewCard({
   );
 
   function startHoverPreview() {
+    if (syncSurfaceAccent && !touchLike) setSurfaceHighlight(true);
     if (touchLike || !preview) return;
     if (hoverTimer.current) clearTimeout(hoverTimer.current);
     hoverTimer.current = setTimeout(() => {
@@ -93,6 +102,7 @@ export default function TourPreviewCard({
   }
 
   function stopHoverPreview() {
+    if (syncSurfaceAccent) setSurfaceHighlight(false);
     if (hoverTimer.current) clearTimeout(hoverTimer.current);
     setHovered(false);
     setPreviewStatus('idle');
@@ -131,7 +141,7 @@ export default function TourPreviewCard({
         if (event.currentTarget === event.target) startHoverPreview();
       }}
       onBlur={stopHoverPreview}
-      style={{ '--era-accent': getEraAccent(tour.eraId) } as CSSProperties}
+      style={{ '--era-accent': eraAccent } as CSSProperties}
       className={cn(
         'group flex flex-col gap-gutter-sm rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
         className,
@@ -166,11 +176,17 @@ export default function TourPreviewCard({
             <span
               className={cn(
                 'pointer-events-none absolute top-2 left-2 z-[4] inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-media/75 px-2.5 py-1 font-label text-label-sm text-on-media transition-opacity duration-300',
-                active && previewStatus === 'playing' ? 'opacity-100' : 'opacity-0',
+                active && (previewStatus === 'playing' || previewStatus === 'muted')
+                  ? 'opacity-100'
+                  : 'opacity-0',
               )}
             >
-              <Volume2 className="size-3.5" aria-hidden="true" />
-              Prévia com som
+              {previewStatus === 'muted' ? (
+                <VolumeX className="size-3.5" aria-hidden="true" />
+              ) : (
+                <Volume2 className="size-3.5" aria-hidden="true" />
+              )}
+              {previewStatus === 'muted' ? 'Prévia sem som' : 'Prévia com som'}
             </span>
             {active && previewStatus === 'blocked' ? (
               <button
@@ -190,22 +206,39 @@ export default function TourPreviewCard({
                 </span>
               </button>
             ) : null}
-            <span
-              className={cn(
-                'pointer-events-none absolute right-2 bottom-2 z-[4] inline-flex size-9 items-center justify-center rounded-full border border-white/20 bg-media/65 text-on-media transition-opacity duration-300',
-                active ? 'opacity-0' : 'opacity-100 group-hover:opacity-0 group-focus-visible:opacity-0',
-              )}
-              aria-hidden="true"
-            >
-              <Play className="ml-0.5 size-4" fill="currentColor" />
-            </span>
+            {active && previewStatus === 'muted' ? (
+              <button
+                type="button"
+                onClick={(event) => {
+                  event.preventDefault();
+                  event.stopPropagation();
+                  previewRef.current?.enableSound();
+                }}
+                onPointerDown={(event) => event.stopPropagation()}
+                aria-label={`Ativar som da prévia de ${tour.title}`}
+                className="absolute right-2 bottom-2 z-[6] inline-flex min-h-8 items-center gap-1.5 rounded-full border border-white/20 bg-media/80 px-3 font-label text-label-sm text-on-media shadow-[0_10px_24px_-10px_rgba(0,0,0,0.85)] backdrop-blur-sm transition-transform hover:scale-[1.03] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              >
+                <Volume2 className="size-3.5" aria-hidden="true" />
+                Ativar som
+              </button>
+            ) : (
+              <span
+                className={cn(
+                  'pointer-events-none absolute right-2 bottom-2 z-[4] inline-flex size-9 items-center justify-center rounded-full border border-white/20 bg-media/65 text-on-media transition-opacity duration-300',
+                  active ? 'opacity-0' : 'opacity-100 group-hover:opacity-0 group-focus-visible:opacity-0',
+                )}
+                aria-hidden="true"
+              >
+                <Play className="ml-0.5 size-4" fill="currentColor" />
+              </span>
+            )}
           </>
         ) : null}
       </div>
       <header className="flex flex-col gap-gutter-xs px-gutter-xs">
         <h3
           className={cn(getEraTitleClass(tour.eraId), 'font-title text-title-md text-on-surface')}
-          style={{ '--era-accent': getEraAccent(tour.eraId) } as CSSProperties}
+          style={{ '--era-accent': eraAccent } as CSSProperties}
         >
           {tour.title}
         </h3>

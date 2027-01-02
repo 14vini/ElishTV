@@ -14,6 +14,7 @@ import {
 import { getEraAccent } from '@/lib/catalog';
 import { getEraTitleClass } from '@/lib/era-brand';
 import { formatDatePt } from '@/lib/format';
+import { useEraAccent } from '@/shared/ui/EraSurface';
 import { cn } from '@/lib/utils';
 import type { Album, Track } from '@/lib/discography';
 import SongActions from './SongActions';
@@ -77,7 +78,7 @@ function TrackRow({
       <div className="flex min-w-0 items-center gap-2.5 motion-safe:transition-transform motion-safe:duration-300 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover/track:translate-x-0.5">
         {hasClip ? (
           <Link
-            href={`/watch/${track.youtubeSlug}`}
+            href={`/films/${track.youtubeSlug}#player`}
             aria-label={`Assistir ao clipe de ${track.title}`}
             className={cn(numberClass, active ? 'bg-primary/15 text-primary' : 'text-on-surface-variant hover:bg-primary/15 hover:text-on-surface')}
           >
@@ -168,6 +169,8 @@ export default function AlbumsPanel({ albums }: { albums: Album[] }) {
   const panelRef = useRef<HTMLElement>(null);
 
   const selected = albums.find((album) => album.slug === selectedSlug) ?? albums[0];
+  // Fundo da página acompanha a cor da era do álbum selecionado.
+  useEraAccent(selected ? getEraAccent(selected.eraId) : undefined);
   if (!selected) return null;
 
   const accent = getEraAccent(selected.eraId);
@@ -177,7 +180,7 @@ export default function AlbumsPanel({ albums }: { albums: Album[] }) {
   const activeTrack = selected.tracks[safeActiveIndex] ?? selected.tracks[0];
   const sideBStart = Math.ceil(totalTracks / 2);
   const progress = totalTracks > 0 ? ((safeActiveIndex + 1) / totalTracks) * 100 : 0;
-  const activeHref = activeTrack?.youtubeSlug ? `/watch/${activeTrack.youtubeSlug}` : activeTrack?.youtubeUrl ?? '#';
+  const activeHref = activeTrack?.youtubeSlug ? `/films/${activeTrack.youtubeSlug}#player` : activeTrack?.youtubeUrl ?? '#';
   const activeExternal = !activeTrack?.youtubeSlug;
   const activeActionLabel = activeTrack?.youtubeSlug
     ? `Assistir ao clipe de ${activeTrack.title}`
@@ -484,7 +487,7 @@ export default function AlbumsPanel({ albums }: { albums: Album[] }) {
 
                   {activeTrack?.youtubeSlug ? (
                     <Link
-                      href={`/watch/${activeTrack.youtubeSlug}`}
+                      href={`/films/${activeTrack.youtubeSlug}#player`}
                       className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-white/20 px-3.5 font-label text-label-md text-on-media transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                     >
                       <Play className="size-3 fill-current" aria-hidden="true" />

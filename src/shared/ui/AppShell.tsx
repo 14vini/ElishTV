@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { brandConfig } from '@/lib/brand-config';
-import { DEFAULT_ERA_ACCENT } from '@/lib/catalog';
 import { cn } from '@/lib/utils';
+import EraSurface from './EraSurface';
 import HeaderShell from './HeaderShell';
 import MobileTabBar from './MobileTabBar';
 
@@ -20,7 +20,7 @@ export default function AppShell({
   active,
   title = brandConfig.storeName,
   mainClassName,
-  accent = DEFAULT_ERA_ACCENT,
+  accent,
   overHero = false,
   immersive = false,
 }: {
@@ -32,33 +32,18 @@ export default function AppShell({
   overHero?: boolean;
   immersive?: boolean;
 }) {
-  const eraSurfaceStyle = { '--era-accent': accent } as React.CSSProperties;
-
   if (immersive) {
     return (
-      <div
-        data-era-surface=""
-        className="era-surface flex min-h-screen flex-col text-on-surface"
-        style={eraSurfaceStyle}
-      >
+      <EraSurface accent={accent} className="flex min-h-screen flex-col text-on-surface">
         <main className="flex flex-1 flex-col">{children}</main>
-      </div>
+      </EraSurface>
     );
   }
 
   return (
-    <div
-      data-era-surface=""
-      className="era-surface flex min-h-screen flex-col text-on-surface"
-      style={eraSurfaceStyle}
-    >
+    <EraSurface accent={accent} className="flex min-h-screen flex-col text-on-surface">
       <HeaderShell active={active} title={title} overHero={overHero} />
-      {overHero ? null : (
-        <div
-          aria-hidden="true"
-          className={cn('shrink-0', active === 'home' ? 'h-[68px]' : 'h-14')}
-        />
-      )}
+      {overHero ? null : <div aria-hidden="true" className="h-[64px] shrink-0" />}
 
       <main className={cn('flex flex-1 flex-col gap-section', mainClassName)}>{children}</main>
 
@@ -85,6 +70,6 @@ export default function AppShell({
       </footer>
 
       <MobileTabBar active={active} />
-    </div>
+    </EraSurface>
   );
 }

@@ -29,6 +29,7 @@ export default function HeaderShell({
   title: string;
   overHero?: boolean;
 }) {
+  const [scrolled, setScrolled] = useState(false);
   const [hidden, setHidden] = useState(false);
   const navRef = useRef<HTMLElement>(null);
   const itemRefs = useRef<Array<HTMLAnchorElement | null>>([]);
@@ -45,29 +46,21 @@ export default function HeaderShell({
     let lastY = window.scrollY;
     const update = () => {
       const y = window.scrollY;
-      // Recolhe a barra ao descer para deixar o conteúdo imersivo; reaparece ao subir, no topo
-      // ou quando o mouse encosta na borda superior.
-      if (y < 72) {
+      const next = y > 24;
+      setScrolled((prev) => (prev === next ? prev : next));
+      // Recolhe a cápsula ao descer para nunca cobrir capas/vídeos; reaparece ao subir ou no topo.
+      if (y < 96) {
         setHidden(false);
-      } else if (y > lastY + 24) {
+      } else if (y > lastY + 6) {
         setHidden(true);
       } else if (y < lastY - 6) {
         setHidden(false);
       }
       lastY = y;
     };
-    const revealNearTop = (event: PointerEvent) => {
-      if (event.pointerType === 'mouse' && event.clientY <= 6) {
-        setHidden((prev) => (prev ? false : prev));
-      }
-    };
     update();
     window.addEventListener('scroll', update, { passive: true });
-    window.addEventListener('pointermove', revealNearTop, { passive: true });
-    return () => {
-      window.removeEventListener('scroll', update);
-      window.removeEventListener('pointermove', revealNearTop);
-    };
+    return () => window.removeEventListener('scroll', update);
   }, []);
 
   // Measure the active nav link so the pill can slide/resize smoothly between items.
@@ -111,55 +104,51 @@ export default function HeaderShell({
     };
   }, [activeIndex]);
 
-  const isHome = active === 'home';
+  const onMedia = overHero && !scrolled;
 
   return (
     <header
       className={cn(
-        'fixed inset-x-0 top-0 z-50 transition-[transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]',
-        hidden ? 'pointer-events-none -translate-y-full' : 'translate-y-0',
+        'fixed inset-x-0 top-3 z-50 px-3 transition-[transform,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] sm:px-page-margin',
+        hidden
+          ? 'pointer-events-none -translate-y-[calc(100%+1.25rem)] opacity-0'
+          : 'translate-y-0 opacity-100',
       )}
     >
       <div
         className={cn(
-          'flex w-full items-center gap-2 border-b border-outline-variant/15 bg-background px-3 text-on-surface sm:gap-3 sm:px-5',
-          isHome ? 'h-[68px]' : 'h-14',
+          'mx-auto flex w-full max-w-[1200px] items-center gap-2 rounded-full border p-1.5 transition-[background-color,border-color,box-shadow] duration-surface-enter ease-surface-enter',
+          scrolled
+            ? 'liquid-glass atv-header-glass atv-header-scrolled border-outline-variant/25 text-on-surface'
+            : onMedia
+              ? 'border-transparent text-on-media'
+              : 'liquid-glass atv-header-glass border-outline-variant/20 text-on-surface',
         )}
       >
         <Link
           href="/"
           className={cn(
-            'group/logo inline-flex shrink-0 items-center gap-2 rounded-full py-1 pr-2 transition-opacity hover:opacity-85',
+            'group/logo inline-flex shrink-0 items-center gap-2 rounded-full py-1.5 pl-3 pr-2 transition-opacity hover:opacity-85',
             focusRing,
           )}
         >
           <MonitorPlay
-            className={cn(
-              'transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/logo:scale-110 group-hover/logo:-rotate-3',
-              isHome ? 'size-6' : 'size-5',
-            )}
+            className="size-5 transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/logo:scale-110 group-hover/logo:-rotate-3"
             strokeWidth={1.75}
             aria-hidden="true"
           />
-          <span
-            className={cn(
-              'font-headline tracking-tight whitespace-nowrap',
-              isHome ? 'text-[20px]' : 'text-title-lg',
-            )}
-          >
-            {title}
-          </span>
+          <span className="font-headline text-title-lg tracking-tight whitespace-nowrap">{title}</span>
         </Link>
 
         <nav
           ref={navRef}
           aria-label="Navegação principal"
-          className="relative hidden min-w-0 flex-1 items-center justify-center gap-0.5 md:flex"
+          className="relative hidden min-w-0 flex-1 items-center justify-center gap-1 md:flex"
         >
           {pill ? (
             <span
               aria-hidden="true"
-              className="atv-nav-pill pointer-events-none absolute inset-y-0 left-0 rounded-full bg-on-surface/10"
+              className="atv-nav-pill pointer-events-none absolute inset-y-0 left-0 rounded-full bg-inverse-surface"
               style={{ width: pill.width, transform: `translate3d(${pill.left}px, 0, 0)` }}
             />
           ) : null}
@@ -174,11 +163,14 @@ export default function HeaderShell({
                 href={item.href}
                 aria-current={isActive ? 'page' : undefined}
                 className={cn(
-                  'relative z-10 whitespace-nowrap rounded-full px-3 py-1.5 font-label text-label-lg transition-colors duration-state-change ease-state-change xl:px-3.5',
+                  'relative z-10 whitespace-nowrap rounded-full px-3 py-1.5 font-label text-label-lg transition-colors duration-state-change ease-state-change xl:px-4',
                   focusRing,
                   isActive
-                    ? cn('text-on-surface', pill ? null : 'bg-on-surface/10')
-                    : 'text-on-surface-variant hover:bg-on-surface/10 hover:text-on-surface',
+                    ? cn('text-inverse-on-surface', pill ? null : 'bg-inverse-surface')
+                    : cn(
+                        'hover:bg-on-surface/10',
+                        onMedia ? 'text-on-media-variant hover:text-on-media' : 'text-on-surface-variant hover:text-on-surface',
+                      ),
                 )}
               >
                 {item.label}
@@ -187,7 +179,7 @@ export default function HeaderShell({
           })}
         </nav>
 
-        <div className="ml-auto flex shrink-0 items-center gap-0.5 md:ml-0">
+        <div className="ml-auto flex shrink-0 items-center gap-1 md:ml-0">
           <Link
             href="/search"
             aria-label="Pesquisar"
@@ -208,7 +200,7 @@ export default function HeaderShell({
           <span
             role="img"
             aria-label="Perfil"
-            className="atv-avatar ml-0.5 inline-flex size-8 items-center justify-center rounded-full bg-primary font-label text-label-md text-on-primary"
+            className="atv-avatar ml-1 inline-flex size-9 items-center justify-center rounded-full bg-primary font-label text-label-md text-on-primary"
           >
             {brandConfig.initials}
           </span>

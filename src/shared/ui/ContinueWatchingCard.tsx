@@ -7,7 +7,7 @@ export default function ContinueWatchingCard({ film }: { film: Film }) {
 
   return (
     <Link
-      href={`/films/${film.slug}`}
+      href={`/films/${film.slug}#player`}
       className="group block rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
     >
       <div className="atv-card-frame relative flex aspect-video w-full flex-col justify-between overflow-hidden rounded-lg border border-outline-variant/25 bg-surface-container p-gutter-md">

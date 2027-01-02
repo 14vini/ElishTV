@@ -50,7 +50,7 @@ function ClipCard({
 
   return (
     <Link
-      href={`/watch/${video.slug}`}
+      href={`/films/${video.slug}#player`}
       aria-label={`Abrir ${video.title} no player (${video.year}, ${video.albumTitle})`}
       aria-current={selected ? 'true' : undefined}
       data-selected={selected ? 'true' : undefined}

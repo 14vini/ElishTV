@@ -14,7 +14,7 @@ export default function MobileTabBar({ active }: { active: string }) {
   return (
     <nav
       aria-label="Mobile navigation"
-      className="fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-50 grid grid-cols-5 items-center gap-0.5 rounded-full border border-outline-variant/25 bg-surface-container-high p-1.5 shadow-[0_12px_32px_-12px_rgba(0,0,0,0.45)] md:hidden"
+      className="liquid-glass atv-tabbar fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-50 grid grid-cols-5 items-center gap-0.5 rounded-full border border-outline-variant/25 p-1.5 md:hidden"
     >
       {tabs.map(({ key, label, href, icon: Icon }) => {
         const isActive = key === active || (active === 'tours' && key === 'shows');

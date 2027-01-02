@@ -1,5 +1,13 @@
 @import 'tailwindcss';
 
+/* Acento de era como cor animável: permite transicionar o fundo e os gradientes
+   suavemente quando o item selecionado muda (álbum, clipe, era, slide do herói). */
+@property --era-accent {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #0a84ff;
+}
+
 /* Design system "Eilish TV+" — tokens do projeto Stitch (Material 3 / cobalt).
    Tema escuro é o padrão; tema claro fica disponível via [data-theme="light"]
    (alternado pelo ThemeToggle no header e persistido em localStorage). */
@@ -177,42 +185,90 @@
 }
 
 @layer components {
-  /* Fundo da página na cor da era (AppShell). O tom é um color-mix limpo da cor da
-     era com o background do tema — sem blur/backdrop-filter. Também sobrescreve
-     --background localmente para que fades/bg-background dos filhos acompanhem o tom.
-     Escuro: 16% da cor da era; claro: 12% (mantém contraste forte do texto). */
+  /* Fundo da página. Sem seleção de cor, fica o cinza escuro padrão do tema. Quando há um
+     acento ativo (era, turnê, clipe, álbum...), o fundo inteiro — header incluso — assume
+     a cor via color-mix (sem blur/backdrop-filter). Também sobrescreve --background
+     localmente para que fades/bg-background dos filhos acompanhem o tom. */
   .era-surface {
-    --era-tint-strength: 16%;
+    --era-tint-strength: 30%;
+    --background: var(--era-base-background);
+    background-color: var(--background);
+    background-image: none;
+    transition:
+      background-color 600ms var(--motion-ease-out),
+      --era-accent 600ms var(--motion-ease-out);
+  }
+
+  .era-surface[data-era-active] {
     --background: color-mix(
       in srgb,
       var(--era-accent, #0a84ff) var(--era-tint-strength),
-      var(--era-base-background, #10131b)
+      var(--era-base-background)
     );
-    background-color: var(--background);
     background-image: linear-gradient(
       180deg,
-      color-mix(in srgb, var(--era-accent, #0a84ff) 14%, transparent) 0%,
-      color-mix(in srgb, var(--era-accent, #0a84ff) 4%, transparent) 28%,
-      transparent 56%
+      color-mix(in srgb, var(--era-accent, #0a84ff) 16%, transparent) 0%,
+      color-mix(in srgb, var(--era-accent, #0a84ff) 5%, transparent) 26%,
+      transparent 54%
     );
     background-repeat: no-repeat;
     background-size: 100% 100%;
-    transition: background-color 500ms var(--motion-ease-out);
   }
 
   [data-theme='light'] .era-surface {
-    --era-tint-strength: 12%;
+    --era-tint-strength: 18%;
+  }
+
+  [data-theme='light'] .era-surface[data-era-active] {
     background-image: linear-gradient(
       180deg,
-      color-mix(in srgb, var(--era-accent, #0a84ff) 9%, transparent) 0%,
-      color-mix(in srgb, var(--era-accent, #0a84ff) 3%, transparent) 26%,
-      transparent 48%
+      color-mix(in srgb, var(--era-accent, #0a84ff) 10%, transparent) 0%,
+      color-mix(in srgb, var(--era-accent, #0a84ff) 3%, transparent) 24%,
+      transparent 46%
     );
   }
 
   .liquid-glass {
     background: linear-gradient(135deg, var(--glass-from) 0%, var(--glass-to) 100%);
     box-shadow: var(--glass-shadow);
+  }
+
+  /* Header flutuante: vidro preto neutro e com blur curto para deixar o vídeo aparecer. */
+  .atv-header-glass {
+    background: rgba(0, 0, 0, 0.56);
+    box-shadow:
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.08),
+      0 12px 30px -14px rgba(0, 0, 0, 0.65);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+  }
+
+  [data-theme='light'] .atv-header-glass {
+    background: rgba(250, 251, 255, 0.62);
+    box-shadow:
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.7),
+      0 12px 30px -18px rgba(24, 28, 35, 0.28);
+  }
+
+  /* Barra de abas mobile: vidro mais fechado e com blur ainda mais forte que o header. */
+  .atv-tabbar {
+    --glass-from: rgba(34, 38, 48, 0.62);
+    --glass-to: rgba(16, 19, 27, 0.5);
+    border-color: rgba(255, 255, 255, 0.14);
+    box-shadow:
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.14),
+      0 18px 44px -18px rgba(0, 0, 0, 0.72);
+    -webkit-backdrop-filter: blur(44px) saturate(190%);
+    backdrop-filter: blur(44px) saturate(190%);
+  }
+
+  [data-theme='light'] .atv-tabbar {
+    --glass-from: rgba(255, 255, 255, 0.72);
+    --glass-to: rgba(255, 255, 255, 0.56);
+    border-color: rgba(24, 28, 35, 0.1);
+    box-shadow:
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.8),
+      0 18px 44px -20px rgba(24, 28, 35, 0.3);
   }
 
   /* Variante fixa para controles sobre arte/imagem: mantém o vidro escuro nos dois temas. */
@@ -224,7 +280,7 @@
       0 12px 32px -12px rgba(0, 0, 0, 0.45);
   }
 
-  /* Header: sombra extra suave ao rolar, sem backdrop-filter (nada de blur no chrome). */
+  /* Header: sombra extra suave ao rolar. */
   .atv-header-scrolled {
     box-shadow: var(--header-scroll-shadow);
   }

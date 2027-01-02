@@ -11,11 +11,13 @@ export default function FilmArtwork({
   fallbackSrc,
   finalFallback,
   alt,
+  className,
 }: {
   src: string;
   fallbackSrc?: string;
   finalFallback: string;
   alt: string;
+  className?: string;
 }) {
   const [current, setCurrent] = useState(src);
 
@@ -28,6 +30,7 @@ export default function FilmArtwork({
     <img
       src={current}
       alt={alt}
+      draggable={false}
       onError={() => {
         setCurrent((value) => {
           if (fallbackSrc && value !== fallbackSrc) return fallbackSrc;
@@ -35,7 +38,7 @@ export default function FilmArtwork({
           return value;
         });
       }}
-      className="absolute inset-0 h-full w-full object-cover"
+      className={['absolute inset-0 h-full w-full object-cover', className].filter(Boolean).join(' ')}
     />
   );
 }

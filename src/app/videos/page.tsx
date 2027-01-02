@@ -38,9 +38,15 @@ export default async function VideosPage({
   const initialVideoId =
     activeTab === 'canal' && v && data.videos.some((video) => video.id === v) ? v : undefined;
   const library = createMusicVideoLibrary();
+  const initialClip = library.eraGroups
+    .flatMap((group) => group.videos)
+    .sort(
+      (a, b) =>
+        b.releaseDate.localeCompare(a.releaseDate) || a.title.localeCompare(b.title, 'pt-BR'),
+    )[0];
 
   return (
-    <AppShell active="videos">
+    <AppShell active="videos" accent={activeTab === 'clipes' ? initialClip?.accent : undefined}>
       <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-gutter-lg px-gutter-md py-gutter-lg sm:px-page-margin sm:py-gutter-xl">
         <header className="flex flex-col gap-gutter-sm sm:flex-row sm:items-end sm:justify-between sm:gap-gutter-md">
           <div className="flex flex-col gap-1">

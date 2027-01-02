@@ -51,7 +51,7 @@ export default function TimelinePage() {
                 {event.filmSlug || event.eraId || event.tourSlug ? (
                   <div className="flex flex-wrap items-center gap-2 pt-1">
                     {event.filmSlug ? (
-                      <Link href={`/watch/${event.filmSlug}`} className={linkClass}>
+                      <Link href={`/films/${event.filmSlug}#player`} className={linkClass}>
                         Assistir
                       </Link>
                     ) : null}

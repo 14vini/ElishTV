@@ -137,8 +137,8 @@ export default function EraMoreRow({
           {items.map((item) => (
             <Link
               key={item.slug}
-              href={`/watch/${item.slug}`}
-              aria-label={`Abrir ${item.title} no player (${item.year}, ${item.type})`}
+              href={`/films/${item.slug}#player`}
+              aria-label={`Abrir ${item.title} (${item.year}, ${item.type})`}
               className="group/card block w-[186px] shrink-0 snap-start rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background sm:w-[212px]"
             >
               <div

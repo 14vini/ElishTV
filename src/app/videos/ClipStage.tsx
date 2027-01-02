@@ -36,7 +36,7 @@ export default function ClipStage({
 
   const actions = (
     <div className="flex flex-wrap items-center gap-2">
-      <Link href={`/watch/${video.slug}`} className={cn(stageButtonBase, stageButtonPrimary)}>
+      <Link href={`/films/${video.slug}#player`} className={cn(stageButtonBase, stageButtonPrimary)}>
         <Play className="size-4 translate-x-px" fill="currentColor" aria-hidden="true" />
         Assistir agora
       </Link>

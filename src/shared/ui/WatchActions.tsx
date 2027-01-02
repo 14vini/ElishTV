@@ -53,7 +53,7 @@ export default function WatchActions({
   shareTitle: string;
   openHref?: string;
   openLabel?: string;
-  detailsHref: string;
+  detailsHref?: string;
   nextHref?: string;
   nextLabel?: string;
 }) {
@@ -116,10 +116,12 @@ export default function WatchActions({
         {shareLabel}
       </button>
 
-      <Link href={detailsHref} className={cn(pillBase, pillSecondary)}>
-        <Info className="size-4" aria-hidden="true" />
-        Ver detalhes
-      </Link>
+      {detailsHref ? (
+        <Link href={detailsHref} className={cn(pillBase, pillSecondary)}>
+          <Info className="size-4" aria-hidden="true" />
+          Ver detalhes
+        </Link>
+      ) : null}
 
       {nextHref && nextLabel ? (
         <Link

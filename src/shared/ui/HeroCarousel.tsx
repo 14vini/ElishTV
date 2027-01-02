@@ -16,6 +16,7 @@ import { getEraAccent, getFilmArtwork, getWatchTarget, type Film } from '@/lib/c
 import { getEraTitleClass } from '@/lib/era-brand';
 import { cn } from '@/lib/utils';
 import Button from './Button';
+import { useEraAccent } from './EraSurface';
 import YouTubePreview, {
   type PreviewStatus,
   type YouTubePreviewHandle,
@@ -63,14 +64,8 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
   const activePreviewRef = useRef<YouTubePreviewHandle>(null);
 
   // Home background follows the era of the active slide (smoothly via .era-surface).
-  useEffect(() => {
-    if (slides.length === 0) return;
-    const slide = slides[Math.min(activeIndex, slides.length - 1)];
-    const root = sectionRef.current?.closest<HTMLElement>('[data-era-surface]');
-    if (root && slide) {
-      root.style.setProperty('--era-accent', getEraAccent(slide.eraId));
-    }
-  }, [activeIndex, slides]);
+  const activeSlide = slides[Math.min(activeIndex, Math.max(slides.length - 1, 0))];
+  useEraAccent(activeSlide ? getEraAccent(activeSlide.eraId) : undefined);
 
   useEffect(() => {
     if (slides.length === 0) return;
@@ -324,7 +319,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                     {film.type}
                     {film.type === 'Concert Film' ? ' · Live' : ''} · {film.year} · {film.duration}
                   </span>
-                  {isActive && previewId && previewStatus === 'playing' ? (
+                  {isActive && previewId && (previewStatus === 'playing' || previewStatus === 'muted') ? (
                     <span className="inline-flex items-center gap-1.5 rounded-full bg-media/70 px-2.5 py-1 font-label text-label-sm text-on-media">
                       <Volume2 className="size-3.5" aria-hidden="true" />
                       Prévia em vídeo
@@ -344,7 +339,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                 </p>
 
                 <div className="flex flex-wrap items-center gap-3 pt-1">
-                  <Button href={`/watch/${film.slug}`} className="gap-2 px-5 py-2.5">
+                  <Button href={`/films/${film.slug}#player`} className="gap-2 px-5 py-2.5">
                     <Play className="size-4" fill="currentColor" aria-hidden="true" />
                     Play
                   </Button>
@@ -354,7 +349,7 @@ export default function HeroCarousel({ slides }: { slides: Film[] }) {
                   >
                     More Info
                   </Link>
-                  {isActive && previewId && previewStatus === 'blocked' ? (
+                  {isActive && previewId && (previewStatus === 'blocked' || previewStatus === 'muted') ? (
                     <button
                       type="button"
                       onClick={() => activePreviewRef.current?.enableSound()}
